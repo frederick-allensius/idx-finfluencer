@@ -1,0 +1,254 @@
+# Menghitung Nilai Wajar Saham, Relative Valuation VS Absolute Valuation
+# https://www.youtube.com/watch?v=Cb-GbS0hkHI
+# channel: Rivan Kurniawan | published: 2025-04-11T10:30:02Z | influencer: Rivan Kurniawan
+# transcript: auto (id), retrieved 2026-10-24
+
+[00:00] IHSG jeblok banyak harga saham turun,
+[00:03] tapi enggak semua harga saham turun
+[00:04] layak langsung kita beli. Selain kita
+[00:06] perlu lihat kinerja dan prospek ke
+[00:08] depan, kita juga perlu lihat valuasi dan
+[00:12] menghitung nilai intrinsik sebuah saham.
+[00:15] Banyak pertanyaan, bagaimana cara
+[00:17] memvaluasi sebuah saham? Nah, saya akan
+[00:19] bahas di video ini. So, stay tune terus.
+[00:39] Yes. Jadi seperti yang tadi saya
+[00:41] mention, kalau tidak semua saham yang
+[00:43] turun layak kita beli. Nah, salah
+[00:46] satunya kita harus menghitung terlebih
+[00:48] dahulu valuasi saham dan berapa nilai
+[00:50] intrinsiknya. Dengan mengetahui berapa
+[00:53] nilai intrinsik sebuah saham, ya, kita
+[00:55] bisa mendapatkan kesempatan untuk
+[00:57] membeli saham yang terdiskon. Nah,
+[00:59] sebelum membahas lebih jauh ya, kita
+[01:01] back to basic dulu ya sebenarnya apa sih
+[01:03] nilai intrinsik itu? Nah, untuk memahami
+[01:06] ini kita perlu tahu konsep price versus
+[01:08] value. Nah, nilai intrinsik ibaratnya
+[01:10] adalah nilai wajar dari sebuah saham.
+[01:13] Nah, nilai intrinsik ini bisa dilihat
+[01:15] dari sudut pandang pencapaian laba
+[01:17] bersih, ekuitas, kemampuan mengembalikan
+[01:20] modal, cash flow yang dihasilkan
+[01:22] perusahaan, dan lain sebagainya. Nah,
+[01:25] sederhananya jika harga saham saat ini
+[01:28] berada di bawah nilai intrinsik, maka
+[01:31] saham tersebut under value. Dan
+[01:32] sebaliknya, kalau harga saham saat ini
+[01:35] berada di atas nilai intrinsik, maka
+[01:37] saham tersebut overvalue. Nah, selisih
+[01:40] antara harga saham dengan nilai
+[01:42] intrinsik ini yang kita sebut sebagai
+[01:44] margin of safety. Semakin besar margin
+[01:47] of safety, maka semakin rendah risiko
+[01:49] berinvestasi di saham tersebut. dan
+[01:52] sebaliknya memberikan potensi upside
+[01:55] yang lebih besar. Memaluasi sebuah saham
+[01:58] ada cara yang simpel, ada cara yang
+[02:00] lebih kompleks. Nah, secara umum
+[02:02] valuation itu dibagi menjadi dua. Ada
+[02:04] relative valuation dan ada absolute
+[02:07] valuation. Nah, supaya lebih kebayang
+[02:09] kita bahas perbedaan antara relative
+[02:11] valuation dan absolute valuation. Oke,
+[02:14] kita bahas relative valuation terlebih
+[02:16] dahulu. Nah, mungkin di antara kalian
+[02:18] ada yang pernah dengar istilah PE ratio,
+[02:21] press to book value ratio, press to cash
+[02:24] flow ratio, dan lain sebagainya. Nah,
+[02:26] kalau kita bicara mengenai PE ratio,
+[02:28] pook value, dan p to cash flow ratio itu
+[02:31] masuk ke dalam kategori relative
+[02:33] valuation. Nah, sederhananya relative
+[02:35] valuation dipakai untuk membandingkan
+[02:37] harga saham saat ini dibandingkan dengan
+[02:39] kinerja perusahaan saat ini. Contoh,
+[02:42] kalau misalkan kita gunakan PE ratio
+[02:44] atau price to earning ratio. Nah, ratio
+[02:46] ini membandingkan antara harga saham
+[02:48] saat ini dengan laba per lembar saham
+[02:51] dari kinerja saat ini, ya. Kemudian
+[02:53] price to book value membandingkan antara
+[02:55] harga saham saat ini dengan ekuitas per
+[02:58] lembar saham saat ini. Price to cash
+[03:00] flow ratio membandingkan harga saham
+[03:02] saat ini dengan cash flow per lembar
+[03:04] saham saat ini. Nah, cara pakainya
+[03:06] sendiri sih cukup sederhana ya. Kalau PE
+[03:08] ratio dan prest to cash flow ratio di
+[03:10] bawah 10 kali umumnya dikatakan relatif
+[03:14] murah. Sementara price to book value
+[03:16] ratio di bawah satu kali umumnya juga
+[03:18] dikatakan relatif murah dan berlaku juga
+[03:21] sebaliknya. Kita bisa pakai relative
+[03:23] valuation ini juga untuk membandingkan
+[03:25] dengan pierce atau pesaingnya di
+[03:27] industri yang sama. Nah, jika relative
+[03:30] valuation emiten yang kita pegang lebih
+[03:32] rendah daripada pierce atau pesaingnya
+[03:34] di industri yang sama, ya artinya
+[03:37] valuasinya lebih murah. Demikian pula
+[03:39] sebaliknya, kalau e di atas piar-nya ya
+[03:42] artinya lebih mahal. Nah, relative
+[03:45] valuation ini gampang, simpel, dan cepat
+[03:48] juga. Cocok untuk membandingkan banyak
+[03:50] saham sekaligus. Dan kalau kita bicara
+[03:53] relative relation sekarang ini memang
+[03:55] sudah tersedia di hampir semua platform
+[03:57] ya. Kalian bisa cek di tools atau online
+[03:59] trading masing-masing ya. Biasanya sudah
+[04:01] menyediakan relative valuation tadi.
+[04:04] Akan tetapi kalau kalian mau tahu
+[04:06] kondisi yang lebih detail ya, kita
+[04:08] enggak bisa hanya menggunakan relative
+[04:10] valuation. Nah, kita perlu yang namanya
+[04:14] absolute valuation. Nah, untuk eh
+[04:17] absolute valuation ini caranya memang
+[04:19] lebih kompleks. Nah, tapi lebih
+[04:22] menggambarkan nilai intrinsik itu
+[04:25] sendiri. Kenapa? Karena absolute
+[04:27] valuation memasukkan faktor growth atau
+[04:31] pertumbuhan dan ekspektasi kinerja
+[04:34] perusahaan di masa yang akan datang.
+[04:37] Nah, sementara relative valuation tadi
+[04:39] tidak. Nah, kalau kita bicara nilai
+[04:42] intrinsik ya seharusnya dari absolute
+[04:44] valuation ini bukan relative valuation.
+[04:47] Nah, contoh absolute valuation yang
+[04:49] mungkin kalian sering dengar ada di
+[04:51] antaranya discounted cash flow atau DCF,
+[04:53] dividen discounted model atau DDM, asset
+[04:56] based approach dan lain sebagainya. Nah,
+[04:59] berbeda dengan relative valuation yang
+[05:00] biasanya ada di tool sekuritas kalian
+[05:03] masing-masing. Kalau absolute valuation
+[05:05] ini kita perlu untuk menghitung sendiri
+[05:07] nih. Nah, tapi kesimpulannya sama. Kalau
+[05:10] harga saham saat ini berada di bawah
+[05:12] nilai intrinsik ya kita sebut under
+[05:14] value. Dan kalau harga saham saat ini
+[05:16] berada di atas nilai intrinsik kita
+[05:18] sebut overvue. Nah, antara relative
+[05:21] valuation dan absolute valuation ini
+[05:24] sebenarnya ada plus minusnya. Misal
+[05:26] kalau kita lihat relative relation
+[05:28] memang kelebihannya itu tadi simpel,
+[05:30] kemudian data yang tersaji juga lengkap,
+[05:33] data yang disajikan juga objektif ya.
+[05:35] Nah, tapi kekurangan dari errelative
+[05:37] valuation itu hanya memperhitungkan
+[05:39] kinerja saat ini belum memperhatikan
+[05:41] proyeksi kinerja di masa depan. Nah,
+[05:44] sementara absolute valuation ini juga
+[05:46] ada kelebihan dan kekurangan. Secara
+[05:48] umum ya, kekurangan daripada absolute
+[05:51] valuation ini tadi lebih kompleks. Nah,
+[05:53] tapi kelebihannya adalah lebih akurat.
+[05:55] Kenapa ya? Karena eh absolute valuation
+[05:58] ini biasanya digunakan untuk tipical
+[06:01] perusahaan tertentu saja. Contoh ya
+[06:03] misalkan kalau kita bahas nih DCF atau
+[06:05] discounted cash flow ya ini cocoknya
+[06:08] diaplikasikan ke perusahaan yang
+[06:09] menghasilkan eh free cash flow atau cash
+[06:12] flow yang positif. Nah sementara
+[06:14] perusahaan yang tidak menghasilkan cash
+[06:15] flow positif ya tidak bisa kita gunakan.
+[06:18] Nah sementara tadi kan kalau relative
+[06:19] valuation ibaratnya semua dihajar rata.
+[06:22] Nah, kalau absolute valuation ini lebih
+[06:24] terspesifik, jadi lebih akurat. Nah,
+[06:26] pertanyaan berikutnya adalah mana tipe
+[06:28] valuation yang lebih baik? Nah, meskipun
+[06:30] relative valuation lebih mudah, tapi
+[06:33] secara keseluruhan absolute valuation
+[06:36] lebih akurat dalam mengukur atau dalam
+[06:39] menghitung nilai intrinsik sebuah saham.
+[06:43] Nah, jadi relative valuation seperti
+[06:45] tadi PE ratio, press to book value,
+[06:47] press to cash flow ratio ini cocok untuk
+[06:49] screening awal.
+[06:51] Namun untuk mengestimasi secara lebih
+[06:54] detail atau secara lebih presisi berapa
+[06:56] nilai intrinsik saham tersebut, kita
+[06:59] perlu menghitung nilai intrinsiknya
+[07:01] dengan absolute valuation. Nah, kalau
+[07:04] kita bicara mengenai lebih detail nih
+[07:05] tentang absolute valuation itu tidak
+[07:08] hanya difunted cash flow tadi, tapi ada
+[07:11] berbagai metode lain seperti EPS
+[07:13] discounted model, equity growth model,
+[07:15] dividend discounted model, asset base
+[07:17] approach dan lain sebagainya. Nah,
+[07:19] penggunaan valuasi dari berbagai metode
+[07:21] ini juga berbeda-beda. Satu metode
+[07:24] valuasi ya cocok untuk digunakan ke ee
+[07:28] perusahaan dengan karakteristik
+[07:29] tertentu. Nah, untuk metode yang lain
+[07:31] juga sama, cocok untuk digunakan di
+[07:34] karakteristik yang lain lagi. Nah, jadi
+[07:36] memang perlu untuk belajar valuasi ini
+[07:40] lebih dalam lagi supaya kita tidak salah
+[07:43] dalam menakar atau menghitung berapa
+[07:46] nilai intrinsik saham tersebut. Serta
+[07:49] kita juga bisa menentukan berapa base
+[07:51] buyat kalau kita mau investasi di saham
+[07:54] tersebut. Nah, beruntungnya di bulan
+[07:56] April nanti saya dan RK tim akan
+[07:59] mengadakan event two days valuation
+[08:02] class intrinsic value for multibagger
+[08:05] profit. Nah, di mana dalam valuation
+[08:07] class ini kita akan laksanakan dalam 2
+[08:10] hari secara hybrid, baik itu offline,
+[08:13] ada juga online. Nah, di dalam valuation
+[08:15] class ini kita akan mempelajari berbagai
+[08:18] jenis metode valuasi perusahaan ya.
+[08:21] Mulai dari tipical yang slow grower,
+[08:24] starw grower, cyclical, kemudian around
+[08:28] companies, kemudian perusahaan yang
+[08:30] tipikalnya adalah Asset Play ya eh
+[08:32] perusahaan yang saat ini lagi merugi,
+[08:34] perusahaan yang baru IPO dan lain
+[08:37] sebagainya ya. Dan kemudian kita juga
+[08:39] akan bahas metode valuasi perusahaan
+[08:41] untuk spesial sektor nih ya. Contoh
+[08:43] nanti kita akan bahas mengenai bagaimana
+[08:46] menghitung nilai intrinsik untuk
+[08:48] perusahaan batuara. Bagaimana menghitung
+[08:51] nilai bagaimana menghitung nilai
+[08:53] intrinsik untuk peran properti ya,
+[08:55] kemudian ada teknologi dan lain
+[08:57] sebagainya. Nah, jadi ini bukan kelas
+[08:59] teori ya, tapi akan langsung praktik dan
+[09:01] nanti kita akan praktik bareng-bareng.
+[09:03] Nah, jadi dijamin pasti seru banget dan
+[09:06] tenang aja pembahasan dari valuation
+[09:08] class ini mudah dipahami buat kamu yang
+[09:10] masih pemula sekalipun. So, enggak usah
+[09:13] khawatir ya. Jadi, saya akan langsung
+[09:15] untuk membimbing teman-teman di dalam
+[09:17] valuation class ini. Nah, buat kalian
+[09:19] yang ingin mempelajari cara menghitung
+[09:22] atau memproyeksi nilai intrinsik sebuah
+[09:24] saham ya kalian bisa langsung aja daftar
+[09:28] di link berikut ini atau klik link di
+[09:31] kolom deskripsi. Dan spesial untuk
+[09:33] penonton setia YouTube channel Rivan
+[09:35] Kurniawan, kalian bisa gunakan kode
+[09:37] voucher berikut untuk mendapatkan
+[09:39] potongan harga. Oke, itu dulu video kita
+[09:42] kali ini. Semoga membuka wawasan kamu
+[09:45] tentang valuasi saham. Dan seperti
+[09:48] biasa, kalau kalian suka dengan video
+[09:50] ini, jangan lupa untuk klik like,
+[09:51] subscribe, share, dan yang paling
+[09:53] penting jangan lupa nyalakan
+[09:54] notifikasinya supaya kalian enggak
+[09:56] ketinggalan video saya yang lainnya.
+[09:58] Akhir kata, salam dari saya Rivan
+[10:00] Kurniawan, Indonesia valow investor dan
+[10:02] penasihat investasi terdaftar dan
+[10:04] terlisensi di OJK. Sampai bertemu di
+[10:08] video berikutnya. Bye-bye.
+[10:11] [Musik]

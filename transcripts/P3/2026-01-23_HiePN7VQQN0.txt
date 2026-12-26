@@ -1,0 +1,2289 @@
+# Sinyal Bahaya atau Peluang? Mengupas MSCI Rebalancing 2026 bersama Michael Yeoh | MarketMind
+# https://www.youtube.com/watch?v=HiePN7VQQN0
+# channel: Indo Premier | published: 2026-01-23T04:32:29Z | influencer: Michael Yeoh
+# transcript: auto (id), retrieved 2026-10-16
+
+[00:00] Tantangan paling besar kita di tahun
+[00:01] 2026 global economic bukan bukan Donald
+[00:03] Trump. Donald Trump itu justru teman
+[00:04] kita. Perang antara China dengan Donald
+[00:07] Trump itu justru nguntungin kita. Perang
+[00:08] antara China dan Taiwan nguntungin kita.
+[00:10] Antara Korea Utara dan Korea Selatan
+[00:11] guntungin kita. Irland dan Vietnam
+[00:12] nguntungin kita. Yang benar-benar
+[00:14] problem itu adalah MS structural ini.
+[00:23] Halo Sobat Repot, kembali lagi bersama
+[00:25] saya David Kurniawan sebagai host hari
+[00:28] ini gitu ya. dan welcome back to market
+[00:31] gitu ya. Harusnya teman-teman sudah tahu
+[00:33] semua market mind hari ini kita mau
+[00:35] bahas apa dan topiknya keren sekali
+[00:37] sobat Ipot. Hari ini kita akan bahas
+[00:39] MSCI tapi kali ini saya enggak sendiri
+[00:42] Sobat Ipot. Jadi cohost saya ini sangat
+[00:43] spesial gitu. Jadi saya datangin
+[00:46] langsung Pak Mul sebagai direktur utama
+[00:49] di Indo Premier Sekuritas.
+[00:51] Gimana kabarnya Pak Mall hari ini?
+[00:52] Baik. Hari ini ya.
+[00:53] Baik. E market merah.
+[00:55] Market merah. Tapi kalau dari Pak Mul
+[00:57] time to buy atau gimana, Pak?
+[00:59] Saya bias dong. Kalau dari saya kita kan
+[01:01] broker
+[01:02] kali aja mungkin boleh disp dikit kali,
+[01:04] Pak.
+[01:04] Ini ada pakarnya entar
+[01:06] ada pakarnya. Nah, Pak Mul hari ini tuh
+[01:08] kita datangin dua narasumber yang
+[01:10] spesial gitu ya. Kalau biasanya cuma
+[01:12] satu, kita hari ini datangin dua gitu
+[01:14] kan. Yang pertama mungkin saya kenalin
+[01:16] dulu dari eh analisnya Indo Premier
+[01:19] langsung ya, Pak ya,
+[01:19] tim research kita gitu ya.
+[01:21] E Bro Ryan Winipta.
+[01:24] Halo. Halo, Bro.
+[01:24] Gimana kabarnya, Bro?
+[01:26] Market merah juga sama.
+[01:28] Kayaknya emang lemas nih hari ini ya.
+[01:29] Kayaknya kita harus gimana ya? Eh nanti
+[01:32] ada bisikan-bisikan kan ya, Bro ya.
+[01:34] Pasti ya.
+[01:34] Wah itu narasumber yang lain ini saya
+[01:37] rasa punya insight yang
+[01:39] punya ins yang lebih keren gitu.
+[01:41] Bro boleh enggak sih kenalin dikitlah
+[01:42] buat sobat Ipot gitu kan kalau selama
+[01:44] ini kan kayaknya yang dilihat gua mulu
+[01:46] nih itu yang muncul. Tapi gua tahu bahwa
+[01:48] Bro Ryan ini eh spesialis-nya keren
+[01:50] banget Pak Mul. Jadi boleh enggak
+[01:52] kenalin ke sobat Ipot kayak Bro Ryan itu
+[01:54] di di Ipot sebagai apa gitu?
+[01:56] Di iPod ini sekarang sebagai research
+[01:58] analyst e mostly sih cover commodity ya.
+[02:01] Jadi commodity stocks
+[02:03] semua komoditas lah. Jadi mau nikel, mau
+[02:06] emas, batu bara segala macam kita cover
+[02:10] semuanya.
+[02:10] Oh berarti fokusnya di community gitu
+[02:13] ya. Yes. Cuman ini ada ya dari Pak Mul
+[02:16] suruh kita coba lihatin nih MSCI MSI
+[02:19] akhirnya kita bikin report juga MSI
+[02:22] gitu. Long story short begitu.
+[02:24] Long story short begitu gitu ya. Boleh
+[02:26] enggak dijelasin pengalamannya sebelum
+[02:27] di Indo Premier ee Bro Rayannya di mana
+[02:29] aja nih sebelumnya?
+[02:31] Ee kebetulan sih sempat nah ini
+[02:33] sepanjang karir cuma di sekuritas doang.
+[02:35] Eh
+[02:35] oke.
+[02:36] Entah fortunately atau unfortunately ya.
+[02:38] Ah memang udah hidupnya di sana gitu ya.
+[02:40] Iya. Dulu sempat di CGS, sempat di City,
+[02:43] City Group ya. Em Dece Bank juga dulu
+[02:47] zaman masih ada ya.
+[02:47] Waduh ini institusi banget nih, Pak. Pas
+[02:50] berarti ya narasumber kita yang pertama
+[02:51] ya. Nah, kalau narasumber kedua kayaknya
+[02:54] harusnya enggak perlu perkenalan lagi
+[02:56] ya, Pak ya. Heeh.
+[02:57] Gimana, Pak?
+[02:58] Kita kita minta kenalan sama dia.
+[02:59] Kita yang minta benar. Kita yang minta
+[03:00] tanda tangan harusnya gitu ya.
+[03:01] Iya dong.
+[03:02] Jadi saya welcome dulu K Michael Y gitu
+[03:04] atau dikenal dengan K MY lah gitu ya.
+[03:06] Halo Mas David. Welcome Ky di podcastnya
+[03:09] Indo Premier gitu ya.
+[03:11] Hopefully hari ini bisa sih kita
+[03:13] spill-spill dikit gitu ya wasis-nya.
+[03:15] Oh
+[03:16] dan mungkin harapannya nanti sobat Ib
+[03:18] juga bisa tercerahkan dengan MSCI topik
+[03:20] kita hari ini gitu ya. Mungkin kita
+[03:22] start dari yang paling light dulu Pak
+[03:23] Pak Mul karena saya tuh kalau saya kan
+[03:26] sering edukasi sama nasabah-nasabah
+[03:28] retail gitu kan.
+[03:29] H
+[03:30] banyak sekali di kolom komen lah di
+[03:32] mungkin di chat atau di apa gitu kan.
+[03:35] MSI, MSI, MSI, MSI gitu. Tapi nih
+[03:38] orang-orang kayaknya enggak paham MSI
+[03:40] itu sebenarnya apa gitu ya, Pak Mul ya.
+[03:42] Jadi eh saya pengin tahu sebenarnya dari
+[03:45] para pakar-pakar ini yang jago-jago
+[03:48] boleh enggak sih eh Broin dan eh Co M
+[03:51] gitu ya jelasin kayak MSCI itu
+[03:53] sebenarnya apa sih? Oke, jadi eh MSCI
+[03:56] pada pertama kali dibentuk itu 1969 atas
+[04:00] dan dibentuk karena kebutuhan terhadap
+[04:02] para fund manager, portofolio fund
+[04:04] manager, pensi ETF dalam berinvestasi di
+[04:07] luar dari Amerika.
+[04:08] He.
+[04:08] Jadi mereka enggak percaya sama
+[04:10] indeks-indeks yang dibentuk dari setiap
+[04:12] negara.
+[04:13] Oke.
+[04:13] Nah, yang menjadi salah kapra dari para
+[04:16] retil adalah they always said that MSCI
+[04:18] is a fund. No, MSCI is not a fund, it's
+[04:20] an index. yang menjadi acuan di mana
+[04:22] banyak para fan yang mengikuti indeks
+[04:25] ini.
+[04:25] Nah, karena dengan kredibilitas mereka,
+[04:28] objektivitas mereka di mana mereka tidak
+[04:30] ee tidak gampang dicampur tangan oleh
+[04:32] politik, mereka punya book yang jelas eh
+[04:35] semakin lama karena jumlah passif
+[04:37] semakin gede. Jadi nilai yang dimiliki
+[04:40] oleh MSA itu juga semakin gede. Dan
+[04:41] inilah fenomena yang batu terjadi di
+[04:43] jumlah passive fund itu crossing
+[04:44] terhadap active fund crossing di tahun
+[04:46] 2023 akhir. Nah, itu alasan kenapa di
+[04:49] 2025-224
+[04:51] naratif SMSC itu eh begitu hype di
+[04:54] Indonesia. Salah satunya
+[04:56] kalau kalau menariknya kita bahas MSI ya
+[04:58] sebenarnya indeks MSI itu sudah sejak
+[05:00] lama ya ke MB
+[05:01] 1969.
+[05:02] 1969
+[05:03] cuma baru ramai banget dibahas gitu ya
+[05:05] di tahun ya 2023, 2024, 2025 lah itu
+[05:09] baru baru aja dibahas gitu kan. Tadi kok
+[05:11] MB sempat eh jelasin tentang active fun
+[05:14] passif gitu ya.
+[05:15] Kalau menurut Bro Ryan gitu ya. Kalau
+[05:18] MSI sendiri itu sebenarnya active fun
+[05:20] atau passive fun?
+[05:21] Nah, tadi sebenarnya mengikuti
+[05:24] penjelasan Om Michael di sini sudah
+[05:26] sangat bagus sekali ya karena memang
+[05:29] jawabannya bukan dua-duanya karena kan
+[05:31] ini indeks sebagai acuan.
+[05:33] Nah, ini ada aktif fund dan pasif fund.
+[05:36] Nah, perbedaannya sebenarnya apa sih
+[05:37] antara aktif dan pasif? Nih sebenarnya
+[05:40] simpelnya begini. Kalau aktif itu
+[05:42] biasanya yang kita lihat portofolio
+[05:44] manager ya di aset manajemen A, asuransi
+[05:48] B misalnya. Contoh mereka ada satu dua
+[05:51] orang mungkin ada beberapa tim investasi
+[05:53] gitu ya. Mereka memilih nih stockpik
+[05:56] mereka pilih di portofolio gua nih ada
+[05:59] saham A B C D sampai berapapun ada
+[06:03] batasan, ada juga yang tidak ada
+[06:05] batasannya tapi simple itu active fund.
+[06:09] Nah, pasan itu justru hampir tidak ada
+[06:12] campur tangan manusia.
+[06:14] Oke.
+[06:14] Karena di sini MSI dijadikan sebagai
+[06:16] acuan. Jadi, apapun yang di dalam MSCI
+[06:20] harus dibeli oleh pasifkan sesuai ada
+[06:22] bobotnya. Nanti misalnya saham A punya
+[06:24] bobot 10%, ada yang 20% itu harus
+[06:27] mengikuti semuanya. Nah, seperti itu.
+[06:30] Kalau kalau ini kalau saya merangkum ya,
+[06:33] benar enggak sih kalau saya kasih
+[06:34] analogi buat penonton yang mungkin belum
+[06:36] paham banget tapi sudah investor di
+[06:38] pasar boleh enggak sih analoginya? Saya
+[06:40] bilang tahu dong bursa Efek Indonesia
+[06:43] pernah dengar dong indeks LQ45.
+[06:46] Benar.
+[06:46] Nah,
+[06:47] benar.
+[06:47] Jadi indeks LQ45 itu kan bobotnya dan
+[06:50] konstituen sahamnya, anggota sahamnya
+[06:52] sudah diatur sama pakar di bursa kan.
+[06:55] Betul. dengan bobot tertentu nih Astra
+[06:57] BCA Mandiri bobotnya 0 koma berapa
+[07:00] persen berapa persen dari total indeks
+[07:02] L4
+[07:03] terus ada nih F manager di Jakarta nih
+[07:05] manager A dia pikin reksadana bla bla
+[07:08] bla LQ45 otomatis dia harus bikin isi
+[07:12] reksa dananya itu serupa. Betul. Bedanya
+[07:15] artinya artinya kalau besok bursa efek
+[07:19] kita mengatakan saya mau tambah BCA dari
+[07:22] 5% menjadi 10%. P manajer itu harus ikut
+[07:25] dong reksa dana itu dong.
+[07:26] Betul.
+[07:26] Jadi dia ngapain? Dia beli di market
+[07:28] tuh.
+[07:29] Betul.
+[07:29] Jadi ada buying, ada inflow.
+[07:32] Benar enggak sih analoginya?
+[07:34] Bisa dikatakan seperti itu, Pak.
+[07:36] Jadi sebenarnya MSI itu bukan F manager.
+[07:39] Itu hanya suatu
+[07:41] ajukan
+[07:41] yang pakai terserah. siapapun
+[07:44] tapi fotokopi anggota sahamnya dan
+[07:48] persentase bobot setiap saham
+[07:50] fotokopi betul
+[07:51] jadi kalau misalnya dia bilang besok
+[07:53] saham X
+[07:54] dia mau masukin saya FAM manager di luar
+[07:57] negeri di Amerika belum punya harus beli
+[07:59] dong
+[08:00] ya
+[08:01] nah saya mau nanya pertanyaan berikutnya
+[08:03] nih mungkin ke Michael apakah para satva
+[08:06] manajer di Amerika
+[08:08] siapapun itu MSCI katakanlah mengatakan
+[08:12] saham Saham X ini masuk.
+[08:14] Dia peduli enggak sih sahamnya
+[08:16] valuasinya berapa?
+[08:17] Ee jawabannya tidak. Karena MSCI itu
+[08:20] pure kan based on kan.
+[08:23] I see
+[08:23] ya. Jadi dia punya tiga metodologi. Eh
+[08:26] dia perlu tahu free flot-nya berapa,
+[08:28] free flot market cap-nya berapa dan
+[08:29] liquiditas. They don't even care about
+[08:31] EV, PE, PBV, Ebitda, but based on the
+[08:36] tracking who follow the index have a
+[08:39] good performance dibanding dengan yang
+[08:41] active. Jadi murni ini matematika aja.
+[08:44] Yes. Mat benar-benar menggunakan kanan
+[08:47] karena dia ini kan. Kalau LQ45 saya
+[08:49] pernah ketemu sama head of reset IDX Pak
+[08:52] Ferdian. How to justify one stocks
+[08:55] include the index. E example LQ45, IDX
+[08:59] 30, LQ 100, Kompas 100.
+[09:02] They have two classification. Yang first
+[09:04] itu kan cumannya kita gak tahu apa. Yang
+[09:07] kedua adalah fundamental juga. He.
+[09:09] Nah, jadi eh itu fundamentalnya juga
+[09:12] kita enggak tahu apa. Tapi kalau we can
+[09:14] calculate it exact A ya A B ya B karena
+[09:17] mereka punya white book. Witebook-nya
+[09:19] kita bisa follow
+[09:20] ya.
+[09:20] H
+[09:21] ah di angka sekian dengan transaction
+[09:23] sekian dengan free flat sekian most
+[09:24] likely harus masuk. Enggak bisa oh saya
+[09:26] enggak suka sama dia atau oh dia
+[09:29] hedonisme atau dia pernah terkena fraud
+[09:31] jadi kita enggak bisa masukin. Oh enggak
+[09:33] bisa seperti itu.
+[09:34] Nah ini berikutnya nih kalau kita take a
+[09:36] step back ini buat penonton juga nih
+[09:40] mungkin intronya udah sedikit paham apa
+[09:42] ini binatang apa ini
+[09:45] jangan gitu.
+[09:46] Pertanyaannya makhluk apa ini? Nah,
+[09:49] pertanyaan berikutnya kenapa ini
+[09:51] penting? Kan baru terkenal bunyi MS ini
+[09:54] kan di
+[09:55] pasar kita kan baru
+[09:56] ya 3 tahun terakhir 2 3 tahun terakhir
+[09:58] kan padahal ini kan seperti Michael
+[09:59] bilang
+[10:00] di Indonesia sendiri sudah lama
+[10:02] ya kan.
+[10:03] Kenapa ini penting?
+[10:05] Eh karena
+[10:08] the last over 30 years jumlah investor
+[10:11] yang ada di seluruh dunia itu adalah
+[10:13] para actifan. Saya kalau seandainya saya
+[10:16] nganalisa nih Bank Mandiri kasih dividen
+[10:18] double digit, kita beli Bank Mandiri
+[10:19] aja, kita jual Bank BCA. Kenapa? Karena
+[10:21] Bank BCA itu old school, kita cari yang
+[10:23] devid-nya gede. Itu saya melakukan eh
+[10:26] investasi secara aktif. Tapi kalau pasif
+[10:29] itu karena tingginya jumlah pension
+[10:31] fund, tingginya jumlah insurance yang di
+[10:34] mana contoh kalau insurance itu kan dia
+[10:36] simpan duitnya kemudian dan ada di TP
+[10:38] fund manager. Kalau pension fund dapen
+[10:41] itu karena dia mungkin eh orang-orang di
+[10:43] Amerika pensiunan-pensiunan di Jepang
+[10:45] yang old all old sorry old people di
+[10:47] atas 50 60 70 mereka udah enggak aktif
+[10:51] lagi untuk analisa. Jadi mereka
+[10:52] benar-benar titipin ke indeks saja.
+[10:54] Jumlah
+[10:55] dana yang ada di seluruh dunia pasif itu
+[10:59] lebih besar daripada aktif. Ini baru
+[11:01] pertama kali terjadi selama 30 tahun di
+[11:03] tahun 2023 akhir. Kita lihat saya 2024.
+[11:07] Nah, akhirnya ini mengakibatkan
+[11:09] dana-dana ini bisa dibilang wees, gajah.
+[11:12] Ee dana gede. Begitu ada satu saham
+[11:15] masuk ke dalam klasifikasi indeks MSCI
+[11:17] plup yang masuk tuh gede banget. Nah,
+[11:19] contoh di Indonesia kalau standard cap
+[11:21] minimal 3 triliun atau 3,5 triliun.
+[11:23] That's quite big. Itu standar loh, bukan
+[11:24] bigs loh.
+[11:25] Kalau MS bilang Indonesia tuh enggak ada
+[11:27] big sebenarnya
+[11:28] karena kita just 1.3%.
+[11:30] Mungkin kalau di atas 2% ada tuh big
+[11:32] caps kan kita small, medium, standar.
+[11:34] Kenapa enggak big? Nah, karena kalau big
+[11:36] itu mesti di atas 5 apa 6 triliun.
+[11:39] Iya.
+[11:39] Hm.
+[11:40] Nah, kenapa penting? Karena BuS ini
+[11:42] semakin gede dananya semakin besar,
+[11:45] likuiditasnya susah nyerap ke Indonesia.
+[11:47] Sehingga ketika ada satu saham yang
+[11:49] berhasil masuk ke dalam MS yang most
+[11:50] likely the price going up.
+[11:52] Hm.
+[11:53] And the owner get benefit too. Karena
+[11:55] contoh 3 triliun. Siapa yang punya 3
+[11:58] triliun selain owner?
+[12:00] Nah, tapi gini mungkin ke ke Winip nih.
+[12:03] Nip
+[12:05] saya pernah saya rasa penonton juga
+[12:06] pernah baca kadang-kadang kita baca oh
+[12:09] ini saham ini masuk MSCI small cap.
+[12:12] Ya,
+[12:13] tadi Michael bilang ada yang standar ada
+[12:15] yang large cap
+[12:16] ya kan.
+[12:19] Pernah dengar enggak sih atau pernah
+[12:20] pernah riset enggak sih bahwa sebenarnya
+[12:23] berapa miliar dolar total?
+[12:27] Kita bicara MSI saja ya.
+[12:30] Dalam value-nya itu berapa value
+[12:32] Indonesia? Saham Indonesia sekarang
+[12:34] kira-kira
+[12:36] kan ada tersebar nih ya small cap apa
+[12:39] segala kan. Jadi balik lagi tadi dari
+[12:42] indeks MSCI kita pakai contoh ini yang
+[12:45] standard cap yang yang biasanya orang
+[12:47] suka ngomonglah di sosial media ini sama
+[12:50] kan masuk MSCI.
+[12:51] Nah itu kalau lihat data terakhir itu
+[12:54] sekitar 100 billion privot market cap
+[12:58] 100 miliar dolar Indo only.
+[13:01] Yes. Indo only. Indo only. Jadi you can
+[13:04] imagine sebenarnya dari sisi fund yang
+[13:07] maksudnya jumlah saham yang masuk di
+[13:10] Indonesia itu sebenarnya size-nya cukup
+[13:13] besar Pak Mul Cukup besar. Nah ini ada
+[13:17] pertanyaan lagi nih. Kita coba naikin
+[13:19] tingkatnya nih biar lebih seru.
+[13:21] Boleh.
+[13:21] Ada yang bilang gini, MSCI di dalam
+[13:25] bobotnya ini dalam konstituan isi
+[13:27] perutnya MSCI is a zero su game.
+[13:30] Maksudnya apa sih sebenarnya?
+[13:33] Sirosam Game ini kan sebenarnya salah
+[13:35] satu teori di mana tidak ada yang menang
+[13:38] nih. Tidak. Ee kalau ada yang menang
+[13:40] harus ada yang kalah
+[13:42] secara enggak langsung. Ya,
+[13:43] betul.
+[13:44] Tapi kalau menurut kita sebenarnya
+[13:48] enggak enggak selalu seperti itu
+[13:49] sebenarnya. Oh, enggak selalu ini.
+[13:50] Enggak selalu. Enggak selalu karena
+[13:53] memang kan ya memang kalau misalnya
+[13:55] market cap-nya masih naik terus
+[13:57] sebenarnya kan tidak menjadi zero SAMG.
+[14:00] Karena gini, orang awam kan melihat
+[14:01] kadang-kadang benar enggak Mike,
+[14:03] kadang-kadang orang bilang, "Oh, ada
+[14:04] pengumuman nih, index inclusion ya,
+[14:05] dimasukkan ke indeks MSI apalah eh brand
+[14:09] misalnya BRMS masuk yang diturunkan
+[14:11] bobotnya misalnya berapa lama lalu saya
+[14:13] lihat ICBP misalnya atau Indofood atau
+[14:16] Kalb kalau enggak salah. Jadi orang
+[14:18] berasa bahwa ya turun porsinya diambil
+[14:21] oleh saham yang lain. Jadi seolah ini
+[14:23] zero sam game apakah selalu gitu?
+[14:26] Sebenarnya enggak, Pak. Karena begini
+[14:29] memang dilihat dari MSA itu zero sam
+[14:32] game itu tidak cuman konteksnya
+[14:33] Indonesia,
+[14:34] negara lain juga
+[14:35] harus lihat negara lain.
+[14:36] I see.
+[14:37] Jadi contoh nih, contoh misalnya ee
+[14:41] kemarin saham DSSA gitu kan memang sudah
+[14:44] masuk. H
+[14:45] atau misalnya kita lihat
+[14:46] saham favoritnya David nih.
+[14:48] Saham favorit David ya. Jangan dimention
+[14:50] Pak Mul tahuan saya punya posisi
+[14:52] atau misalnya kemarin brand gitu masuk
+[14:55] ada inflow jelas karena kan tadi menurut
+[14:57] penjelasan K Michael juga ini masuk ada
+[15:00] fun yang tracking mereka nih
+[15:02] ngikut beli gitu
+[15:03] tapi apakah BCA dan yang lain itu pasti
+[15:06] turun bisa iya bisa enggak sebenarnya
+[15:11] jadi bisa lihatnya apakah di market
+[15:14] selain Indonesia itu performance-nya
+[15:16] bagaimana
+[15:17] H
+[15:17] jadi bisa aja Ya, Indonesia semuanya
+[15:20] inflow bisa
+[15:21] karena negara ada yang turun.
+[15:23] Negara lain ada yang turun.
+[15:25] Jadi, Zero game bukan konteksnya saham
+[15:26] Indonesia saja. Harus total.
+[15:28] Betul, betul, betul. Harus total. Total
+[15:31] emerging market kita ngomongnya. Eging
+[15:32] market.
+[15:33] Sori, Bro. Kalau kita ngomongin emerging
+[15:35] market ya, Indonesia kan salah satunya
+[15:37] emerging market gitu ya. Tapi kalau kita
+[15:39] ngomong emerging market eh in total,
+[15:42] Indonesia itu sebenarnya berapa persen
+[15:44] ya? Kalau yang emerging marketnya dong,
+[15:46] apakah Indonesia itu termasuk negara
+[15:49] yang memang sangat dipertimbangkan
+[15:51] atau justru kita masih nomor sekian gitu
+[15:53] dibandingkan negara lain ya kita ngomong
+[15:55] ya pasar kita masih berkembang.
+[15:57] He
+[15:58] em meskipun perkembangan sangat cepat
+[16:01] unfortunately tadi seperti Maka bilang
+[16:03] kita 1,2 1,3%
+[16:05] itu yang global ya
+[16:06] dari total even emerging market.
+[16:08] Oh
+[16:08] not even global ya.
+[16:09] Not even global
+[16:10] not even global. Cuma 1,5%
+[16:13] 1,2 1,3%.
+[16:15] I see.
+[16:16] Give or take ya.
+[16:17] Give or take. Tapi dengan 1,2 1,3 itu
+[16:20] sori tadi dananya adalah 100 biliun US
+[16:23] dollar.
+[16:23] 160 triliun lah kurang lebih. Indonesia
+[16:25] di Indonesianya 160 triliun ya. Oke,
+[16:29] that's why dengan market kita yang
+[16:30] mungkin masih sebesar ini gitu eh sori
+[16:32] sekecil ini ketika dana itu masuk besar
+[16:35] besar
+[16:35] aduh
+[16:37] 160 triliun itu masuk makanya akan
+[16:39] menjadi sangat pertimbangan yang cukup
+[16:41] ee banyak dilihat oleh pelaku pasar ya
+[16:43] dana itu ya.
+[16:44] Nih saya mau lanjut ke ke Winip. Winip
+[16:47] tahu enggak ini kita sebutin saham nih
+[16:50] ya. Siap.
+[16:51] Menurut Winip ini
+[16:54] give us 10 stock yang menurut yang data
+[16:58] kamu
+[16:59] menunjukkan bahwa ini bobot terbesar nih
+[17:02] dalam US dollar.
+[17:05] Oh, oke. Wah, kalau ten stocks saya
+[17:08] enggak ada listnya nih, Pak. Cuman
+[17:10] paling gampang
+[17:11] paling gampang kita lihat big for banks.
+[17:13] Heeh. Hm.
+[17:14] Baik BBCA, Bank Mandiri, Bank Negara,
+[17:18] Bank Rakyat. itu empat tuh salah satunya
+[17:21] empat-empatnya itu termasuk salah satu
+[17:22] top 10 di MSI. Yes. Itu kan Himbara dan
+[17:25] BCA. Kalau
+[17:26] Himbara dan BCA.
+[17:27] Telkom Astra ada dong.
+[17:28] Telkom Astra termasuk. Termasuk. Jadi
+[17:30] total tuh sekarang ada 18 saham.
+[17:33] Nah, yang menarik nih pasti penonton
+[17:35] lagi nunggu.
+[17:35] Hm.
+[17:36] Kalau saham Konglo
+[17:37] yang gede apa?
+[17:38] Saham Konglo ada ada aman contohnya
+[17:41] aman masuk.
+[17:41] Salah satu yang besar
+[17:43] itu besar banget
+[17:44] ya. Emit ini emiten dari Salim.
+[17:47] brand ini agak agak sedikit lebih bawah
+[17:49] justru.
+[17:50] Oh gitu.
+[17:50] Agak sedikit lebih bawah.
+[17:52] Jadi kalau misalnya saya tanya selain
+[17:54] BCA emiten sektor swasta
+[17:57] ee Telkom kok sudah lama?
+[18:00] Heeh.
+[18:00] Astra sudah lama.
+[18:01] Aman itu the next one yang bobotnya
+[18:04] gede.
+[18:04] Udah gede, Pak. Justru,
+[18:06] sudah gede
+[18:07] IC.
+[18:08] Nah, ini yang menarik nih. Kalau kita
+[18:11] sudah bicara tentang saham nih, Michael,
+[18:14] dasarnya apa sih formula MSM mengatakan
+[18:17] saham A masuk, saham B turun?
+[18:20] Ada formula enggak sih yang kita bisa
+[18:21] contek gitu loh.
+[18:23] Eh, paling simpel kalau kita mau tahu
+[18:26] satu saham masuk ke dalam requirement
+[18:29] FSC ini kita ngomong standar itu kita
+[18:32] harus tah free flot-nya dulu di bawah
+[18:33] 15% atau di atas 15%. Karena equipment
+[18:36] di bawah 15 dan di atas 15 itu berbeda
+[18:39] jauh. Di atas 15 itu minimal Mas sori di
+[18:43] bawah 15 itu minimal masuk 1778 US
+[18:45] dollar atau kita anggap 2 juta deh.
+[18:47] 2 juta US dollar dalam artian berarti
+[18:50] 36T ya. Ya. 30 eh sor ya
+[18:53] kurang lebih ya.
+[18:54] Kurang lebihlah. Kurang lebih segitu.
+[18:56] Kalau dia di bawah 15% kali 2 atau kali
+[18:59] 1,8.
+[19:00] Jadi kurang lebih
+[19:01] prasyaratnya lebih berat lagi.
+[19:02] Lebih berat kali 1,8. Oke, jadi tress
+[19:05] pertama itu 15%
+[19:07] 15% itu alasan kenapa Cuan kemarin masuk
+[19:10] karena dia 15,07 atau 15,4.
+[19:13] Nah, jadi free float apalagi
+[19:14] penentuannya harga saham ya dong market
+[19:16] cap kan
+[19:16] market cap itu berarti harga saham. Yang
+[19:18] ketiga adalah liquidity.
+[19:20] Liquidity
+[19:20] ya. Liquidity-nya kurang lebih 30% dari
+[19:23] free flot market cap.
+[19:24] Liquidity dia lihatnya berapa lama?
+[19:27] Ee period kurang lebih 1 tahun kurang
+[19:29] lebih.
+[19:29] Iya. Jadi periode 1 tahun nilai
+[19:32] transaksi sahamnya harus minimal 30%
+[19:35] dari total freat. Ini jumlah saham yang
+[19:37] berbindat tangan ya?
+[19:38] Ya. 1 tahun.
+[19:39] Dalam 1 tahun ya. Oke.
+[19:41] Nah,
+[19:42] kalau market cap orang kan bisa lihat
+[19:44] ya. Yes.
+[19:44] Data free float kalau kita buka mungkin
+[19:48] kadang-kadang website emiten atau di
+[19:49] aplikasi import ataupun di bursa adalah
+[19:52] misalnya kan brand free float-nya kalau
+[19:55] saya lihat tadi kalau enggak salah 4 ee
+[19:58] 41 eh sori brand 12
+[20:01] brand 12% kalau BCA 41,5 berapa kan
+[20:04] ituak gampang kan. Nah berarti saya bisa
+[20:07] tebak dong kalau Michael sudah bilang
+[20:09] harus di atas 15% atau di bawah 15%
+[20:12] terus pasti ada nilainya kan. minimum
+[20:14] berapa? Kan saya bisa tahu market cap
+[20:17] total lembar saham kali harga saham.
+[20:20] Data free float ada di bursa nih. Saya
+[20:22] bisa tahu dong ini akan masuk bulan
+[20:23] depan apa enggak. Exactly.
+[20:26] Because I do forecasting di tahun ini.
+[20:28] Di bulan pertama keluar MDK NKP di New
+[20:32] kemudian masuk Cuan dan DSSA lalu masuk
+[20:34] juga BRM dan brand. Cuman ada sedikit
+[20:39] miss nih, Pak Mul. Enggak salah juga
+[20:41] karena data float yang diakui oleh MSI
+[20:44] itu tidak menggunakan data kesayi. Itu
+[20:46] data yang mereka miliki sendiri.
+[20:47] Nah, jadi ada black box-nya nih. Kalau
+[20:50] enggak semua orang jadi MSI kan.
+[20:51] Iya, benar. Ah, ini free float ini
+[20:53] misteri.
+[20:54] I
+[20:54] misteri. Karena benar enggak e NIP kalau
+[20:58] enggak salah tadi kamu cerita
+[21:00] bahwa brand itu brand kalau enggak salah
+[21:03] freat 12 koma tapi di versi MSCnya 5
+[21:08] atau 6%.
+[21:10] Iya. Jadi memang MSCI ini sering sekali
+[21:14] ada perbedaan ya. Ada juga yang waktu
+[21:17] itu sempat actually lumayan benefit
+[21:19] justru karena kalau lihat data ke saya
+[21:22] 15% tiba-tiba MSI akui 20%.
+[21:25] Itu contohnya un
+[21:26] kenapa ya?
+[21:27] He.
+[21:27] Wah itu jadi satu pertanyaan yang saya
+[21:29] juga masih belum bisa jawab.
+[21:31] Unfortunately saya belum bisa jawab.
+[21:32] Tapi memang ada beberapa klasifikasi ee
+[21:36] yang berbeda antara yang kita pakai di
+[21:39] Bursa Effect Indonesia klasifikasi
+[21:41] freelat
+[21:41] he
+[21:42] dan juga klasifikasi freeat-nya MSI.
+[21:45] Jadi memang ada perbedaan kalau kita
+[21:47] baca tuh 200 halaman ya. Wah ini udah
+[21:49] capek juga bacain 200 halaman. Tapi di
+[21:51] situ ada jelas
+[21:53] ini jelas ini public ya public info
+[21:54] kelihatan jelas.
+[21:56] Contoh misalnya dimiliki oleh private
+[21:58] equity apakah itu termasuk free? Nah,
+[22:01] kalau data MSA bilang bukan free,
+[22:04] bukan free flow,
+[22:05] bukan free flow. strategic ini ternyata
+[22:07] kalau misalnya pemegang sama Ina itu kan
+[22:09] software well fun misalnya
+[22:10] bukan free bisa jadi bisa jadi bisa jadi
+[22:12] bukan free flow
+[22:13] kalau misalkan logikanya gini saya David
+[22:16] K everybody pribadi buat PT aja saya
+[22:18] padahal sebenarnya itu apa eh benefitnya
+[22:20] itu masuk maksudnya universal eh
+[22:22] beneficial chnya masuk ke saya kalau
+[22:24] kalau beli gua belinya pakai PT itu
+[22:27] apakah dianggap sebagai freel atau
+[22:28] enggak ya kalau kayak gitu cas-nya
+[22:30] ini dia
+[22:31] ini dia ini dia black boxnya
+[22:33] ini inti dari podcast kita
+[22:36] sobat sekali lagi mungkin belum paham
+[22:38] free float itu apa. Boleh enggak sih,
+[22:40] Bro, kayak jelasin bahasa manusia lah
+[22:42] free float gitu kan bahasa.
+[22:43] Nah, ini bro Michael ini orang yang
+[22:45] sudah
+[22:46] gulang-gulung di pasar saham.
+[22:47] Boleh enggak sih kok kayak kayaknya
+[22:49] masih banyak ril yang belum paham konsep
+[22:51] freat itu apa gitu. Jelasin boleh enggak
+[22:53] jelasin dikit dengan bahasa manusia ya
+[22:55] ini ya. Oke, kita berangkat dari suatu
+[22:58] company yang belum melakukan listing.
+[23:00] Oke, saya punya satu company contoh
+[23:02] perusahaan properti tersebar di seluruh
+[23:04] Indonesia aset-aset saya. Begitu saya
+[23:06] melakukan listing, saya tidak mungkin
+[23:08] menjual 100% saham saya. Aset liquidity
+[23:10] dong kalau gitu. Biasanya minimal kan
+[23:13] itu 7,5% begitu mau IPO. Jadi 7,5%
+[23:16] inilah yang publik punya. Inilah freeat.
+[23:19] Hm. saham yang hanya bisa diperdagangkan
+[23:22] di bursa di luar milik daripada owner
+[23:24] yang benar-benar publik bebas
+[23:25] perdagangkan itulah definisi dari free
+[23:28] dan free flot itu macam-macam ada yang
+[23:30] ya contoh tadi brand ada yang 4% 5%
+[23:33] mungkin kayak CBDK kalau saya enggak
+[23:35] salah CDI atau CBDK kalau enggak salah
+[23:37] 2,5% something tapi kalau aturan bursa
+[23:40] tuh paling kecil 7,5 tergantung dari
+[23:41] market cap lagi. Tapi normally 10 sampai
+[23:44] 20% biasanya.
+[23:45] H. He.
+[23:45] Nah, jadi kalau 20% contoh market cap
+[23:48] triliun sebenarnya saham yang bisa
+[23:49] diperdagangkan tuh kalau 20% ya
+[23:51] benar-benar cuma 20 triliun.
+[23:53] MSGI is very I think very objective. Dia
+[23:56] enggak mau lihat yang 80 triliunnya. Dia
+[23:58] lihat yang benar-benar cuma 20 triliun.
+[24:00] Bahkan dalam perhitungan market cap
+[24:01] kayak brand contoh 1000 triliun market
+[24:03] cap dia enggak peduli 1000-nya dia
+[24:05] hitung cuma 4
+[24:06] hm.
+[24:07] Karena breadernya cuma 4%.
+[24:09] Iya. Iya. Ya.
+[24:11] Jadi istilahnya free float kalau kita
+[24:13] menterjemahkan
+[24:15] secara hara ya
+[24:17] free float kan saham yang bebas
+[24:20] berpindah tangan kan.
+[24:21] Iya.
+[24:21] Tapi masalahnya ada beberapa emiten yang
+[24:24] free float-nya ternyata besar banget Pak
+[24:27] 90% mungkin gitu ya. Ada ya berapa
+[24:29] mungkin 90 enggak tapi kalau kalau kalau
+[24:32] kita lihat ini saya contoh satu emiten
+[24:34] Heeh
+[24:34] ee Dharmahenwa misalnya saya kemarin
+[24:36] lihat
+[24:37] waduh
+[24:37] datanya
+[24:38] 40-an
+[24:39] 40 60% gitu loh
+[24:41] banyak banget he h
+[24:43] tapi saya enggak tahu MSI mengakunya
+[24:44] berapa
+[24:45] segitu juga Pak
+[24:46] oh segitu juga
+[24:47] segitu juga
+[24:48] nah ini kita masuk ke topik yang yang
+[24:51] agak seru nih tadi sudah ngomong free
+[24:53] float kan
+[24:54] kita di market kan kalau enggak salah
+[24:56] bulan September ya itu kan Ada paper
+[24:58] dari MSI, ada paper dari MSCI yang
+[25:02] katanya itu didistribusikan ke kalangan
+[25:06] tertentu. Mungkin saya enggak tahu
+[25:08] konstituen dia atau nasabah dia. Survei
+[25:11] kalau bahasa awamnya survei ya.
+[25:13] Survei itu intinya isi kertasnya itu kan
+[25:15] banyak topik tapi ada yang tentang
+[25:17] Indonesia. Oke.
+[25:18] Salah satunya adalah ingin jajak
+[25:20] pendapatlah
+[25:22] bahwa ee Indonesia itu MSI lagi melihat
+[25:26] apakah perlu
+[25:28] eh kategori investor free yang masuk
+[25:32] klasifikasi kalau bahasa mereka
+[25:34] corporate.
+[25:35] Hm.
+[25:36] Tadi kan David bilang mau bikin PT nih.
+[25:37] Mau buat PT apa? Nah, kategori corporate
+[25:39] sama kategori others. Jadi, kategorinya
+[25:42] PT atau kategorinya lainnya
+[25:44] domestik maupun asing.
+[25:46] Jadi, dia mau bilang bahwa minta
+[25:48] pendapat dulu nih, kalau nanti yang
+[25:50] masuknya corporate dan others di dalam
+[25:54] free
+[25:56] mereka lagi mempertimbangkan apa perlu
+[25:58] dikeluarkan dari hitungan free flow.
+[26:00] Hm.
+[26:01] Nah, ini kan loncat nih dari kursi kalau
+[26:03] kita baca itu kan.
+[26:04] Iya. Iya. Aduh, pikiran nih jadinya,
+[26:06] Pak.
+[26:08] Berarti porsinya akan aduh ini nih ini
+[26:10] nih kayaknya makin dalam nih Pak.
+[26:12] Dilanjut Pak Mul.
+[26:12] Nah
+[26:14] ini ke Winfip saya mau nanya. Kalau itu
+[26:17] terjadi artinya contoh nih BCA
+[26:22] preflot yang dipublikasikan itu 41 atau
+[26:25] 40,5 saya lupa
+[26:27] 40-an lah 40 kecil.
+[26:29] Dia pasti ada kategori investor yang
+[26:31] menggunakan corporate atau address.
+[26:33] Pasti ada kan?
+[26:34] Betul. Katakanlah itu dari 41% freeat
+[26:38] misalnya kalau keluarkan corporate dan
+[26:40] others
+[26:42] freeat-nya menjadi 39 misalnya. H
+[26:46] berarti tadi Michael bilang formula MSI
+[26:49] itu adalah freelat market cap ya, free
+[26:51] adjust market cap yang dikalikan dengan
+[26:54] free pasarnya gitu ya. Angkanya turun
+[26:56] dong.
+[26:56] Betul berarti bobotnya turun dong. Kalau
+[26:59] saya jadi passif
+[27:02] Vuard atau saya Fidal itu Black Rock
+[27:04] yang ETF tracking bench pakai MSI,
+[27:08] Market apalah di dalam ada BCA saya
+[27:10] mesti ngapain?
+[27:11] Mesti keluar
+[27:12] saya mesti jual.
+[27:13] Harus jual
+[27:13] berarti outlow dong. Betul.
+[27:16] So, are you saying it's very bad kalau
+[27:17] kejadian?
+[27:19] Ya, memang kalau kejadian saya rasa
+[27:22] pasti impact-nya negatif.
+[27:24] Balik lagi tadi Pak Mul mention BCS
+[27:26] kitait 40%-an
+[27:28] itu kalau menurut data MSA yang sudah
+[27:30] dipublikasi ya. Nah, ini public info itu
+[27:32] 32,5. Kira-kira kalau misalnya
+[27:34] dikeluarkan
+[27:35] yang tadi klasifikasi corporate dan
+[27:38] others misalnya contohnya.
+[27:39] Iya. Nah, jadi yang hilang 7,5%
+[27:42] ee ini ya terutama pasti harus akan
+[27:46] berkurang nih bobotnya di emerging
+[27:47] market pasti berkurang. Yang terjadi
+[27:49] adalah Indonesia itu makin kecil lagi di
+[27:53] emaging market kamu. Dan yang terjadi
+[27:56] tadi semua fan-fan yang benchmarknya ini
+[27:58] memakai MSCI otomatis harus jual salah.
+[28:01] Yang pasti akan sangat negatif
+[28:03] impactnya. Kita cut aja ini ya.
+[28:08] Nah, nih saya saya putar balik lagi.
+[28:12] Menurut Michael, kenapa sih ini? Kenapa
+[28:15] ada diskusi? Ada ada topik, ada wacana
+[28:18] ini pasti ada alasannya.
+[28:21] Ya, there is there is a rumor in market
+[28:24] that a lot of some of
+[28:29] some of people is doesn't like market
+[28:32] move like this. This is like hurding
+[28:34] behavior or nothing fundamentally.
+[28:36] Karena eh
+[28:38] fenomena
+[28:40] passive fund ini gede kemudian indexing
+[28:42] method ini kan benar-benar baru ya, Pak
+[28:44] ya.
+[28:44] Jadi saat ini kita yang contoh kalau
+[28:46] saya beli LQ45 saya pasti
+[28:48] dimarah-marahin klien tuh. Kalau saya
+[28:49] seorang fan manager karena IHSG 9.000
+[28:53] naik 20% portofoliosnya plus 3% atau
+[28:56] bahkan minus gap-nya jauh sekali. Nah,
+[28:59] karena eh itu alasan kenapa banyak yang
+[29:01] kayak they are not happy dan mau mau
+[29:05] ngelihat kayak bahwa ada yang mungkin
+[29:06] ada yang merasa bahwa ini adalah skema
+[29:08] seperti yang Bapak bilang tadi apa? eh
+[29:12] greaterful theory or something like
+[29:14] that. Dan ini sebenarnya pernah terjadi
+[29:15] di India tahun 2023 sebenarnya masih
+[29:17] baru. Karena begitu terjadi crossing
+[29:20] antara aktif dan pasif, salah satu bursa
+[29:22] emerging market terbesar itu kan India.
+[29:24] He
+[29:24] ya.
+[29:25] India itu waitingnya 12% atau 10
+[29:27] something gitu ya. Kurang lebih miriplah
+[29:29] dengan China.
+[29:31] Nah,
+[29:32] Prago Prajogo di sana itu ada nih wis
+[29:36] disebutin ada apa namanya ini nih Pak.
+[29:39] Bahaya nih kita kita playet anadi. Anadi
+[29:43] jadi ya ada satu konglow lah di India
+[29:46] yang mungkin sempat masuk ke 10 besar
+[29:50] terkaya di dunia ya itu karena stock
+[29:52] market
+[29:53] dan itu memang saham mereka kalau enggak
+[29:56] salah ada sekitar 8 apa 9 tuh masuk ke
+[29:57] dalam konsentuhan MSI. Nah di tahun 2023
+[30:00] MSI juga mengeluarkan notulan rapat yang
+[30:02] sama persis. Apakah kita perlu melakukan
+[30:05] revisi terhadap perusahaan-perusahaan di
+[30:07] India?
+[30:08] Hm. yang triggernya dari saham kongl
+[30:10] tersebut tapi kena kesemuanya. Di tahun
+[30:13] 2023 pada bulan Februari terjadi
+[30:14] rebalancing keluar en emiten di Nifty
+[30:18] dari MSGI plum itu Nifty dari 2023 kalau
+[30:21] saya enggak salah coba Bro David Cek
+[30:23] itu itu diturunin atau ditendang dari
+[30:25] ditendang
+[30:25] oleh MSI
+[30:26] ditendang dari MSI ekstrem karena kalau
+[30:29] enggak salah benar-benar menggunakan
+[30:31] corporate terlalu
+[30:32] gap-nya terlalu jauh
+[30:34] jadi dia even enggak masuk smell
+[30:35] enggak masuk small kalau enggak salah
+[30:38] jadi situ 2023 Nifty koreksi sekitar
+[30:40] 20-an%
+[30:42] Tapi di November masuk lagi 8.
+[30:45] Nah, so ini membuktikan bahwa MSCI is
+[30:48] not subjective. Dia tidak subjektif
+[30:51] terhadap saya enggak suka ini, saya
+[30:51] enggak suka itu.
+[30:52] Jadi, ini poinnya penting nih, David
+[30:54] yang yang Michael jelaskan adani ya.
+[30:56] Iya.
+[30:57] Dikeluarkan tapi ujung-ujungnya harus
+[30:59] objektif juga kan.
+[31:01] Akhirnya sebagian besar kembali lagi
+[31:03] masuk.
+[31:03] Iya. Artinya kita bisa belajar dari case
+[31:06] apa yang terjadi di India di tahun 2023
+[31:08] ya, K Michael ya. Yes.
+[31:09] Apa yang terjadi di sana? Ternyata
+[31:11] mungkin aja
+[31:13] mirip-mirip terjadi di sini gitu kan.
+[31:15] Tapi ya tetap tetap akan ada caranya lah
+[31:18] bisa dibilang gitu ya.
+[31:19] Yes.
+[31:19] Bisa dibilang gitu ya. Menarik menarik.
+[31:21] Tapi gini Komayol tadi sempat ngomong
+[31:23] bahwa ee apa yang menyebab tadi kan Pak
+[31:26] Mul nanya apa yang menyebabkan ini
+[31:27] terjadi gitu kan dan K Michael jawab
+[31:30] bahwa eh ya gimana IS naik 20% kalau
+[31:34] portofolio saya cuma naik 3% ya pasti
+[31:36] marah-marah dong gitu kan. That's why
+[31:38] akhirnya kita harus eh membuat
+[31:41] performance kita mungkin jauh lebih baik
+[31:42] gitu kan.
+[31:44] Tapi eh kalau kita ngomong tadi sempat
+[31:47] mention terkait dengan fundamentally ya
+[31:49] MSCI fokus banget sama kan tadi
+[31:51] mentionnya. Artinya ya tadi
+[31:54] persyaratannya adalah market cap eh
+[31:56] terus eh ada trading volume sama free
+[31:59] float gitu kan. Eh artinya mereka tidak
+[32:02] mempertimbangkan fundamental yang segitu
+[32:04] dalam. Hestly, Hestly MSC juga ada MSCI
+[32:07] fundamental, MSCI growth, MSC value.
+[32:09] Tapi MSCAN yang benar-benar index fund
+[32:12] itu yang paling followernya paling gede.
+[32:14] Itu yang paling gede.
+[32:14] Itu yang paling gede.
+[32:15] Dan itu yang paling punya dampak pasar
+[32:17] kita.
+[32:17] Dampak. Yes. MSI, Food Sea,
+[32:19] Wisdom 3. Setelah itu.
+[32:20] Hmm. Nah, tadi sempat K men tentang apa?
+[32:24] Eh, indeks sebenarnya kan banyak ya, Pak
+[32:25] Mall ya.
+[32:26] Setahu saya ada MSCI,
+[32:28] Putsi, ada apa yang terbaru e yang gold
+[32:30] itu saya lupa.
+[32:30] Oh, yang func.
+[32:33] Yes.
+[32:33] Jadi sebenarnya tidak cuma MSCI
+[32:36] cuman mungkin setiap setahu saya sih
+[32:37] mungkin beda-beda ya
+[32:39] pendekatannya beda-beda ya.
+[32:40] Cuma mungkin yang paling berbobot
+[32:42] MSI
+[32:44] lebih strick
+[32:44] selebritinya MSI namanya.
+[32:47] Artisnya yang dibahas hari ini MSI ya,
+[32:49] Pak ya.
+[32:49] Betul betul betul betul betul betul. Nah
+[32:53] ini balik lagi tadi tentang ada wacana
+[32:56] kan. Hm.
+[32:57] Dan tadi Michael sudah jelaskan
+[32:58] kemungkinan
+[33:00] latar belakangnya itu. Nah, saya mau
+[33:03] tanya ke ke Wi tadi sudah bawa contekan
+[33:06] saya lihat.
+[33:06] Oh, iya. Siap siap.
+[33:08] Itu kalau enggak salah minggu lalu atau
+[33:11] 2 minggu lalu bursa itu kan
+[33:13] mempublikasikan di website dia ya. ya.
+[33:16] Setiap emiten tiba-tiba nih setiap
+[33:18] emiten terus dikasih nih informasi eh
+[33:22] emiten A
+[33:24] untuk freeat free mereka kan yang tidak
+[33:27] memiliki 5% atau lebih
+[33:29] ya.
+[33:29] Jadi yang punya di bawah 5% yang
+[33:31] kategori corporate berapa ya MN yang
+[33:34] kategori address berapa ya?
+[33:35] Betul
+[33:36] ya kan. Nah dari Win
+[33:39] pasti sudah lihat data itu bisa share ke
+[33:42] kita enggak beberapa emiten gapnya
+[33:44] sebesar apa?
+[33:46] gap-nya bisa perbedaan free float itu
+[33:49] ya, Pak. Ini salah satu yang paling
+[33:51] besar saya lihat bisa perbedaan itu
+[33:53] hampir bisa sampai 20% free float-nya.
+[33:57] Jadi ini mengatakan ada MIT mungkin free
+[33:59] flow 40 kalau itu berlaku
+[34:01] jadi 20%.
+[34:02] Jangan sebut MIT-nya
+[34:04] tidak kita enggak sebut kita disebut
+[34:06] depannya A bukan
+[34:07] ya.
+[34:09] Aduh banyak loh itu banyak. Betul,
+[34:12] betul, betul, betul, betul, betul.
+[34:15] Kita sering dengar nih di retail.
+[34:17] Heeh.
+[34:18] Langsung suzon orang mengatakan, "Oh,
+[34:20] ini saham konglo nih yang kena."
+[34:22] Hm.
+[34:22] Apakah begitu, Winip?
+[34:25] Sayangnya tidak hanya sayam Konglo,
+[34:28] semua saham,
+[34:29] hampir semua saham itu nanti pasti akan
+[34:31] ada adjustment di kalau
+[34:33] diimplementasikan ya.
+[34:34] Ya. Jadi, you saying basically saham
+[34:36] yang yang
+[34:39] kalau apa sih istilahnya OG stock ya,
+[34:41] Old generation stock.
+[34:43] I orang itu pun
+[34:46] ada
+[34:46] ada
+[34:47] ini again berandai-andai kalau ekstrem
+[34:52] berarti kalau itu terjadi ekstrem ya
+[34:54] ekstrem
+[34:55] ya
+[34:57] massive outflow dong di market kita.
+[34:59] Betul, Pak. Itu estimasi ini kan memang
+[35:03] MSI itu ada dua skenario.
+[35:05] Hm.
+[35:06] Dia exclude yang copperate aja sama
+[35:08] copert dan others. Dua senario nih.
+[35:11] Betul.
+[35:12] Satu senario mungkin bisa 3 sampai 4
+[35:15] billion outflow
+[35:17] h
+[35:17] dari market kita nih.
+[35:19] N one mungkin 2 sampai 3.
+[35:21] Iya.
+[35:22] Tapi itu juga cukup rata hampir semua.
+[35:24] Sor
+[35:25] sor s ulang ini tadi du sampai apa nih
+[35:27] mata uangnya?
+[35:27] Bil. bilion. Bil US bilion US dolar.
+[35:30] Bukan bilion rupiah.
+[35:31] Bukan bilion rupiah. Bilion rupiah kecil
+[35:32] sekali, Pak.
+[35:33] Kalau bilion rupiah, Pak, Mall buang
+[35:34] saham juga bilion rupiah itu, Bro.
+[35:36] Betul.
+[35:36] 2 sampai 3 miliar dolar.
+[35:38] 2 sampai 3 miliar.
+[35:39] Ini skenario terburuk.
+[35:40] Salah satu skenario terburuk.
+[35:42] Oke. Ekstrem kalau ekstrem. Oke. Nah,
+[35:46] ini kita bicara offlow. Mic
+[35:50] consultative paper yang wacana itu
+[35:54] ada yang bilang Januari itu tutupnya ya.
+[35:58] berlakunya Mei yang Michael dengar
+[36:00] seperti apa?
+[36:00] Eh, honestly eh yang yang beredar baru
+[36:03] bel yang paper terbaru yang beredar di
+[36:06] kalangan kita para investor itu tidak
+[36:08] ada yang baru sebenarnya.
+[36:09] Betul.
+[36:10] Still same Pak pengumuman pada 30
+[36:13] Januari akan diimplementasikan di Mei.
+[36:15] Oh, jadi tutup. Jadi dia cut off-nya itu
+[36:17] akhir Januari besok nih, minggu depan.
+[36:19] Yes.
+[36:21] Gongnya itu
+[36:22] Mei.
+[36:22] Di Mei
+[36:22] masih lama dong.
+[36:23] Iya, masih lama. Tapi sebenarnya memang
+[36:25] Mei itu
+[36:27] rebalancing besar MSI itu selalu di Mei
+[36:29] global,
+[36:30] not only Indonesia. H.
+[36:31] Nah, jadi Indonesia termasuk salah satu
+[36:33] yang kayak dapat pemantauan nih, gitu.
+[36:35] Jadi kalau seandainya memang 30 ini
+[36:37] kejadian sori 30 30 Januari ini happen,
+[36:41] maka di kan pengumuman nih, oh kita
+[36:44] enggak perlu nunggu Mei, Pak. 1 Februari
+[36:46] pasti sudah ada yang mulai duluan.
+[36:48] Iya. Kalau kadang-kadang kita lihat
+[36:49] saham itu kan belum bulan Mei penetapan
+[36:51] masuk atau keluar kayaknya market sudah
+[36:53] gerak. duluan
+[36:54] kita bingung gitu kan enggak enggak ada
+[36:55] angin, enggak ada hujan, kenapa beli
+[36:57] terus? Enggak tahunya orang sudah
+[36:59] memperspekulasi front itu ETF selalu
+[37:02] i kan bahkan ada ETF di China, Hongkong
+[37:05] eh
+[37:07] IMSCARS itu kebanyakan ada, Pak yang ini
+[37:10] udah udah praktik ini udah 5 sampai 10
+[37:12] tahun. Jadi ada ETF fund yang memang
+[37:14] sudah bisa calculate itu
+[37:16] dia front run, dia beli duluan saham
+[37:18] yang memang potensi masuk. Makanya kalau
+[37:20] kita perhatikan contoh kayak Antam kan
+[37:22] belum masuk nih, tapi most likely
+[37:23] harusnya dia masuk bentar. Kalau di
+[37:25] 4.500, 4.600 ke atas.
+[37:26] Dengar tuh.
+[37:27] Aduh targetnya disebutin ini
+[37:29] saham dan taknya udah udah
+[37:32] diak. Nah inah ini yang dicari retail
+[37:34] nih.
+[37:35] Nah tapi Antam 3 4 bulan lalu asing
+[37:38] sudah masuk gede, AKBK sudah masuk.
+[37:40] Iya.
+[37:40] Nah itu itu aksi dari front run atau eh
+[37:44] passive fund tapi yang sedikit lebih
+[37:46] awal. Nah, jadi kalau kita bicara ini
+[37:48] begitu mereka masuk
+[37:51] mereka kan akan diakui sebagai free
+[37:52] flood juga.
+[37:53] Hm.
+[37:54] Nanti begitu endede. Seandainya masuk
+[37:57] ended kemudian yang masuk biasa sisa
+[37:59] setengahnya.
+[38:00] Jadi kalau seandainya ada inflow 3
+[38:02] triliun di ending di hari terakhir tuh
+[38:05] masuk cuman 1,5 triliun karena 1,5-nya
+[38:07] sudah start duluan. Sudah duluan duluan.
+[38:09] Jadi, jadi Michael mau bilang bahwa
+[38:11] tutup. Jadi kalau kalau nih kalau ya
+[38:13] kalau ekstrem saya pribadi sih merasa
+[38:17] mungkin enggak ekstrem malah berharap
+[38:19] tidak terjadi. Tentu dong tapi menurut
+[38:22] Michael Juni itu adalah tutup bukunya
+[38:24] dia. Dia mau bilang ini saya pegang
+[38:27] angka Juni nih. Eh sori Januari Januari.
+[38:30] Januari saya pakai MS menggunakan angka
+[38:32] Januari. Nanti fun tolong
+[38:35] beres-beres deh.
+[38:36] Beres-beres. Tapi masuk resminya itu
+[38:38] Mei.
+[38:38] Jadi antara akhir Januari sampai lari ke
+[38:41] Mei.
+[38:41] Seram kalau kejadian seram.
+[38:43] Oke.
+[38:44] Kebetulan nih ada ada Bro Ryan dan OMY
+[38:47] ya melihat market sekarang gitu kan kita
+[38:50] indeks all time high lah 9.000 gitu kan.
+[38:54] Artinya market emang euforia kan gitu
+[38:56] ya. Market lagi euforia. Tentu MSI
+[38:59] melihat ini sebagai hal yang positif
+[39:00] dong dengan berinvestasi di pasar modal
+[39:03] kita gitu ya.
+[39:05] Apakah ada kemungkinan enggak sih
+[39:06] sebenarnya ee melihat dengan wacana ini
+[39:10] itu kayaknya enggak akan terjadi de
+[39:12] ngelihat kita lagi euforia dan kayak
+[39:14] gini? Ini kan jadi kesempatan buat dia
+[39:15] untuk mungkin performnya lebih bagus
+[39:17] lagi. Kalau menurut K MBA gimana?
+[39:20] I can't make assumption. Jadi kita, saya
+[39:22] enggak tahu pola pikir mereka seperti
+[39:23] apa, tapi what I know is MSCI is very
+[39:27] objective. H
+[39:28] is very objective. Terakhir kali MSCI
+[39:30] itu ada juga keluarkan maklumat yang
+[39:32] mirip persis dengan seperti ini, tapi
+[39:34] dia lakukan terhadap micreller.
+[39:36] Nah,
+[39:36] micro strategy.
+[39:37] Micro strategy. Yes. Microchip strategy.
+[39:39] Dia mengeluarkan maklumat di mana kalau
+[39:42] seandainya satu company asetnya itu 51%
+[39:45] Bitcoin dia bakal keluarin.
+[39:47] Dia bakal pengumuman kemarin tuh
+[39:49] akhirnya ternyata tidak jadi.
+[39:51] Ah, tapi sempat MSR udah
+[39:53] udah udah duluan udah gebukin duluan.
+[39:55] Tetapi menariknya kalau sekarang kita
+[39:56] lihat kita gebukannya enggak terlalu
+[39:58] kuat, Pak. Ya,
+[39:58] meskipun hari ini BCA minus 3%. Nah, ini
+[40:01] dia ni ini menarik nih. Nih
+[40:03] saya mau nanya kedua-duanya nih. Wi
+[40:05] dulu, Pak. Ini tanggal 21 nih. Jangan
+[40:07] sampai salah. Ini BCA turun 3 tanggal 21
+[40:10] 21 Januari 2026. Nah, ini ke
+[40:12] kedua-duanya nih narasumber kita. Kenapa
+[40:15] ya isu MSI ini yang mau ada lagi wacana
+[40:19] perubahan pendekatan sudah lama dan
+[40:22] sempat heboh sesaat kan di bulan Oktober
+[40:24] kalau enggak salah.
+[40:25] Iya.
+[40:26] Habis itu kok diam ya? Even until today
+[40:28] kita enggak gak enggak lihat banyak
+[40:30] orang atau semua orang sudah tahu cuma
+[40:32] kasa khusus di belakang kok very quiet
+[40:34] ya kenapa ya
+[40:35] mungkin Nip what do you think Nip kan
+[40:38] Winip sering bicara dengan F manager
+[40:41] ya memang ini menjadi satu ken dan
+[40:45] overhang yang sebenarnya udah cukup lama
+[40:47] h
+[40:49] to be fair if you ask me jawabannya apa
+[40:52] sebenarnya saya juga enggak tahu tapi
+[40:54] mungkin aja orang punya ekspektasi nih,
+[40:59] jangan-jangan nanti MSI ini amanlah.
+[41:02] Jadi
+[41:03] nanti ketika pengumuman iya positive
+[41:05] thinking, pengumuman ternyata tidak
+[41:07] terjadi apa-apa, tidak ada perubahan.
+[41:09] Banyak yang berpikiran seperti itu. Itu
+[41:12] salah satunya juga, Pak.
+[41:13] Nah, Michael kenapa kok sepi banget?
+[41:16] Enggak ada yang ngomongin
+[41:17] padahal kejadian besar nih bisa-bisa
+[41:19] jadi besar banget
+[41:20] atau orang sudah tahu nih enggak
+[41:20] mungkin.
+[41:21] That's why we make this podcast K, Pak.
+[41:24] itu
+[41:25] biar kita jadi salah satu yang ngomong
+[41:26] gitu
+[41:28] nih. Atau jangan-jangan benar NIP
+[41:30] kejadian. When was the last time you
+[41:32] spoke to MSCI?
+[41:33] Iya kita last week.
+[41:35] Minggu lalu.
+[41:36] Minggu lalu. Minggu lalu waktu hari
+[41:38] libur nih.
+[41:39] Mereka enggak pernah cerita bahwa ini
+[41:41] enggak karena saya tahu Michael tadi
+[41:42] juga cerita ya karena sebenarnya
+[41:44] regulator kita juga
+[41:45] sudah beberapa kali konak ya
+[41:46] ke New York dan menjelaskan bahwa ini
+[41:48] enggak fair kan.
+[41:49] Betul. Tapi apakah ada tanda-tanda saya
+[41:53] mengatakan, "Oh, ya sori sori kita
+[41:54] salah."
+[41:55] Kita sih juga sangat ingin tahu, Pak
+[41:57] sebenarnya kisi-kisinya nih gimana nih
+[42:00] indikasinya seperti apa.
+[42:02] Cuma memang mereka masih bilang tunggu
+[42:04] tanggal 31 aja.
+[42:05] H.
+[42:06] Jadi mereka enggak kasih kisi-kisi sama
+[42:07] sekali. Tapi memang koknya juga benar
+[42:09] regulator very active nih.
+[42:11] Betul.
+[42:11] Ngomong sama MSCI sampai katanya sampai
+[42:14] ke US gitu kan,
+[42:15] ke New York. ke New York gitu untuk
+[42:17] ngomong sama mereka. Karena kan ini juga
+[42:19] again saham yang kena ni semua saham nih
+[42:22] sampai bursa effect yang saya dengar
+[42:24] sampai saking konsernnya itu mereka
+[42:26] takut MSI you tahu data copes dari mana
+[42:30] takutnya terlalu ekstrem kan
+[42:31] sampai
+[42:32] mau repot publikasi ini loh emiten ini
+[42:36] prevult
+[42:36] yang corporate others ini berapa berapa
+[42:38] biar enggak salah kan
+[42:40] tapi Michael juga enggak dengar ya bahwa
+[42:41] ini kayaknya cuman
+[42:43] gertak sambal
+[42:44] enggak kejadian
+[42:47] I I don't to make assumption. Tapi tapi
+[42:50] sama, Pak, harapan kita enggak seekstrem
+[42:52] itu
+[42:53] ya.
+[42:53] Ya, tapi eh memang ada satu opsi dari
+[42:56] bursa yang mengatakan seperti ini. Ee
+[42:58] janganlah pakai perhitungan kamu, pakai
+[43:00] perhitungan kami.
+[43:01] Kami yang akan berikan perhitungan gitu.
+[43:03] Yang sudah mana? Sudah dipublish.
+[43:05] Sudah dipuish. Yes. Jadi disclosure-nya
+[43:07] tuh dari dari bursa efeknya yang ngasih.
+[43:10] Iya. Oke. Jadi kalau kita orang
+[43:12] Indonesia kan suka melihat tetap dari
+[43:14] sisi positif ee bursa sudah proaktifkan
+[43:17] tapi sebenarnya angkanya juga turun
+[43:18] jadinya kan pasti turun
+[43:19] pasti turun
+[43:20] pasti turun
+[43:21] itu tidak terelakkan, Pak. Nah, ini
+[43:24] pertanyaan berikutnya nih. Kan
+[43:25] konstituennya banyak. Saya enggak tahu
+[43:27] 18 atau 20 saham misalnya.
+[43:29] Mungkin enggak sih untuk saham-saham
+[43:34] eh contoh nih banks pickaps
+[43:38] ini kan sudahud di MS dari zaman dulu
+[43:41] Astra Telkom sudah lama
+[43:44] itu dibiarin sama MS. Mungkin enggak
+[43:46] sih? Intinya gini, pertanyaannya adalah
+[43:48] ke Winip. Mungkin enggak sih MS tidak
+[43:50] konsisten dalam arti dari katakanlah 18
+[43:52] emiten, 18 saham, ee 10 enggak
+[43:56] diapa-apain,
+[43:59] Delan baru diaplikasikan. Oh, ini
+[44:01] corporate others dikeluarkan.
+[44:04] Menurut saya lebih enggak mungkin, Pak.
+[44:07] Karena tadi MS ini punya prinsip adalah
+[44:10] objektivitas.
+[44:11] Jadi, konsistensi dijaga.
+[44:12] Harus konsistensi. Jadi harus ada satu
+[44:16] set of matric yang memang mengatur
+[44:19] semuanya untuk semua saham itu equal
+[44:21] treatment.
+[44:22] Iya. Meskipun memang kita sempat lihat
+[44:25] nih kayak DSSA ada diskon nih T 50% sama
+[44:28] MSCI FA nanti kita jelasin lebih lanjut
+[44:31] tapi untuk masuk enggaknya dan
+[44:35] pengeritungan free flow-nya seperti apa
+[44:37] harusnya sih ee itu
+[44:40] dia konsisten mengikuti satu rule yang
+[44:42] dia selalu pegang
+[44:44] i karena kalau buat kita mungkin lebih
+[44:48] bukan lebih sih
+[44:50] sama mengkhawatirkan kalau big caps yang
+[44:52] live capcap stok
+[44:54] ee mandiri BCA misalnya kan itu kan
+[44:56] index weight-nya tinggi ya Winip ya.
+[44:58] Iya.
+[44:58] Jadi kalau sampai turun dikit aja
+[45:01] refloat versi MSCI kan offlow-nya gede.
+[45:03] Tapi enggak perlu khawatir Pak.
+[45:05] Enggak. Tapi Win mengatakan ini harus
+[45:07] konsisten mestinya.
+[45:08] Heeh.
+[45:10] Pahlawan pahlawan bursa siap soalnya
+[45:12] Pak. Pahlawan bursa siap untuk tampung.
+[45:17] Kita ril-retail siap. Tapi saya tapi
+[45:19] saya setuju loh dari dari obrolan Pak
+[45:22] David ini contoh kayak buy fundamentally
+[45:25] big banks kita tuh at the lowest PE
+[45:27] H
+[45:27] for the past 10 years of 15 ya
+[45:30] enggak pernah ada pembagian dividen
+[45:32] untuk perbankan
+[45:33] double digit 9%
+[45:35] ya yield-nya kalau enggak salah Bank
+[45:37] Mandiri ee bagi dev berapa ya 400 ya
+[45:40] kurang lebih ya
+[45:41] itu kan almost almost almost 10 ya
+[45:43] bayangkan kalau Bank Mandiri kena plop
+[45:44] turun ke 3.000 That means double digit.
+[45:46] I
+[45:47] uh BPJS dapan kita pasti masuk. Karena
+[45:49] BPJS sendiri sudah bilang dia mau
+[45:51] meningkatkan porsi dia equity
+[45:53] dari saat ini 9 ke 18 doble Pak.
+[45:56] Belum danantara belumara
+[45:58] belumantara belum pahlawan berusaha
+[45:59] kayak saya Pak.
+[46:00] Ah
+[46:02] banyak itu banyak
+[46:02] banyak kan gitu. Nah, tapi benar enggak
+[46:05] sih, Michael?
+[46:07] Ada beberapa emiten BCA misalnya kalau
+[46:10] enggak salah berapa lama lalu announce
+[46:12] by program
+[46:14] waktu itu 5 triliun. Saya enggak tahu ah
+[46:16] pakai berapa triliun.
+[46:17] Itu mestinya membantu dong.
+[46:19] Itu problem tuh, Pak.
+[46:20] Problem malah
+[46:21] gimana? Gimana?
+[46:22] Adar RO contohnya, Pak. Dia melakukan
+[46:24] buyback emiten di angka berapa ya? 1009
+[46:27] 1008. Semakin dia beli, Pak, semakin
+[46:29] ngurangin free flow.
+[46:31] Tapi, tapi, tapi to be fair, kalau kita,
+[46:35] kita lebih takut sahamnya turun, kan?
+[46:36] Iya, betul, betul. Kita lebih takut
+[46:39] sahamnya turun.
+[46:40] Nah, akhirnya dia dikeluarkan dari MSI,
+[46:42] Pak.
+[46:42] Nah, sekarang untuk masuk kalau enggak
+[46:44] salah
+[46:45] mungkin di angka 2.800 2.900. Bayangkan
+[46:48] keluarnya kemarin 2 triliun sampai 3
+[46:50] triliun loh. Buyback-nya berapa? Habis
+[46:52] duit dia buyback, ada yang banting. Itu
+[46:55] sayang banget. Makanya I think dari
+[46:57] pengalamannya Pak
+[46:59] PP, Pak Frank, Pak PP di saham-sahamnya
+[47:01] Brand Cuan
+[47:03] ya
+[47:03] dan Pak Salim di BRMS kemudian Pak
+[47:05] Frankie di SSA. I think Kongkong lo ke
+[47:08] depan tuh tahu kalau bagaimana how to
+[47:10] composite the their shareholder. Jangan
+[47:13] pakai nama sendiri, jangan pakai PT
+[47:14] sendiri, jangan pakai nama anak, jangan
+[47:16] pakai nama istri. Selingkuhan mungkin
+[47:17] boleh, enggak ketahuan. Jadi ini dikasih
+[47:20] tips ya kok ya dikasih tips.
+[47:23] Tapi benar loh nama anak, nama saudara
+[47:26] kalau kalau kalau memang terdetect oleh
+[47:29] MSI sebagai family
+[47:31] ya itu bukan.
+[47:33] Hmm.
+[47:33] Tapi tapi Fit tahu enggak?
+[47:35] Hm.
+[47:36] Kita sempat ngobrol sama KSI.
+[47:38] Oke.
+[47:39] Dan mungkin enggak semua orang tahu gini
+[47:42] tadi kita bilang corporate dan others.
+[47:44] Hm. Tahu enggak sih siapa yang
+[47:46] mengklasifikasikan katakanlah PTX itu
+[47:49] corporate itu address? Tahu enggak itu
+[47:51] siapa?
+[47:53] Itu kita loh broker atau bank custoder.
+[47:56] Ah, makes sense.
+[47:57] Nah, dan jujur kadang-kadang ada yang
+[48:00] salah.
+[48:01] Hm.
+[48:02] Contoh
+[48:03] company ini ribet banget nih dokumennya.
+[48:06] Ini apa ya? others lah.
+[48:10] Jadi kalau kita mau ngomong sebenarnya
+[48:11] ada enggak F
+[48:13] H
+[48:13] others.
+[48:14] Paham paham karena buka akun itu lewat
+[48:18] broker ya, Pak ya
+[48:19] atau custadian bank.
+[48:20] Atau custadian bank.
+[48:21] Heeh.
+[48:22] Jadi bisa dari brokernya atau castion
+[48:24] banknya.
+[48:24] Betul. Tapi benar juga tadi David cerita
+[48:27] mau buka PT. Ternyata di Indonesia
+[48:29] banyak orang investor tulen, investor
+[48:31] saham tulen.
+[48:33] Dia enggak pakai pribadi, dia pakai PT.
+[48:35] isi sahamnya ya banyak
+[48:37] banyak
+[48:37] apakah itu bukan freel float
+[48:39] nah
+[48:39] freeat dong
+[48:41] i kan
+[48:42] betul
+[48:42] tapi masalahnya kalau dia corporate kita
+[48:45] pernah tanya sama KSI eh ini bukan PT PT
+[48:49] apa loh ini benar-benar perusahaan
+[48:51] investasi loh pribadi loh isinya saham
+[48:54] you name it
+[48:54] heeh
+[48:55] 30 saham apapun bisa enggak sih
+[48:58] kategorinya kita ganti bukan corporate
+[49:01] karena enggak fair kan
+[49:02] he
+[49:02] ke ee perusahaan investasi enggak Enggak
+[49:05] ada klasifikasinya.
+[49:06] Hmm.
+[49:07] Di kes itu kalau enggak salah cuma
+[49:08] sembilan klasifikasi.
+[49:10] Iya, betul.
+[49:10] Enggak ada. Jadi kalau gitu gimana
+[49:12] ya? Either masukin copperate atau
+[49:14] masukin others sama-sama buruk gitu.
+[49:19] Iya iya iya iya. Jadi kita sebenarnya
+[49:21] juga bisa download data dari KES kan
+[49:23] Mbak pemegang saham itu ya
+[49:24] yang data lengkapnya
+[49:26] enggak kita enggak bisa. Itu kan tahu
+[49:28] cuma emiten kan DPS kan. Cuma dari kita
+[49:30] sisi broker
+[49:32] kita mau buka account untuk nasabah
+[49:35] kalau institusi ya itu kita harus tulis
+[49:37] klasifikasinya.
+[49:38] Tapi kalau misalnya itu reksadana itu
+[49:40] harus ada bukti
+[49:41] iya
+[49:42] ini terdaftar di OJK misalnya. Jadi
+[49:44] enggak bisa sembarangan kita bilang ini
+[49:46] perusahaan investasi enggak bisa.
+[49:48] Hmm. Paham. Paham.
+[49:49] Jadi sering orang itu kadang-kadang
+[49:50] saking bingungnya ini apa sih ini deh
+[49:55] kelur basah jadinya.
+[49:56] Iya iya iya. Paham paham paham paham.
+[49:58] Jadi itu biar enggak repot ya, makanya
+[50:00] ada namanya others lain-lain.
+[50:03] Mungkin kategori paling banyak di
+[50:04] others.
+[50:04] I others pasti harusnya ya.
+[50:06] I
+[50:06] iya iya iya iya iya.
+[50:08] Nah, ini balik ke Winip sama Michael.
+[50:11] Kita tahu ini belum tentu.
+[50:15] Mungkin enggak ekstrem ya kita berharap
+[50:16] ya. Mungkin enggak ekstrem lah ya.
+[50:17] H
+[50:18] tapi benar enggak sih kalau saya
+[50:20] menyimpulkan bahwa
+[50:23] pasti ada impact?
+[50:26] Tinggal impactnya kecil banget.
+[50:29] atau enggak?
+[50:29] Ee kalau seandainya karena eh market itu
+[50:32] kan selalu moving forward
+[50:33] ya.
+[50:34] Contoh eh Antam aja sudah naik padahal
+[50:36] belum masuk. Bumi sudah naik gila-gilaan
+[50:38] belum masuk. PTRO sudah naik belum masuk
+[50:40] gitu. Menurutku tiga ini yang paling
+[50:41] punya high chance untuk masuk.
+[50:43] Ee nah di 30 nanti 30 Januari seandainya
+[50:47] tidak justru market euforia Pak kencang.
+[50:49] Justru
+[50:50] justru ini positif.
+[50:51] Positif kalau enggak jadi ya enggak
+[50:53] diimplementasikan. Tapi sampai saat ini
+[50:54] benar Pak aku masih abu-abu juga. Nah,
+[50:57] tapi. I think
+[50:58] heeh.
+[50:59] Lebih ke arah bakal ada kejadian.
+[51:01] Tapi mungkin gini, Pak Mul.
+[51:03] Kalau kita ngomongin MSI ya, mungkin di
+[51:05] market kan sebenarnya banyak sekali apa
+[51:07] ya eh news ataupun kejadian-kejadian
+[51:11] lain gitu ya. Tapi kalau K MB boleh
+[51:13] share ya
+[51:15] dampak MSCI dibandingkan mungkin
+[51:17] dengannya kita ngomong global market
+[51:19] Donald Trump dengan semua kegilaannya
+[51:21] dia gitu ya.
+[51:23] Kita kita harus merhatiin yang mana sih?
+[51:25] Oh lebih penting MSI. lebih penting ya
+[51:27] MSI I
+[51:28] do karena gini eh kita perhatiin ya
+[51:30] sejak zaman Trump itu terpilih tahun
+[51:32] 2020 ya 2020 2021 gitu kurang lebih dia
+[51:35] kan very active in stock market segala
+[51:38] macam sampai dia diband di Twitter
+[51:40] tapi at the end stock market itu justru
+[51:42] bagus di zaman selalu di zaman Donald
+[51:44] Trump nah kalau kali ini eh we know that
+[51:47] SNP Dow Jones Nasdaq is very high very
+[51:51] high performance
+[51:52] kalau kita lihat for the over 30
+[51:56] return daripada NASDAQ dan Dow Jones itu
+[51:58] selalu double digit. Paling kecil itu 11
+[52:00] atau 12 atau 9 sorry kalaupun single
+[52:02] digit tapi mendekati
+[52:04] tinggi.
+[52:04] He
+[52:05] itu terjadi selama belasan tahun,
+[52:08] 30-an tahun. Nah, kali ini kan agak
+[52:10] berbeda nih. Kenapa? Karena dengan
+[52:12] pemilihan Trump kemarin dia melakukan
+[52:14] penangkapan ee Presiden Venezuela
+[52:16] kemudian sebelumnya
+[52:18] sebelumnya ee dia memberikan perang
+[52:20] dagang terhadap seluruh dunia paling
+[52:22] kena Vietnam.
+[52:23] He.
+[52:23] Kenapa Vietnam? Kenapa enggak China?
+[52:25] Ternyata Vietnam itu paling banyak
+[52:26] manufactur dari China. Produk China
+[52:27] dijual ke US. Pada intinya Trump itu
+[52:30] benar-benar benci sama China itu
+[52:32] benar-benar musuhnya. Jadi semua yang
+[52:33] dilakukan dia ngejar al-Aliney-nya
+[52:36] China. Karena Venezuela kita ketahui
+[52:37] selama ini tuh sering ngirim minyak ee
+[52:40] minyak ilegal di bawah tangan ke China.
+[52:43] Hm.
+[52:45] Dan ini mengakibatkan apa? Kita tuh yang
+[52:47] paling aman.
+[52:48] Indonesia yang paling enggak suka
+[52:50] perang. Indonesia yang paling jauh dari
+[52:52] itu is very
+[52:55] very growing sebenarnya untuk mereka.
+[52:58] Saya baru ketemu salah satu visi, saya
+[53:00] enggak tahu saya enggak sebut namanya
+[53:01] deh karena dia ee saya enggak tahu dia
+[53:04] mau disebut atau enggak soalnya dia CEO
+[53:06] dari salah satu venture capital gede di
+[53:08] Indonesia. dia salah satu earlier
+[53:10] investor dari Tokopedia, Gojek, dan
+[53:13] pokoknya saya tahu.
+[53:14] Oh ya, one of big lah. Nah, salah satu
+[53:16] investor gede, investornya tuh Jepang
+[53:19] mungkin ada softbank atau segala macam.
+[53:21] They said that saat ini
+[53:23] ya sudah selama 3 4 bulan mereka sibuk
+[53:26] banget. Kenapa? Karena mereka punya dana
+[53:28] yang besar sekali yang dipaksa atau
+[53:30] mereka dipush sama investor mereka,
+[53:32] "Saya mau invest di Indonesia."
+[53:34] "What is good."
+[53:35] "I good."
+[53:36] Dan saya sempat, saya sempat sanksi,
+[53:37] Pak. Jadi Bapak apa kayak mau bikin saya
+[53:40] senang doang nih gitu. Dia ngajak saya
+[53:42] ketemu karena dia ngerasa saya juga
+[53:44] bulus di Indonesia dan dia mau sampaikan
+[53:45] data ini.
+[53:45] Dia sampai kasih lihat kayak eh kenapa
+[53:47] enggak Thailand? Kenapa enggak Vietnam?
+[53:50] Thailand Vietnam katanya eh apa? Doyan
+[53:54] perang.
+[53:55] Oh.
+[53:55] Nah, China doyan perang. Amerika mereka
+[53:58] enggak mau. Nah, paling mereka Malaysia
+[54:00] itu baru data yang terbaru. IMF
+[54:03] memberikan outlook terhadap kita,
+[54:06] keuangan kita itu di atas Malaysia,
+[54:09] putaran uang kita. Jadi, eh point of
+[54:12] view investor dari Jepang, Hongkong itu
+[54:15] adalah Indonesia itu yang paling mungkin
+[54:18] nanti menyusul ekonomi dari India dan
+[54:20] China. Karena secara demografi ya jumlah
+[54:23] penduduk kita yang paling mendekati.
+[54:24] Iya, hanya nunggu pus ekonomi aja.
+[54:27] Nah, ini ini menyambung cerita Michael
+[54:30] nih.
+[54:31] I guess kita semua berempat di sini
+[54:33] pasti optimis
+[54:34] ya
+[54:34] sama ekonomi kita, sama market
+[54:36] Indonesia,
+[54:37] right? In the long run kita punya
+[54:39] potensi lah,
+[54:40] kita punya ingredien-nya. Demographic is
+[54:43] one, right?
+[54:44] Kita tuh negara kaya kan. Tapi nyambung
+[54:47] ke konteks MSCI tadi, you know, the
+[54:50] economy is eh punya a lot of potential.
+[54:54] you are very bullish to the market
+[54:57] and then on the other side you tahu ada
+[55:00] eh sesuatu yang harus kita pertimbangkan
+[55:03] implikasi dari kebijakan MSA yang baru
+[55:06] sebagai seorang investor yang sudah
+[55:08] lebih dari sat dekade di mana
+[55:10] apakah your advice is raise cash
+[55:14] oke
+[55:16] and then begitu dia turun you come in
+[55:18] yes I think the last trade musuh utama
+[55:22] atau tantangan paling besar kita di
+[55:23] tahun 2026 itu bukan world economic
+[55:26] global economic bukan, bukan Donald
+[55:27] Trump. Donald Trump itu justru teman
+[55:28] kita.
+[55:30] Perang antara China dengan Donald Trump
+[55:32] itu justru nguntungin kita. Perang
+[55:34] antara China dan Taiwan nguntungin kita.
+[55:35] Perang antara Korea Utara dan Korea
+[55:37] Selatan guntungin kita. Thailand dan
+[55:38] Vietnam nguntungin kita. Yang
+[55:40] benar-benar problem itu adalah MS
+[55:42] struktural ini. Nah, kalau seandainya
+[55:44] ini kejadian karena ini struktural,
+[55:45] contoh Pak
+[55:46] dari musuh kita nih.
+[55:47] Oh, ini musuh kita.
+[55:48] Perubahannya saja. Ini contoh Pak Mul
+[55:53] tiba-tiba mutusin semua enggak boleh
+[55:54] margin. Oh, resiko dong market kita
+[55:56] turun.
+[55:57] Oh, turun. Apalagi ini. Ah, apalagi ini
+[56:00] impactnya.
+[56:00] Ini analoginya pas nih.
+[56:02] Mirip.
+[56:04] Tiba-tiba semua retail kita marginnya
+[56:06] enggak boleh PLP for por forsell terus
+[56:08] kalian enggak boleh beli lebih dari satu
+[56:10] kali lipat kalian punya terus aircut nol
+[56:12] gitu. Oh, itu pasti market kita
+[56:14] hancur struktural. Padahal bukan
+[56:16] fundamental. Tapi itulah yang saya
+[56:17] paling suka, Pak. Karena we know that
+[56:19] fundamental
+[56:20] karena story tidak berubah.
+[56:21] Story tidak berubah, harga boleh
+[56:22] berubah.
+[56:23] Wah, ini bagus nih. Fit.
+[56:25] Tapi kalau sekarang orang fully invested
+[56:27] race cas
+[56:28] serem. Serem Pak
+[56:29] harus ada ada pocket likuiditas yang
+[56:31] harus siapkan.
+[56:31] Siapa perlu minta margin sama Pak Wim.
+[56:33] Jadi kalau yang full cash, kalau
+[56:35] aneh-aneh gitu harus minta tambahan.
+[56:37] Tapi ada satu hal yang ee perlu dinotice
+[56:39] nih, Pak. Menurut saya dari semua ini
+[56:41] ya. Ee menurut saya ada satu hal yang
+[56:45] justru bullish dari MSCI dari global.
+[56:48] Kenapa? Karena Korea ini kan wtingnya 12
+[56:50] sampai 13 ya kurang lebih. Itu udah
+[56:52] overdedicate kayaknya 3 4 5 tahun
+[56:55] kayaknya 34 tahun Korea dan mereka
+[56:57] sedang mempersiapkan untuk masuk develop
+[56:59] market.
+[56:59] Eh itu saya pernah dengar
+[57:00] ya. Siapa yang gantiin dia dong kalau
+[57:02] gitu
+[57:03] 12% ini pindah Pak.
+[57:05] Iya. Siapa yang siapa yang dapat petik
+[57:07] buah ini dong kalau dipindah ke develop
+[57:09] market?
+[57:09] Kita kurang lebih dapat tambahan 0,7%.
+[57:11] Saya pernah coba hitung dengan teman tim
+[57:13] saya.
+[57:14] Bayangkan kita dari 1,2 kita dapat 0,7.
+[57:16] Jadi BCA dapat tuh. BRI dapat tuh karena
+[57:19] musuh kita tuh itu banyak loh
+[57:20] banyak.
+[57:21] Kalau benar 1,2 menjadi tambah 0,7
+[57:24] itu menjadi 1,9 kita bicara itu 60%.
+[57:28] Yes. Berarti kalau tadi Bro bilang 100
+[57:30] miliar dolar jadi berapa tuh Pak imagine
+[57:33] ya jadi 170 ya dari 150 triliun jadi
+[57:38] 230 kurang lebih. Jadi, jadi Michael
+[57:40] mengatakan sure isu eh pendekatan eh
+[57:45] yang akan berubah dari MSI kita juga
+[57:46] enggak tahu ekstrem atau minor
+[57:48] tapi pasti ada impact negatif. Oke. Tapi
+[57:51] is a opportunity
+[57:52] karena story fundamental emiten konstan
+[57:56] harganya
+[57:57] bisa menarik.
+[57:58] H
+[57:58] satu tapi ada Katolis positif satu lagi
+[58:00] nih. Kalau Korea masuk develop market
+[58:03] punya basket posisi dia kan harus
+[58:06] digadikan negara lain salah satunya
+[58:08] Indonesia. Itu yang bakalan masif. Yes.
+[58:11] Segar nih. Harusnya.
+[58:11] Betul. Harusnya udah pada senyum.
+[58:13] Awalnya udah tegang nih, Pak. Aduh,
+[58:14] aduh, aduh, aduh, aduh. Ini saya tadi
+[58:17] kita enggak mau kita orang dengar
+[58:18] sliwernya MSI, MSI kirain negatif terus.
+[58:21] Kita harus kasih
+[58:22] betul.
+[58:23] Dua sisi. Dua sisi, Pak.
+[58:25] Nah, NIP
+[58:26] karena Bapak Winip ini sering bicara
+[58:28] dengan F manager
+[58:31] and you are a commodity analy.
+[58:32] Ya,
+[58:35] menurut Winip pendapat pribadi ya. Why?
+[58:39] I would say smart money dong mereka. Apa
+[58:42] yang menurutku ini kemungkinan mereka
+[58:44] lakukan? Apakah mereka
+[58:47] cast?
+[58:50] Kedua, apakah kan dia enggak mungkin
+[58:52] 100% cash.
+[58:53] Betul.
+[58:54] Tekadana tuh enggak mungkin 100% cash.
+[58:56] Kalau enggak salah 20% ya.
+[58:57] Betul.
+[58:58] I kan
+[59:00] dia stuck dong. Apakah dia rotasi? Jadi
+[59:04] reprovalile portofolionya dia rotasi ke
+[59:06] sektor lain. Kalau iya menurut Winip
+[59:10] sektor apa?
+[59:12] Ya untuk tahun ini sih kita ngelihatnya
+[59:15] masih komoditi.
+[59:16] Bukan karena kamu analis komodi ya.
+[59:19] Jadi biasanya
+[59:20] enggak enggak bias nih. Enggak bias tapi
+[59:22] kita lihat fakta aja.
+[59:24] Year to date kita lihat
+[59:25] Sam-Sam comodity ini luar biasa. Luar
+[59:28] biasa. Bahkan kalau kita tarik dari
+[59:31] mungkin apa Desember, Desember 20 lah
+[59:35] kita kasih contoh saham inco
+[59:37] h
+[59:38] naik itu sudah hampir 65% dari bottom
+[59:41] ya.
+[59:41] Itu contoh
+[59:43] seberapa besar rally komoditas kita. Ke
+[59:47] depannya kita juga ngelihatnya masih oke
+[59:50] nih. Tadi ko eh Michael juga mention nih
+[59:53] terkait geopolitical. H
+[59:55] lihat tuh salah satunya harga emas.
+[59:58] Wah, luar biasa masif gitu kan. Ini
+[60:00] mungkin kita per 21 Januari 4.850
+[60:04] US dollar perunce. Enggak tahu nanti
+[60:06] begitu nanti teman-teman di sini nonton
+[60:08] udah 5.000 lebih gitu kan.
+[60:10] I
+[60:10] jadi ini juga pasti akan ada yang
+[60:12] benefit dan Indonesia itu negara kaya
+[60:14] tadi Pak Mul mention kita juga kaya akan
+[60:16] sumber daya alam, mineral resources.
+[60:19] Jadi ini pasti banyak sekali company
+[60:20] yang ee benefit. Tadi pertanyaannya
+[60:24] terkait juga nih F manager mereka harus
+[60:26] race cas atau enggak? Saya rasa sih
+[60:29] mereka sudah melakukan
+[60:30] sudah
+[60:31] restrakturisasi tadi sudah.
+[60:32] Tapi gini nih, kalau saya jadi F manager
+[60:35] misalnya kan yang besar-besar mungkin
+[60:37] saya pikirnya adalah saya enggak bisa
+[60:39] stay 100% cash maksimal 20% mungkin
+[60:41] sudah berti saya harus stay invested 80%
+[60:44] dong. Betul.
+[60:45] Terus saya juga masih abu-abu ini ini
+[60:47] impact saham-saham
+[60:50] dari David istilahnya apa? Value value
+[60:52] stock ya.
+[60:52] Kali stock
+[60:53] ya kan e big cap himbara mungkin kena
+[60:55] mungkin enggak. Tapi kan orang bingung
+[60:57] kan kalau duduk doang enggak
+[60:59] ngapa-ngapain istilahnya sitting duck
+[61:01] tunggu ditembak.
+[61:02] Iya.
+[61:02] Mungkin enggak sih dia mengurangi bobot
+[61:05] saham-saham yang menurut dia mungkin
+[61:07] kena imbas dia larikan ke saham yang
+[61:09] mungkin paling sedikit kena imbas?
+[61:11] contoh saham sektor industri tertentu
+[61:14] yang mungkin sudah ada di indeks MSI
+[61:17] tapi bobotnya kecil
+[61:20] itu mungkin dan actually sudah terjadi.
+[61:23] Sudah terjadi. Are you saying commodity
+[61:24] stocks?
+[61:25] Commodity stocks tuh actually enggak
+[61:27] banyak yang sudah diindeks kalaupun ada
+[61:29] di indeks index small cap.
+[61:30] I see. And this are big commodity
+[61:32] companies.
+[61:32] Big commodity companies itu rata-rata
+[61:34] udah di SMA. Jadi enggak even cap. Jadi
+[61:37] itu kita ngelihatnya juga banyak rotasi
+[61:39] ke arah sana. Tapi ini pendapat pribadi
+[61:40] dia
+[61:41] ini pendapat pribadi.
+[61:42] Discllaimer dulu nih. Disclaimer dulu
+[61:44] nih.
+[61:44] Dan tadi saya suka banget tadi omongan
+[61:45] ke Michael. Story enggak berubah. Yang
+[61:48] berubah apa? Harganya.
+[61:49] Tapi teori Michael itu gampang
+[61:51] diucapkan. Hanya season investor yang
+[61:53] bisa lakukan. Betul enggak?
+[61:54] Metalnya jiper duluan ya. Sekali ngalam
+[61:56] teorinya benar. Ngomong gampang. Tapi
+[61:58] kalau pemain baru
+[62:00] he
+[62:01] kayak hari ini market merah
+[62:03] dapat cutlos semua.
+[62:03] Cut los.
+[62:07] Nah, ini ini sambung ke komodi nih.
+[62:09] He.
+[62:11] Tadi bicara geopolitik
+[62:13] emas dong.
+[62:14] Terus kita bicara indeks MSI.
+[62:17] Saya ingat berapa kan bulan lalu ya
+[62:20] prms pasuk indeks bukan MSCI F
+[62:23] F
+[62:24] F
+[62:25] goal miners
+[62:27] apa sih itu NIP? Itu kan komodity analis
+[62:30] ya. Sebenarnya fan atau di sini kita
+[62:33] ngomongin GDX ya
+[62:35] ee itu sebenarnya sama seperti MSCI
+[62:38] adalah satu indeks. Perbedaannya adalah
+[62:41] indeks ini karakteristiknya yang berbeda
+[62:42] dengan MSCI. Jadi kalau GDX ini khusus
+[62:46] untuk saham-saham yang tambang emas
+[62:49] ataupun
+[62:49] khusus tambang emas enggak bisa
+[62:50] campur-campur
+[62:51] tambang emas bisa emas bisa silver. IC
+[62:53] bisa campur tapi ee minimal itu 50%
+[62:57] revenue itu
+[62:58] jadi kalau misalnya ada emiten yang di
+[62:59] dalamnya misalnya ada batu bara ada
+[63:01] emas, tapi kalau emasnya di bawah 50%
+[63:03] enggak bisa.
+[63:03] Enggak bisa. Kalau emas 51 bisa
+[63:06] pendapatan ya
+[63:07] pendapatan
+[63:08] hanya perlu pendapatan
+[63:09] yang sudah masuk BRMS
+[63:11] salah satunya BRMS dan juga aman
+[63:13] mineral.
+[63:13] Jadi ada dua saatnya. Tapi kan saham
+[63:15] tambang emas di Indonesia kan ada next
+[63:18] ada arch, ada emas apalagi ya gitu kan
+[63:21] ya banyak
+[63:22] yang pure
+[63:23] yang hampir pure ee tambang emas kan
+[63:26] ya
+[63:26] jadi yang masuk baru dua
+[63:28] ke depannya kita estimasi ada Pak Mul
+[63:32] akan ada yang masuk
+[63:33] Arci dan emas
+[63:34] Arci dan emas
+[63:35] tapi ini masuknya ke indeks GDXJ
+[63:39] ini kayak adiknya
+[63:40] adiknya
+[63:41] kalau tadi kan MSA ada standar cap, ada
+[63:43] Ada small cap ini. Small cap-nya secara
+[63:46] enggak rasu. Small cap-nya
+[63:47] J-nya itu stand apa, Bro? Junior.
+[63:48] Junior. Oh, junior. Junior.
+[63:50] Junior.
+[63:51] Tapi waktu BRMS masuk, flow-nya enggak
+[63:53] kecil loh.
+[63:54] Besar. Besar sekali. Justru
+[63:56] itu di atas R juta loh. Triliun itu.
+[63:59] Betul.
+[64:00] Itu J atau enggak J?
+[64:01] Itu enggak J.
+[64:02] Itu yang enggak juniors. Kalau junior
+[64:04] kalau misalnya next ada yang masuk,
+[64:06] how big do you think price-nya?
+[64:08] Mungkin jauh lebih kecil ya. Tapi saying
+[64:11] 5 juta dolar 10 juta, 10 juta dolar
+[64:14] mungkin kita bisa ngomong lebih dari
+[64:15] itu. Bisa lebih dari itu. Jadi kita
+[64:18] ngelihat kayak Arch kita estimasi ya di
+[64:20] harga sekarang ini kan Arci sudah naik
+[64:21] lumayan banyak ya.
+[64:23] Kita sempat tulis report mungkin 3 4
+[64:25] bulan lalu itu kita hitung mungkin
+[64:26] sekitar 30 miliun US dollar inflow
+[64:30] triliun. Sekarang mungkin dengan Arch ya
+[64:31] mungkin naik hampir 70% dari waktu itu
+[64:34] ya
+[64:35] otomatis bisa lebih besar. Dan kayaknya
+[64:37] FX ini GDX ini enggak enggak enggak
+[64:39] sekompleks MSCI ya.
+[64:41] Tidak tidak sekompleks itu.
+[64:43] Enggak ada. Oh, free float berapa enggak
+[64:44] ada kan.
+[64:45] Bahkan di situ dia free float-nya tidak
+[64:47] dijelaskan sebenarnya apa yang
+[64:48] dikategorikan sebagai free
+[64:51] iya. Jadi memang lebih simpel ee enggak
+[64:54] serumit itu dan memang ya konstituennya
+[64:57] pun total max satu global mungkin cuman
+[64:59] 4050 saham gitu.
+[65:01] Iya. I saya pernah lihat dia punya fun
+[65:02] fact itu ya yang ada, yang US ada. China
+[65:06] banyak.
+[65:07] China juga banyak tambang emas kan. Nah,
+[65:10] kalau tadi Michael mengatakan MSI itu
+[65:12] bulan Mei normalnya ya kan inclusion-nya
+[65:15] Mei. Fun itu kapan sih? Kalau fun ini mm
+[65:19] setiap 1 tahun itu empat kali. Itu di
+[65:22] bulan Maret, Juni, September, dan
+[65:25] Desember. Bentar lagi tiap tiap 3 bulan
+[65:27] ya.
+[65:27] Tiap 3 bulan.
+[65:28] Tiap 3 bulan.
+[65:29] Tapi ada pengecualian masukin kalender.
+[65:30] Pak, bentar Pak, saya pencet buy dulu
+[65:32] ya.
+[65:33] sudah tutup market.
+[65:35] Tapi ada pengecualian untuk yang GDXJ
+[65:37] ini adiknya GDX itu hanya 6 bulan sekali
+[65:40] di bulan Maret dan September.
+[65:42] Berarti kurang lebih MSCI 4 kali
+[65:43] kurang lebih. Yes.
+[65:45] Ini kayak ibaratnya kalau yang Maret
+[65:47] September untuk GDXJ yang junior ini
+[65:50] kayak major rebalancing-nya MSCI.
+[65:51] Jadi J atau tidak Junior enggak junior
+[65:53] ini purely
+[65:55] market cap dan free mak cap ada free
+[65:57] market cap juga
+[65:58] ada. Ada
+[65:59] I see tapi free float-nya lebih
+[66:01] sederhana pakai data apa adanya.
+[66:03] Kalau baca metodologinya enggak disebut
+[66:06] Pak itu Pak
+[66:07] enggak disebut juga.
+[66:07] Jadi mungkin pakai IDX aja langsung
+[66:09] gitu.
+[66:09] I karena waktu BRMS masif
+[66:12] inflow-nya ratusan juta.
+[66:14] Harga saham juga waktu itu langsung
+[66:16] masif kenaikannya.
+[66:19] Pak Mul, saya mau nanya satu ke KMB nih.
+[66:21] Jadi, saya tuh sering banget ngelihatin
+[66:24] KMB eh membuat charting lah ya,
+[66:27] technical analysis gitu kan.
+[66:29] Kalau tadi kan Kemy dan Brow Winip
+[66:31] sempat mention terkait dengan ya market
+[66:33] cap terus free float market cap.
+[66:36] Eh, sebenarnya bisa enggak sih kita
+[66:38] analisa suatu saham yang akan masuk
+[66:40] indeks
+[66:41] tapi hanya melihat pergerakan sahamnya
+[66:43] by technical dan volume gitu?
+[66:45] Do you think it makes sense enggak sih?
+[66:47] we we must know who create the volume.
+[66:50] If the if the volume is creating by ETF,
+[66:53] apalagi ETF, global dan kalau eh mereka
+[66:57] eh yang punya Bloomberg pasti ketahuan
+[66:58] tuh. Oh, berarti harus pakai Bloomberg
+[67:00] ya
+[67:01] kalau mau streak. Karena memang ada
+[67:03] beberapa nama, beberapa fan yang memang
+[67:05] ngejar indeks. Kalau itu sudah masuk
+[67:07] mereka tuh kalau kita kan analisa ya, Sa
+[67:10] yang masuk, mereka sudah pakai duit
+[67:12] masuk. Mereka jauh lebih lebih misalnya
+[67:14] mentalnya lebih oke, mereka juga ee
+[67:16] punya experience jauh lebih jauh. Mereka
+[67:18] tahu exactly mana yang masuk, mana yang
+[67:19] enggak. Contoh cuan, Januari, Februari,
+[67:22] Maret tahun lalu itu udah ada udah ada
+[67:25] mereka sudah masuk loh
+[67:27] si kalau kami ngomong front run dulu
+[67:28] nih.
+[67:28] Udah front run. Kalau kami ngomongnya
+[67:30] cumi-cumi. Ini si cumi-cumi ini udah
+[67:31] masuk duluan.
+[67:32] Tapi gara-gara yang sempat ada masuk
+[67:35] dalam itu ee masa dalam pengawasan
+[67:38] keluar
+[67:39] mereka enggak event keluar.
+[67:41] Hm.
+[67:42] Dan ending well di Agustus.
+[67:45] Bayangkan seberapa tinggi conviction
+[67:47] mereka, seberapa pengalaman mereka,
+[67:48] seberapa tinggi mental mereka. Jadi, how
+[67:51] to
+[67:53] detect pergerakan mereka adalah ya
+[67:56] memang kita harus tahu siapa di
+[67:57] belakangnya.
+[67:58] He.
+[67:58] Nah, kalau dari data ini Indonesia yang
+[68:00] kita bisa miliki cuman data Broksom, AK,
+[68:02] dan BK, ZP, Yu, KZ itu doang.
+[68:06] Nah, tapi
+[68:07] I can say that eh pemain market bukan
+[68:10] cuman index play.
+[68:11] Hm. ya kan kalau Pak Salim beli sahamnya
+[68:14] sendiri itu juga bisa gede gitu. Nah,
+[68:16] kita tidak harus follow indeks-indeks
+[68:19] doang tidak harus apa-apa MSCI. Contoh
+[68:21] banyak kan yang belum MSCI naiknya
+[68:23] kencang juga Arch sudahud kencang
+[68:25] kencang juga.
+[68:27] Artinya mungkin kalau apa ya seorang
+[68:29] investoril itu kan terbatas ya datanya
+[68:32] ya.
+[68:33] Kalau misalkan kita pengin mengkalkulasi
+[68:35] dengan apa ya data yang mungkin kita
+[68:37] bisa akses dari sebuah aplikasi pakai
+[68:40] iPod gitu ya. Kalau biotchnical mungkin
+[68:42] masih mungkin susah ya atau K MB punya
+[68:45] saran enggak sih buat para investor gitu
+[68:46] ya?
+[68:47] Mungkin kalau investor kan ngitung data
+[68:49] free market free flot aja enggak tahu
+[68:51] tadi mungkin ya bingung gitu kan.
+[68:53] Ini ini aku eh bukan endorse ya.
+[68:56] Heeh.
+[68:56] Aku tuh termasuk sering pakai iPod untuk
+[68:58] ngelihat data brok zoom. Amin.
+[69:01] Your UI is very good to see gitu lah.
+[69:04] H
+[69:05] eh jadi eh data yang kita hanya sebagai
+[69:09] ritail itu kita hanya bisa manfaatkan
+[69:10] data yang memang tertera di kita dan itu
+[69:12] aja tidak ber contoh ya kalau kamu punya
+[69:15] Bloomberg bukan berarti trading kamu
+[69:17] investasi kamu bakal bagus.
+[69:18] Betul setuju.
+[69:19] Karena it's about your psychology is
+[69:21] about your plan.
+[69:22] Kalau seandainya semua porto kamu gold
+[69:25] semua enggak ada yang lain nah menurutku
+[69:26] itu tidak diversified.
+[69:28] Nah, itu yang perlu teman-teman
+[69:29] perhatiin dan tidak semua ee tidak semua
+[69:32] saham yang mau masuk MSI harus kamu beli
+[69:33] gitu.
+[69:34] He.
+[69:35] Saya sendiri banyak saham yang of MSI.
+[69:37] Contoh MDKA saya punya, INKP saya punya.
+[69:40] Nah, INKP bahkan keluar.
+[69:42] Nah,
+[69:42] tapi justru itulah menariknya menurut
+[69:44] saya.
+[69:45] Jadi kalau ada satu saham sudah keluar
+[69:46] dari indeks dan itu good fundamental
+[69:50] chip stock.
+[69:50] It's a chip stock.
+[69:52] INKP very PBV under ya kan di angka
+[69:55] mungkin 13.000 14.000 dia bisa masuk.
+[69:58] Masa sih Sinarmas enggak mau masukin?
+[70:00] DSS aja masuk gitu.
+[70:02] MSCI enggak mau masukin.
+[70:03] Oh i sor ownernya masa sih enggak mau
+[70:05] angkat
+[70:07] berarti INKP saya hold dulu deh Pak
+[70:08] enggak jadi jual INKP mau take profit
+[70:10] dan
+[70:11] tapi I agree it's a valu
+[70:13] value. Value
+[70:14] companyya enggak kecil kecil
+[70:15] bottom line triliun.
+[70:16] Hm.
+[70:18] E ratio very cheap.
+[70:19] Betul. Apalagi tahun ini ada kemungkinan
+[70:22] beberapa pabriknya jalan.
+[70:24] H6 yang apa? Pabrik kertasnya yang lagi
+[70:26] dibangun itu ya.
+[70:27] Benar. Benar. Artinya berarti ee seorang
+[70:30] retail pun gitu ya bisa menggunakan
+[70:32] sebuah aplikasi misalnya dari epod gitu
+[70:34] ya. Cek broker summary-nya gitu kan. Ee
+[70:37] kita bisa filter berdasarkan
+[70:39] transaksinya seperti apa, lihat apa
+[70:41] broker-brokernya ini broker asing atau
+[70:43] broker lokal. WMN itu semua bisa dicek
+[70:45] gitu ya.
+[70:45] I. Jadi mungkin karena banyak yang
+[70:48] bilang gini, "Pak, kita retil ya gimana,
+[70:51] Bro? Datanya enggak ada gitu kan. Kita
+[70:54] enggak punya insider, kita enggak punya
+[70:55] Bloomberg gitu. Semua pasti bisa kalau
+[70:58] kita mau belajar dan cari gitu ya, Pak
+[70:59] ya. Pesannya mungkin ya enggak harus
+[71:02] kayak kita menjadi seorang wale atau
+[71:04] mungkin seperti K MB tapi dengan mungkin
+[71:08] dengan podcast ini kita bisa
+[71:09] understanding dan cek langsung
+[71:12] datanya seperti apa harusnya gitulah.
+[71:13] Tapi justru betul. Tapi justru itu
+[71:17] eh kayak misalnya di kita ip banyak
+[71:19] featurnya atol. Tapi kan kalau pemain
+[71:23] baru makanya perlu orang-orang seperti
+[71:26] Michael
+[71:28] dia mungkin tahu menggunakan oh anda
+[71:30] harus pakai fitur ini, fitur itu. Karena
+[71:32] kan tidak ada informasi yang perfect ya
+[71:35] harus dikombinasikan. itu bisa kompleks
+[71:37] kalau pemain baru. Jadi, makanya perlu
+[71:39] sosok seperti Michael ini yang bisa
+[71:41] sharing.
+[71:42] Jadi, podcast kita harus dipanjangin,
+[71:44] Pak.
+[71:46] Kita butuh orang-orang kayak K Michael
+[71:47] buat datang lagi ke podcast kita gitu
+[71:49] ya, buat edukasi harus ditambah.
+[71:51] Betulah.
+[71:52] Tapi, tapi gini, kesimpulannya itu
+[71:54] sebenarnya tadi kita sudah ulas tentang
+[71:55] MSCI ee khawatirannya apa, tapi
+[71:59] endingnya itu saya cukup lega.
+[72:02] Satu dari Michael sebenarnya ada ada
+[72:04] sesuatu yang positif dari Win juga
+[72:07] sebenarnya kalau Anda worry
+[72:10] ada alternatif nih bisa lari ke komodity
+[72:13] kan a good thing sebenarnya
+[72:15] gak tahu gak tahu
+[72:16] tapi mudah-mudahan dengan podcast ini
+[72:18] penonton yang baru pernah dengar MSCI
+[72:20] kirain itu namanya Mogen Stanley ini
+[72:23] pasti sudah mogen Stanley kan padahal
+[72:26] enggak ada hubungan
+[72:28] enggak ada hubungan
+[72:29] jadi jadi jadi terang paham
+[72:32] ada negatif, ada positifnya gitu ya.
+[72:34] Tinggal nanti teman-teman semua yang
+[72:35] nonton gitu ya bisa tercerahkan dan
+[72:37] ambil mungkin ya
+[72:39] cerita-cerita dan kira-kira potensinya
+[72:42] ke depan akan seperti apa gitu ya.
+[72:43] Jadi lain kali kalau misalnya baca ada
+[72:44] orang di podcast MS sudah tahu paling
+[72:46] sudah tahu. Benar dari podcastnya Indo
+[72:49] Premier dong Market Mind.
+[72:51] Nah tapi mungkin saya boleh pertanyaan
+[72:52] terakhir ya Pak ya
+[72:54] dari Kemy dan e Bro Winip gitu. Kita
+[72:57] tahulah bahwa di 2025 MSI Play itu
+[73:01] sangat diperhatikan oleh pelaku pasar
+[73:03] gitu ya. Tapi 2026 di market yang fresh
+[73:07] banget sekarang masih di bulan Januari
+[73:08] gitu ya.
+[73:10] Pesan buat para investor yang akan apa
+[73:14] melihat MSCI ke depan gitu ya.
+[73:17] Menurut KMY dan Brow ini boleh enggak
+[73:19] pesan buat para investor kira-kira
+[73:21] gimana sih e tips and triknya untuk kita
+[73:24] bisa melihat MSCI ataupun indexing gitu
+[73:27] ya
+[73:29] harus seperti apa gitu di 2026 ini
+[73:33] kita gini kurangi herding behavior
+[73:36] herding behavior di kalangan ril itu
+[73:38] tinggi sekali
+[73:40] si A bilang apa semua ngikut tanpa
+[73:42] peduli reason-nya kalau Bro Winip tulis
+[73:45] ee report dibaca target price-nya doang.
+[73:47] Kalau dibaca target price-nya biasa
+[73:49] cuman mau nama sahamnya kadang
+[73:51] yang penting buy.
+[73:52] Yang penting buy in di harga 5.000 pun
+[73:55] di angka 5.000 contoh dia enggak peduli
+[73:57] lagi naik atau turun yang penting beli.
+[73:59] Ah itu teman-teman mesti tahu kerangka
+[74:00] berpikirnya. Makanya I'm very thank you.
+[74:02] Ini salah satu podcastku yang paling
+[74:04] berbobot. Jadi aku ada mungkin pas aku
+[74:07] datang ke sini ada delapan podcast. Ini
+[74:08] podcast kedelapan dan ini salah satu
+[74:09] yang paling berbobot dan karena ini kita
+[74:12] ngajak orang untuk punya critical
+[74:13] thinking. Nah, kalau kamu punya critical
+[74:15] thinking ini kan kita lagi bahas topik
+[74:17] MS, kita enggak tahu nih 3 bulan
+[74:18] kemudian ada topik apa lagi gitu. Nah,
+[74:20] tapi cara kita men-dragging down sebuah
+[74:22] masalah inilah yang teman-teman perlu
+[74:23] copy.
+[74:24] Betul.
+[74:24] Bukan sahamnya, bukan bukan Antamnya
+[74:26] nanti.
+[74:27] Setuju. Setuju sekali.
+[74:29] Kalau dari Bro Winip gimana nih, Bro?
+[74:30] Kalau secara pribadi ya paling gampang
+[74:32] lihat MS ini sebagai bonus.
+[74:35] Hm. Karena kan kita harus lihat
+[74:37] masing-masing perusahaan itu upsite-nya
+[74:39] itu dari mana.
+[74:41] MSI itu hanya membantu menambah nih
+[74:43] upside-nya,
+[74:44] mempercepat mungkin.
+[74:45] Mempercepat mungkin gitu kan secara
+[74:47] enggak langsung mempercepat karena
+[74:48] tiba-tiba ada yang ngikut gitu.
+[74:50] Ee setuju banget sama Mak Michael. I
+[74:52] mean harus lihat nih masing-masing saham
+[74:54] tuh mau itu corporate action, mau itu
+[74:58] ternyata backdoor listing misalnya atau
+[75:00] ternyata memang fundamentally ada story
+[75:03] yang menarik itu MS itu hanya bukan
+[75:06] sebagai bonus. Jadi bukan tujuan utama
+[75:10] kita beli ini karena ini mau masak MSI.
+[75:12] Hm. He.
+[75:13] Itu sebenarnya message-nya.
+[75:15] Jadi bukan gara-gara ini saham udah 2
+[75:17] minggu arah melulu nih. Ini kayaknya MS
+[75:19] beli aja deh.
+[75:20] Nah, itu itu salah. Itu
+[75:24] kurang tepat itu.
+[75:24] Kurang tepat. Kurang tepat.
+[75:26] Masuk tapi masuk.
+[75:28] Tapi masuk ya.
+[75:30] Jadi ngesak.
+[75:33] Oke oke oke. Menarik. Jadi kalau dari KB
+[75:36] adalah herding behavior
+[75:37] ya. Harding B enggak harus apa ee cuma
+[75:40] dengar-dengar doang katanya orang tapi
+[75:42] analisa ulang
+[75:43] dan dari kalau BRWP adalah MSI itu
+[75:45] adalah bonus teman-teman harus analisa
+[75:48] secara fundamental, teknikal, volume,
+[75:51] press action semuanya dianalisa gitu ya.
+[75:53] Dan kalau MS tert masuk itu adalah
+[75:55] bonusnya teman-teman sudah analisa
+[75:57] sendiri gitu ya, Pak Mul ya.
+[75:58] Betul
+[75:58] gitu. Oke. Ee kayaknya memang kalau
+[76:01] dilanjutnya sebenarnya enggak
+[76:03] kelar-kelar ya, Pak Mul ya. Sebenarnya
+[76:06] kita masih banyak pertanyaan. Cuma
+[76:07] memang ee waktunya juga sudah ee cukup
+[76:11] panjang dan sobat Ipot harusnya sudah
+[76:13] cukup tercerahkan lah pamol ya hari ini
+[76:15] mudah-mudahan
+[76:16] eh dengan podcast dengan Co Michael dan
+[76:17] Bro Winip. Saya ucapkan sekali lagi
+[76:19] thank you so much co Michael dan Bro
+[76:21] Winip sudah datang di podcast kita.
+[76:24] Terima kasih
+[76:25] mungkin nanti after rebalancing kita
+[76:27] undang lagi Pak.
+[76:28] Harus dong.
+[76:29] Ah itu dia. Benar. Gu juga thank you Pak
+[76:32] Mul udah mau datang dengan apa e podcast
+[76:36] kita hopefully mungkin biar enggak bosan
+[76:38] kali ya ketemu e saya terus Pak gitu kan
+[76:41] sekali-sekalilah ada Pak Mul di sini
+[76:42] nih. Oke
+[76:44] thank you Sobat Sobat Ipot yang sudah
+[76:45] stay sampai akhir. Eh hopefully apa yang
+[76:48] kita share hari ini bisa menjadi
+[76:50] pelajaran buat teman-teman semua buat
+[76:52] ambil keputusan investinya lebih baik
+[76:53] lagi ke depan gitu ya. Thank you so
+[76:56] much. See you guys in the next episode.
+[76:58] Thank you Sobat IOT.

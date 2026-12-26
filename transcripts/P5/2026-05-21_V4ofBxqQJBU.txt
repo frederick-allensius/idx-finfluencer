@@ -1,0 +1,286 @@
+# RAJIN TRADING TAPI RUGI MULU? INI BUKAN SOAL WIN RATE, TAPI EXPECTED VALUE 
+# https://www.youtube.com/watch?v=V4ofBxqQJBU
+# channel: Emir Parengkuan | published: 2026-05-21T09:14:58Z | influencer: Emir Parengkuan
+# transcript: auto (id), retrieved 2026-10-15
+
+[00:00] Gua pengen ngajarin kalian gimana
+[00:02] caranya kita bisa tahu apakah strategi
+[00:05] yang kita pakai di pasar saham udah bisa
+[00:08] menghasilkan cuan atau perlu dibenahin
+[00:10] lagi dan mencari strategi yang lebih
+[00:13] repeatable, lebih konsisten, dan bisa
+[00:15] kita pakai sehari-hari untuk mencari
+[00:18] cuan di market ini. Semua kuncinya cuman
+[00:21] satu, yaitu expected value. Dan di video
+[00:24] ini gua bakal jelasin kalian gimana
+[00:26] caranya menghitung expected value dengan
+[00:29] data kalian sendiri dan kenapa expected
+[00:32] value itu penting. Jadi sebelum kita
+[00:34] bahas lebih dalam lagi, sebenarnya
+[00:36] expected value itu apa sih? Expected
+[00:38] value bisa kita simpulkan sebagai suatu
+[00:41] angka yang bisa kita jadikan patokan.
+[00:45] Kalau misalnya kita membuat 1000 trades
+[00:47] atau 10.000, 100.000 trades. Kira-kira
+[00:51] per trade-nya itu kita akan menghasilkan
+[00:53] cuan atau loss berapa di rupiahnya? Dan
+[00:56] data ini sangat-sangat penting karena
+[00:58] kalau misalnya angkanya masih positif
+[01:01] artinya kita sudah memiliki strategi
+[01:02] yang oke. Sedangkan kalau negatif
+[01:04] artinya kita harus mencari strategi yang
+[01:06] baru atau memperbaiki strategi yang
+[01:09] sudah ada. Banyak banget orang di bursa
+[01:12] yang keliru mengenai kesalahan mereka di
+[01:14] market itu apa. Dan menurut gua sendiri
+[01:16] ada tiga hal yang harus kita benahin
+[01:19] sebagai trader. Yang pertama adalah
+[01:22] skill dan ini mencakup trading strategy
+[01:24] kita seperti apa. Yang kedua adalah
+[01:27] konsistency. Yang ketiga adalah
+[01:29] psikologi.
+[01:31] Biasanya sebenarnya banyak orang itu
+[01:33] sudah memiliki strategi yang profitable.
+[01:36] Jadi yang perlu diasah hanya konsistensi
+[01:39] dan juga psychologinya. Tapi karena
+[01:41] mereka enggak menghitung angka pastinya,
+[01:45] mereka jadi masuk ke perangkap untuk
+[01:47] memperbaiki strategi mereka terus karena
+[01:50] mereka pikir bahwa strateginya kurang
+[01:52] menghasilkan atau kurang oke. Jadi itu
+[01:54] juga mempengaruhi ke konsistensi dan
+[01:56] juga psychology. Sebelum kita bisa tahu
+[01:59] itu, jangan otak-atik strategi trading
+[02:02] kalian. Nah, untuk menghitung expected
+[02:04] value ini sendiri, kalian hanya perlu
+[02:07] data PNL history kalian minimal 1 tahun.
+[02:11] Semakin banyak datanya semakin bagus
+[02:13] karena datanya akan semakin akurat.
+[02:15] Tapi, tapi dengan catatan bahwa data
+[02:18] yang ditarik harus menggunakan trading
+[02:20] style yang sama dan tidak berubah-ubah
+[02:22] seiring waktu berjalan. Jadi langsung
+[02:25] aja kita bahas gimana caranya kita
+[02:27] menghitung expected value. Oke, ini gua
+[02:30] udah narik data 1 tahun ya trading eh
+[02:34] PNL history gua di salah satu sekuritas
+[02:36] yang gua pakai. Jadi, kalian juga bisa
+[02:38] melakukan yang sama dan bisa compile
+[02:41] datanya itu eh seperti ini ya. Biasanya
+[02:44] di kolom PNL-nya dia itu angkanya agak
+[02:48] sedikit rancu. Jadi, ini kan 5,5% tapi
+[02:51] di sini value-nya 5,5 gitu. Dan di sini
+[02:54] - 0,9. Biar biar lebih mudah ini gua
+[02:57] hitung sendiri lagi ya. Ini gua hitung
+[02:59] sendiri. Caranya buy price dibagi sell
+[03:02] price -1. Lalu kalian persenin di sini
+[03:05] gitu kan. Nah, ini tinggal di-copy aja
+[03:07] ke bawah dan kalian akan mendapatkan ee
+[03:09] persennya itu setiap transaksi berapa
+[03:12] kalian rugi atau berapa kalian ee
+[03:14] untung. Dan dari situ kita bisa olah
+[03:16] lagi datanya. Kita mulai dari nol ya.
+[03:19] kita akan hitung bareng-bareng gimana
+[03:22] caranya expected value ini muncul ya.
+[03:25] Jadi pertama dari win rate kita dulu.
+[03:27] Setiap kali kita transaksi pasti ada
+[03:30] pasti ada rugi, pasti ada untung. Hal
+[03:32] yang pertama kita harus lakuin adalah
+[03:34] untuk ee ngitung win rate kita dulu itu
+[03:36] berapa. Dan di sini kita pakai eh
+[03:39] formula count if. Tinggal buka kurung
+[03:40] aja. Lalu pencet range-nya yang udah
+[03:43] kita hitung tadi. Didrag ke bawah dan
+[03:45] kita set-nya lebih dari 0. Lalu kita
+[03:49] bagi berapa trade yang sudah kita buat
+[03:52] pada eh periode yang kita tarik. Kalau
+[03:55] di sini ini sellnya sampai 266. Artinya
+[03:57] ada 265 trades dalam 1 tahun ya kan. Di
+[04:02] atasnya ini ee ini kolumnya jadi kita -1
+[04:06] artinya ada 265 gitu kan. Nah di sini
+[04:09] win rate-nya ada 40% artinya boleh juga
+[04:12] dikomain biar lebih tepat. Lalu loose
+[04:15] rate-nya. Loose rate-nya juga mudah. ini
+[04:17] tinggal satu minus eh win rate-nya dan
+[04:19] dari data ini langsung kelihatan bahwa
+[04:22] sebenarnya win rate jauh lebih kecil
+[04:24] dibandingkan loose rate yang ada. Tapi
+[04:27] bukan berarti strateginya ini enggak
+[04:29] menguntungkan karena semuanya tergantung
+[04:31] dengan risk dan reward yang kita punya
+[04:34] dalam setiap trade. Jadi next step-nya
+[04:36] kita harus hitung juga average win kita
+[04:38] itu berapa dalam percentage ya. Di sini
+[04:40] kita pakai average if. Lalu kita tarik
+[04:42] di range yang sama. Lalu dalam tanda
+[04:45] kutip lebih dari 0 biar cuman positive
+[04:48] values-nya aja atau cuman yang cuannya
+[04:49] aja yang dihitung. Nah, di sini average
+[04:52] win-nya 7% atau lebih tepatnya 6,85
+[04:56] dan average loss-nya sama kita pakai
+[04:58] average if lagi. Di sini kita less than
+[05:01] 0 atau kurang dari 0 agar menghitung
+[05:04] value-value negatifnya atau yang
+[05:06] lost-nya aja. Dan di sini angkanya ada
+[05:09] di 2,74%.
+[05:11] Ketika kita udah sampai part ini,
+[05:14] seharusnya semua strategi yang
+[05:16] profitable di market akan memiliki
+[05:19] average win percentage yang lebih besar
+[05:21] dibandingkan average loss percentage
+[05:23] dari semua trades yang udah kita buat.
+[05:26] Walaupun win rate-nya ini lebih kecil
+[05:28] 39% dibandingkan loose rate-nya 60%
+[05:31] selama average win-nya lebih besar ini
+[05:33] masih dalam zona oke atau zona
+[05:36] profitable. Lalu next-nya kita hitung
+[05:38] secara rupiah. Secara rupiah itu
+[05:40] rata-rata kita dapat berapa setiap
+[05:43] trade. Caranya sama aja, kita pakai
+[05:44] average if. Tapi di sini kita tarik
+[05:47] dengan angka nominal rupiah, yaitu di
+[05:50] kolom yang reliz di sini ya. Lalu kita
+[05:52] tarik sama lebih dari 0 dan average
+[05:56] loss-nya juga kurang dari 0. Oke, jadi
+[05:58] di sini kita langsung ketahuan ya,
+[06:00] average win-nya R134 juta dan average
+[06:03] loss-nya ada di R8 juta. Ketika kita
+[06:07] udah punya semua data ini, barulah kita
+[06:09] bisa menghitung expectancy kita itu
+[06:11] berapa. Jadi, langsung aja ini udah ada
+[06:13] formulanya diikutin aja formulanya ya.
+[06:17] Dan kita langsung hitung nih expectancy
+[06:19] kita. Jadi di sini ada win rate buka
+[06:22] kurung win rate kali average win di
+[06:24] rupiah minus loose rate dikali average
+[06:28] loss per rupiah. Nah, expectancy kita
+[06:31] positif Rp82 juta. Tapi ingat di sini
+[06:34] ada minus V-nya ya dan kita enggak bisa
+[06:37] langsung kurangin V-nya ee dipatok
+[06:41] dengan rata. Jadi gimana cara
+[06:42] ngitungnya? Kita bagi expectancy yang
+[06:45] udah ada Rp82 juta ya kan. Logikanya
+[06:49] adalah setiap trade akan menghasilkan
+[06:51] rata-rata 82 juta profit dan 82 juta ini
+[06:55] adalah 6,8% karena ini juga average win
+[06:59] secara percentage-nya. Jadi dari sini
+[07:01] kita bisa menghitung rata-rata tuh kita
+[07:03] setiap kali trade posisinya itu seberapa
+[07:06] besar kan. Caranya ini dibagi dengan
+[07:09] 6,85%
+[07:10] dan ini hasilnya 1,2 miliar. Dari sini
+[07:14] barulah kita bisa menghitung V kita itu
+[07:16] berapa. Jadi misalnya expectancy kita
+[07:19] Rp82 juta kita kali buka kurung position
+[07:23] size dikali dengan V kalian di sekuritas
+[07:25] masing-masing. Di sini gua ambil
+[07:28] rata-ratanya aja yaitu 0,15 0,25 yang
+[07:31] artinya setiap buy, setiap sell itu eh
+[07:34] ditotalin jadi 0,4%
+[07:36] kira-kira. Sekarang kita bisa hitung
+[07:39] real expectancy kita setelah dikurangi
+[07:41] oleh V. Caranya kita sama dengan
+[07:44] expectancy kita dikurangin V-nya. V-nya
+[07:47] berapa? Average position size kita
+[07:49] dikali V kalian masing-masing di
+[07:52] sekuritas kalian ya. Kalau ambil ratanya
+[07:55] itu sekitar 015 by 025 sell. Jadi
+[07:58] sekitar 0,4%
+[08:00] untuk trading fee. Jadi ini kita kali
+[08:03] average position size dengan average
+[08:05] fee-nya yaitu 0,04. 0,004 sor. Nah, real
+[08:10] expectancy ini adalah jumlah yang bisa
+[08:12] kita jadiin patokan kalau misalnya
+[08:14] setelah dikurangin V yang sudah juga
+[08:17] dikurangin oleh eh T ya. Jadi, setiap
+[08:20] trade itu kita akan mendapatkan berapa?
+[08:23] Dan di sini kalau angkanya sudah positif
+[08:25] artinya strategi kita itu udah lumayan
+[08:27] profitable ya kan. Dan kalau misalnya
+[08:30] masih negatif, sebaliknya artinya
+[08:31] strategi kita masih ada ruang untuk kita
+[08:34] perbaiki lagi, masih ada room untuk kita
+[08:37] improve. Jadi significance dari real
+[08:40] expectancy ini apa sebenarnya? Apa yang
+[08:42] bisa kita ambil dari angka ini? Selain
+[08:44] rata-rata kita profit setiap trade itu
+[08:46] berapa? Yang pertama kita bisa jadiin
+[08:48] ini patokan. Setiap kali kita trading
+[08:50] kalau misalnya profitnya udah melebihi
+[08:52] Rp77 juta, itu artinya kita udah
+[08:55] melebihi win rate kita rata-ratanya.
+[08:58] Jadi kita udah mulai di ranah-ranah ini
+[09:00] tuh kita udah lebih profitable dari
+[09:02] biasanya dan kita boleh consider hal itu
+[09:06] dalam decision kita ke depannya. Apakah
+[09:08] kita udah mau take profit atau kita mau
+[09:10] take profit setengah dulu atau kita mau
+[09:12] let the profits run hold atau gimana
+[09:14] karena kita sudah tahu rata-ratanya
+[09:16] segini. Dan pun sebaliknya kalau
+[09:17] misalnya kita mau cut loss, kita pun cut
+[09:20] loss usahakan di bawah angka R7 juta
+[09:23] ini. Karena selama cut loss kita itu di
+[09:25] bawah R77 juta, dalam jangka panjang
+[09:29] kita akan membalikkan eh amount cutl
+[09:31] tersebut dengan expectancy kita yang di
+[09:33] atas cut loss-nya. Jadi kalau misalnya
+[09:36] kita udah lost sekitar R5 juta gitu
+[09:38] hampir setengah dari expectancy kita.
+[09:40] Dari situ kita sudah mulai harus
+[09:42] hati-hati jangan sampai menyentuh R7
+[09:44] juta agar kita relatif mudah untuk
+[09:47] membalikkan profitnya dengan trading
+[09:50] lagi dan lagi dan lagi dan lagi dengan
+[09:52] strategi yang repeatable dan juga
+[09:54] konsisten. Kesimpulannya kalau kalian
+[09:57] masih bertanya-tanya apakah strategi
+[09:59] kalian itu works profitable atau enggak?
+[10:02] Apakah yang kurang itu psikologi atau
+[10:04] konsistensi? Pertama kalian harus hitung
+[10:07] ekspektasi kalian dulu. Dan dari
+[10:09] data-data ini banyak banget sebenarnya
+[10:11] yang bisa kalian cari tahu. Contohnya
+[10:13] kalau misalnya average win-nya kita
+[10:15] ambil angka yang sama ya 6,85%
+[10:18] dan average loss percentage-nya itu di
+[10:19] 2,74%.
+[10:21] Tapi ternyata secara rupiah itu jauh
+[10:24] lebih kecil profitnya dibandingkan eh
+[10:27] loss-nya. Contohnya walaupun average
+[10:29] winnya 6,85% bisa aja average win-nya
+[10:32] secara rupiah cuman R juta. Dan average
+[10:35] loss-nya walaupun - 2,74%
+[10:39] ada di angka R8 juta. Nah, ini kan
+[10:41] artinya position size kita berbeda nih.
+[10:44] Kita rata-rata ee kalau menang itu
+[10:47] justru mengambil posisi yang kecil dan
+[10:49] di trade-trade yang risky kita mengambil
+[10:52] posisi yang terlalu besar. Makanya
+[10:54] angkanya jomplang walaupun buy
+[10:56] percentage itu udah oke. Dan dari sini
+[10:58] kita bisa fix, kita bisa backtrack, kita
+[11:01] reverse engineer ke trade kita sendiri
+[11:03] ya. Kesalahannya apakah ada di position
+[11:05] size, ada di consistency atau gimana?
+[11:07] Lalu dari win rate dan juga loose
+[11:09] rate-nya sendiri, setiap win rate
+[11:11] memiliki ris to reward yang diperlukan
+[11:14] untuk memiliki expectancy yang positif.
+[11:16] Jadi dari situ kalian bisa cari apakah
+[11:19] win rate kalian terlalu kecil. Dan kalau
+[11:22] misalnya win rate-nya kecil, artinya ris
+[11:24] to reward-nya harus semakin besar. Dan
+[11:26] pun kalau misalnya win rate-nya itu udah
+[11:28] oke, menurut gua di ranah 4050% pun itu
+[11:32] udah bisa sangat-sangat profitable
+[11:33] dengan risk to reward yang cukup. Jadi
+[11:36] sebelum kalian pusing-pusing
+[11:38] ngubah-ngubah strategi, kalian hitung
+[11:40] dulu aja expectancy kalian dan dari situ
+[11:43] silakan dibedah-bedah lagi datanya apa
+[11:45] aja yang bisa kalian dapatkan dari data
+[11:47] tersebut.
+[11:49] Itu aja video kali ini. Semoga
+[11:51] bermanfaat dan semoga bisa menghasilkan
+[11:53] cuan ke depannya.

@@ -1,0 +1,2633 @@
+# Sebenarnya AI Bisa Bikin Obat Kanker Tapi... ft. Raymond Chin
+# https://www.youtube.com/watch?v=uc6y730qgVo
+# channel: Samuel Christ | published: 2026-09-09T10:00:15Z | influencer: Raymond Chin
+# transcript: auto (id), retrieved 2026-11-16
+
+[00:00] Bisa enggak AI menghancurkan manusia?
+[00:02] Jawabannya bisa banget.
+[00:03] Saking canggihnya nih AI bisa berevolusi
+[00:05] one day. Tiba-tiba kayak rudal
+[00:07] ditembakkan dengan sendiri.
+[00:08] Dan banyak kejahatan-kejahatan bank
+[00:10] dibobol.
+[00:11] Orang pada bilang kayak gini, ini AI,
+[00:12] habis itu robotik, habis itu quantum.
+[00:14] Itu udah literally puzzle pieces-nya
+[00:16] Terminator.
+[00:17] Atau enggak di Matrix lah. Orang pada
+[00:18] bilang kalau misalnya teknologi
+[00:19] secanggih itu dan enggak bisa dibendung.
+[00:20] Habis itu apa? Ya manusia punah.
+[00:22] AI kan sepintar itu. Masa sih dia enggak
+[00:24] bisa dipakai, dimaksimalkan untuk
+[00:25] tiba-tiba ada obat kanker? Yang bakal
+[00:27] dirugikan siapa kalau ada obat kanker?
+[00:28] Perusahaan-perusahaan kemo.
+[00:30] Rumah sakit-rumah sakit.
+[00:31] Banyak banget inovasi-inovasi yang
+[00:32] sifatnya ground breaking, bisa
+[00:35] menyembuhkan orang. Itu sengaja ditahan.
+[00:37] Jadi kalau kita tinggal di dunia yang
+[00:38] sifatnya kapitalisme, prinsipnya itu
+[00:40] mana yang make money, bukan untuk
+[00:41] kebaikan manusia.
+[00:43] Gen Z itu generasi pertama yang IQ-nya
+[00:45] turun.
+[00:45] Oh ya? Karena kognitif offloading itu di
+[00:47] zaman sekarang kalau misalnya 32 * 14,
+[00:49] insting pertamanya bukan berhitung.
+[00:51] Mmm.
+[00:51] Insting pertamanya buka kalkulator.
+[00:52] Iya, [musik] betul.
+[00:53] Jadi insting manusia yang seharusnya
+[00:55] kalau ketemu tantangan dia berpikir,
+[00:57] jadi tidak berpikir, itu bahaya paling
+[00:59] gede.
+[01:00] Jadi dari peradaban manusia. Di salah
+[01:01] satu interview-nya Elon Musk dengan BBC,
+[01:02] dia mengeluarkan sebuah statement bahwa
+[01:04] di tahun 2036 uang itu enggak ada
+[01:06] artinya. Gimana tanggapan Koko terhadap
+[01:07] itu?
+[01:08] Eee.
+[01:13] Ternyata 91,6% orang yang nontonin
+[01:16] podcast-ku itu masih belum subscribe.
+[01:17] Nah, buat teman-teman yang udah nontonin
+[01:19] podcast ini berkali-kali dan suka dengan
+[01:20] podcast ini, merasakan manfaat dari
+[01:22] podcast ini, boleh tolong bantu aku
+[01:24] untuk subscribe channel ini. Karena satu
+[01:26] subscribe yang walaupun itu gratis, itu
+[01:27] sudah lebih dari cukup untuk membantu
+[01:29] [musik] tim dari The Samuel Chris Show
+[01:30] untuk terus mengembangkan podcast ini.
+[01:32] Aku janji sama kalian, dengan support
+[01:34] kalian, satu subscribe itu, aku akan
+[01:36] meng-upgrade terus podcast ini dan
+[01:38] mengundang bintang tamu-bintang tamu
+[01:39] yang lebih keren-keren lagi biar kalian
+[01:41] terus mendapatkan manfaatnya dari
+[01:42] podcast ini. Koh, welcome to podcast-ku.
+[01:45] Thanks for having me. Gila, kita udah
+[01:46] lama banget ya.
+[01:47] Betul banget. Koh, ini spesial untuk
+[01:49] Koreman. Kita hari ini set baru nih,
+[01:50] Koh.
+[01:50] Oh, ini set baru?
+[01:51] Yes. Biasanya kita duduk di sini berdua
+[01:53] pakai kursi yang itu.
+[01:54] Heeh, heeh.
+[01:54] Ini perdana kita ganti jadi kursi, meja.
+[01:57] biar lebih serius.
+[01:58] Wah, meja panas ini.
+[01:59] [tertawa]
+[02:00] Enggak sih, kenapa? Sebenarnya aku sudah
+[02:01] mau ganti dari lama, karena kan
+[02:03] podcast-ku ini benar-benar edukasi kan.
+[02:05] Kalau duduk di situ kayak gosip-gosip
+[02:07] gitu loh, Ko.
+[02:07] Oh, kayak chill, kayak vibes-nya pengin
+[02:09] bahas sehari-harilah, gitu.
+[02:10] Benar. Jadi, ah, mumpung Korem on, kita
+[02:12] perdana ini. Jadi, hopefully nyamanlah
+[02:14] ya, Ko, dengan set-nya ini. Kalau ada
+[02:15] masukan, nanti bilang sama kita ya.
+[02:17] Nyaman. Kita enggak bahas kupas bawang
+[02:18] kan? Enggak.
+[02:19] Enggak, enggak.
+[02:19] Enggak, belum, oke.
+[02:20] [tertawa]
+[02:21] Oke, Ko, kita hari ini bakal bahas full
+[02:22] AI.
+[02:23] Ya.
+[02:23] Karena kan Korem on ini, sayang nih
+[02:25] kalau kita enggak keluarin isi kepalanya
+[02:27] nih ya. Jadi, harus full AI. Tapi
+[02:28] sebelum itu, Ko, aku ini penasaran jujur
+[02:30] dari dalam hati nih.
+[02:31] Iya.
+[02:31] [tertawa]
+[02:32] Sebenarnya aku sudah tanyakan di Bali
+[02:33] sih, tapi aku pengin tanya lagi.
+[02:34] Iya.
+[02:35] Kan koko ini kan pasti banyak yang
+[02:36] ngantri-ngantri nih para wanita-wanita
+[02:38] nih ya.
+[02:38] I wish.
+[02:39] [tertawa]
+[02:40] Ya.
+[02:40] Ya, pastilah. Cuman kenapa sampai
+[02:42] sekarang masih memutuskan untuk single
+[02:44] gitu?
+[02:44] Haduh, pertanyaan yang sangat sulit ya
+[02:46] itu. Bahkan mama juga nanya, adik gua
+[02:48] Heeh.
+[02:49] Baru lamaran.
+[02:50] Betul, betul.
+[02:50] Lu kayak
+[02:51] nice timing nih ya.
+[02:52] [tertawa]
+[02:53] Kok gua jadi ditagih nih ya?
+[02:55] Gitu.
+[02:56] Tapi gua gua ada satu aduh ada satu
+[02:58] statement yang aduh dari siapa gua lupa
+[03:00] gitu. Dia bilang kayak gini, "Apa sih
+[03:02] hal paling mahal yang lu bisa berikan ke
+[03:03] orang yang paling lu sayangin?"
+[03:05] Oke.
+[03:05] Nah, terus orang mikir kan, oke,
+[03:06] keamanan, uang,
+[03:08] Heeh.
+[03:08] kepastian gitu kan.
+[03:09] Heeh.
+[03:10] Tapi kalau dari kacamata orang yang kaya
+[03:11] banget yang punya 10 triliun, lu kasih
+[03:14] keamanan anak bisa kuliah di luar, bagi
+[03:15] dia murah.
+[03:16] Betul.
+[03:17] Benar kan?
+[03:17] Betul.
+[03:17] Enggak comparable.
+[03:18] Betul.
+[03:19] Yang konsisten untuk semua orang dari
+[03:20] semua kalangan, hal paling mahal yang lu
+[03:22] paling bisa kasih ke orang yang lu
+[03:23] sayang adalah waktu.
+[03:24] Wow, oke.
+[03:25] That's the ultimate show of love.
+[03:26] Heeh.
+[03:27] Jadi, kalau lu bisa luangkan waktu lu
+[03:28] yang enggak bisa lu putar balik ke orang
+[03:30] yang lu sayangin, itu tandanya
+[03:31] benar-benar lu komit gitu. Nah, terus
+[03:33] gua mikir,
+[03:34] kalau gua memang mau seriuskan, mau
+[03:36] memang mencari istri gitu, gua harus ada
+[03:38] waktu.
+[03:39] Heeh.
+[03:39] Gua enggak mau ada alasan, kan gua kerja
+[03:41] keras, gua biar bisa provide untuk anak.
+[03:43] Heeh.
+[03:43] If you cannot provide time, artinya lu
+[03:45] belum benar-benar prioritasin keluarga
+[03:46] lu, gitu loh.
+[03:47] Heeh, heeh.
+[03:47] Nah, dari sana gua mikir,
+[03:49] ini
+[03:50] awalnya gua sudah mau serius nih mau
+[03:51] cari gitu.
+[03:52] Heeh, heeh. Terus tiba-tiba di awal
+[03:53] tahun, akhir tahun lalu lah.
+[03:55] Gua kayak ada yang snap di kepala gua
+[03:57] gitu.
+[03:58] Ini AI wave. Ada industri baru, ada
+[04:02] sesuatu yang bisa dibilang make it or
+[04:03] break it-nya negara, orang, pekerjaan.
+[04:06] Gua harus all in.
+[04:08] Nah, di saat gua all in, gua gua emang
+[04:10] orang kalau kerja tuh suka kebablasan.
+[04:12] Awalnya kayak komit satu, komit dua.
+[04:14] Lama-lama jadi a whole ecosystem of
+[04:16] companies yang harus gua manage dan gua
+[04:18] build gitu loh. Gua mikir kalau gua cari
+[04:20] sekarang
+[04:21] gua kasihan sama ceweknya.
+[04:22] Wow.
+[04:22] Gua tahu gua enggak bisa kasih waktu
+[04:24] yang cukup gitu loh. Gua tahu gua enggak
+[04:26] bisa nyediain attention yang di
+[04:29] dibutuhkan gitu loh. Jadi kayak ya udah
+[04:31] lah. Daripada gua nyakitin orang,
+[04:34] daripada gua bilang gua bisa komit tapi
+[04:36] ternyata gua enggak bisa komit
+[04:38] ya udah, kerja dulu Mas.
+[04:39] Ehm.
+[04:40] Jadi budak rupiah dulu kita.
+[04:41] Ini by the way kena banget di aku nih
+[04:43] Koh. Karena kayaknya sekarang aku
+[04:45] Lu gimana?
+[04:46] Gimana sebagai yang baru nikah, eh
+[04:49] berapa tahun?
+[04:50] Ya baru setahunan lah.
+[04:51] Setahun?
+[04:52] Iya, setahun. Ya sejujurnya aku udah
+[04:54] pernah ngomongin di podcast episode-ku
+[04:55] yang lain. Aku bilang bahwa kayaknya aku
+[04:56] gagal deh jadi suami.
+[04:57] Ehm.
+[04:58] Karena balik lagi tuh tadi ya. Ada rasa
+[05:00] bersalah yang kayak kita kan masih muda
+[05:02] nih ya. Jadi masih
+[05:03] Ehm.
+[05:03] mau ngejar ini, ngejar itu. Dan akhirnya
+[05:05] benar, kita enggak bisa punya semuanya.
+[05:07] Benar.
+[05:08] Ada yang perlu dikorbankan. Which is
+[05:09] sekarang yang aku korbankan waktu buat
+[05:10] keluarga. Dan itu menurutku sangat
+[05:13] sangat sedih juga sih kalau aku mau
+[05:14] pikir-pikir ya. Karena tiba-tiba anakku
+[05:15] sekarang udah 2 bulan tiba-tiba.
+[05:17] Udah bulan sekarang?
+[05:18] Udah 2 bulan.
+[05:18] Cepat banget.
+[05:19] Cepat banget.
+[05:19] Jadi aku kayak aduh gimana ya. Cuma di
+[05:21] satu sisi udah terlanjur nih di posisi
+[05:22] ini. Jadi
+[05:23] Mengerti.
+[05:23] sekarang ya istriku yang lebih memahami
+[05:26] [mendengus]
+[05:26] lah ya. Tapi di satu sisi kayak aku ada
+[05:28] rasa kayak harus secepat mungkin ini
+[05:30] harus dihentikan dan gimana pun caranya
+[05:31] harus balik ke keluarga.
+[05:32] Ehm.
+[05:33] Karena prioritas utama keluarga kan.
+[05:34] Kalau gua kan ada background orang tua
+[05:35] juga. Mama tuh mama tuh suka namanya
+[05:38] ibu-ibu ya, suka ngomel, suka ngedumel
+[05:41] gitu. Bilang ke gua
+[05:43] Re papamu tuh bertanggung jawab sebagai
+[05:45] bapak rumah tangga gitu. Provide, give
+[05:48] money dan bekerja gitu loh. Make sure
+[05:50] keluarganya aman gitu. Tapi kalau ke
+[05:53] rumah
+[05:54] jangan ngerasa kayak itu
+[05:56] pertanggungjawaban lu titik.
+[05:57] Betul, setuju banget.
+[05:58] Kayak you provide safety and money tapi
+[06:01] kalau oke giliran cuci piring, giliran
+[06:03] apa, be involved with family gitu. Kamu
+[06:05] nanti jadi bapak harus harusnya kayak
+[06:06] gitu ya gitu. Biar ada for your kid,
+[06:09] ikut susah-susahnya juga gitu. Bukan
+[06:11] berarti kayak
+[06:13] ya bukan berarti enggak fokus kerja,
+[06:15] terus fokus ke keluarga, tapi lu harus
+[06:17] tahu ada sisi itunya gitu. Dan
+[06:19] gua tuh baru nangkap belakangan ini.
+[06:21] Pas akhirnya ya banyak yang nanya,
+[06:22] kenapa lu enggak pacaran kenapa?
+[06:24] Karena gua enggak bisa kasih waktu.
+[06:25] Wow.
+[06:25] Pas orang nanya, lu tuh takut komitmen
+[06:27] ya gitu. In a way sebenarnya iya. Tapi
+[06:29] iyanya tuh komitmen ke waktu yang bukan
+[06:33] yang
+[06:34] yang bukan yang gua mau kerjain
+[06:35] sekarang.
+[06:36] Oke.
+[06:37] Ada sisi egoisnya. Berarti kan gua
+[06:38] dengan aktif memilih gua mau spend waktu
+[06:40] gua untuk AI. Gua mau spend waktu gua
+[06:42] untuk building something gitu loh.
+[06:44] Berarti kalau gua pacar gua actively
+[06:46] memilih ini daripada pacar gua.
+[06:48] Tapi kan ada yang bilang lagi, kalau
+[06:49] kita nunggu sampai kita siap, kita
+[06:50] enggak akan pernah siap. Karena
+[06:52] tiba-tiba [tertawa] AI sudah selesai,
+[06:53] pasti ada sesuatu yang baru yang koko
+[06:55] ingin kejar lagi dong.
+[06:56] Ada nanti robotik, kuantum dan
+[06:58] lain-lain.
+[06:58] Dan gimana dong kalau
+[06:59] [tertawa]
+[07:00] kayak gitu juga?
+[07:01] Nah itu pertanyaan yang gua bisa jawab.
+[07:04] Gua juga enggak tahu bro.
+[07:05] Oke oke oke, it's okay lah. Kalau gitu
+[07:07] sudah terjawab ya tentang waktu. Oke
+[07:09] sekarang kita masuk ke AI serius nih.
+[07:10] Kita saatnya kita belajar nih. Sejauh
+[07:12] mana sih sekarang AI itu sudah
+[07:13] mendistrup dunia ini kok?
+[07:15] Uh, gila. Gua baru balik dari China. Ada
+[07:17] satu cerita yang gua gua balik dari sana
+[07:19] tuh gua benar-benar main belum banget.
+[07:21] Pertama gini, lu datang ke booth ada
+[07:23] namanya World AI Conference. Itu
+[07:24] konferensi AI terbesar di dunia.
+[07:26] Oke.
+[07:26] Lu kalau kalau lihat sebuah industri
+[07:29] terus sudah ada sudah tahu ada satu dua
+[07:31] pemain yang gede banget gitu loh. Don't
+[07:33] bother gitu loh. Kayak ibarat di
+[07:34] Indonesia nih ada e-commerce gede ya
+[07:36] kan. Lu mungkin enggak berani tiba-tiba
+[07:37] bikin e-commerce baru. Enggak dong,
+[07:39] takut dong.
+[07:40] Betul.
+[07:40] Duitnya sudah gede, marketnya sudah
+[07:41] gede.
+[07:42] Betul.
+[07:42] Ibaratnya robotik di sana sudah industri
+[07:44] yang mahal, padat modal. Terus pemainnya
+[07:46] sudah gede, Unitree dan lain-lain itu
+[07:48] sudah nomor satu tuh robotik,
+[07:49] robot-robot manusia gitu kan.
+[07:50] Oke.
+[07:50] Tapi pas gua datang ke sana, ada puluhan
+[07:53] startup kecil-kecil yang membangun
+[07:55] industri robotik.
+[07:56] Oh.
+[07:56] Gua mikir, kok mereka berani ya? Karena
+[07:58] sudah ada pemenangnya, sudah ada yang
+[07:59] gede.
+[08:00] Ada modalnya gitu. Terus gua lihat lagi,
+[08:03] di sini kan startup sudah agak sepi ya.
+[08:06] Hmm.
+[08:06] Di sana tuh ada 1.000 startup pitching
+[08:08] dari jam 09.00 pagi sampai jam berapa
+[08:10] jam 02.00 pagi kalau enggak salah, ke
+[08:11] investor dan investor enggak skip
+[08:13] satupun.
+[08:13] Wow.
+[08:14] Dan semuanya startup AI.
+[08:15] Wow.
+[08:16] Kok bisa ya gitu?
+[08:17] Hmm.
+[08:17] Nah, setelah gua gali-gali, ada namanya
+[08:19] ini bahkan klasifikasi ekonomi baru di
+[08:22] China.
+[08:22] Oke.
+[08:23] Saking pentingnya AI, dia bikin satu
+[08:25] kategori ekonomi baru namanya AIOPC.
+[08:28] Apa itu?
+[08:29] One Person Company.
+[08:30] Oh.
+[08:31] Nah, dia nge-identify nih, AI ini
+[08:33] mem-memungkinkan orang membangun
+[08:35] perusahaan dengan karyawan sedikit
+[08:36] mungkin.
+[08:37] Hmm.
+[08:38] Sekarang ada 16 juta AIOPC. Itu sudah
+[08:41] hampir sepertiga apa seperberapa dari
+[08:43] total bisnis yang ada di China.
+[08:44] Wow.
+[08:45] Dan yang hebatnya, mereka tuh bukan
+[08:46] kayak eh market bebas. Saking negara
+[08:49] tahu pentingnya, setiap orang yang
+[08:51] mendaftarkan diri sebagai AIOPC dikasih
+[08:53] subsidi sampai 1 juta dolar.
+[08:55] Setiap orang.
+[08:56] Modal tuh.
+[08:57] Modal.
+[08:57] 1 juta dolar?
+[08:58] Dari komputer, dari kantor, dari mesin,
+[09:02] dari mana tiap kota tuh beda-beda.
+[09:03] Pemberiannya misalnya di Shenzhen apa,
+[09:05] di apa beda. Terus gua kayak
+[09:06] pantas maju, coy.
+[09:08] [tertawa]
+[09:08] Pantas maju, sedangkan modal kita
+[09:10] makanan.
+[09:12] Terus gua kayak
+[09:13] kalau negara
+[09:15] segede China yang lagi menantang
+[09:17] adidayanya US punya polisi kayak gini,
+[09:20] Hmm.
+[09:20] berarti kan mereka tahu AI sepenting
+[09:22] itu.
+[09:22] Betul.
+[09:23] AI bakal nge-disrupt hampir seluruh
+[09:24] industri yang ada di dunia ini gitu.
+[09:26] Hmm.
+[09:26] Terus gua ngelihat,
+[09:28] gila.
+[09:29] Mereka kayak gini,
+[09:30] Indo gimana ya?
+[09:31] Hmm.
+[09:32] Indo nih benar-benar legged banget.
+[09:33] Hmm.
+[09:34] Kemarin gua ada good news. Indo tuh
+[09:36] setahun ini masuk negara dengan AI
+[09:38] awareness tertinggi di dunia.
+[09:39] Awareness.
+[09:40] Bagus, bagus dong awareness-nya naik
+[09:42] kan.
+[09:42] Heeh.
+[09:42] Tapi gua enggak bangga.
+[09:43] Heeh.
+[09:44] Karena negara lain 2 tahun lalu AI
+[09:45] awareness-nya tertinggi.
+[09:46] [tertawa]
+[09:47] Gua kayak
+[09:48] Iya iya iya sih.
+[09:49] Gimana ya?
+[09:50] Gua ngerasa AI ini udah udah one of the
+[09:52] most important industry shift ya yang
+[09:56] bakal pernah ada.
+[09:57] Oke.
+[09:57] Karena kalau lu pikir-pikir hampir semua
+[09:58] inovasi yang ada di dunia, semua
+[10:00] revolusi ya dari printing, steam,
+[10:02] internet, telepon dan lain-lain
+[10:03] tujuannya tuh buat satu doang.
+[10:05] Heeh.
+[10:05] Kan secara garis besar meningkatkan
+[10:07] produktivitas manusia.
+[10:08] Heeh.
+[10:09] Benar kan?
+[10:09] Heeh.
+[10:10] Tapi ujung-ujungnya semua peningkatan
+[10:11] produktivitas itu tetap manusia yang
+[10:13] harus berpikir.
+[10:14] Heeh.
+[10:14] Berpikir dan membuat keputusan.
+[10:16] Heeh.
+[10:16] Ujung-ujung dari semua inovasi adalah
+[10:18] pikiran.
+[10:18] Betul.
+[10:19] Itu yang bikin manusia manusia.
+[10:20] Nah, AI in a way langsung direct
+[10:23] meng-augment atau meng-improve pikiran
+[10:25] manusia.
+[10:26] Heeh.
+[10:26] Yang sebelumnya bisa bikin keputusan
+[10:28] tiga, empat keputusan quality dalam
+[10:30] sebulan, lu sekarang bisa 10. Lu bisa
+[10:32] 20. Enggak usah jauh-jauh kayak lu udah
+[10:35] bisa otomatis ngurus sosmed, ngurus
+[10:36] otomatis ngurus apa gitu. Tapi hampir
+[10:38] semua keputusan dan penemuan terbesar di
+[10:40] dunia
+[10:41] udah dibantu dengan AI dan itu
+[10:43] kecepatannya 10 sampai 100 sampai 1.000
+[10:45] kali lipat.
+[10:45] Heeh.
+[10:46] Jadi menurut gua ini puncak inovasi.
+[10:48] Wow.
+[10:48] Dan kesempatan terakhir kita untuk jadi
+[10:51] orang kaya setara orang kaya tambang
+[10:52] dulu.
+[10:53] Ini saatnya.
+[10:54] This is the only one. Buat kita-kita ya.
+[10:55] Heeh heeh.
+[10:56] Karena kalau lu pikir-pikir inovasi
+[10:57] selanjutnya AI apa sih?
+[10:59] Cuma ada dua yang gua lihat.
+[11:00] Heeh.
+[11:00] Quantum computing
+[11:01] Heeh.
+[11:02] sama robotics.
+[11:03] Heeh.
+[11:03] Tapi ini dua industri yang sangat padat
+[11:05] modal.
+[11:06] Heeh.
+[11:06] Enggak semua orang bisa masuk. Nah, AI
+[11:08] itu semua orang bisa masuk.
+[11:09] Oke.
+[11:10] Sekiranya di level aplikasi nih, makanya
+[11:11] gua kayak gua enggak boleh kelewatan
+[11:13] ini.
+[11:13] Oke, ini menarik. Ini kita akan bahas
+[11:14] lebih dalam tentang gimana caranya untuk
+[11:16] orang yang baru mau start memanfaatkan
+[11:18] AI sampai dia bisa menjadi kaya. Tapi
+[11:19] sebelum itu nih
+[11:20] Heeh.
+[11:20] aku penasaran nih kan kemarin kita
+[11:21] ketemu di Bali kok ya
+[11:22] Heeh.
+[11:23] dan koko tunjukin laptopnya
+[11:25] Heeh.
+[11:25] itu beneran banyak banget ada aplikasi
+[11:26] yang udah enggak pakai Notion, enggak
+[11:28] pakai ManyChat buat-buat sendiri nih.
+[11:29] Ya.
+[11:30] Boleh enggak diceritain sedikit nih biar
+[11:31] orang-orang tahu AI itu di dalam
+[11:32] kehidupannya Koremancin sendiri tuh
+[11:34] kayak gimana?
+[11:35] Kalau lu boleh tebak nih kira-kira.
+[11:36] He
+[11:37] AI, pas dia masuk ke industri, industri
+[11:40] apa yang paling pertama dihajar sama AI?
+[11:42] IT ya?
+[11:43] IT kan?
+[11:43] Coding ya?
+[11:44] Banyak orang tuh bakal mikir kayak oh
+[11:46] justru industri konvensional, industri
+[11:48] yang butuh
+[11:50] manual work dan itu semua di automate.
+[11:52] Ternyata salah. Lu benar, lu benar dan
+[11:53] jarang orang ngejawab pertanyaan itu.
+[11:55] Karena jujur aku jurusan IT dan sekarang
+[11:57] enggak kepakai sama sekali gara-gara AI
+[11:58] gampang banget.
+[11:59] [tertawa]
+[12:01] Industri pertama yang dihajar sama AI
+[12:03] itu SAS.
+[12:04] He
+[12:04] Software as a service.
+[12:05] He
+[12:06] Karena kan zaman-zamannya tahun
+[12:08] 2000-lah. Kita lihat top 10 perusahaan
+[12:09] paling gede di dunia. Google, Amazon,
+[12:12] habis itu ada SAP, ada mau nanti Mono
+[12:14] Ocean, mau apapun itulah software.
+[12:16] Software itu sudah keseharian kita gitu
+[12:17] loh.
+[12:17] Ternyata AI itu sangat memudahkan orang
+[12:20] untuk memulai software. Pas pertama
+[12:22] cloud code itu diciptakan, itu AI buat
+[12:25] bikin coding-lah buat cloud software.
+[12:27] Stock market di di software itu turun 2
+[12:29] triliun dolar.
+[12:30] Wuih
+[12:31] Dalam hitungan hari atau hitungan jam
+[12:32] gitu.
+[12:33] Oke
+[12:33] Kenapa? Orang baru ngeh.
+[12:35] Gila
+[12:36] buat apa ada software company kalau
+[12:38] semua orang bisa bikin software tinggal
+[12:39] curhat. Gua butuh software ini, gua
+[12:41] butuh aplikasi ini gitu. Walaupun enggak
+[12:43] segampang itu ya tapi tetap semudah itu
+[12:45] untuk mulai.
+[12:46] He
+[12:47] Nah akhirnya waktu itu gua iseng.
+[12:49] Ini kan gua subscribe apa ya software
+[12:50] gua? Kayak Notion, ada workspace, ada
+[12:53] apa dan lain-lain.
+[12:54] Cuk gua coba bikin sendiri ah. Terus gua
+[12:56] mulai dari konten creating gua dulu.
+[12:58] He
+[12:58] Nah konten creating gua kan dari ide,
+[13:00] research, ideation, scripting sampai itu
+[13:03] dan gua custom kan. Kayak proses gua tuh
+[13:04] berbeda dibanding orang. Kayaknya semua
+[13:06] orang juga konten kreator kan prosesnya
+[13:07] bisa beda-beda kan dari inspirasi dari
+[13:09] mana. Terus gua mikir selama ini kalau
+[13:11] gua pakai software yang sudah jadi
+[13:12] He
+[13:13] gua harus mengikuti software itu.
+[13:15] Betul
+[13:16] Benar kan? Mau enggak mau kan?
+[13:18] Terus gua kayak enggak ah, gua mau
+[13:19] rombak, gua tulis ulang semuanya. Terus
+[13:21] sekarang software yang gua pakai itu
+[13:22] benar-benar custom sesuai dengan
+[13:24] kebutuhan gua.
+[13:25] He
+[13:25] Dalam satu aplikasi?
+[13:26] Dalam satu aplikasi.
+[13:27] Wow.
+[13:28] Contoh, eh yang ribet nih kalau YouTube.
+[13:31] YouTube tuh mau revisi misalnya, "Eh,
+[13:32] detik 32 sampai detik 34 tolong ubah ini
+[13:35] ini nih." gitu misalnya. Itu biasanya
+[13:36] harus cek, harus cek, harus ketik gitu
+[13:38] manual kan.
+[13:39] Sekarang ada di aplikasinya. Dia tinggal
+[13:40] drag, ketik, drag, ketik, drag, ketik.
+[13:42] Maksudnya untuk kasih ke editor nih?
+[13:43] Untuk kasih ke editor, untuk revisi.
+[13:45] Oh.
+[13:46] Dan itu sangat-sangat memudahkan.
+[13:47] Awalnya di tim konten, sekarang habis
+[13:49] itu di tim investment gua, habis itu di
+[13:51] Edu Edu Arm gua, habis itu di apa hampir
+[13:53] semua perusahaan gua sekarang pakai
+[13:55] custom software yang masing-masing gua
+[13:57] ajarin tim gua buat bikin software-nya.
+[13:59] Oh.
+[13:59] Itu contohnya.
+[14:00] Mmm.
+[14:01] Yang paling bikin orang impress tapi di
+[14:03] bagian AI Agent.
+[14:04] Mmm.
+[14:05] Jadi di di grup WA, hampir semua grup WA
+[14:07] gua itu gua invite satu nomor gua namain
+[14:10] kontaknya Nala.
+[14:11] Anjing gua, anjing gua.
+[14:12] Oke.
+[14:13] Nah, tugasnya dia apa? Dia tuh AI Agent
+[14:15] eh pakai Hermes gua namanya.
+[14:17] Ah.
+[14:18] Jadi di semua grup dia ngebaca semua
+[14:20] grup itu. Kalau misalnya "Eh, di grup
+[14:22] ini kemarin discuss apa ya?" Dia bisa
+[14:23] kabarin gua. Terus ada di grup
+[14:25] lupa balas. Kesimpulannya tuh.
+[14:26] Kesimpulan. Terus dia kabarin, "Eh, di
+[14:28] grup ini ada yang tag lu, lu belum
+[14:29] balas." gitu misalnya.
+[14:31] Terus eh ada yang ngajak meeting jam
+[14:32] 07.00 malam gitu misalnya. "Lu mau set
+[14:34] enggak di kalender?" "Oke, set di
+[14:35] kalender." Dia set di kalender.
+[14:37] Invite orang buat Google Meet dan
+[14:39] lain-lain. Dia udah bener-bener asisten
+[14:40] pribadi gua di WhatsApp.
+[14:41] Mmm.
+[14:42] Jadi gua enggak perlu cek semua grup
+[14:43] lagi. Dia setiap malam ngasih gua
+[14:44] report, "Oke, nih eh semua diskusi di
+[14:47] grup WA lu ada yang penting ini, yang
+[14:48] enggak penting ini." Di Discord juga dia
+[14:50] summarize. Terus setiap pagi dia ngasih
+[14:52] gua report eh sleep sleep tracking gua.
+[14:54] Gua kan pakai
+[14:55] kayak ring, gua pakai jam gitu.
+[14:56] Mmm.
+[14:57] Dikasih. Nah, itu contoh-contoh paling
+[15:00] yang bikin orang impress.
+[15:01] Oke. Berarti AI-nya [berdehem] udah
+[15:02] masuk kehidupan kita, bukan kita yang
+[15:04] pakai AI.
+[15:05] Mmm.
+[15:05] Berarti kesimpulannya kenapa udah enggak
+[15:07] pakai yang di luar sana? Karena terlalu
+[15:08] banyak app harus digabung-gabung, belum
+[15:10] tentu kita pakai fitur itu juga dan
+[15:11] bayarnya mahal ya?
+[15:12] Dan bayarnya mahal dan hampir rata-rata
+[15:14] app itu enggak sesuai, enggak bisa kita
+[15:16] custom.
+[15:16] Betul betul betul.
+[15:17] Enggak bisa kita custom kan? Sedangkan
+[15:18] bisnis proses orang beda-beda kan.
+[15:19] Mmm.
+[15:20] Jadi se eh dari sisi pekerjaan efisiensi
+[15:23] lebih lebih optimal lagi, dari cost juga
+[15:25] kita tekan ke bawah lagi ya.
+[15:27] Oh, tekan banget. Eh, enggak sebenarnya.
+[15:28] Nah, ini nih ini orang kira nih ya. Oh,
+[15:30] atau cost-nya lebih mahal sebenarnya.
+[15:31] Kebetulan karena gua eh ada beberapa
+[15:34] perusahaan yang lagi gua inkubasi, hmm,
+[15:35] sebulan tuh gua habis ratusan juta.
+[15:37] Hmm.
+[15:37] Buat AI.
+[15:38] Hmm.
+[15:38] Maksudnya untuk bayar
+[15:40] Gaji sama AI-nya itu sendiri.
+[15:42] Oke, oke.
+[15:42] Nah, AI contoh gua langganan sebulan tuh
+[15:44] 5 juta.
+[15:45] Hmm.
+[15:45] Untuk gua pribadi.
+[15:46] Hmm.
+[15:47] Eh, tiap orang ada langganan beda-beda
+[15:48] lah, 2 juta ada 3 juta gitu.
+[15:49] Di max out lah ya itu kota ya.
+[15:51] out semua. [tertawa] Kalau enggak max
+[15:52] out enggak tidur, Bro.
+[15:53] Enggak tidur. Terus gua ngerasa kayak
+[15:56] itu itu worth one of the best investment
+[16:00] yang lu bisa bayarin untuk tim lu. Buat
+[16:02] gua.
+[16:02] Oke.
+[16:03] Karena dengan lu bayar 2 juta per bulan,
+[16:05] produktivitas mereka bisa naik 5 sampai
+[16:06] 10 kali lipat gitu.
+[16:07] Hmm, hmm.
+[16:08] Nah, ya udah dari sana
+[16:10] gua baru kebuka matanya, gila nih AI ini
+[16:12] ini benar-benar bakal yang bisa bikin
+[16:15] Indonesia either lompat atau benar-benar
+[16:17] ketinggalan. Contohnya ketinggalan apa?
+[16:19] Kalau kita telat belajar.
+[16:21] Ada 16 juta office di China, ingat ya.
+[16:23] Ada one person company. Mereka decide,
+[16:25] ah bosen ah di China, gua berkarya di
+[16:27] Indonesia aja deh.
+[16:28] Hmm.
+[16:28] Dia ke Indonesia lihat Indonesia sebagai
+[16:30] pasar
+[16:31] tapi ini orang produktivitasnya bisa
+[16:33] 1.000 kali lipat dibanding orang-orang
+[16:35] Indonesia yang buka usaha.
+[16:36] Hmm, hmm.
+[16:37] Gimana orang Indonesia bisa compete?
+[16:39] Hmm.
+[16:39] Matilah semua, dihajar lah semua.
+[16:41] Hmm.
+[16:42] UMKM, online shop yang biasa eh 20, 30
+[16:45] karyawan, ini orang datang ujuk-ujuk 2
+[16:47] karyawan tapi bisa bikin ads 100 kali
+[16:50] lipat lebih banyak daripada orang yang
+[16:51] manual.
+[16:52] Hmm.
+[16:52] Seram dong.
+[16:53] Seram banget.
+[16:54] Ya udah, gua ngerasa kayak
+[16:55] Lah, berarti orang yang makin kaya dan
+[16:58] dia tahu cara menggunakan AI akan
+[16:59] semakin kaya dan yang miskin semakin
+[17:00] miskin lho, Gong, di era revolusi
+[17:02] seperti ini.
+[17:02] Yang tertinggal bakal benar-benar
+[17:04] tertinggal. Itu yang itu yang
+[17:05] menyeramkan ya buat gua ya, makanya gua
+[17:06] harus masuk sekarang nih. Gua aja
+[17:08] tergolong telat.
+[17:09] Hmm.
+[17:09] Gua mulai belajar itu akhir tahun lalu.
+[17:12] Terus gua iseng nanya semua AI gua kan,
+[17:14] gua rata-rata sehari spend berapa jam
+[17:15] sih buat AI?
+[17:16] Buat belajar tuh?
+[17:17] 6 jam rata-rata sehari.
+[17:19] Wow.
+[17:19] Hmm.
+[17:19] Bukan belajar doang, coding apapun itu.
+[17:21] 6 jam selama 6 bulan non stop.
+[17:23] Ehm.
+[17:24] Even weekend.
+[17:25] Ehm.
+[17:26] Nah, jadi kayak itu aja gua ngerasa
+[17:27] telat.
+[17:28] Ehm.
+[17:28] Terus gua lihat orang lain ada
+[17:29] perusahaan IT, gua datang ke training
+[17:31] kan.
+[17:33] Siapa yang di sini yang pernah pakai A,
+[17:34] siapa yang di sini pernah pakai B? Yang
+[17:36] angkat tangan literally cuma satu atau
+[17:37] dua orang dari 40 orang. Ini perusahaan
+[17:38] IT.
+[17:39] Ehm.
+[17:39] Gua kayak gua harus ngapain ya biar
+[17:40] Indonesia enggak ketinggalan ya?
+[17:42] Ehm.
+[17:42] Ya udah di situ baru gua ngerasa gila AI
+[17:44] ini
+[17:45] urgent banget nih.
+[17:47] Baru gua all in.
+[17:48] Tapi kan yang bawah-bawah ini kan dia
+[17:49] enggak punya akses ke informasi seperti
+[17:50] nonton podcast kita aja mungkin dia
+[17:52] enggak bisa nonton.
+[17:53] Nah, itu dia.
+[17:54] [tertawa]
+[17:54] Itu dia.
+[17:55] Intinya kita enggak bisa menolong
+[17:56] orang-orang yang enggak bisa tolong
+[17:57] semuanya gitu loh.
+[17:58] Nah, kan ada YouTube ya dan wakil
+[18:02] presiden kita dengan kucing ya
+[18:05] menyebutkan AI ini sangat penting.
+[18:07] Nah, itu itulah sebenarnya. Kalau
+[18:09] misalnya ada inovasi yang gila banget,
+[18:10] negara harus turun tangan.
+[18:12] Ehm.
+[18:13] Mau enggak mau, Amerika dengan semua
+[18:15] polisinya, China dengan semua polisinya,
+[18:17] semua. Singapura pun gila banget
+[18:18] spending. Karena dia tahu dia enggak mau
+[18:20] rakyatnya ketinggalan.
+[18:21] Indonesia belum sampai situ tuh.
+[18:22] Masih makan
+[18:23] Masih makan nasi sama mie.
+[18:24] [tertawa]
+[18:25] Iya.
+[18:25] Iya sih, masih jauh, jauh banget, gila
+[18:28] banget.
+[18:29] Jadi kayak ya udah.
+[18:29] Tapi mungkin ada orang yang memang lebih
+[18:31] butuh makan daripada informasi AI di
+[18:33] titik sekarang.
+[18:33] Benar, benar, benar. Tapi ini ibaratnya
+[18:36] kan juga kayak logika lebih penting mana
+[18:38] makanan atau pendidikan gitu.
+[18:40] Ehm.
+[18:41] Ya kan, susah juga kan.
+[18:42] Betul.
+[18:42] Tapi lapar kalau enggak makan dia bakal
+[18:44] mati gitu. Tapi anyway kalau misalnya
+[18:46] kita logikanya this or that
+[18:48] Ehm.
+[18:48] ya enggak bakal enggak bakal selesai
+[18:50] Harus dua-duanya gitu ya.
+[18:50] Sedangkan pendidikan harus kitanya
+[18:52] mulainya 20 tahun lalu gitu loh.
+[18:53] Ehm.
+[18:54] Gila sih.
+[18:55] Oke, mungkin yang nonton ini kebanyakan
+[18:57] yang udah pakai AI, tapi mungkin dengan
+[18:58] cara yang salah.
+[18:59] Heeh.
+[18:59] Misalnya dia cuma tanya-tanya doang
+[19:01] kayak dia memperlakukan AI ini seperti
+[19:03] Google, padahal di Google juga bisa tuh.
+[19:05] Iya.
+[19:06] Benar.
+[19:07] Itu kan salah ya. Gimana nih sebenarnya
+[19:09] orang harus menggunakan AI itu di zaman
+[19:10] sekarang?
+[19:11] Ibarat lu punya karyawan.
+[19:12] Oke.
+[19:13] Karyawan lu adalah orang terpintar di
+[19:14] dunia, gitu loh.
+[19:15] Hmm.
+[19:15] Ya kan? Tapi dia benar-benar, ya sudah
+[19:17] pintar, dia daftar kerja di lu, dia lu
+[19:19] gaji, gitu misalnya.
+[19:20] Hmm.
+[19:20] Mungkin enggak karyawan ini eh lu cuma,
+[19:22] "Eh, tolong bikinin website yang bagus."
+[19:24] gitu misalnya. "Sayang ya, gimana cara
+[19:26] kita bikin website yang bagus?" gitu
+[19:27] misalnya.
+[19:27] Hmm, hmm, hmm.
+[19:28] Kayak enggak mungkin, enggak mungkin dia
+[19:30] bisa bikin yang bagus dong, ini
+[19:31] contohnya.
+[19:32] Kalau lu bilang bikin website yang
+[19:33] bagus, emang dia tahu di kepala lu yang
+[19:34] bagus itu apa?
+[19:35] Hmm.
+[19:36] Apa objektif lu?
+[19:37] Hmm.
+[19:37] Apa yang lu mau? Apa goal dari website
+[19:39] ini? Gitu loh.
+[19:40] Hmm.
+[19:40] Nah, kebanyakan orang tuh ngerasa
+[19:42] mungkin karena di belakang kepala
+[19:43] mereka, "Eh, ya lu sudah cukup pintar,
+[19:44] harusnya dia ngerti." gitu loh.
+[19:45] Hmm.
+[19:45] Dia, dia enggak ngerti apa yang lu
+[19:46] enggak kasih tahu.
+[19:47] Dia bukan peramal, ya?
+[19:48] Dia bukan peramal.
+[19:50] Nah, makanya skill paling penting di AI
+[19:51] sebenarnya nomor satu prompting.
+[19:52] Hmm.
+[19:53] Prompting itu pokoknya lu bayangin AI
+[19:54] itu orang paling pintar di dunia, tapi
+[19:55] dia enggak tahu apa-apa tentang lu. Dia
+[19:57] enggak tahu apapun yang yang lu mau
+[19:59] achieve, kenapa lu melangkuin ini, lu
+[20:01] mau dia bertindak sebagai apa. Jadi, hal
+[20:03] paling basic-nya
+[20:04] kalau mau prompting, jangan, ini insight
+[20:06] yang menarik, di Indonesia itu negara
+[20:09] yang rata-rata prompt-nya paling pendek
+[20:11] se-Asia Tenggara.
+[20:12] [tertawa]
+[20:13] Nah.
+[20:14] Menarik tuh.
+[20:15] Oke.
+[20:16] Karena setelah digali-gali lagi, ini
+[20:18] dari report-nya Gemini pas kemarin gua
+[20:20] ke Google Singapura, gua diundang kan,
+[20:21] represent Indonesia, gitu.
+[20:23] Dia bilang karena mayoritas Indonesia
+[20:25] masih pakai AI di HP.
+[20:26] Hmm.
+[20:27] Dan eh mayoritas penggunaannya untuk
+[20:29] kreatif, untuk bikin gambar.
+[20:30] Hah.
+[20:31] Nah, kalau di negara-negara lain
+[20:32] macam-macam, ada yang dokumen, ada yang
+[20:35] sampai bikin aplikasi, gitu. Nah,
+[20:37] Indonesia tuh masih bikin gambar dan di
+[20:39] HP.
+[20:39] Hmm.
+[20:39] Makanya wajar prompt-nya pendek.
+[20:41] Hmm.
+[20:41] Tapi prompt panjang apakah artinya
+[20:42] bagus? Belum tentu.
+[20:43] Hmm.
+[20:44] Panjang tapi bertele-tele, kalah sama
+[20:46] yang pendek tapi jelas, gitu loh.
+[20:48] Hmm.
+[20:48] Jelas itu apa? Misalnya, kalau lu hire
+[20:50] orang, lu harus kasih tahu dulu, "Tugas
+[20:51] lu adalah sebagai creative manager."
+[20:53] misalnya.
+[20:53] Hmm.
+[20:54] Nah, itu penting. Jadi, kita, "Kamu
+[20:55] adalah seorang creative manager yang bla
+[20:57] bla bla." gitu.
+[20:58] Hmm.
+[20:58] Terus lu kasih goal lu itu apa?
+[21:00] Hmm.
+[21:00] "Kamu eh aku tugas aku adalah untuk eh
+[21:03] membuat website ini siap untuk launching
+[21:05] tanggal sekian." gitu.
+[21:06] Hmm.
+[21:06] Nah, baru task-nya.
+[21:07] "Lu tolong bikin ini ini ini ini gitu.
+[21:09] Nah,
+[21:10] untuk pemula, ada satu trik yang
+[21:12] sangat-sangat underrated yang semua
+[21:14] orang harus harusnya lakuin.
+[21:15] Heh.
+[21:16] Coba tanya ke gua kalau ada yang kurang
+[21:18] clear.
+[21:19] Heh.
+[21:20] Nah, sebenarnya kan ini bukan prinsip
+[21:22] baru dalam komunikasi atau delegasi ya.
+[21:25] Kalau kita punya karyawan atau punya
+[21:26] manajer,
+[21:27] kita ngomong, kita berharap dia ngerti,
+[21:29] dia ngerjain. Tapi jarang-jarang seorang
+[21:32] bos bilang kayak, "Eh, lu ngerti enggak?
+[21:34] Ada yang ada lain ada yang lain yang
+[21:35] bisa gua bantu enggak? Ada yang bisa gua
+[21:36] jelasin lagi enggak?" Gitu.
+[21:37] Heh.
+[21:37] Yang bagus kan sebenarnya manajemen
+[21:38] praktis kayak gitu, Kang.
+[21:39] Betul.
+[21:40] Treat it the same way sama AI. Enggak
+[21:42] mungkin orang pintar yang gajinya
+[21:43] puluhan juta kita, "Eh, berapa omset
+[21:45] kita minggu lalu?" Oh, oke dan. Cuma
+[21:47] enggak mungkin sepele gitu kan. Harus
+[21:48] clear. Nah, itu dulu deh kayaknya waktu
+[21:50] buat pemula belajar prompting
+[21:53] yang baik.
+[21:54] Oke. Terus kalau kita ngomong lebih
+[21:55] spesifik lagi nih, ada enggak AI AI
+[21:57] khusus top three deh yang istilahnya
+[21:59] buat pemula wajib banget coba.
+[22:01] Ada nama gua gua bilangnya Trinity.
+[22:03] Oke.
+[22:03] Jadi, tiga perusahaan paling gede di
+[22:05] dunia yang AI-nya itu bisa nge-cover
+[22:07] semuanya itu ada cuma ChatGPT,
+[22:09] Heh.
+[22:10] Claude sama Gemini.
+[22:11] Oh, kalau Deep Sick udah enggak?
+[22:12] Deep Sick itu beda. Deep Sick itu eh
+[22:15] gua bilangnya special purpose
+[22:17] Heh.
+[22:17] AI. Jadi, kalau jadi gini,
+[22:19] AI itu
+[22:21] kan kategori besar ya, artificial
+[22:22] intelligence.
+[22:23] Heh.
+[22:24] Di balik AI itu ada namanya LLM.
+[22:26] Heh.
+[22:26] LLM itu otaknya lah, modelnya.
+[22:28] Heh.
+[22:29] Tapi LLM itu bisa ngapain harus dibalut
+[22:31] dengan aplikasi dengan fitur-fitur
+[22:32] tertentu.
+[22:33] Heh.
+[22:34] Misalnya bikin gambar, baca email lu,
+[22:36] bikin dokumen, itu tuh ada pembalut
+[22:38] aplikasinya tuh.
+[22:39] Heh.
+[22:39] Nah, pas ngomong Deep Sick, Deep Sick
+[22:40] itu LLM-nya, modelnya.
+[22:42] Heh.
+[22:43] Nah, perusahaan-perusahaan gede kayak
+[22:44] ChatGPT, Claude, Gemini,
+[22:46] dia tuh udah disediain tools-tools sama
+[22:48] fitur-fitur yang emang buat bantuin kita
+[22:49] sehari-hari.
+[22:50] Heh.
+[22:50] Contoh bikin PPT, eh lu kirim link
+[22:53] YouTube tolong analisa YouTube ini.
+[22:54] Itu paling bagus di app app yang mana
+[22:55] tuh kalau yang itu?
+[22:56] Kalau YouTube Gemini.
+[22:57] Gemini.
+[22:58] Karena kan Google. Google kan punya
+[22:59] YouTube juga kan. Jadi, pas lu kirim
+[23:01] YouTube dia dalam 3 detik bisa langsung
+[23:02] kasih teret semua transkrip sama
+[23:04] analisanya gitu. Eh, dengerin tuh
+[23:05] dengerin. Nah, Gemini Gemini paling
+[23:06] bagus paling bagus. Kalau ChatGPT sama
+[23:08] Cloud lebih lama. Karena dia misalnya
+[23:10] dia dari link YouTube dia transkrip
+[23:13] dulu, dia baca transkripnya dulu gitu
+[23:15] loh. Nah, kalau Gemini kan dia ya satu
+[23:17] keluarga YouTube kan punya Google juga.
+[23:18] gambar-gambar paling bagus Gemini ya?
+[23:20] Gambar paling bagus ChatGPT.
+[23:22] ChatGPT sekarang mana?
+[23:23] ChatGPT Image Gen 2.
+[23:25] Oke.
+[23:26] paling bagus gambar. Kalau dulu Gemini
+[23:29] Nano Banana.
+[23:30] Nano Banana.
+[23:31] Nah, sekarang ChatGPT paling bagus.
+[23:32] Oh, nah sekarang di company Sifluence
+[23:34] ini kebanyakan kita pakainya Cloud. Sama
+[23:36] aku juga kebanyakan Cloud. Jadi misalnya
+[23:38] mau bikin software, kita sekarang lagi
+[23:39] bikin SaaS by the way Ko.
+[23:40] Oh ya, gua lihat gua barusan banget buka
+[23:42] di Threads lihat si Joy ya nge-post lagi
+[23:45] bikin SaaS.
+[23:45] Iya, betul.
+[23:46] Bagus-bagus.
+[23:47] Nah, SaaS-nya kita itu ya itu dulu kan
+[23:49] harus banyak engineer-nya sekarang cuma
+[23:51] satu engineer kita pakai AI.
+[23:53] Mantap.
+[23:53] Nah, ini kita fokusnya ke analitik sama
+[23:56] eh scheduler buat nge-upload. Jadi
+[23:57] dengan satu klik ke-upload di tiga
+[23:59] platform kan kita sekarang manual
+[24:00] banget.
+[24:01] Benar.
+[24:01] Upload satu-satu YouTube satu terus
+[24:03] kalau analitik cek satu-satu video
+[24:04] YouTube sendiri ini sendiri lama kan.
+[24:06] Benar.
+[24:06] Nah, ini awalnya kita mau pakai buat
+[24:07] internal dulu sih.
+[24:08] Nah, bagus.
+[24:09] Kalau sudah efisien di internal, timku
+[24:11] yang tugasnya untuk nge-upload upload
+[24:12] sudah berkurang jauh pekerjaannya baru
+[24:14] kita pikirin deh untuk kalau mau di
+[24:16] keluar atau gimana nanti kita pikir.
+[24:18] Nah, bagus tuh soalnya kayak gua
+[24:19] ManyChat kan biasanya bayar ya.
+[24:21] Iya.
+[24:21] Gua bikin internal tools gua sendiri.
+[24:23] Itu ambilnya tinggal open source ambil
+[24:24] gratis tuh. Nah, enaknya gini nih.
+[24:26] Karena karena kan bikin software
+[24:27] sekarang gampang banget.
+[24:28] Iya ya.
+[24:29] Semua orang bisa bikin software ya
+[24:30] jangan jangan gampang deh gua gua bakal
+[24:31] dimaki sama tech bros gitu kan.
+[24:33] Iya iya iya iya.
+[24:34] Maksudnya barrier untuk bikin software
+[24:36] sangat sangat sangat rendah.
+[24:37] Betul.
+[24:37] Semua orang bisa ibaratnya five coding.
+[24:39] Betul.
+[24:40] Sekarang ada tren yang lumayan
+[24:41] berbahaya.
+[24:43] Tapi tapi menyenangkan juga. Jadi
+[24:45] trennya adalah open source everything.
+[24:47] Ehm.
+[24:48] Jadi lu bayangin 1000 software yang ada
+[24:50] di dunia ini yang berbayar komunitas
+[24:53] karena punya akses ke AI dia bikin
+[24:55] semuanya open source semuanya gratis.
+[24:57] Gila, lu bayangin eh misalnya ManyChat
+[24:59] yang lu pakai,
+[25:00] kalau lu cari open source ManyChat pasti
+[25:02] ketemu dan itu gratis. Open source
+[25:04] Notion pasti ketemu, itu gratis. Open
+[25:06] source apa? Pasti ada. Hampir semua
+[25:09] software yang ada di dunia ini itu lagi
+[25:10] di open source sama orang. Tujuannya apa
+[25:11] sih? Makanya AI itu dikasih gelar
+[25:13] namanya The Great Equalizer.
+[25:15] Dia ngeratain semuanya.
+[25:17] Give everyone the same chance untuk
+[25:19] ngelakuin sesuatu.
+[25:20] Tapi turun enggak revenue itu
+[25:21] company-company yang di
+[25:22] Oh, turun, yang di colong.
+[25:24] Gila, pasti rugi dong.
+[25:24] Perusahaan itu dong.
+[25:25] Eh, pasti rugi. Tapi kan ibaratnya gini,
+[25:27] kayak-kayak dulu di awal-awal 2000 atau
+[25:30] 19-an lah, 19-an.
+[25:32] Forbes 100 itu perusahaan apa?
+[25:35] Perusahaan-perusahaan minyak, telko,
+[25:37] infrastruktur, enggak ada perusahaan
+[25:39] teknologi. Terus tiba-tiba pas internet
+[25:40] boom, sebutin satu perusahaan
+[25:42] infrastruktur di top 10-nya, hampir
+[25:43] enggak ada. Semuanya jadi perusahaan
+[25:44] teknologi kan.
+[25:45] Jadi, emang shifting aja, berubah gitu
+[25:48] loh.
+[25:49] Nah, habis internet era ini, kenapa
+[25:51] internet itu sangat berharga? Karena
+[25:52] enggak semuanya bisa bikin software.
+[25:55] Nah, era internet ini sangat terancam
+[25:57] karena semua orang bisa bikin software.
+[26:00] Semua orang bisa di kamar bikin
+[26:02] ibaratnya lu mau bikin ulang Facebook
+[26:05] atau Instagram gitu loh.
+[26:07] Sampai di titik tertentu lu bisa.
+[26:09] Tinggal, eh tolong bikin ini, nih copy
+[26:11] Instagram gua buat fitur ini, jadi gitu
+[26:13] loh.
+[26:14] Nah, itu bahayanya.
+[26:15] Oke, tren ini bisa berlangsung berapa
+[26:17] lama kira-kira Ko?
+[26:18] Menurut gua sih, menurut gua sih masih
+[26:20] lama ya.
+[26:20] Masih panjang banget ya?
+[26:21] Masih panjang, masih panjang. Jadi kayak
+[26:24] hal yang pertama di ajar itu software.
+[26:25] Jadi kalau teman-teman yang nonton nih
+[26:27] dan mau mulai belajar AI dan mau
+[26:28] kebayang AI bisa dibawa ke mana, apapun
+[26:30] software yang teman-teman pakai sekarang
+[26:32] most likely pasti ada open source-nya.
+[26:34] Pasti ada versi gratisnya.
+[26:35] Apakah ini ada hubungannya tadi dengan
+[26:38] pertanyaan yang kayak cara orang untuk
+[26:39] jadi kaya dengan memanfaatkan AI yaitu
+[26:41] menggunakan open source ini tadi? Salah
+[26:43] satu caranya gitu?
+[26:43] Salah satunya, tapi itu actually beda
+[26:46] discussion sih.
+[26:47] Oh, oke.
+[26:47] Karena karena baru tahun ini, ya.
+[26:50] Atau Open AI sama ChatGPT, eh
+[26:52] Anthropic sama Cloud, mereka kan
+[26:54] perusahaan teknologi.
+[26:55] Hmm.
+[26:55] Tapi mereka berdua punya satu statement
+[26:57] yang menurut gua unik.
+[26:58] Hmm.
+[26:59] Dia bilang sekarang teknologi sudah
+[27:00] bukan keunggulan.
+[27:02] Tapi
+[27:02] The next trillion dollar company itu
+[27:05] implementation.
+[27:06] Oh.
+[27:07] Nah, AI itu salah satu perkembangan
+[27:09] teknologi yang growth-nya lebih cepat
+[27:12] daripada kemampuan manusia memahaminya.
+[27:13] Hmm.
+[27:14] Kalau dulu kita internet okelah orang
+[27:15] masih oke website, telepon oh masih bisa
+[27:18] masih bisa keep up lah.
+[27:19] Hmm.
+[27:19] AI itu orang enggak bisa keep up keep
+[27:20] up.
+[27:21] Hmm.
+[27:21] Jadi dia bilang dia bilang sama semua
+[27:22] investornya eh
+[27:24] kita bikin company baru yuk. Perusahaan
+[27:25] teknologi nih bikin company baru.
+[27:26] Company apa? Company consulting.
+[27:28] Atau namanya deployment company.
+[27:30] Oke.
+[27:30] kayak gini, teknologi itu sudah canggih
+[27:32] banget gitu loh. Tapi di titik
+[27:34] manusianya yang ketinggalan. Ironis nih,
+[27:35] manusia menciptakan teknologi itu bikin
+[27:37] manusia ketinggalan.
+[27:38] Hmm.
+[27:38] Jadi sekarang ilmu
+[27:41] uang paling gedenya di industri AI itu
+[27:44] kemampuan manusia untuk membantu manusia
+[27:46] lain mengadopsi AI.
+[27:48] Wow.
+[27:48] Nih ya.
+[27:49] Oke.
+[27:49] Antropic itu perusahaan kalau enggak
+[27:50] salah 1 trillion 1 trillion dollar deh
+[27:52] kalau enggak salah.
+[27:53] Oke.
+[27:53] Ya kan, sudah sudah sudah segila itu
+[27:55] walaupun valuation ya.
+[27:56] Tapi dia bikin company baru namanya ODE
+[27:59] 1.5 billion dollar modalnya. Terus dia
+[28:02] bilang ini company bakal lebih gede
+[28:04] daripada perusahaan teknologi.
+[28:05] Karena dia ngajarin orang caranya
+[28:06] menggunakan AI.
+[28:07] Benar.
+[28:08] Wah.
+[28:08] Cloud itu sudah canggih banget. Sekarang
+[28:09] gap-nya gimana cara orang belajar pakai
+[28:11] Cloud.
+[28:12] Berarti buka kelas AI.
+[28:13] Buka [tertawa] kelas AI.
+[28:15] Buka kelas AI, buka agency AI, buka
+[28:18] consulting AI, buka training AI, apapun
+[28:21] yang berhubungan dengan ngebantu orang
+[28:23] dalam AI
+[28:24] itu duit gedenya.
+[28:25] Kenapa Koreman enggak bikin ini?
+[28:26] Bentar lagi.
+[28:27] Woi, oke siap siap siap. Kalau Koreman
+[28:29] sudah buka sudah buka saja kok. Aku aku
+[28:31] sih influencer saja enggak apa-apa.
+[28:32] Tapi [tertawa] tapi gua awalnya mau
+[28:33] bikin gratis buat semuanya karena jujur
+[28:35] di luar dari ngelihat bisnis opportunity
+[28:37] Hmm.
+[28:38] gua takut.
+[28:39] Ketakut apa?
+[28:40] Itu Indonesia
+[28:42] aduh gila seram loh. Lu ini panjang gua
+[28:44] bisa sejam bahas ini. Tapi garis
+[28:46] besarnya gini, Ray Dalio, investor
+[28:47] terkenal kan? Dia bilang
+[28:49] ini antara US sama China yang titik
+[28:52] penentu siapa yang bakal jadi rajanya
+[28:54] dunia itu AI. Nah, logikanya gini.
+[28:58] Negara dengan ekonomi yang kuat akan
+[28:59] punya militer yang kuat. Yang punya
+[29:01] militer yang kuat akan punya geo geo geo
+[29:05] politik position yang lebih kuat. Tapi
+[29:07] untuk punya ekonomi yang kuat sekarang
+[29:09] semua bergantung ke satu doang. AI.
+[29:11] Siapa yang menguasai AI akan menguasai
+[29:13] ekonomi, hence menguasai dunia.
+[29:15] Nah,
+[29:16] ketimpangannya, ini yang yang seram
+[29:18] dengan AI ya.
+[29:19] Jarak timpangnya itu jauh banget. Yang
+[29:21] maju banget sama yang tertinggal banget
+[29:23] tuh benar-benar bisa
+[29:25] gua injek-injek nih negara yang
+[29:27] ketinggalan banget gitu.
+[29:28] Karena negara yang ketinggalan
+[29:30] nih, negara yang maju deh misalnya,
+[29:32] negara yang maju
+[29:33] rata-rata produktivitas rakyat misalnya
+[29:35] 100, gitu rata-rata tuh. Negara yang
+[29:38] enggak pakai AI dan enggak ngerti
+[29:39] teknologi, produktivitasnya bisa cuma
+[29:41] dua tiga, jauh banget gitu loh.
+[29:44] Dan negara mana yang bisa maju secara
+[29:46] ekonomi kalau rata-rata produktivitas
+[29:48] masyarakatnya se se ketinggalan itu gitu
+[29:50] loh.
+[29:51] Nah, Indonesia
+[29:53] kan kita sekarang dilihat sebagai negara
+[29:54] pasar.
+[29:55] Ya,
+[29:56] like it or not. Sekarang coba apa
+[29:57] perusahaan teknologi yang merajai
+[30:00] Indonesia, sudah sudah hampir enggak
+[30:01] ada. Itu diakuisisi atau apa gitu kan.
+[30:05] Orang-orang ini di luar tinggal masuk
+[30:06] Indonesia dengan produktivitas 100 kali
+[30:08] lipat lebih gede daripada talent-talent
+[30:10] kita di sini.
+[30:11] Sudah mati dong kita. Kita sudah enggak
+[30:12] ada enggak ada kedaulatan ekonomi dong.
+[30:15] Sudah enggak ada sudah enggak ada
+[30:16] kompetitifness, sudah enggak ada apa
+[30:17] gitu.
+[30:18] Ya, itu gua takut. Gua takut Indonesia
+[30:20] ketinggalan. Makanya gua beberapa itu
+[30:22] pengin gua bikin free dulu.
+[30:23] Oke, supaya bisa mengejar dulu lah ya.
+[30:25] Supaya bisa mengejar dulu. Contoh,
+[30:27] komunitas Discord gua free.
+[30:29] Oke.
+[30:29] Orang bisa join, belajar dari diskusi.
+[30:31] Nanti e-learning-nya juga free gitu.
+[30:34] Hopefully ya, hopefully ya.
+[30:35] Oke, ngomong-ngomong tentang Ray Dalio
+[30:37] tadi yang koko bilang barusan aku bisa
+[30:39] nonton podcast dia. Jadi, si Ray Dalio,
+[30:42] Jeremy Jeremy Grantham,
+[30:44] investor-investor gede lah di dunia. Itu
+[30:46] ngomong kalau
+[30:48] ini akan terjadi bubble AI.
+[30:49] Benar.
+[30:50] Karena saking cepat sekali naik seperti
+[30:51] terjadi di dot com lah ya, bubble dot
+[30:53] com itu.
+[30:54] Heeh.
+[30:54] Tapi yang bubble-nya di sini kan berarti
+[30:56] saham-saham perusahaan AI itu kan.
+[30:58] Karena ekspektasi orang terlalu gede,
+[31:00] Heeh.
+[31:00] ternyata juga ada misalnya yang
+[31:02] gagal-gagalnya di dalam atau tidak
+[31:03] bekerja sesuai yang manusia bisa suruh.
+[31:05] Benar.
+[31:05] Gimana pandangan Ko terhadap itu?
+[31:07] Ini bubble.
+[31:08] Ini bubble yang sangat amat besar.
+[31:09] Tapi bubble ini itu sekarang ini lagi
+[31:11] jalan atau menuju bubble?
+[31:13] Kalau prediksi gua, eh bubble-nya bakal
+[31:15] pecah
+[31:17] either tepat pas chat GPT dan Anthropic
+[31:20] dan ya dan Cloud IPO atau beberapa bulan
+[31:23] setelahnya.
+[31:23] Which is itu kapan?
+[31:24] Bentar lagi.
+[31:25] Tahun ini apa tahun depan ya?
+[31:26] Bentar lagi? Oke, oh ya.
+[31:28] Iya. Karena pas mereka IPO, di situ baru
+[31:29] kayak publik menilai kan apakah
+[31:31] perusahaan ini over value or not.
+[31:33] Heeh.
+[31:34] Kalau secara private udah pasti over
+[31:35] value dan sangat amat mahal
+[31:38] Heeh.
+[31:39] perusahaannya.
+[31:39] Heeh.
+[31:39] Karena semua orang tuh FOMO. Ya, fear of
+[31:42] missing out itu kan selalu ada di setiap
+[31:44] industri, setiap inovasi apapun.
+[31:45] Heeh.
+[31:45] NFT deh contohnya. Gua juga korban kok.
+[31:48] Iya iya.
+[31:48] Gua hilang duit enggak di NFT?
+[31:49] Hilang hilang.
+[31:49] Ya udah.
+[31:50] Iya.
+[31:51] [tertawa]
+[31:51] Gua juga hilang duit berapa ratus juta
+[31:52] lah gitu. Tapi itu udah nature-nya
+[31:54] manusia.
+[31:55] Heeh.
+[31:56] Tinggal pertanyaannya
+[31:58] apakah bubble ini bisa di justifikasi
+[32:00] atau enggak?
+[32:01] Heeh.
+[32:01] Nah, contoh justifikasi kayak gini.
+[32:02] Orang tuh pasti kejar-kejaran the next
+[32:04] shiny thing.
+[32:05] Heeh.
+[32:05] Sampai di titik the next shiny thing
+[32:06] yang harusnya harganya 10 dibeli dengan
+[32:08] harga 100. Supply and demand kan.
+[32:10] Heeh.
+[32:10] Tapi pertanyaan yang paling pentingnya,
+[32:12] apakah the next shiny thing ini emang
+[32:14] beneran shiny atau enggak?
+[32:15] Jangan-jangan dia sampah.
+[32:17] Heeh.
+[32:17] Nah, orang yang salah kaprah tentang
+[32:19] bubble, misal kayak dot com lah. "Alah,
+[32:21] ini kayak dot com bubble. Enggak
+[32:22] usahlah, enggak usah belajar AI, enggak
+[32:24] usah beli AI." gitu misalnya. Itu salah.
+[32:26] Karena setelah dot com
+[32:28] bisa enggak lu bilang internet itu tidak
+[32:30] berharga?
+[32:30] Enggak dong.
+[32:31] Enggak dong. Internet mengubah hidup
+[32:32] kita kan.
+[32:33] So, barangnya, underlying value-nya
+[32:35] memang ada. Cuma waktu itu kemahalan.
+[32:38] Emm.
+[32:38] Nah, sama halnya kayak AI.
+[32:40] Nah, orang tuh takutnya gini ya.
+[32:43] Orang bandingin AI sama bubble-bubble
+[32:45] yang kayak crypto, web 3, NFT.
+[32:48] Ada beberapa
+[32:50] yang di bubble-nya itu memang
+[32:52] underlying-nya kurang bagus, kurang ada
+[32:54] impact ke society gitu loh. Dan memang
+[32:55] dibesar-besarkan melebihi dari yang
+[32:57] semestinya gitu. Tapi
+[32:59] AI ini
+[33:01] sudah kelihatan kok, bahkan ibu-ibu
+[33:02] warung saja sudah mulai pakai.
+[33:04] Setidaknya nanya-nanya gitu kan.
+[33:07] Emm.
+[33:07] Ini bakal ngubah society gitu.
+[33:09] Emm.
+[33:09] Apakah harganya terlalu mahal? Yes.
+[33:12] Emm.
+[33:12] Tapi bukan berarti karena oh ini bubble
+[33:14] enggak usah dipelajari, jangan.
+[33:15] Itu justru yang bahaya. It is bubble,
+[33:17] tapi bubble yang underlying-nya ada.
+[33:19] Tapi dampak ke ekonomi Indonesia nya apa
+[33:21] kalau misalnya bubble nih?
+[33:22] Apakah cuma di US doang nih tiba-tiba
+[33:24] stock jatuh atau apa?
+[33:26] Indonesia ini kayaknya
+[33:27] Kayaknya kayaknya enggak ada.
+[33:28] Enggak akan terdampak apa-apa juga ini
+[33:29] bubble ya.
+[33:30] AI sama sekali deh kayaknya deh.
+[33:32] Kecuali negara-negara yang memang sudah
+[33:33] kayak US, China. Mungkin
+[33:35] Iya.
+[33:35] Mungkin itu terasa. Makanya Indonesia
+[33:36] orang takut-takut bubble-bubble AI, kita
+[33:39] saja adopsi AI saja dikit banget di
+[33:40] sini.
+[33:41] Mungkin yang kena bubble tuh yang
+[33:43] investasi yang memang beli saham US,
+[33:46] saham ya gitu. Nah, itu yang harus
+[33:47] hati-hati, harus tahu timing-nya.
+[33:49] Oke.
+[33:49] Tapi kalau Indonesia as a whole
+[33:51] enggak usah pikirin bubble-nya deh,
+[33:52] pikirin gimana cara memaksimalkan pakai
+[33:54] AI saja.
+[33:54] Oke. Nah, sekarang kan stigma pemerintah
+[33:58] Indonesia sekarang negatif banget ya.
+[33:59] Emm.
+[33:59] Harus diakui atau enggak, itu memang
+[34:01] sudah terjadi lah. Orang dengar nama
+[34:03] presiden kita saja sudah kesal tiba-tiba
+[34:05] Iya.
+[34:05] gitu [tertawa] lah. Nah, apakah bisa
+[34:07] Emm.
+[34:08] AI ini dipakai di sebuah pemerintahan
+[34:11] kayak di Indonesia misalnya, yang bisa
+[34:13] menjadi solusi ekonomi kita mungkin,
+[34:15] solusi apa? Kan dia pintar banget nih
+[34:16] AI.
+[34:17] Emm.
+[34:17] Kok enggak diadopsi gitu loh? Atau
+[34:18] gimana cara pengadopsiannya lah?
+[34:20] Kita jangan suuzon dulu, kita enggak
+[34:21] tahu mereka mengadopsi atau enggak.
+[34:23] Betul-betul betul kan, kita enggak tahu
+[34:24] kan.
+[34:24] Sorry-sorry-sorry. [tertawa]
+[34:25] Ya, betul-betul he eh.
+[34:26] Susahnya gini.
+[34:28] Erop seluruh dunia itu lagi perang sama
+[34:31] yang namanya, eh, ethical use of AI.
+[34:34] He
+[34:35] Security-nya AI dan lain-lain. Contoh
+[34:37] nih kalau lu pakai ChatGPT, sebenarnya
+[34:39] kan pertanyaan lu, data lu mampir dulu
+[34:41] ke US kan.
+[34:41] Betul, betul.
+[34:42] Kalau lu pakai Deep Fake, mampir dulu ke
+[34:44] China gitu loh.
+[34:44] He
+[34:45] Nah, ini tuh belum ada standar yang
+[34:47] benar-benar ketat gitu loh. Eropa, Eropa
+[34:49] yang biasanya jadi nomor satu untuk
+[34:51] mengatur penggunaan AI di government
+[34:53] atau di society, dia aja belum selesai
+[34:55] bikin aturannya gitu.
+[34:56] He
+[34:56] Jadi orang tuh masih raba-raba lah
+[34:58] kira-kira AI yang tepat untuk di
+[35:00] government apa nih?
+[35:01] Jangan sampai data negara bocor gitu ya.
+[35:03] Nah, itu kan itu paling bahaya kan.
+[35:06] Make sense.
+[35:06] Tapi yang gua pelajarin kan walaupun gua
+[35:09] kritis dan banyak mengkritisi pemerintah
+[35:11] He
+[35:12] gua tahu kok ada beberapa badan, ada
+[35:14] beberapa instansi yang sebenarnya
+[35:15] pelan-pelan mulai aktif menggunakan AI.
+[35:17] Di Indonesia?
+[35:18] Di Indonesia.
+[35:19] Oke.
+[35:19] BUMN-BUMN beberapa aktif menggunakan AI,
+[35:22] tapi mulai dengan pondasi yang benar.
+[35:24] He
+[35:24] Karena mereka, eh, government
+[35:27] pondasi pertama itu security and
+[35:28] governance.
+[35:29] He
+[35:30] Aman enggak nih? Lu tahu enggak
+[35:31] cara-cara yang baik untuk, eh, menjaga
+[35:33] data lu gitu loh misalnya.
+[35:35] He
+[35:35] Baru step-nya pelan, baby step banget.
+[35:37] Jadi kayak gimana cara prompting yang
+[35:39] tepat, gimana cara bikin dokumen, gimana
+[35:42] cara analisa data gitu misalnya. Dan itu
+[35:45] menurut gua udah jalur yang tepat gitu
+[35:46] loh.
+[35:47] He
+[35:47] Cuma di balik layar kita enggak tahu
+[35:50] kalau misalnya kayak, eh,
+[35:51] perusahaan-perusahaan kayak Palantir
+[35:53] gitu.
+[35:53] He
+[35:53] Dia kan udah government banget.
+[35:55] He
+[35:55] Dia bahkan, eh, orang bilang dugaannya
+[35:57] buat surveillance, eh, autonomous
+[35:59] military
+[36:00] He
+[36:00] habis itu kayak buat weapon dan
+[36:01] lain-lain gitu misalnya.
+[36:03] Gua enggak tahu Indonesia udah sampai
+[36:04] titik apa. Karena kan transparansinya
+[36:06] juga enggak terlalu aktif. Gua yang gua
+[36:07] tahu pas bahas AI kan wakil presidennya
+[36:10] ngomong
+[36:10] Betul.
+[36:11] AI adalah inovasi apa gitu.
+[36:13] Kayaknya sih harusnya di-push dari sisi
+[36:15] wakil presiden kita ya. Ayo nih pakai
+[36:17] mungkin ya.
+[36:18] Harusnya.
+[36:18] Tapi enggak tahu beneran dipakai atau
+[36:19] enggaknya kan. Kalau didorongnya pasti
+[36:21] ada dorongan lah.
+[36:22] Dorongnya ada. Dan ini sindrom bukan
+[36:25] cuma di government ya. Karena
+[36:26] He
+[36:26] Jadi lu harus ngerti eh semua CEO di
+[36:30] tahun ini
+[36:32] itu udah dimandatkan harus explore AI.
+[36:34] Udah ada di kepala mereka.
+[36:36] Explore AI?
+[36:37] Explore.
+[36:37] Oh, explore. Oke, oke.
+[36:39] Pokoknya
+[36:40] CEO ini, ya. Pokoknya tahun ini atau
+[36:42] tahun depan perusahaan ini harus mulai
+[36:44] mengadopsi AI.
+[36:45] Itunya udah clear.
+[36:46] Bagus dong.
+[36:47] Bagus. Tapi gap-nya antara
+[36:50] pakainya apa? Gimana caranya? Mulainya
+[36:52] dari mana? Kita harus apa yang data
+[36:54] kita? Itu kan pertanyaan-pertanyaan yang
+[36:55] enggak sesimpel kayak oke, mulai pakai
+[36:57] AI.
+[36:57] Betul, betul, betul.
+[36:58] Iya, kan?
+[36:58] Betul, betul.
+[36:59] Itu gap-nya itu masih jauh banget. Di
+[37:00] Indonesia masih jauh banget, gitu.
+[37:02] Jadi, makanya gua sendiri kan kita ada
+[37:05] yang ngelakuin consulting sama beberapa
+[37:06] perusahaan, kan. Kita tuh lagi bikin
+[37:08] framework-nya.
+[37:09] Kayak oke, kalau perusahaan mid market
+[37:11] idealnya adopsi AI pakai apa? Kalau
+[37:13] perusahaan enterprise idealnya kayak
+[37:14] gimana? Security-nya gimana, gitu. Dan
+[37:16] itu ternyata jauh lebih susah dari yang
+[37:18] gua kira.
+[37:19] Kalau orang sehari-hari, kan,
+[37:20] ya udah, lu download cloud, download
+[37:22] ChatGPT, nih, gua ajarin prompting.
+[37:24] Gua ajarin bikin PPT, gua ajarin bikin
+[37:26] website, gitu, loh. Kalau di level
+[37:27] perusahaan itu
+[37:29] bisa dibilang kompleksitasnya 100 kali
+[37:30] lipat.
+[37:31] Kenapa itu? Bisa dielaborasi di bagian
+[37:33] itu enggak? Let's say ada pebisnis nih
+[37:35] punya perusahaan gede, dia mau
+[37:36] mengadopsi AI. Apanya yang kompleks?
+[37:38] Lu kalau pegang data customer dan data
+[37:39] customer bocor, lu penjara, loh.
+[37:41] Undang-undang perlindungan data pribadi.
+[37:43] PDP.
+[37:44] Belum lagi Kominfo bilang nanti ke
+[37:46] depannya oke, kalau AI data enggak boleh
+[37:49] mampir dulu ke US, enggak boleh mampir
+[37:50] dulu ke China, gitu. Sovereign, itu
+[37:51] namanya sovereign AI. Berarti kita harus
+[37:53] cari GPU di Indonesia.
+[37:55] Terus belum lagi kalau misalnya
+[37:57] eh
+[37:58] orang ada karyawan enggak sengaja nih eh
+[38:01] data pribadi KTP customer bikin eh
+[38:03] tolong bikin invoice. Padahal kan dia
+[38:05] bukan niat untuk bocorin, kan?
+[38:07] Tapi dia enggak enggak enggak
+[38:09] ngejagaiin.
+[38:10] Tiba-tiba datanya kepakai ke training,
+[38:12] muncullah di government mana, muncul di
+[38:14] government mana. Itu kan risikonya gede.
+[38:16] Betul, betul, betul, betul.
+[38:17] Dan PDP itu hukumannya bukan denda
+[38:19] doang, loh, penjara, loh.
+[38:20] Hmm. Makanya banyak banget sekarang
+[38:22] perusahaan-perusahaan gede yang di
+[38:24] highly regulated industri.
+[38:26] Banyak CTO-nya itu mundur. Banyak Chief
+[38:28] Security Officer yang mundur, mundur
+[38:30] gitu. Karena dengan AI, dia sudah enggak
+[38:33] yakin lagi dia bisa jagain nih.
+[38:34] Hmm.
+[38:35] Nah, makanya buat bisnis itu lebih
+[38:36] susah.
+[38:37] Hmm.
+[38:37] Itu satu dari segi aturan. Yang kedua,
+[38:40] teknologi itu gampang.
+[38:41] Hmm.
+[38:42] Membuat orang mengubah kebiasaannya
+[38:44] untuk mengadopsi teknologi itu 100 kali
+[38:46] lipat lebih susah juga.
+[38:47] Hmm.
+[38:48] Ibarat kalau kita-kita nih seorang diri,
+[38:50] dari sebelumnya nyatat di kertas,
+[38:52] sekarang nyatat di Notion gitu misalnya.
+[38:53] Iya.
+[38:53] Buat kita gampang dong Yerin, enggak
+[38:54] belajar aja gitu.
+[38:55] Hmm.
+[38:55] Tapi untuk bikin perusahaan yang
+[38:57] skalanya 1.000 karyawan,
+[38:59] susahnya minta ampun. Itu namanya
+[39:02] prinsip change management.
+[39:03] Hmm.
+[39:04] Bisa aja nih dari catat manual pindah ke
+[39:07] Excel aja, itu butuh 6 bulan bisa.
+[39:09] Betul, betul.
+[39:10] Sampai orang terbiasa, sampai orang
+[39:12] rutin, rajin gitu loh.
+[39:14] Jadi,
+[39:15] masalahnya di manusia.
+[39:16] Hmm.
+[39:17] Ya sudah, terus gua ngerasa kayak
+[39:19] kita harus mulai sekarang.
+[39:20] Hmm.
+[39:21] Karena gua tahu adopsi teknologi baru,
+[39:23] apalagi AI, dengan bahayanya yang lebih
+[39:26] berbahaya daripada SaaS biasa,
+[39:28] Hmm.
+[39:29] butuh waktu yang lebih lama.
+[39:30] Paham, paham.
+[39:31] Jadi makanya kita harus mulai sekarang.
+[39:32] Oke, itu kita ngomong tadi dari sisi
+[39:34] bisnis.
+[39:35] Sisi bisnis.
+[39:35] Sisi bisnis.
+[39:36] Kalau dari sisi medis nih, kan kayak AI
+[39:38] kan sepintar itu. Masa sih dia enggak
+[39:39] bisa dipakai, dimaksimalkan untuk
+[39:41] tiba-tiba ada obat kanker, obat apa gitu
+[39:44] loh.
+[39:44] Nah, Jensen Huang atau siapa ya bilang
+[39:47] ya?
+[39:48] Hmm.
+[39:48] Elon Musk apa Jensen Huang gitu
+[39:49] dibilang.
+[39:50] Eee the next wave orang-orang yang bakal
+[39:53] tergantikan sama AI,
+[39:54] Hmm.
+[39:55] uniknya dibilang radiologis.
+[39:56] Oke.
+[39:57] Orang yang radiologis apa ya gitu lah
+[39:59] ya. Dibilang kenapa?
+[40:01] Soalnya AI
+[40:03] sudah sangat akurat dan sangat pintar
+[40:05] dan sangat cepat untuk mendeteksi eee
+[40:07] foto-foto radio itu.
+[40:09] Hmm, hmm, hmm.
+[40:09] Oh, ini sakit ini, ini sakit ini, sakit
+[40:10] ini.
+[40:10] Hmm.
+[40:11] Karena kan ujung-ujungnya AI itu apa
+[40:12] sih? AI itu kan mempelajari pattern.
+[40:14] Hmm.
+[40:15] Iya kan? Machine learning lah sebelumnya
+[40:16] gitu kan.
+[40:17] Jadi kalau ini begini artinya begini,
+[40:19] ini begini artinya begini gitu.
+[40:20] Sebenarnya sudah dipakai dan di dunia
+[40:22] research, dunia medis itu
+[40:24] implementasinya gila banget.
+[40:26] Ada studi yang nunjukin percepatan riset
+[40:30] dalam dunia medis dan sains itu naik
+[40:32] berapa ratus kali lipat gara-gara AI.
+[40:34] Karena kan ujungnya riset itu apa sih?
+[40:36] Trial and error dan mempelajari pattern.
+[40:38] Itu hal yang paling AI itu jago gitu
+[40:40] loh.
+[40:40] Tapi industri-industri itu enggak selalu
+[40:44] ini pertanyaannya gini, kalau seandainya
+[40:45] AI bisa bikin obat kanker, menurut lu
+[40:47] bakal ada enggak obat kanker?
+[40:49] Bisa saja.
+[40:50] Yang bakal dirugikan siapa kalau ada
+[40:51] obat kanker?
+[40:52] Perusahaan-perusahaan chemo.
+[40:54] Betul.
+[40:54] Rumah sakit-rumah sakit.
+[40:55] Wah, ini teori konspirasi nih.
+[40:56] Bukan konspirasi lagi, this is the
+[40:58] reality of the industry.
+[40:59] Perusahaan-perusahaan big pharma.
+[41:01] Dokter-dokternya juga jadi enggak ada
+[41:03] pasien dong, sembuh semua kan
+[41:04] istilahnya.
+[41:04] Yang paling orang terkenal tuh big
+[41:05] pharma, pharma itu kan kayak
+[41:07] obat-obatan.
+[41:08] Iya kan, mereka make money dari mana sih
+[41:09] kalau pasiennya sakit?
+[41:11] Wah, gila ini dark banget sih.
+[41:13] Tapi ini real dan ini sudah terbukti dan
+[41:15] orang sudah tahu. Banyak banget
+[41:17] inovasi-inovasi yang sifatnya
+[41:19] groundbreaking, bisa menyembuhkan orang,
+[41:22] itu sengaja ditahan. Kenapa soalnya
+[41:24] mengganggu bisnis pharma ini.
+[41:27] Mengganggu bisnis rumah sakit,
+[41:29] mengganggu bisnis, itulah realitanya.
+[41:32] Jadi kalau kita tinggal di dunia yang
+[41:33] sifatnya kapitalisme
+[41:35] prinsipnya itu mana yang make money
+[41:36] bukan untuk kebaikan manusia.
+[41:39] Dan
+[41:40] you have to admit bahwa dunia itu mostly
+[41:43] run by capitalism. So, mana yang bring
+[41:46] the most money itu yang bakal ujungnya
+[41:48] kelihatan.
+[41:49] Nanti bolehlah lu lu coba baca-baca
+[41:51] tentang seberapa banyak
+[41:53] riset yang harusnya bisa memajukan
+[41:54] manusia itu dijegal.
+[41:56] Banyak banget.
+[41:57] Make sense sih.
+[41:58] AI bisa solve kanker, bisa. Gue yakin
+[41:59] bisa, 100%. Mungkin sudah ada. Kalau
+[42:02] dibiarkan.
+[42:03] Iya iya iya.
+[42:04] Gue sih yakin kayak gitu.
+[42:05] Oke. Eh, ini menarik nih ngomong-ngomong
+[42:07] tentang kapitalis nih ya Koh ya.
+[42:09] Jadi ada beberapa orang, bahkan ada
+[42:11] salah satu podcast juga aku nonton, dia
+[42:12] itu dijuluki [berdehem] The Godfather of
+[42:13] AI.
+[42:14] He eh.
+[42:14] Karena dia udah dia dia udah tua banget
+[42:16] ya umur 90-an.
+[42:17] He eh.
+[42:17] Dan dia bikin AI ini sebenarnya dari
+[42:19] tahun 1960 something lah, awal-awal
+[42:21] banget.
+[42:21] He eh.
+[42:22] Kemudian di tengah-tengah dia stop.
+[42:23] He eh.
+[42:23] Dia keluar dari sana, bahkan ini juga
+[42:25] ada sampai ex open AI researcher nih,
+[42:28] Daniel Kokotailo. Kokotailo, mungkin
+[42:31] bahasanya kayak gitu namanya ya.
+[42:32] He eh, he eh.
+[42:32] Intinya dia bilang, dia juga keluar dari
+[42:34] open AI karena dia menyadari apa yang
+[42:36] dia sedang bangun selama ini itu bisa
+[42:37] berimpact fatal banget di masa depan.
+[42:39] He eh.
+[42:40] Saking canggihnya nih AI bisa uh enggak
+[42:42] tahu berevolusi atau gimana.
+[42:43] He eh.
+[42:44] Mungkin one day AI ini bisa mengambil
+[42:46] keputusannya sendiri. Tiba-tiba kayak
+[42:48] rudal ditembakkan dengan sendiri, eh dan
+[42:51] banyak kejahatan kejahatan di bank
+[42:53] dibobol karena dienkripsi password-nya
+[42:55] keluar semua dan sebagainya.
+[42:57] He eh.
+[42:57] Kok Kok lu bisa melihat itu bakalan ada
+[42:59] potensi untuk terjadi enggak di masa
+[43:00] depan seperti itu?
+[43:01] Menurut gua pasti terjadi.
+[43:02] Pasti terjadi?
+[43:03] Tahu enggak asal-usulnya open AI? Kenapa
+[43:05] namanya open AI?
+[43:07] Diciptakan sama Elon Musk sebagai
+[43:08] non-profit untuk menyelamatkan manusia
+[43:11] dari perkembangan AI yang terlalu
+[43:12] berbahaya.
+[43:12] Asal-usulnya open AI, ChatGPT itu itu.
+[43:15] Untuk menye untuk melawan AI-nya itu?
+[43:17] Iya, open source.
+[43:18] Oh.
+[43:19] Biar semua orang bisa ngejaga
+[43:20] perkembangan AI. Jangan sampai kayak
+[43:22] Terminator dan lain-lain.
+[43:23] Iya iya iya.
+[43:24] Karena pas Elon Musk bikin itu, dia
+[43:26] punya visi AI ini sangat berbahaya dari
+[43:28] awal.
+[43:29] Oh.
+[43:29] Makanya dibikin yayasan, open source,
+[43:32] terus biar semua orang di seluruh dunia
+[43:34] bisa memantau perkembangan AI.
+[43:35] He eh.
+[43:36] Tapi di tengah jalan
+[43:37] He eh.
+[43:37] munculah greed-nya manusia.
+[43:39] Betul. Kapitalis tadi kan.
+[43:41] Bisa dibisnisin nih.
+[43:42] Itu dia.
+[43:42] Iya kan awalnya non-profit akhirnya jadi
+[43:44] for-profit, akhirnya diinvest berapa
+[43:46] puluh miliar dan lain-lain, Sam Altman
+[43:47] masuk jadi CEO-nya open AI.
+[43:49] He eh.
+[43:50] Munculah ChatGPT, bla bla bla bla bla.
+[43:52] Tahu enggak cerita lahirnya Claude
+[43:53] Anthropic?
+[43:54] Dario, Dario itu ex open AI.
+[43:57] He eh.
+[43:57] Jadi ada orang-orang pintar di dalam
+[43:58] open AI dan ChatGPT yang ngerasa ini
+[44:00] perkembangannya mulai berbahaya nih
+[44:01] enggak cocok nih.
+[44:02] He eh.
+[44:02] Dia keluar terus bikin Claude.
+[44:03] Oh.
+[44:04] Claude, jadi sumbernya itu semuanya nih
+[44:06] kalau perhatiin ya kenapa tadi itu
+[44:07] realistis ya? Karena orang-orang yang
+[44:09] mencetus AI itu semua tahu bahayanya AI.
+[44:12] Diciptakanlah en
+[44:14] perusahaan-perusahaan atau entitas untuk
+[44:15] menyelamatkan manusia dari AI.
+[44:16] Ehm.
+[44:17] Open AI. Open, ingat ya, open ya.
+[44:19] Ehm, ehm.
+[44:19] Sekarang sekarang makanya brand name-nya
+[44:21] itu tidak merepresentasikan perusahaan
+[44:22] yang namanya close AI, iya kan? Nah,
+[44:25] dari sana diciptalah Open AI. Terus ada
+[44:27] orang-orang yang eh enggak suka nih
+[44:28] caranya Open AI bikin ini terlalu enggak
+[44:30] aman.
+[44:30] Ehm.
+[44:31] Anthropic lahir, Cloud. Sekarang Cloud
+[44:33] lebih gede daripada Open AI.
+[44:34] Ehm.
+[44:35] Jadi hampir semua asal-usul perusahaan
+[44:36] AI itu berawal dari
+[44:38] tahu AI ini bisa melibas manusia
+[44:40] sebenarnya. Tinggal sekarang
+[44:42] inovasinya sudah terlanjur terjadi.
+[44:44] Ehm.
+[44:44] Teknologi sudah terlalu canggih, bisa
+[44:46] enggak kita rem?
+[44:47] Nah, itu gimana?
+[44:48] Bisa enggak itu kita setuju nih semua
+[44:51] pengembang AI di seluruh dunia stop dulu
+[44:52] terus kita jagain dulu gitu.
+[44:53] Ehm.
+[44:54] Pertanyaannya bukan bisa atau enggak.
+[44:56] Ehm.
+[44:57] Mau atau enggak?
+[44:58] Ehm.
+[44:58] Iya kan?
+[44:59] Karena uangnya sudah terlalu enak juga
+[45:00] di situ.
+[45:01] Nah, sudah ada uang, sudah ada
+[45:02] pertanggungjawaban. Tapi kan kayak
+[45:03] Anthropic, Glasswing, dia ada project
+[45:06] buat ngejagai AI.
+[45:07] Eh contoh Pentagon, Pentagon kan ada
+[45:09] project nih. Eh dia dia tender ke semua
+[45:11] perusahaan AI.
+[45:12] Eh Anthropic bilang kayak gini, "Oke,
+[45:14] gua enggak apa-apa AI digunain di
+[45:15] pemerintahan asalkan tidak boleh untuk
+[45:18] memata-matai orang, tidak boleh untuk
+[45:20] senjata yang tanpa eh sentuhan manusia,
+[45:23] tidak boleh apa gitu."
+[45:24] Dibuat rules-nya ya?
+[45:25] Dibuat rules-nya.
+[45:26] Ehm.
+[45:26] Terus habis itu si Pentagon bilang,
+[45:29] "Sudah, enggak usah."
+[45:29] Wah.
+[45:30] Anthropic dibatalin project-nya. Karena
+[45:32] Anthropic bilang gua enggak boleh nih AI
+[45:34] dipakai buat kejahatan.
+[45:34] Ehm.
+[45:35] Yang menang siapa? Open AI.
+[45:36] Oh, dia
+[45:37] ChatGPT masuk, jalan.
+[45:39] Dan ini arah yang lumayan berbahaya di
+[45:42] di skala global ya.
+[45:43] Ehm.
+[45:43] Jadi kalau lu eh perhatiin drama AI itu
+[45:46] lucu. Bisa menurut gua bisa jadi film,
+[45:48] one day menurut gua jadi film.
+[45:49] Ehm.
+[45:49] How Elon Musk ngebangun non profit untuk
+[45:51] ngejagai
+[45:52] eh perkembangan AI, tiba-tiba sekarang
+[45:54] jadi musuh bebuyutannya Sam Altman.
+[45:56] Ehm.
+[45:57] Mereka kan kalau di Twitter suka
+[45:58] nyindir-nyindir.
+[45:59] Ehm.
+[45:59] Ini the best scammer in the world, the
+[46:01] best apa gitu. Lucu lah sumpah lu kalau
+[46:02] lihat ini menurut gua bisa jadi film
+[46:04] bahkan lebih dramatis dibanding eh
+[46:06] ceritanya Facebook. Lu nonton Facebook
+[46:07] enggak?
+[46:07] Yang maksain ke bank.
+[46:08] Iya, the social network kan.
+[46:09] Iya, social network.
+[46:10] Ini jauh lebih dramatis sih.
+[46:11] Mmm.
+[46:12] Nah, tapi balik lagi pertanyaan, bisa
+[46:13] enggak AI eh
+[46:15] menghancurkan manusia? Jawabannya bisa
+[46:17] banget.
+[46:18] Berarti satu-satunya cara untuk menjaga
+[46:19] itu ya harus ada orang-orang yang memang
+[46:20] juga ada rules-nya, ada apanya. Kalau
+[46:22] enggak bisa chaotic banget ini ya.
+[46:24] Tapi problemnya dengan rules
+[46:26] balik lagi ke statement AI itu teknologi
+[46:27] yang perkembangannya lebih cepat
+[46:29] daripada pemahaman manusia.
+[46:30] Nah, itu.
+[46:30] Jadi pas rules-nya ngejar, AI-nya ngejar
+[46:33] lagi. The only way is rem dulu.
+[46:35] Rem dulu itu ya.
+[46:36] Tapi perusahaan kapitalisme mana mau
+[46:37] ngerem?
+[46:38] Nah, itulah susahnya lah.
+[46:39] Susahnya lagi kalau ke situ.
+[46:40] Tapi seru lah AI ini.
+[46:42] AI ini benar-benar topik yang seru
+[46:44] banget menurut gua.
+[46:44] Mungkin tunggu sampai dunia chaotic dulu
+[46:46] kali ya baru kan ada ada prediksinya nih
+[46:48] ya.
+[46:49] Eh
+[46:50] setelah pokoknya setiap puncak inovasi
+[46:52] orang pada bilang gini, AI, habis itu
+[46:55] robotics, habis itu quantum. Ya ya. Tiga
+[46:57] itu inovasi gede ke depannya gitu.
+[46:59] Itu udah literally puzzle pieces-nya
+[47:01] Terminator.
+[47:02] Lu nonton film Terminator kan?
+[47:03] Nonton.
+[47:04] Itu udah literally puzzle pieces-nya
+[47:06] Terminator.
+[47:07] Di mana atau enggak di Matrix lah atau
+[47:09] enggak di Matrix, di Matrix kan.
+[47:11] Habis itu apa? Habis itu punah.
+[47:13] Mmm.
+[47:13] Orang pada bilang habis itu kalau
+[47:14] misalnya teknologi secanggih itu dan
+[47:16] enggak bisa dibendung ya manusia punah
+[47:17] dong.
+[47:17] Iya lah. Dibunuh sama robot-robot itulah
+[47:19] pakai tembak.
+[47:20] robot itulah.
+[47:22] Ibarat atau enggak Ultron deh kalau
+[47:23] kalau Gen Z zaman sekarang kan tahunya
+[47:24] Ultron mungkin ya. Kalau Matrix enggak
+[47:26] semua orang enggak tahu deh.
+[47:28] Jawabannya bisa tapi semoga enggak.
+[47:30] Oke, Ko um Elon Musk ini dia pernah
+[47:33] mengeluarkan
+[47:34] ini ini kalau aku bahas eh kayaknya seru
+[47:36] banget kita bisa enggak habis-habis ya.
+[47:37] Seru lah ini ini enggak
+[47:38] Enggak seru banget ya. Tapi ini beberapa
+[47:40] pertanyaan terakhirku lah Ko supaya
+[47:41] enggak terlalu panjang juga. Cuman ini
+[47:42] ini menarik banget.
+[47:43] Heeh.
+[47:43] Di salah satu interview-nya Elon Musk
+[47:45] dengan BBC kalau enggak salah
+[47:46] Heeh.
+[47:46] dia mengeluarkan sebuah statement bahwa
+[47:48] di tahun 2036 10 tahun dari sekarang
+[47:50] Heeh.
+[47:51] uang itu enggak ada artinya.
+[47:52] Heeh.
+[47:52] Itu sampai presenter-nya shock loh Ko
+[47:53] kayak eh ah gimana maksudnya?
+[47:55] Karena dia kasih alasan karena uang,
+[47:58] manusia bekerja untuk mendapatkan uang
+[47:59] supaya bisa beli barang dan jasa yang
+[48:01] terbaik.
+[48:01] He eh.
+[48:02] Apa yang terjadi jika 10 tahun yang akan
+[48:04] datang, AI bisa kasih barang dan jasa
+[48:06] lebih bagus daripada kamu bisa beli.
+[48:08] Misalnya kamu butuh engineer terbaik,
+[48:10] kamu butuh uang gede bayar gaji dia. AI
+[48:12] murah, gratis gitu loh.
+[48:13] He eh.
+[48:14] Ujung-ujungnya makanan. Kalau makanan
+[48:15] diciptakan oleh AI hanya pil kayak di
+[48:17] astronot telan gitu, juga udah kenyang,
+[48:19] uang jadi enggak ada artinya gitu loh.
+[48:21] He eh.
+[48:21] Itu gimana tanggapan koko terhadap itu?
+[48:23] Gua sih sebenarnya skeptis.
+[48:25] He eh.
+[48:25] Tapi mengenal Elon Musk, gua pernah
+[48:27] nonton satu interview
+[48:29] hampir 20 tahun lalu.
+[48:30] He eh.
+[48:31] Dia sempat ngomong tentang SpaceX.
+[48:32] He eh.
+[48:33] Tentang antariksa dan lain-lain. Dan di
+[48:35] titik itu, kalau lu nonton videonya,
+[48:37] semuanya tuh bilang kayak alah nih orang
+[48:38] bullshit.
+[48:39] He eh.
+[48:39] Enggak mungkin terjadi, alah mimpinya
+[48:41] terlalu kemana-mana.
+[48:42] He eh.
+[48:42] Itu 20 tahun lalu.
+[48:43] He eh.
+[48:43] Itu visioner kan, selalu.
+[48:44] he eh.
+[48:45] Pas semua orang enggak percaya sama visi
+[48:46] dia, berapa tahun kemudian jadi
+[48:48] kenyataan, SpaceX jadi kayak sekarang.
+[48:49] He eh, he eh.
+[48:50] Tahu enggak SpaceX itu menguasai
+[48:51] seperberapa satelit yang ada di bumi
+[48:54] ini, perusahaan swasta.
+[48:55] Gila ya.
+[48:56] Bisa punya kontrol segitu banyak
+[48:57] terhadap antariksa gitu loh.
+[48:58] He eh.
+[48:59] Nah, dia ngomong sesuatu yang gila 20
+[49:00] tahun lalu, yang semua orang enggak
+[49:02] percaya, jadi kenyataan.
+[49:03] He eh.
+[49:03] Nah, sekarang apakah ini bakal jadi pola
+[49:05] yang berulang? Secara teori, bisa
+[49:07] terjadi.
+[49:08] He eh.
+[49:08] Money doesn't matter anymore.
+[49:10] He eh.
+[49:10] Tapi kan kalau kita ngomong masa depan,
+[49:12] eh
+[49:13] kalau misalnya lihat hitam putih antara
+[49:15] distopia atau utopia,
+[49:16] He eh.
+[49:16] iya kan.
+[49:18] Kalau AI, robotics dan quantum buat
+[49:21] semua barang jadi sangat murah karena
+[49:23] produktivitas sangat tinggi gitu loh.
+[49:25] He eh. Sebelumnya misalnya eh ini biar
+[49:27] biar teman-teman lebih kebayang ya.
+[49:29] Bayangin manusia bikin tas.
+[49:31] He eh.
+[49:31] Manual kan, jahit, mungkin berapa
+[49:33] seminggu satu tas, iya kan?
+[49:34] Iya, beberapa lah.
+[49:35] Ya, anggap seminggu lah ya bikin satu
+[49:36] tas.
+[49:36] He eh.
+[49:37] Kalau pabrik sekarang sebulan, eh
+[49:39] seminggu bisa berapa? 100.
+[49:41] Betul, betul.
+[49:41] 1.000 tas.
+[49:42] Dengan adanya quantum, AI dan robotics,
+[49:46] mungkin seminggu bisa 100.000 tas.
+[49:48] He eh.
+[49:49] Iya kan?
+[49:49] He eh.
+[49:50] Dan basic prinsip ekonomi kan supply and
+[49:52] demand. Betul. Kalau misalnya supply-nya
+[49:54] sangat amat banyak, semua orang
+[49:56] basically bisa dapat semua barang secara
+[49:57] gratis.
+[49:58] Betul.
+[49:59] Benar enggak?
+[49:59] Betul, betul.
+[50:00] Jadi, kita lihat dari segi
+[50:01] posibilitasnya dulu ya, visibility-nya.
+[50:03] Mungkin enggak dengan robotics, AI, dan
+[50:06] quantum, semua barang jadi sangat murah
+[50:07] di mana money doesn't matter? Mungkin.
+[50:09] Make sense, iya.
+[50:10] Mungkin. Tapi, apakah itu realistis?
+[50:14] Karena Elon itu suka ngomong dengan eh
+[50:17] kacamata science visibility. Dengan
+[50:20] science itu mungkin atau enggak. Tapi,
+[50:23] yang tidak di-factor in adalah
+[50:25] negara eh kita ngomongnya elit global
+[50:28] lah, elit global dan lain-lain. Mungkin
+[50:30] enggak mereka mau melepas tanda kutip
+[50:32] privilege mereka, punya kekuasaan dan
+[50:34] uang sebanyak itu, dan meratakan semua
+[50:36] orang jadi ya sudah semua orang enggak
+[50:37] butuh apa-apa? Karena kan elit global,
+[50:39] namanya elit global karena dia punya
+[50:41] kuasa lebih daripada orang lain kan.
+[50:42] Caranya dia punya kuasa lebih daripada
+[50:44] orang lain adalah orang lain harus tidak
+[50:45] punya kuasa.
+[50:46] Betul.
+[50:47] Ya, mau enggak mau ngikutin apa kata
+[50:48] penguasa.
+[50:49] Betul.
+[50:50] Benar kan? Betul.
+[50:51] Apakah dunia akan membiarkan eh power
+[50:54] imbalance itu
+[50:55] dan semua orang jadi
+[50:57] Rata, iya.
+[50:58] Unlikely.
+[50:59] Betul.
+[50:59] Kalau secara science mungkin, kalau
+[51:00] secara societal eh society, menurut gua
+[51:04] susah.
+[51:05] Ujung-ujungnya ya, ya ya gitu. Tapi, gua
+[51:07] nonton juga interview itu.
+[51:08] Walaupun kita lihat sekarang pergeseran
+[51:10] di interest masyarakat ya. Orang-orang
+[51:12] dulu kan suka flexing pakai baju-baju
+[51:14] branded, apa. Sekarang ih, enggak ada
+[51:16] loh yang mau udah pakai baju-baju mahal
+[51:18] itu.
+[51:18] Karena enggak ada duit kali.
+[51:19] Boleh juga.
+[51:20] [tertawa]
+[51:21] Menurut gua sih ada faktor itunya sih.
+[51:23] Karena kan eh secara secara per kapita
+[51:25] kita kan sebenarnya enggak
+[51:27] waduh, kita kita not doing well lah.
+[51:28] Kalau secara data kita not doing well.
+[51:30] Eh, tapi orang-orang kaya sekarang malah
+[51:31] lebih pentingin experience loh daripada
+[51:33] barang. Dulu kan barang banget. Sekarang
+[51:35] yang penting bisa nonton World Cup, itu
+[51:36] yang di-flexing-in.
+[51:38] Iya kan? Ke kutub utara yang aneh-aneh
+[51:39] yang mahal-mahal, makan cuman berdua di
+[51:41] Menara Eiffel, itu yang di-kontenin.
+[51:43] Prinsip supply and demand tuh gua
+[51:45] pertama kali secara enggak sadar belajar
+[51:46] dari film The Incredibles. Lu nonton
+[51:48] enggak The Incredibles?
+[51:49] Nonton yang bapaknya bisa lari iya iya
+[51:51] Ingat enggak si eh tokoh eh villain-nya?
+[51:54] Villain-nya?
+[51:55] Yang es itu?
+[51:56] Ah bukan es, es mah hero.
+[51:57] Oh yang yang villain-nya yang yang kecil
+[51:58] itu?
+[51:58] teknologi gitu.
+[51:59] iya yang yang pendek itu.
+[52:00] Dia kan bilang
+[52:01] if everyone super no one is.
+[52:04] Emm.
+[52:05] Iya kan, jadi visi dia untuk merusak eh
+[52:07] tatanan dunia adalah bikin semua orang
+[52:09] jadi superhero.
+[52:09] Emm.
+[52:10] Jadi there's no more superhero gitu loh,
+[52:11] karena semuanya super.
+[52:12] Emm.
+[52:13] Nah, kalau di titik semua bisa memiliki
+[52:15] semuanya, jadi kayak enggak ada enggak
+[52:17] ada siapa yang lebih jago siapa yang
+[52:19] lebih cupu lagi nih, siapa yang lebih
+[52:20] kaya siapa yang lebih miskin lagi nih.
+[52:21] Dan menurut gua unlikely itu bakal
+[52:22] kejadian sih.
+[52:23] Oke Ko, pertanyaan terakhir.
+[52:24] Eh.
+[52:25] Orang kan penasaran, termasuk saya sih.
+[52:27] Emm.
+[52:28] Kok Raymond ini
+[52:29] video-video barunya ini banyak banget
+[52:30] dan selalu ngasihnya itu yang daging
+[52:32] daging daging daging.
+[52:33] Emm.
+[52:33] Kayak ilmunya itu enggak pernah habis.
+[52:35] Gimana sih caranya bisa punya ilmu yang
+[52:37] enggak habis-habis seperti itu? Apa yang
+[52:38] koko lakukan di belakang layar yang
+[52:39] orang enggak lihat?
+[52:40] Ah ini pertanyaan yang
+[52:42] eh jawabannya simpel, rasa penasaran.
+[52:44] Oke.
+[52:44] Orang pada ngira kayak berkembang atau
+[52:47] self growth itu muncul dari konsistensi,
+[52:50] dari grit dan lain-lain gitu loh.
+[52:52] Kayaknya semua orang tuh bakal jawab
+[52:53] yang sama, grit, konsistensi dan
+[52:55] lain-lain.
+[52:56] Tapi ternyata di balik grit itu yang
+[52:58] bikin kita bisa
+[53:00] masuk terus, itu rasa penasaran.
+[53:02] Bagus banget.
+[53:02] kayaknya gua tuh naturally dari dulu
+[53:04] karena gua pas kecil tuh rebel.
+[53:06] Gua selalu mempertanyakan semua hal.
+[53:08] Emm.
+[53:08] Kenapa sih harus berbaris? Kenapa sih
+[53:10] harus upacara? Kenapa sih kita harus
+[53:11] ikut ujian gitu misalnya.
+[53:13] Emm.
+[53:13] Dan ternyata rasa penasaran itu bisa
+[53:14] diasah. Karena misalnya gini nih.
+[53:16] Pas gua pertama kali bahas politik di
+[53:18] YouTube, gua zero politik.
+[53:20] Emm.
+[53:20] Tapi gua ada trigger-nya, trigger-nya
+[53:22] tuh kan gua selama ini bisnis ekonomi
+[53:23] gitu.
+[53:23] Iya.
+[53:24] Gua itu cuma nanya satu hal. Apa sih
+[53:26] sebenarnya yang ngedorong bisnis sama
+[53:27] ekonomi ini?
+[53:28] Ada enggak kayak level-level atau
+[53:30] trigger yang selama ini yang
+[53:31] tersembunyi?
+[53:32] Emm.
+[53:32] Ada, ternyata politik.
+[53:33] Emm.
+[53:34] Kok, oh emang politik sengaruh itu ya?
+[53:36] Gali lagi, gali lagi, gali lagi. Dan
+[53:39] tahu enggak?
+[53:40] Itu bakal jadi skill paling mahal di era
+[53:42] AI. Karena di AI lu cari jawaban apapun
+[53:45] gampang.
+[53:46] Ehm.
+[53:46] Informasi jadi komoditas. Semua orang
+[53:48] bisa jadi orang pintar.
+[53:49] Make sense.
+[53:50] Pertanyaannya, apakah orang bisa mencari
+[53:52] pertanyaan yang tepat?
+[53:53] Ehm.
+[53:54] Ya kan? Sekarang it's not about finding
+[53:55] the right answer anymore.
+[53:57] Ehm.
+[53:57] Bukan tentang siapa yang tahu paling
+[53:58] banyak. Tapi siapa yang bisa bertanya
+[54:01] pertanyaan paling tepat.
+[54:02] Ehm.
+[54:03] Itu orang yang bakal unggul.
+[54:04] Ehm.
+[54:04] Karena AI memberi akses ke semuanya.
+[54:07] So, kalau misalnya kita summarize lagi
+[54:09] nih dari awal podcast. Kalau gua mau mau
+[54:11] mulai AI skill apa untuk gua maksimalin
+[54:14] AI?
+[54:14] Ehm.
+[54:14] Skill untuk bertanya.
+[54:16] Ehm.
+[54:16] The more you ask, the more you know.
+[54:18] Pertanyaannya, apakah semua orang punya
+[54:20] dorongan yang sama untuk selalu
+[54:22] bertanya?
+[54:22] Itu dia.
+[54:23] Enggak selalu kan?
+[54:24] Ehm.
+[54:24] Tapi ada satu bahayanya lagi, kayak gua
+[54:26] lupa kita belum bahas di podcast ini.
+[54:27] Ehm.
+[54:28] Ada satu fenomena baru yang yang
+[54:31] mendukung teori manusia akan punah
+[54:32] gara-gara AI.
+[54:33] Ehm.
+[54:34] Yaitu apa yang membuat manusia-manusia
+[54:36] adalah apa? Akal.
+[54:37] Ehm.
+[54:38] Akal kita kan, kemampuan kita untuk
+[54:39] berpikir.
+[54:40] Ehm.
+[54:41] Ada fenomena namanya cognitive
+[54:42] offloading dan sangat berbahaya untuk
+[54:44] generasi muda.
+[54:45] Ehm.
+[54:46] Coba deh, misalnya lu lagi chat orang
+[54:48] terus lupain balas email.
+[54:50] Terus lu biasanya kan kita mikirkan
+[54:52] balas apa ya, chat apa ya. Sekarang
+[54:53] dengan ada AI, screenshot eh tolong
+[54:55] balasin dong.
+[54:57] Jadi AI yang harusnya jadi alat untuk
+[54:59] mengamplifikasi pikiran dipakai untuk
+[55:02] mensubstitusi pikiran.
+[55:04] Wuh.
+[55:04] Kayak coba deh, dulu sebelum ada HP, eh
+[55:07] lu ngalamin kali ya. Dulu sebelum ada HP
+[55:08] kan ya.
+[55:09] Ehm. Ehm, Nokia sih itu.
+[55:11] Oke, enggak apa-apa Nokia. Nokia
+[55:13] atau sebelum ada Gojek.
+[55:14] Oh iya iya iya iya, itu.
+[55:14] Atau sebelum ada sosmed gitu misalnya.
+[55:15] Iya iya iya.
+[55:16] Dulu
+[55:17] Oh enggak ini lebih relatable, sebelum
+[55:18] ada kalkulator deh ya. Eh enggak tahu lu
+[55:20] ngalamin atau enggak ya. Dulu
+[55:22] Kayaknya [berdehem] ada kalkulator deh
+[55:22] pas aku
+[55:23] Orang-orang zaman dulu
+[55:24] Ehm.
+[55:24] kalau misalnya lu ditanya eh eh Sam, 34
+[55:27] * 12 berapa?
+[55:29] Ehm.
+[55:29] Nah, hal pertama yang muncul di pikiran
+[55:30] lu sekarang apa?
+[55:31] Buka kalkulator dong.
+[55:32] Iya betul-betul.
+[55:33] Oh berapa ya? Langsung buka.
+[55:34] Ehm.
+[55:34] Orang-orang zaman dulu
+[55:35] Sempoa ya dulu ya?
+[55:36] mikir dulu dong. Mikir lama, lama.
+[55:38] Mungkin 10 detik, 20 detik. Oh, enggak
+[55:40] bisa di kepala nih, baru di kertas.
+[55:42] Ah, ah.
+[55:42] Habis di kertas, sempoa.
+[55:44] Hmm, hmm.
+[55:44] Tapi di zaman sekarang kalau misalnya 32
+[55:46] * 14, insting pertamanya bukan
+[55:48] berhitung.
+[55:48] Hmm.
+[55:48] Insting pertamanya buka kalkulator.
+[55:50] Iya, betul, betul.
+[55:51] Itu namanya kognitif offloading.
+[55:52] Oh.
+[55:53] Jadi insting manusia yang seharusnya
+[55:55] kalau ketemu tantangan dia berpikir,
+[55:57] jadi tidak berpikir, itu bahaya paling
+[56:00] gede dari peradaban manusia. Karena
+[56:01] kalau manusia kehilangan akal, ini kan
+[56:03] GenZ, GenZ itu generasi pertama yang
+[56:05] IQ-nya turun.
+[56:06] Oh, ya?
+[56:07] Sebelum, sebelum GenZ, semua generasi
+[56:09] itu poinnya naik tiga, tiga, tiga.
+[56:11] Kenapa? Pendidikan naik, akses informasi
+[56:12] naik.
+[56:13] Oh, ya? Aku baru tahu loh ini.
+[56:14] GenZ, generasi pertama dari semua
+[56:17] generasi kita di atasnya yang rata-rata
+[56:18] IQ-nya turun.
+[56:19] Wah, oke.
+[56:20] Karena kognitif offloading itu.
+[56:22] Ah.
+[56:22] Nah, udah itu brain rot lagi dia kok.
+[56:24] Brain rot lagi. [tertawa]
+[56:25] Cuma kayak, kok bisa sih dengan
+[56:27] teknologi canggih ini? Karena di titik
+[56:29] teknologi jadi substitusi, bukan
+[56:31] amplifikasi. Nah, itu bahaya. Mungkin
+[56:33] pesan yang paling penting gua titip ke
+[56:34] teman-teman yang nonton.
+[56:35] Dengan perkembangan teknologi, jangan
+[56:37] sampai
+[56:38] menggunakan teknologi untuk menggantikan
+[56:39] kita berpikir.
+[56:41] Tapi manfaatnya adalah untuk membantu
+[56:42] kita berpikir, untuk bikin pikiran kita
+[56:44] yang sebelumnya 10 jadi 100.
+[56:46] Hmm.
+[56:46] Nah, hati-hati tuh. Apalagi kalau
+[56:48] teman-teman yang
+[56:49] baru ketemu satu masalah dikit tanya AI.
+[56:51] Iya, iya.
+[56:51] dikit, eh tolong solve ini dong. Itu,
+[56:53] itu bahaya banget.
+[56:54] Nah, ini pas banget kemarin gua habis eh
+[56:56] nonton podcast-nya Alex Hormozi juga sih
+[56:57] ini yang paling terbaru by the way. Dia
+[56:59] ngomong hal yang sama.
+[57:00] Hmm.
+[57:00] Dia bilang sekarang skill yang
+[57:01] benar-benar dia mau asah dan aset
+[57:03] terbaik ini ada di otaknya.
+[57:04] Hmm.
+[57:04] Karena banyak orang sekarang yang saking
+[57:06] terlalu menggunakan AI,
+[57:07] Heeh.
+[57:08] even keputusan-keputusan besar semua
+[57:10] ditanya ke AI.
+[57:11] Hmm.
+[57:11] Yang terjadi, AI satu ngasih solusi
+[57:13] beda, dua AI yang ini beda, ini semua
+[57:15] beda-beda. Akhirnya keputusan besar itu
+[57:17] hasilnya lebih parah daripada enggak
+[57:19] pakai AI.
+[57:19] Benar.
+[57:20] Dan itu yang mengakibatkan orang di
+[57:21] zaman sekarang bukannya makin pintar
+[57:22] tapi makin bodoh.
+[57:23] Benar.
+[57:24] Makanya dia cuman tanya satu pertanyaan
+[57:26] Hmm.
+[57:26] kepada orang-orang yang menggunakan AI
+[57:27] ini. Apakah setelah kamu menggunakan AI,
+[57:29] kamu efisiensi dan lain sebagainya,
+[57:31] revenue kamu naik atau enggak?
+[57:32] Ehm.
+[57:33] Karena kan kuncinya di sana.
+[57:34] Kuncinya
+[57:34] Kalau revenue kamu tetap sama atau
+[57:35] menurun, ya berarti AI buat kamu makin
+[57:37] bodoh bukan makin maju dong.
+[57:38] Benar, benar.
+[57:39] Itu dia, makanya aku nonton kayak "Wah,
+[57:40] make sense ini orang nih ya."
+[57:42] Iya, iya, iya.
+[57:42] Karena banyak ya itu tadi ya, AI itu
+[57:45] cara prompting kita beda, sudah hasilnya
+[57:47] beda, cara nanya kita beda, sudah beda.
+[57:49] Nah, kalau kita tanya
+[57:49] keputusan-keputusan besar
+[57:51] ya makin bodoh kita. Kurang lebih kayak
+[57:53] gitu lah ya.
+[57:53] Dan yang menyeramkan AI mau jawabannya
+[57:55] salah pun dia pede.
+[57:56] Oh, iya, benar.
+[57:57] And you never know itu benar atau salah.
+[57:59] Jadi prinsip paling simpelnya trust but
+[58:01] verify. Lu boleh percaya jawaban AI tapi
+[58:03] selalu verifikasi.
+[58:04] Ehm.
+[58:06] Apalagi penipu banyak, gua baru nge-post
+[58:07] kemarin ini nipu, wah, gila, seram sih.
+[58:09] Tapi ah, ini nih ah, aku penasaran lagi.
+[58:12] Ada yang bilang bahwa nanti ke depannya
+[58:13] bank bisa dibobol loh dengan AI dan
+[58:15] crypto katanya ketika quantum masuk si
+[58:17] crypto-crypto itu bisa back to zero loh.
+[58:19] Secara teori bisa.
+[58:21] Secara teori bisa. Pas quantum dan sama
+[58:23] kemampuan AI, enggak ada yang aman lagi.
+[58:25] Iya, kan?
+[58:26] Loh, kan bank sudah pernah dibobol.
+[58:28] Ya, sekarang ini lagi di Eropa itu lagi
+[58:29] ngasih kayak newsletter ke bank-bank,
+[58:31] hati-hati loh. Ke 110 bank kalau enggak
+[58:33] salah terakhir news-nya.
+[58:33] Yang waktu itu news-nya si mitos, cloud
+[58:37] mitos.
+[58:37] Ehm, ehm.
+[58:38] Yang dia enggak sengaja nemu eh cara
+[58:40] buat ngebobol bank-bank di dunia, sistem
+[58:41] finansial di dunia gitu misalnya.
+[58:43] Wah, itu seram banget sih.
+[58:44] Bisa, cyber capability itu sangat-sangat
+[58:47] possible.
+[58:48] Yang kemarin ada ada website terkenal di
+[58:50] AI namanya hugging face.
+[58:52] Eh modelnya eh pernah open AI, tiba-tiba
+[58:55] eh memberontak terus dia nge-hack.
+[58:57] Terus gara-gara eh enggak ada AI yang
+[58:59] bisa nge-defend itu dia pakai beberapa
+[59:00] model-model China yang open weight buat
+[59:02] nge-defend.
+[59:03] Ehm.
+[59:03] lawan AI nih, baru bisa.
+[59:05] Ehm.
+[59:05] Tapi
+[59:06] enggak mungkin manusia bisa nge-defend.
+[59:08] Ehm.
+[59:09] Karena AI kan
+[59:10] tersebar di mana-mana, manusia enggak
+[59:11] bisa keep up gitu loh. Jadi the only way
+[59:13] adalah ngelawan balik dengan AI. Tapi
+[59:14] jawabannya bisa.
+[59:16] Masih bisa, cyber capability AI itu
+[59:17] menyeramkan.
+[59:18] Jadi kesimpulannya yang dari tadi kita
+[59:19] omongin adalah teman-teman harus belajar
+[59:21] lah ya.
+[59:21] Harus belajar.
+[59:22] Itu dulu paling penting. Jangan takut
+[59:23] tapi
+[59:24] belajar dulu deh.
+[59:25] Belajar deh, belajar. Mulai dari paling
+[59:26] basic, ini ini praktikal. Dari tiga itu
+[59:29] teman-teman tinggal pilih, game ini,
+[59:30] ChatGPT atau Cloud. Simple, pilih satu
+[59:31] aja. Satu aja itu. Satu aja. Oke. Dari
+[59:33] satu itu, biasain punya culture dan
+[59:35] kebiasaan untuk prompting dengan benar.
+[59:38] Hmm.
+[59:38] Jangan prompting malas.
+[59:39] Hmm.
+[59:40] Yang tadi, kasih role, kasih goal, terus
+[59:41] minta AI buat tanya balik ke kita.
+[59:43] Hmm.
+[59:43] Nah, dari udah kebiasaan prompting,
+[59:45] mulai masukin ke kerjaan sehari-hari.
+[59:48] Kalau teman-teman yang nonton,
+[59:49] kemungkinan besar knowledge worker.
+[59:50] Knowledge worker itu artinya kerjaannya
+[59:51] di depan laptop.
+[59:52] Hmm.
+[59:52] Bikin dokumen, analisa data, habis itu
+[59:54] bikin sosial media post dan lain-lain
+[59:56] gitu.
+[59:56] Hmm.
+[59:57] Pas udah mulai ke kerjaan, baru boleh
+[59:58] belajar yang lain. Baru belajar 5
+[60:00] coding, belajar apa gitu. Banyak
+[60:02] turunannya.
+[60:02] Oke. Apa mimpi Ko Raymond terhadap
+[60:04] Indonesia ke depan, Ko?
+[60:05] Gua sekarang sedih. Lagi di tahap sedih.
+[60:07] Hmm.
+[60:08] Kita ngelihat Indonesia tuh ke arah eh
+[60:10] komando style atau developmental state.
+[60:13] Artinya, negara bakal punya andil besar
+[60:15] ke ekonominya Indonesia, kepada hajat
+[60:17] rakyat Indonesia.
+[60:18] Hmm.
+[60:19] Ini udah di titik
+[60:21] eh pemerintah
+[60:22] itu bukan cuma jadi wasit atau
+[60:24] regulator, tapi turun tangan.
+[60:26] So, kalau misalnya kita bilang
+[60:27] strateginya kayak gitu, apakah salah?
+[60:29] Enggak. Banyak kok negara-negara yang
+[60:31] pemerintahnya turun tangan dan negaranya
+[60:32] jadi maju.
+[60:32] Komunis dong.
+[60:33] Bukan komunis, tapi sedikit lebih
+[60:35] otoriter.
+[60:36] Hmm.
+[60:37] Jadi, turun tangan.
+[60:38] Hmm.
+[60:38] Karena teorinya gini.
+[60:40] Kalau kita biarkan eh
+[60:43] biarkan negaranya itu berkembang dengan
+[60:44] sendirinya gitu loh misalnya.
+[60:46] Ada beberapa industri yang naik,
+[60:48] beberapa naik, dan itu random kan.
+[60:49] Hmm.
+[60:50] Sedangkan ini di titik kita enggak bisa
+[60:51] random growth. Kita ada beberapa
+[60:53] industri strategis yang harus secara
+[60:55] sengaja dinaikin.
+[60:56] Hmm.
+[60:56] Industri apa, habis itu EA, habis itu
+[60:58] apa gitu kan.
+[60:59] Tapi salah satu hal yang paling bikin
+[61:00] gua sedih tuh, apakah
+[61:03] kita punya waktu yang cukup dan punya
+[61:08] boleh enggak ya di sini? Pejabat yang
+[61:09] cukup kompeten untuk melaksanakan itu.
+[61:12] Hmm.
+[61:12] Karena keputusan ini tuh kayak enggak
+[61:14] bisa diputar balik. Kalau seandainya
+[61:16] jadi developmental state
+[61:17] Hmm.
+[61:18] dan komando
+[61:18] Hmm.
+[61:19] dan ternyata keputusannya salah
+[61:20] Hmm.
+[61:20] wah
+[61:20] Hancur kita.
+[61:21] Enggak bisa, enggak bisa putar balik
+[61:22] loh. Literally
+[61:23] ya sudah mundur-mundur,
+[61:25] sudah enggak bisa maju lagi karena ini
+[61:27] satu-satunya momen di mana kita harus
+[61:29] play catch up
+[61:30] atau
+[61:32] bye bye. Dan ya berdoa Bro, gue cuma
+[61:34] bisa berdoa itu doang.
+[61:35] Tapi bukannya ada yang ngomong juga
+[61:36] kalau ini terjadi di satu dunia bukan
+[61:38] cuma di Indonesia.
+[61:40] Situasi seperti ini ekonominya ya, semua
+[61:42] juga lagi ini
+[61:43] susah gitu loh di mana-mana.
+[61:45] Kalau secara balapan iya.
+[61:47] Tapi Indonesia punya masalah yang
+[61:51] uniklah dibanding negara. Sebenarnya
+[61:52] semua negara masalahnya unik.
+[61:54] Kalau ngejar-ngejaran iya semuanya
+[61:55] ngejar-ngejaran, tapi
+[61:57] the thing is
+[61:58] Indonesia itu bukan kayak negara yang
+[62:00] enggak punya duit, bukan negara yang
+[62:02] enggak kaya, kita tuh kaya secara sumber
+[62:04] daya alam, secara resources, secara apa
+[62:05] gitu loh.
+[62:07] Cuma
+[62:08] mismanage saja.
+[62:10] Dan mismanagement di era sekarang sampai
+[62:13] 10 tahun ke depan sampai 20 tahun ke
+[62:14] depan itu tuh enggak bisa diputar balik.
+[62:17] Sampai 20 tahun ke depan?
+[62:18] Maksimal 10 menurut gue sih.
+[62:19] Sampai 10 tahun ke depan. Jadi kalau 10
+[62:21] tahun ke depan you make a lot of
+[62:22] mistakes sudah enggak bisa diputar
+[62:23] balik, sudah tertinggal.
+[62:24] Wow.
+[62:25] Nah itu
+[62:26] harapan gue sih ya beberapa budget ini
+[62:28] kan gue lihat ada budget-budget
+[62:29] kementerian ini banyak nih.
+[62:31] Kok enggak ada yang
+[62:33] pendidikan lebih gede, AI lebih gede
+[62:35] atau apa lebih gede gitu loh. Nah ya
+[62:38] sudah sekarang harapannya
+[62:40] semoga
+[62:41] Pak Prabowo
+[62:42] lakukan yang terbaik untuk pemerintah
+[62:44] kita. Positif kan gue di podcast orang.
+[62:47] Ya pokoknya harapannya kita mau yang
+[62:48] terbaiklah buat Indonesia kok ya. Apa
+[62:50] yang kita sampaikan di sini juga untuk
+[62:51] mengedukasi masyarakat biar lebih pintar
+[62:53] kok. Kita lakukan ini untuk free ini
+[62:55] edukasi free loh untuk teman-teman
+[62:56] semua. Kita enggak ada berharap apa-apa
+[62:59] selain Indonesia lebih baik sih.
+[63:00] Iya iya iya iya belajar AI.
+[63:02] Thank you. Itu akhir gue itu.
+[63:04] [musik]
+[63:10] [musik]

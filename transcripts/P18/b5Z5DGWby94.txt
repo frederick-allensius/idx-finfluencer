@@ -1,0 +1,560 @@
+# Strategi Trading Saham Supply & Demand | Kelas Trading SKS Hari ke-25
+# https://www.youtube.com/watch?v=b5Z5DGWby94
+# influencer: andy_senjaya
+# transcript: auto (id), retrieved 2026-10-18T12:26:54.766122+00:00
+
+[00:00] pasti kamu pernah dengar tentang
+[00:01] strategi trading supply and demand kalau
+[00:03] kamu pengen tahu bagaimana cara trading
+[00:05] saham dengan strategi supply and demand
+[00:08] tonton video ini sampai habis let's go
+[00:14] house materinya apa kabar balik lagi
+[00:15] sama saya Handy Senjaya Selamat datang
+[00:17] di kelas trading si Koko saham hari
+[00:19] ke-25 di hari ke-24 saya udah janji
+[00:22] untuk membahas strategi trading supply
+[00:24] and demand di kelas trading hari ini
+[00:26] materi hari ini masih merupakan materi
+[00:28] lanjutan dari kelas SKS hari ke-24 yang
+[00:31] membahas indikator mahal untuk
+[00:34] menentukan area supply and demand di
+[00:36] video kali ini kita akan kupas lebih
+[00:38] dalam lagi tentang supply and demand
+[00:40] supaya setelah kamu selesai belajar di
+[00:42] video kelas trading si Koko saham hari
+[00:44] ke-25 ini kamu bakal mengerti dan bisa
+[00:47] tahu kapan waktu yang tepat untuk
+[00:48] membeli dan menjual sebuah saham jadi
+[00:51] langsung aja enggak perlu pakai
+[00:52] lama-lama tapi sebelum kita bahas
+[00:54] Seperti biasa saya mau ajak teman-teman
+[00:55] untuk subscribe dulu di channel ini buat
+[00:57] yang belum subscribe bantu saya untuk
+[00:59] mengembangkan channel ini agar dapat
+[01:00] bermanfaat untuk masyarakat Indonesia
+[01:02] dengan kalian berlangganan di channel
+[01:04] ini saya akan membantu kalian untuk
+[01:05] menjadi Smart trader dan pastinya
+[01:07] langganan ini gratis jangan lupa
+[01:09] Nyalakan juga lonceng notifikasinya biar
+[01:11] kamu enggak lupa dan ketinggalan
+[01:12] kelas-kelas trading selanjutnya dari
+[01:14] saya terima kasih untuk support kamu
+[01:16] sejauh ini karena sangat berarti buat
+[01:18] saya oke langsung kita mulai kelas hari
+[01:20] ini
+[01:21] [Musik]
+[01:23] dalam ekonomi supply adalah penawaran
+[01:25] suatu barang di market pelaku dalam hal
+[01:28] ini adalah seller sedangkan demand
+[01:30] adalah permintaan suatu barang di market
+[01:33] pelaku dalam hal ini adalah buyer ketika
+[01:36] supply and demand bertemu maka
+[01:38] terbentuklah transaksi di suatu harga
+[01:40] Oleh karena itu pergerakan harga pada
+[01:43] umumnya itu bisa naik dan turun akibat
+[01:46] dari permintaan dan penawaran di pasar
+[01:48] Lalu bagaimana suplai ending Man bekerja
+[01:51] di dalam pergerakan harga saham
+[01:56] di sekolah dulu kita belajar apabila
+[01:58] permintaan itu lebih tinggi daripada
+[02:00] penawaran atau demand lebih tinggi
+[02:03] daripada supply maka harga akan
+[02:04] cenderung naik sedangkan apabila
+[02:06] penawaran itu lebih tinggi daripada
+[02:09] permintaan atau supplynya itu lebih
+[02:11] tinggi daripada demand maka harga akan
+[02:13] cenderung turun ini merupakan hukum
+[02:15] ekonomi pada dasarnya hal ini juga yang
+[02:17] akan kita pelajari di market sehingga
+[02:19] kita dapat melihat potensi pergerakan
+[02:21] harga saham ke depannya dengan
+[02:23] menentukan area supply and demand pada
+[02:26] sebuah grafik saham lalu apa sih tujuan
+[02:29] menentukan area tersebut
+[02:33] area supply and demand merupakan sebuah
+[02:35] area Dimana terjadinya keseimbangan
+[02:37] antara buyer dan seller di masa lalu
+[02:40] sebelum salah satunya itu lebih dominan
+[02:42] dan menyebabkan harganya naik atau malah
+[02:45] turun dari area tersebut area supply itu
+[02:48] bisa kita temukan di atas harga
+[02:50] terakhirnya sedangkan area demand itu
+[02:52] biasanya kita bisa temukan di bawah
+[02:55] harga terakhirnya fungsi dari area
+[02:57] supply and demance sebenarnya mirip
+[02:59] dengan support dan Resistance di mana
+[03:01] harganya berpotensi untuk berhenti naik
+[03:02] atau berhenti turun kemudian berbalik
+[03:05] arah untuk trading saham Biasanya kita
+[03:07] akan fokus mencari demand area sebagai
+[03:10] area yang ideal untuk melakukan
+[03:11] pembelian saham sedangkan area supply
+[03:14] atau area yang ada di atas Biasanya kita
+[03:16] gunakan untuk melakukan yang namanya
+[03:18] packing profit kita akan langsung aja
+[03:20] jump to the chart untuk belajar mencari
+[03:22] area supply edimen dan strategi
+[03:24] trading-nya Seperti apa let's go
+[03:26] [Musik]
+[03:29] jadi langsung aja kita lihat biasanya
+[03:31] pada umumnya pergerakan harga itu ketika
+[03:34] dia trending harga sahamnya bergerak
+[03:36] naik ke atas kemudian di suatu waktu
+[03:39] sempat atau seringkali terjadi yang
+[03:41] namanya pemberhentian sementara yang
+[03:43] pergerakannya kurang lebih seperti ini
+[03:45] lalu dia Breakout lagi naik ke atas atau
+[03:48] bergerak lagi naik ke atas Nah di sini
+[03:50] kita mau coba pelajari pola tersebut ini
+[03:52] saya akan coba untuk namain area 1 di
+[03:55] sebelah sini kemudian kita lihat di sini
+[03:57] ada sebuah area di mana harganya
+[03:59] mondar-mandir atau bolak-balik aja di
+[04:01] area tersebut kurang lebih di sini jadi
+[04:03] di sini saya akan tulis ini area kedua
+[04:06] Nah kita akan bahas apa bedanya dua area
+[04:09] tersebut jadi area pertama ini ketika
+[04:10] harganya naik dari bawah ke atas itu
+[04:13] impulsif tanpa adanya pemberhentian Nah
+[04:16] bisa kita lihat bahwa di area tersebut
+[04:17] itu sifatnya impulsif naik ke atas atau
+[04:20] kita bisa sebut juga dengan rally nah
+[04:22] bedanya di area kedua di sini
+[04:24] pergerakannya itu cenderung korektif
+[04:26] atau di sini Kita bisa bilang dia
+[04:29] membentuk sebuah base ke kanan Nah kalau
+[04:31] kita perhatikan di area 1 di sebelah
+[04:33] sini apa yang sebenarnya terjadi atau
+[04:36] Kenapa tiba-tiba pergerakan harganya
+[04:37] bisa impulsif atau rally dari bawah naik
+[04:40] ke atas tanpa adanya suatu halangan
+[04:42] tertentu jadi di sini kalau kita
+[04:43] perhatikan itu demandnya jauh lebih
+[04:46] besar atau lebih tinggi tingkatnya
+[04:48] daripada supplynya sehingga yang terjadi
+[04:51] adalah pergerakannya bisa naik ke atas
+[04:53] atau seperti yang tadi kita sempat bahas
+[04:55] di mana demand itu lebih tinggi Maka
+[04:57] harganya akan cenderung naik Apabila
+[04:59] suplainya lebih terbatas Nah di sini
+[05:02] juga kita bisa lihat di area 2 yang
+[05:04] terjadi ketika harganya malah tidak naik
+[05:07] atau tidak turun atau hanya bergerak di
+[05:09] sebuah range tertentu aja ini
+[05:10] mengindikasi bahwa Tingkat demand-nya
+[05:13] atau permintaannya itu sebenarnya sama
+[05:15] dengan tingkat permintaan supply jadi di
+[05:18] area tersebut bisa dibilang area Balance
+[05:20] atau area yang di mana demand sama
+[05:22] supply-nya itu sama kuatnya atau sama
+[05:24] banyaknya Nah di sini juga kita bisa
+[05:26] lihat bahwa area tersebut kita bisa
+[05:28] bilang area Balance atau kalau secara
+[05:31] ekonomi kita sebut dengan area
+[05:33] equilibrium Nah apa yang terjadi di area
+[05:35] pertama itu kita bisa lihat atau kita
+[05:37] bisa simpulkan bahwa ini merupakan
+[05:39] sebuah area in Balance jadi ini adalah
+[05:42] sifat-sifatnya atau ini adalah ciri-ciri
+[05:44] dari sebuah pergerakan harga saham kalau
+[05:47] kita lihat dari point of view supply and
+[05:50] demand sekarang pertanyaannya adalah apa
+[05:52] yang terjadi di area ketiga atau area
+[05:55] yang ada di sebelah sini ketika harganya
+[05:57] berhasil naik lagi dari area base yang
+[06:01] ada di area 2 di sini coba silahkan
+[06:03] tebak dulu silakan dijawab
+[06:07] kalau kamu menjawabnya sama dengan area
+[06:09] pertama itu bener banget jadi area
+[06:11] ketiga ini adalah area di mana harganya
+[06:13] kembali rally ke atas meninggalkan area
+[06:16] Balance yang sebelumnya atau di area
+[06:18] kedua karena demandnya itu masih lebih
+[06:21] tinggi daripada penawarannya atau
+[06:23] daripada supplynya sehingga harganya
+[06:25] kembali naik ke atas Nah di sini
+[06:27] teman-teman kalau kita perhatikan sebuah
+[06:29] struktur pergerakan tersebut itu kita
+[06:31] biasanya juga sebut dengan yang namanya
+[06:33] rally base rally jadi ini adalah sebuah
+[06:36] struktur pergerakan harga yang
+[06:38] sebenarnya sering banget kita suka lihat
+[06:40] di market pertanyaannya tadi balik lagi
+[06:42] di mana sih area demand-nya nah area
+[06:46] demand-nya itu merupakan area kedua Jadi
+[06:48] sebenarnya di sini itu merupakan area
+[06:51] demand nah lalu apa sih fungsinya area
+[06:54] dimensi di sebelah sini jadi area
+[06:56] dimensi ini setelah kita ketahui apabila
+[06:58] harganya ternyata kembali turun atau
+[07:00] terkoreksi itu ada potensi bahwa
+[07:03] harganya akan melakukan yang namanya
+[07:05] reversal atau kembali ke bawah kemudian
+[07:07] dia Bounce back ke atas lagi Jadi di
+[07:11] area di main ini sebenarnya adalah area
+[07:13] yang potensial banget untuk kita
+[07:14] melakukan yang namanya buy on weakness
+[07:16] Kenapa ini bisa terjadi karena kita tahu
+[07:18] secara historical di area demand ini
+[07:20] terjadi equilibrium atau balance antara
+[07:23] buyer dan seller sehingga ketika
+[07:25] harganya kembali naik ke atas Terus
+[07:27] harganya turun lagi ke bawah kita bisa
+[07:29] simpulkan di harga tersebut atau di area
+[07:31] demand tersebut ada buying power yang
+[07:33] banyak kenapa bisa dilihat seperti itu
+[07:35] karena sebelumnya di area kedua atau di
+[07:38] area harga sebelumnya di sebelah sini
+[07:39] itu harganya berhasil Breakout daripada
+[07:41] area base tersebut artinya ada demand
+[07:44] yang cukup tinggi untuk membuat harganya
+[07:46] naik ke atas ke level permintaan yang
+[07:48] selanjutnya Oleh karena itu kita bisa
+[07:50] melakukan yang namanya by on weakness di
+[07:52] area demand di sebelah sini nah
+[07:54] teman-teman juga perlu perhatikan nanti
+[07:56] kalau misalkan ada pergerakan harga yang
+[07:57] kurang lebih seperti ini ketika dia naik
+[07:59] impulsif naik ke atas tiba-tiba sempat
+[08:01] terkoreksi sedikit kemudian dia akan
+[08:03] lanjut lagi naik ke atas ini juga bisa
+[08:05] kita identifikasi kasih sebagai area
+[08:08] demand kenapa seperti itu karena kita
+[08:09] tahu di sini ada tekanan daripada supply
+[08:11] tapi harganya berhasil kembali naik ke
+[08:13] atas sehingga di sini juga merupakan
+[08:15] area demand jadi apabila harganya bisa
+[08:18] turun lagi ke bawah atau koreksi lagi
+[08:19] turun ke bawah Dia ada potensi untuk
+[08:21] reversal naik lagi ke atas Nanti kita
+[08:23] akan lihat contohnya Tapi kita akan coba
+[08:25] lihat dulu skenario di mana mencari area
+[08:28] supply jadi untuk skenario mencari area
+[08:30] supply itu sebenarnya sama kurang lebih
+[08:31] dengan area demand kadang-kadang kalau
+[08:33] kita lihat ada sebuah harga yang
+[08:35] melakukan penurunan sangat signifikan ke
+[08:37] bawah kemudian dia sempat konsolidasi
+[08:40] dulu atau sempat membentuk base kecil di
+[08:42] sebelah sini kemudian dia kembali Turun
+[08:44] ke bawah di area tersebut ini kita bisa
+[08:46] lihat bahwa ini merupakan area supply
+[08:49] atau kebalikan daripada area demand di
+[08:52] mana harganya atau area supply ini ada
+[08:54] di atas harga terakhirnya kalau harga
+[08:57] terakhirnya ada di sebelah sini jadi
+[08:59] kalau kita lihat di sini adalah area 1
+[09:01] nah area 1 ini dia sifatnya adalah
+[09:03] impulsif juga tapi dia drop ke bawah
+[09:06] kemudian kemudian ini merupakan area di
+[09:08] mana supply itu lebih dominan atau lebih
+[09:11] besar daripada demandnya atau level
+[09:13] demandnya di sebelah sini kemudian yang
+[09:16] terakhir di sini adalah level imbalance
+[09:18] jadi nggak balance antara supaya and
+[09:20] dimensi sehingga harganya drop dari atas
+[09:22] ke bawah atau harganya jatuh dari atas
+[09:24] ke bawah nah di area supply di sebelah
+[09:26] sini itu kita bisa identifikasi bahwa
+[09:29] ini merupakan area kedua dan sifatnya
+[09:31] itu adalah correction atau corrective di
+[09:34] sini dia membentuk yang namanya base dan
+[09:36] yang terjadi di sini adalah supply sama
+[09:39] dengan Demon jadi dia ketemu satu level
+[09:41] harga di mana Di level harga segitu itu
+[09:43] demand mulai banyak atau mulai ada
+[09:45] banyak orang yang ingin membeli di harga
+[09:47] yang sudah terbilang murah dan di sini
+[09:49] sifatnya adalah Balance atau equilibrium
+[09:52] jadi ini kurang lebih sifat daripada
+[09:55] pergerakan harga melihat area supply and
+[09:58] demand kemudian kalau kita lihat ketika
+[10:00] harganya bergerak rangging seperti ini
+[10:02] dan ternyata supply-nya lebih dominan
+[10:04] daripada di man-nya harganya datang
+[10:07] kembali Turun ke bawah mencari harga
+[10:09] yang lebih murah lagi di area bawah tapi
+[10:11] scannernya juga bisa berbalik apabila
+[10:13] dia membentuk base di sebelah sini
+[10:15] Tetapi demandnya malah lebih dominan
+[10:18] atau lebih besar daripada area supply
+[10:20] maka yang terjadi adalah harganya akan
+[10:21] kembali naik ke atas lagi kenapa karena
+[10:24] permintaan lebih tinggi dari penawaran
+[10:25] artinya harganya akan bergerak naik
+[10:28] sehingga apabila skenarionya seperti ini
+[10:30] maka kita sebut dengan area demand bukan
+[10:33] lagi area supply Nah kalau kita tahu di
+[10:35] sini adalah area supply biasanya yang
+[10:37] terjadi adalah ketika harganya rebound
+[10:41] naik ke atas ketika dia ketemu lagi area
+[10:43] supply dia akan reject ke bawah lagi
+[10:45] atau akan melanjutkan penurunannya
+[10:47] karena area supply di sini fungsinya itu
+[10:49] bisa jadi sebagai area pembalikan harga
+[10:52] Kemudian untuk skenario selanjutnya kita
+[10:54] juga bisa lihat bahwa Apabila ada
+[10:56] penurunan signifikan kemudian sempat ada
+[10:59] penolakan sedikit dan turun lagi
+[11:01] dilanjutkan turun lagi nah biasanya Ini
+[11:03] kalau misalkan kita identifikasi di time
+[11:06] frame yang lebih besar besar skenario
+[11:07] yang ada di sini itu bakal terlihat
+[11:09] seperti ini kurang lebih jadi kalau
+[11:11] misalkan di lower time framenya for
+[11:13] example di time frame daily itu kurang
+[11:15] lebih berbentuknya seperti ini Tapi
+[11:17] nanti kalau kita coba lihat di weekly
+[11:19] time frame Itu akan terbentuknya seperti
+[11:21] ini dan ini juga bisa Consider S area
+[11:24] supply nah sampai sini jangan lupa untuk
+[11:25] dicatat semua informasi yang tadi saya
+[11:27] berikan biar sebentar lagi kalau kita
+[11:29] lihat ke dalam chart kita bisa tahu di
+[11:32] mana sih area supply and demand dan kita
+[11:34] akan langsung aja Cari area supply and
+[11:36] demand langsung di beberapa saham yang
+[11:38] akan kita bahas Semoga ini bisa lebih
+[11:39] practical dan kamu bisa lebih memahami
+[11:41] lagi dan mengerti lagi tentang materi
+[11:43] supply and demand di kelas trading hari
+[11:45] ini jadi saya akan langsung buka aja di
+[11:47] sini ada chart daripada ihsg dan saya
+[11:50] buka ini di time frame quickly jadi
+[11:53] kalau kita lihat di time frame weeklis
+[11:54] secara sekilas kita bisa lihat ini
+[11:56] bergerak masih tren naik ke atas dan
+[11:58] Sekarang kita akan coba untuk melihat
+[11:59] dan mencari di mana area di man atau
+[12:01] supply itu berada Oke kita akan mulai
+[12:03] dari bawah di sini dan kalau kita coba
+[12:05] perhatikan pergerakannya ini ketika dia
+[12:08] reject daripada bottom dia naik ke atas
+[12:10] di sini dia membuat yang namanya
+[12:11] konsolidasi kemudian dia Breakout lagi
+[12:13] naik ke atas di area sini ini merupakan
+[12:15] area kedua yang tadi kita bahas atau
+[12:17] area demand jadi ini kita bisa floating
+[12:19] sebenarnya sebagai area demand di mana
+[12:22] di sini merupakan area balance antara
+[12:23] Demand dan supply Nah kalau misalkan
+[12:25] Saya pribadi untuk lebih akurat lagi
+[12:28] memetakan area supply and demand
+[12:30] biasanya cara yang saya gunakan adalah
+[12:31] Saya akan ambil candlestick penurunan
+[12:33] yang terakhir sebelum dia impulsif naik
+[12:35] ke atas itu di sebelah sini kurang lebih
+[12:37] ini ada candlestick-nya saya akan tarik
+[12:39] areanya itu dari Open price sampai ke
+[12:42] bawah jadi kurang lebih seperti ini dan
+[12:44] saya akan tarik ke kanan itu akan
+[12:46] menjadi area demand yang saya floating
+[12:48] saat ini kalau kita perhatikan ini di
+[12:50] weekly time frame tapi kalau kita mau
+[12:52] coba untuk zoom in nanti ke daily time
+[12:54] frame ini ada pergerakan naik kemudian
+[12:56] ada koreksi turun di sebelah sini
+[12:58] kemudian naik lagi sehingga di sini juga
+[13:00] kita bisa floating area demand-nya Saya
+[13:02] akan ambil candlestick yang warna merah
+[13:04] di sini saya akan tarik dari
+[13:06] ke area paling bawah dan ini akan
+[13:09] menjadi area demand atau dimension yang
+[13:11] kita punya atau yang kita floating
+[13:13] sehingga ketika harganya naik ke atas
+[13:16] kemudian dia kembali koreksi turun ke
+[13:18] area demand dia sanggup untuk melakukan
+[13:20] yang namanya reversal dan harganya
+[13:22] kembali naik ke atas nah ini kurang
+[13:24] lebih merupakan floating area dimensi
+[13:26] nah kemudian next kita akan coba lihat
+[13:28] lagi dan kita akan coba mencari lagi
+[13:30] area di menzone selanjutnya Nah di sini
+[13:33] juga teman-teman perhatikan di sini
+[13:34] memang merupakan area support tapi di
+[13:37] area support itu juga sebenarnya
+[13:38] terdapat area demand jadi yang mungkin
+[13:41] nanti kalau di zoom in ke daily time
+[13:43] frame di sini kita bisa lihat ada area
+[13:44] demand di bawah sehingga ketika harganya
+[13:46] ban Specs naik ke atas kemudian dia
+[13:48] turun lagi ke area demand dia akan naik
+[13:51] lagi ke atas sini Jadi kurang lebih
+[13:53] seperti itu kemudian kalau kita
+[13:54] perhatikan di sini ketika dia naik
+[13:56] kemudian turun naik lagi turun lagi
+[13:58] kemudian naik lagi teman-teman
+[14:00] perhatikan penurunan di sini ini
+[14:02] sebenarnya dia sifatnya membuat sebuah
+[14:04] base Dan ini juga kita bisa floating
+[14:07] sebagai area demand jadi sementara kita
+[14:09] bisa lihat di sini adalah area di
+[14:11] menzone nah teman-teman perhatikan
+[14:12] pergerakannya ketika dia naik impulsive
+[14:15] di sini dia membentuk correction atau
+[14:17] konsolidasi di sebelah sini berbentuk
+[14:19] base kemudian dia Breakout lagi nah
+[14:21] sesuai dengan contoh yang sebelumnya
+[14:22] kita udah bahas bahwa di sini itu
+[14:25] merupakan area nomor 2 yang tadi kita
+[14:27] sempat bahas Artinya kita bisa lihat dan
+[14:30] pantau sejarahnya ihsg itu pernah ada di
+[14:33] titik di mana Demand dan supply itu
+[14:35] seimbang sehingga pergerakannya
+[14:37] cenderung secara harga itu bergerak di
+[14:40] area tertentu aja Dan kalau kita
+[14:41] perhatikan kita sudah proating di sini
+[14:43] sebagai area demand di wikuit timeframe
+[14:46] dan kalau kita perhatikan pergerakan
+[14:47] ihsg sampai hari ini harganya berhasil
+[14:50] tertahan di atas area demand beberapa
+[14:52] kali jadi kalau kita perhatikan Nah di
+[14:54] sini adalah area demand yang menjaga
+[14:56] penurunan daripada ihsg dan area
+[14:59] supply-nya di mana tentu saja di area
+[15:01] atas kurang lebih di area sini ini kita
+[15:03] bisa floating juga sebagai area supply
+[15:05] zone gitu ya jadi ini memang
+[15:06] pergerakannya saat ini ihsg itu bergerak
+[15:09] diantara area demand di bawah dan supply
+[15:12] di atas Jadi kalau misalkan kita lihat
+[15:14] di sini ada reversal atau rejection di
+[15:16] area di menzone itu artinya harganya
+[15:18] most likely akan continue pergerakannya
+[15:21] naik ke atas itulah analisis simpel dan
+[15:23] bagaimana cara kita menggunakan area
+[15:26] supaya ending itu sebagai area yang
+[15:28] ideal untuk melihat pergerakannya turun
+[15:30] kemudian stop kemudian dia balik arah
+[15:32] naik ke atas sehingga kita bisa
+[15:33] melakukan yang namanya by on weakness di
+[15:36] area demand untuk area supply tentu saja
+[15:38] kita bisa lihat di sekitar sini jadi
+[15:40] ketika ihsg-nya itu udah mulai naik lagi
+[15:43] ke area supply zone di atas sini Kita
+[15:45] perlu untuk perhatikan Apabila ada
+[15:47] rejection di area supply Artinya kita
+[15:49] sudah harus melakukan taking profit
+[15:51] ketika kita membeli di area di manzone
+[15:53] Nah kalau kita lihat secara historical
+[15:54] lagi teman-teman di sini bisa dilihat
+[15:56] juga gimana sebelumnya di sini juga ada
+[15:58] area supply ketika harganya naik ke atas
+[16:01] masuk ke area supply harganya cenderung
+[16:03] untuk melakukan yang namanya koreksi
+[16:05] Turun ke bawah jadi Jadi kurang lebih
+[16:06] seperti itu nah saya akan kasih contoh
+[16:08] cepet aja satu lagi di saham Astra jadi
+[16:11] di sini juga sebenarnya kita bisa lihat
+[16:12] area supply dengan jauh lebih clear lagi
+[16:15] nah kalau kita lihat di sebelah sini dia
+[16:17] membentuk yang namanya base di area
+[16:19] bawah jadi ketika dia drop kemudian dia
+[16:21] sempat konsolidasi ini kurang lebih
+[16:22] sekitar 4 minggu di bawah kemudian dia
+[16:24] kembali impulsif naik ke atas atau
+[16:26] melakukan rally lagi naik ke atas
+[16:28] sehingga di area di bawah sini itu
+[16:31] sebenarnya kita bisa floating sebagai
+[16:33] area demand atau dimension kurang lebih
+[16:36] di sebelah sini ada di manzone jadi
+[16:37] ketika harganya kembali Turun ke bawah
+[16:40] kalau kita lihat harganya kembali
+[16:41] terkoreksi ke bawah ke area di manzone
+[16:44] dia berhasil untuk naik lagi ke atas nah
+[16:46] lalu long the way dari kenaikan di sini
+[16:48] kita bisa lihat juga di sini ada sedikit
+[16:50] koreksi atau penolakan dulu ke bawah
+[16:53] kemudian dia naik lagi ke atas sehingga
+[16:55] kalau kita perhatikan di area sini ada
+[16:57] satu baris candlestick yang terlihat
+[16:59] sehingga kita bisa floating baris
+[17:01] candlestick di sini sampai ke bawah sini
+[17:03] ini sebagai area di man sehingga kalau
+[17:06] kita perhatikan di sini teman-teman
+[17:07] harganya kembali naik ke atas dan ketika
+[17:09] turun harganya reject dan impulsif lagi
+[17:12] naik ke atas jadi area di main di sini
+[17:15] itu bisa banget kita gunakan sebagai
+[17:16] area beli atau by on weakness stop
+[17:19] loss-nya itu kita bisa floating di bawah
+[17:22] area demand atau di bawah swing low yang
+[17:24] ada di sini Nah di sini kita bisa
+[17:26] gunakan sebagai area stop loss dan kalau
+[17:29] kita perhatikan lagi sebenarnya di
+[17:30] sebelah sini ini juga ada area demand
+[17:33] tapi ternyata tidak semua area demand
+[17:36] itu akan serta-merta membuat harganya
+[17:38] akan otomatis naik ke atas tidak tapi
+[17:40] kalau misalkan harganya itu diyakini
+[17:42] oleh banyak atau mayoritas orang bahwa
+[17:44] ini udah murah dan mereka ingin mulai
+[17:46] membeli lagi atau permintaannya mulai
+[17:48] naik lagi baru harganya akan mulai
+[17:50] reject atau reversal jadi kalau kita
+[17:52] lihat di sini area Demand dan ketika
+[17:54] harganya mulai turun ke bawah memang di
+[17:56] sini ada sedikit permintaan kalau kita
+[17:58] lihat ada rejection lagi naik ke atas
+[17:59] kemudian dia turun lagi ke bawah ke
+[18:01] level dimensi yang lebih rendah lagi
+[18:03] baru dia terlihat ada rejection dan ke
+[18:06] atas kalau saya lihat di sini Asi ada
+[18:08] potensi dia akan kembali lagi ke area
+[18:11] suplainya lagi atau area atasnya lagi
+[18:13] kurang lebih di sini untuk supply zone
+[18:16] yang terdekat kalau teman-teman lihat
+[18:17] ada di area sini jadi kalau kita lihat
+[18:19] ada penurunan kemudian sedikit stop jadi
+[18:22] naik ke atas penolakan kemudian turun
+[18:24] lagi ke bawah maka di sini kita bisa
+[18:25] identifikasi sebagai area supply jadi
+[18:28] ini adalah area supply dan bagaimana
+[18:30] cara saya menarik area supply yang ada
+[18:32] di sini Nah di sini dari Open saya tarik
+[18:34] ke swing Khayangan di atas maka ini
+[18:35] menjadi area supply zone sehingga
+[18:38] apabila teman-teman ada yang punya saham
+[18:40] asli dari bawah sini udah beli di area
+[18:42] di menzone bisa Consider untuk taking
+[18:44] profit Apabila ada rejection di area
+[18:46] supply di atas sini tapi overall secara
+[18:49] weekly ini trend-nya masih uptrend
+[18:51] sehingga masih bisa supply zone ini
+[18:53] kembali naik lagi ke level yang lebih
+[18:54] tinggi lagi di atas ini Jadi ini kurang
+[18:56] lebih bagaimana kita menggunakan
+[18:58] strategi trading supply and demand untuk
+[19:00] mendapatkan Cuan di pasar saham dan
+[19:03] semoga bermanfaat hari ini kamu udah
+[19:05] belajar banyak tentang supply and demand
+[19:07] di kelas trading SKS hari ke-25 Jangan
+[19:10] lupa tetap padukan strategi tersebut
+[19:11] dengan elemen analisis yang lainnya
+[19:13] untuk mendapatkan hasil trading yang
+[19:15] maksimal kalau ada pertanyaan seputar
+[19:17] kelas trading hari ini boleh banget
+[19:19] silahkan tanyakan di kolom komen di
+[19:21] bawah saya akan bantu jawab semaksimal
+[19:23] mungkin kamu juga Boleh request next
+[19:25] kita mau bahas tentang apa di kelas
+[19:27] trading hari ke-26 bisa langsung tulis
+[19:29] aja di kolom komen buat yang belum
+[19:31] subscribe Ayo buruan subscribe sekarang
+[19:33] dan Nyalakan lonceng notifikasinya biar
+[19:35] enggak ketinggalan kelas-kelas trading
+[19:36] selanjutnya kalau kamu penasaran tentang
+[19:38] analisis saham saya Silahkan join
+[19:40] channel telegram free dan link-nya ada
+[19:42] di deskripsi share ke teman-temanmu juga
+[19:45] Biar mereka bisa mendapatkan ilmu di
+[19:46] kelas trading ini jangan lupa indikator
+[19:49] mahal untuk mencari area supply demand
+[19:51] itu videonya di sebelah sini dan di sini
+[19:53] juga tonton untuk curi ilmu trading
+[19:55] lainnya Akhir kata Thanks for watching
+[19:57] jangan lupa bersyukur hari ini Nama saya
+[19:58] Andi Senjaya biar Smart trader salam
+[20:00] cuano
+[20:03] [Musik]

@@ -1,0 +1,51 @@
+{
+  "thresholds": {
+    "min_views": 10000,
+    "eligible_min_videos": 10,
+    "market_terms_per_1k": 3.0
+  },
+  "n_tracker": 1872,
+  "n_pulled": 1654,
+  "n_pulled_views_missing": 0,
+  "n_pulled_about_equities": 1599,
+  "n_eligible_persons_now": 12,
+  "n_eligible_persons_if_all_review_included": 14,
+  "not_eligible_now": [
+    "P11",
+    "P17",
+    "P15",
+    "P16",
+    "P18",
+    "P14",
+    "P20",
+    "P22",
+    "P19",
+    "P24",
+    "P25",
+    "P27",
+    "P26",
+    "P21",
+    "P23"
+  ],
+  "concentration": {
+    "n_influencers": 24,
+    "top1": "P1",
+    "top1_share": 0.4455864570737606,
+    "top3_share": 0.6475211608222491,
+    "effective_number_of_influencers": 4.279410706520208,
+    "gini": 0.7252619911326078,
+    "n_influencers_with_under_25_videos": 11
+  },
+  "study_period": {
+    "window": [
+      "2024-01-01",
+      "2026-10-25"
+    ],
+    "weeks": 147,
+    "share_weeks_with_video": 1.0,
+    "median_videos_per_week": 11.0,
+    "median_influencers_per_week": 5.0,
+    "videos_in_window": 1627
+  },
+  "own_channel_share": 0.6952841596130592
+}

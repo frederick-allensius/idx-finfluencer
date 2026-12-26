@@ -1,0 +1,111 @@
+# Apa Bedanya Pajak Saham Indo vs Saham Amerika?
+# https://www.youtube.com/watch?v=0HHFYqeO0wE
+# channel: Ellen May | published: 2026-06-12T08:06:26Z | influencer: Ellen May
+# transcript: auto (id), retrieved 2026-11-13
+
+[00:00] Hai, I'm Traders. Berapa banyak dari
+[00:02] kamu yang langsung mundur saat mendengar
+[00:04] kata pajak?
+[00:06] Mungkin ini juga yang membuat banyak
+[00:08] orang masih ragu mulai trading saham
+[00:10] Amerika. Ada yang bilang pajaknya ribet,
+[00:13] lapornya susah, bahkan ada yang takut
+[00:16] keuntungannya jadi berkurang banyak
+[00:18] karena pajak.
+[00:19] Gimana faktanya? Tonton sampai habis dan
+[00:22] jangan lupa subscribe.
+[00:37] Kalau di saham Indonesia, sistemnya
+[00:40] setiap kali kita menjual saham ada PPH
+[00:43] final sebesar 0,1%
+[00:46] dari nilai penjualan yang dipotong
+[00:48] otomatis oleh sekuritas. Nah, saham
+[00:51] Amerika berbeda. Keuntungan dari saham
+[00:54] Amerika jadi bagian dari penghasilan
+[00:57] yang perlu dilaporkan dalam SPT tahunan.
+[01:00] Atau disebut juga pajak progresif.
+[01:04] Begitu mendengar kalimat ini, biasanya
+[01:06] banyak orang langsung berpikir,
+[01:08] Wah, berarti semakin sering trading
+[01:11] pajaknya makin besar dong.
+[01:13] Jawabannya belum tentu. Karena
+[01:16] sebenarnya pajak tidak dihitung dari
+[01:18] jumlah transaksi yang kita lakukan.
+[01:21] Misalnya dalam satu tahun kamu aktif
+[01:24] bertransaksi. Hari ini beli Nvidia dan
+[01:26] Tesla, 3 hari kemudian beli Google dan
+[01:29] Apple, lalu jual Tesla. Minggu depan
+[01:33] beli Microsoft lalu jual Nvidia.
+[01:36] Bulan depannya beli Amazon lalu jual
+[01:39] Microsoft. Dan mungkin masih banyak
+[01:41] transaksi lainnya. Namun, bukan berarti
+[01:44] setiap transaksi itu langsung dihitung
+[01:46] dan dikenakan pajak satu persatu. Yang
+[01:49] dilihat adalah hasil akhir investasimu
+[01:53] selama satu tahun pajak. Biar lebih
+[01:56] mudah dipahami, mari kita hitung pakai
+[01:58] contoh. Misalnya, dari saham Tesla rugi
+[02:02] 10 juta. Dari Nvidia untung 20 juta.
+[02:07] Dari Microsoft untung 35 juta. Kalau
+[02:10] dijumlahkan, total keuntungan bersih
+[02:13] adalah 45 juta.
+[02:16] Nah, keuntungan bersih 45 juta inilah
+[02:20] yang menjadi dasar perhitungan. Bukan 20
+[02:24] juta dari Nvidia, bukan 35 juta dari
+[02:27] Microsoft, dan bukan setiap transaksi
+[02:30] satu per satu. Jadi, kalau selama
+[02:33] setahun ada transaksi yang untung dan
+[02:36] ada yang rugi, semuanya akan dihitung
+[02:39] terlebih dahulu untuk melihat hasil
+[02:41] akhirnya.
+[02:43] Lalu, bagaimana kalau ada transaksi yang
+[02:45] untung tapi ruginya lebih besar?
+[02:48] Misalnya, sepanjang tahun kamu berhasil
+[02:51] untung 10 juta dari penjualan Nvidia.
+[02:55] Tapi, dari saham Microsoft dan Tesla
+[02:59] juga sudah dijual. Kamu mengalami total
+[03:02] kerugian 25 juta.
+[03:05] Jadi, rugi bersihnya 15 juta rupiah.
+[03:09] Nah, karena secara keseluruhan belum ada
+[03:12] keuntungan bersih, maka tidak ada
+[03:15] capital gain yang menjadi dasar
+[03:18] pengenaan pajak. Misalnya, awal tahun
+[03:21] portofolio kamu senilai 100 juta.
+[03:25] Beberapa bulan kemudian, harga sahamnya
+[03:27] naik. Sehingga, portofoliomu di aplikasi
+[03:31] menjadi 180
+[03:33] juta.
+[03:34] Secara angka, kamu untung 80 juta.
+[03:38] Berarti, harus langsung bayar pajak?
+[03:41] Jawabannya, tidak.
+[03:43] Karena keuntungan tersebut berupa
+[03:46] floating profit atau belum terealisasi.
+[03:50] Angkanya memang terlihat, nilai
+[03:52] portofoliomu memang naik, tetapi
+[03:55] sahamnya masih kamu pegang dan belum
+[03:58] dijual. Belum benar-benar menjadi uang
+[04:01] yang masuk ke rekeningmu. Nah, selama
+[04:04] sahamnya belum dijual, keuntungannya
+[04:07] belum menjadi dasar perhitungan pajak.
+[04:10] Jadi, kesimpulannya ada tiga hal penting
+[04:13] yang perlu kamu ingat. Pertama, pajak
+[04:16] saham Amerika berbeda dengan saham
+[04:19] Indonesia. Kedua, yang dilihat bukan
+[04:22] jumlah transaksi yang kita lakukan,
+[04:25] melainkan keuntungan bersih yang
+[04:27] dihasilkan selama 1 tahun. Yang ketiga,
+[04:31] kenaikan nilai portofolio yang masih
+[04:34] berupa floating profit, umumnya belum
+[04:37] menjadi dasar perhitungan pajak sampai
+[04:40] saham tersebut benar-benar dijual.
+[04:43] Semoga setelah menonton video ini, kamu
+[04:46] bisa semakin memahami cara kerjanya dan
+[04:49] mudah juga membuat keputusan investasi
+[04:51] dengan tenang dan percaya diri. Kalau
+[04:55] kamu mau belajar saham US dengan panduan
+[04:57] yang lebih terstruktur, yuk join webinar
+[05:00] Mtrade Start US bersama Miss Ellen May.
+[05:03] Scan barcode yang muncul di layar dan
+[05:04] daftar sekarang. Gratis, tapi kuotanya
+[05:07] terbatas ya. Subscribe channel YouTube
+[05:10] ini, nyalakan notifikasinya, dan sampai
+[05:12] jumpa di seri saham US dari No Lainnya.

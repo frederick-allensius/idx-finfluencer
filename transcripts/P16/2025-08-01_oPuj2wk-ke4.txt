@@ -1,0 +1,1579 @@
+# Live Trading NFP | Bongkar Peluang Pasar Bersama Dennis SLL & Dwi Aviono #XAUUSD #FOREX
+# https://www.youtube.com/watch?v=oPuj2wk-ke4
+# channel: MIFX | published: 2025-08-01T13:10:27Z | influencer: Dennis SLL
+# transcript: auto (id), retrieved 2026-11-16
+
+[00:34] Oke, selamat malam
+[00:36] teman-teman semua yang nonton di
+[00:38] YouTube. Selamat malam Pak Dwi. Selamat
+[00:40] malam Denis.
+[00:41] Selamat malam Denis. Selamat malam
+[00:43] Albert semuanya.
+[00:43] Halo Albert. Malam. Malam Pak Dwi. Apa
+[00:46] kabar?
+[00:47] Baik. Apa kabar?
+[00:48] Oke, ini kayaknya kita dari terakhir
+[00:50] ngumpul bareng live trading bareng tuh
+[00:52] udah lama banget dan kita ngumpul lagi
+[00:54] di live trading NFP di bulan Agustus nih
+[00:57] ya. Nah, ee mungkin sambil nunggu
+[01:01] teman-teman ngumpul, teman-teman bisa
+[01:03] share juga yang sudah pada ngumpul nih
+[01:04] nontonnya dari mana aja karena ini udah
+[01:06] jadi budaya kita nih. Biasa banyak
+[01:08] banget dari seluruh penjuru Indonesia
+[01:10] nonton kita. Mungkin kemarin juga banyak
+[01:12] yang udah nontonin live trading-nya
+[01:14] bareng Pak Dwi juga PCE kemarin ya, Pak
+[01:17] ya.
+[01:17] PCE beruntun nih,
+[01:20] beruntun. Dan hari ini kita akan live
+[01:22] trading NFP sambil ee ada tamu spesial,
+[01:26] ada Denis yang bakal sharing-sharing
+[01:27] juga strategi tradingnya ee seperti apa
+[01:29] malam ini. Dan mungkin Pak bisa ke eh
+[01:33] PowerPoint dulu, Pak. Mungkin
+[01:34] ya sudah nih ya.
+[01:36] Oke, ke ke PowerPoint. Sebenarnya buat
+[01:39] teman-teman mungkin aku sambil tanya
+[01:41] dulu sebelum kita mulai. Teman-teman di
+[01:43] sini yang nonton ee aku akan buka
+[01:45] polling ee berapa banyak yang udah punya
+[01:48] akun MFX dan berapa banyak yang belum
+[01:50] punya akun ee MFX.
+[01:53] Oke, ee kenapa aku mau nanya? Karena
+[01:56] buat kalian yang belum punya akun dan
+[01:59] yang sudah punya akun live di MFX, kita
+[02:01] sebentar lagi memasuki minggu pertama
+[02:04] bulan Agustus akan mengeluarkan sebuah
+[02:06] fitur baru bareng dengan Denis bernama,
+[02:09] nah ini mungkin sudah kelihatan di
+[02:10] layar, feature trader Denis SLL. Nah,
+[02:14] feature trader ini apa sih sebenarnya?
+[02:16] Feature trader adalah sebuah fitur di
+[02:17] mana kalian bisa lihat atau pantau
+[02:20] strategi trading day ini secara real
+[02:22] time posisinya seperti apa. Nah, mungkin
+[02:24] kita langsung nih di di layar sekarang
+[02:26] sudah ada kelihatan posisi fiturnya
+[02:28] nanti akan ada di beranda. Nah, kalau
+[02:31] kalian pencet kalian bisa lihat nih
+[02:33] langsung kira-kira balance yang
+[02:35] digunakan oleh Denis berapa, equity-nya
+[02:37] sekarang berapa, win rate-nya berapa,
+[02:39] profit dan loss-nya berapa, sampai
+[02:40] akumulasi profit dan loss-nya itu
+[02:41] berapa. Di situ juga kelihatan lengkap
+[02:43] berapa total trade-nya, berapa average
+[02:45] profit, average loss-nya. Dan setiap
+[02:47] nanti Denis buka posisi, buka open
+[02:49] position, kalian bisa lihat langsung
+[02:52] posisinya secara real time. Jadi, buat
+[02:55] teman-teman yang mungkin masih cari
+[02:56] gimana sih referensi trading yang
+[02:58] menarik ee itu bisa ee menggunakan fitur
+[03:01] ini karena udah lengkap posisinya Denis
+[03:03] bisa dilihat profitnya ada, stop
+[03:06] loss-nya ini juga ada. Nah, yang menarik
+[03:10] juga ee fitur ini kemarin sekitar 3
+[03:14] minggu hampir 1 bulan Denis udah trading
+[03:16] duluan. Jadi, kalau kalian lihat
+[03:18] sekarang yang ada di layar kelihatannya
+[03:20] ada win rate sekitar 59%, ada profit and
+[03:23] loss sebesar 67%. Itu hasil trading
+[03:26] Denis yang sebenarnya dan kemarin sudah
+[03:29] berjalan selama 3 minggu. Nah, mungkin
+[03:32] dari Denis bisa cerita sedikit selama 3
+[03:34] minggu kemarin kok bisa sih dapat win
+[03:36] rate sebesar 59% sampai profit and
+[03:39] loss-nya 67% dari modal awal. Kita mulai
+[03:41] dari modal 1500 ya artinya Denis ya.
+[03:43] Ya betul.
+[03:45] kita start dari by the way, thank you ya
+[03:46] MFX karena gua appreciate banget karena
+[03:49] yang pertama selalu jadi broker yang
+[03:52] paling inovatif di Indonesia, jadi lokal
+[03:55] broker yang sudah teregulasi dan selalu
+[03:57] punya fitur-fitur inovasi terbaru yang
+[03:59] bisa bantu banyak trader di Indonesia.
+[04:01] Dan really appreciate juga ketika rilis
+[04:03] fitur baru ini gua yang di featuring,
+[04:07] gue yang di-invite untuk eh di feature
+[04:10] ee di apa namanya? di fitur pertama yang
+[04:12] baru bakal rilis di 4 Agustus nanti.
+[04:15] Jadi, semoga nanti apa yang gua
+[04:17] sampaikan, apa yang gua ee kita sharing
+[04:19] di live atau dari misalkan dari konten
+[04:20] ataupun dari nanti hasil tradingan di
+[04:22] akun tersebut bisa bermanfaat ya bagi
+[04:24] teman-teman semua. Nah, sedikit cerita
+[04:26] ya. Waktu itu kita gua ketemu Albert,
+[04:28] kita ngobrol-ngobrol segala macam, dia
+[04:30] ngobrol bahwa ini bakal rilis nih
+[04:31] feature eh baru seperti ini di MX, di
+[04:35] aplikasi yang bisa diakses nanti oleh
+[04:36] para-para user. Tapi sebelumnya belum
+[04:38] ada nih. Nah, habis itu ditanya, "Mau
+[04:40] enggak kalau misalkan lu eh open
+[04:43] portfolio trade ya dengan account di FFX
+[04:46] kayak gini dan nanti teman-teman yang
+[04:48] lain bisa lihat di sana kayak gimana
+[04:50] winrate-nya apa segala macam." Habis itu
+[04:52] ya gua sebagai memang seorang yang
+[04:53] memang trading ya sebenarnya mungkin
+[04:55] kalau tanda kutip bagi kalian ya gampang
+[04:57] gitu ya karena ya udah gua memang
+[04:58] trading gua tinggal share aja gitu kan.
+[05:00] Tapi sebenarnya ada satu kendala yang
+[05:02] menurut gua itu cukup challenging.
+[05:04] Karena gini, Guys, untuk kalian yang
+[05:06] trading, ya, kalian yang trading
+[05:07] sendiri, kalian yang trading, terus
+[05:09] kalian punya teman-teman yang trading
+[05:10] juga pasti kan sering ditanyain kan,
+[05:12] lagi open apa lu, lagi open apa lu? Nah,
+[05:14] ketika kalian trading sendiri,
+[05:15] objektivitas itu udah pasti 80, 90% 100%
+[05:18] itu sangat mudah. Karena kan kita manage
+[05:20] our own money, kita punya account kita
+[05:22] sendiri, kita trade by ourself gitu kan.
+[05:24] Kita ya kita rugi-rugilah ibarat
+[05:25] untung-untung. Sedangkan ketika oh ada
+[05:27] ada teman-teman di tongkrongan lima
+[05:29] orang ikutan nih eh tahu-tahu pas plan
+[05:31] itu lu rugi gitu kan lu pasti kan enggak
+[05:32] enak hati gitu kan sama teman-teman lu.
+[05:34] Nah jadi yang cukup challenging itu
+[05:35] menurut gua adalah di psycholog
+[05:36] psychological of objectivity ya. Jadi
+[05:39] kalau misalkan ya mungkin gua trading
+[05:40] biasa yang tadinya ya udah gua tinggal
+[05:42] trade ya seperti biasa sekarang jadi wah
+[05:44] ini portfolionya disar transparan nih
+[05:46] nanti semua orang bisa lihat nih. Nah
+[05:48] that's why itu salah satu yang menurut
+[05:50] gua cukup challenging tapi ya kita udah
+[05:52] coba jalan 1 bulan kemarin ya
+[05:54] teman-teman bisa lihat itu hasilnya.
+[05:55] Jadi itu itu kalian bisa lihat
+[05:57] historical ya, Bert ya. Mereka bisa
+[05:58] lihat histor history yang sudah lewat.
+[06:00] Betul. Eh, semua posisi Denis yang sudah
+[06:03] tertutup juga bisa kalian lihat secara
+[06:04] transparan gimana dia dari modal 1500
+[06:08] akhirnya sekarang sekitar 2.500-an itu
+[06:10] semua posisinya bisa kalian lihat secara
+[06:11] transparan dan bisa kalian ee lihat
+[06:14] sendiri, bisa kalian akses juga ee per
+[06:17] hari Senin nanti tanggal 4 buat seluruh
+[06:20] pengguna yang punya akun Live bisa
+[06:22] mengakses fitur ini tinggal mengaktifkan
+[06:24] aja. Dan eh Den sendiri ke depannya akan
+[06:27] trading full selama 1 bulan dari tanggal
+[06:29] 4 sampai tanggal 31 Agustus dan secara
+[06:32] transparan bisa kalian lihat bisa kalian
+[06:34] lihat. Jadi ee balik lagi mungkin aku
+[06:36] kasih disclaimer juga ke teman-teman ini
+[06:38] bukan ee bukannya Denis pamer profit
+[06:41] enggak. Ini bukan
+[06:42] Oh iya iya benar
+[06:43] disclaimer juga bukannya ini pasti
+[06:45] profit sekian. Wah ini kita bilang win
+[06:46] rate-nya 60% juga enggak. ini kita
+[06:48] sama-sama ee ngelihat bagaimana
+[06:51] tradingnya Denis, gimana dia belajar,
+[06:54] gimana dia menggunakan strateginya
+[06:55] selama sebulan. Jadi hasilnya bisa
+[06:58] positif, bisa negatif juga tergantung
+[07:00] nanti eh market seperti apa. Yang
+[07:02] penting kita secara transparan bakal
+[07:04] lihat nih gimana seorang trader
+[07:05] menumbuhkan sebuah akun dalam waktu 1
+[07:07] bulan.
+[07:08] Nah, itu kan new account ya. Jadi kalau
+[07:09] dilihat historicalnya bisa dilihat itu
+[07:11] adalah new account, depositnya tanggal
+[07:13] berapa ya, open position-nya tanggal
+[07:14] berapa semuanya ada di sana. Jadi, ya
+[07:17] benar yang tadi Albert bilang. Jadi,
+[07:18] belum tentu kayak wah berarti ini pasti
+[07:20] profit ya. Enggak. Kalau misalkan pasti
+[07:21] profit kemarin gua depositnya enggak
+[07:23] 1.00 ya kan gua depositnya 150.000 dolar
+[07:26] gitu kan kalau pasti profit. Tapi kan
+[07:27] trading enggak seperti itu. Jadi pasti
+[07:29] nanti ada tahap-tahap kayak itu ada kok.
+[07:30] Jadi kalian bisa lihat historicalnya ada
+[07:32] stop loss-nya, ada yang kena stop loss,
+[07:33] ada take profitnya. Cuman ya harapan gua
+[07:36] nanti yang tadi Albert bilang kita kan
+[07:37] mulai Senin depan di 4 Agustus sampai ya
+[07:39] kurang lebih 1 bulan. Jadi kalian bisa
+[07:41] dapatin something lah. Jadi kalian bisa
+[07:42] evaluate nanti eh trade plan apa yang
+[07:45] kena stop loss, trade plan apa yang e
+[07:47] kena take profit ya gimana money
+[07:49] managementnya, gimana drawdown-nya
+[07:51] segala macam. Nanti kalau pas lagi
+[07:52] profit beruntun gimana cara atur
+[07:53] psikologisnya. Pas lagi lost beruntun
+[07:55] gimana cara kita eh recovery-nya, gimana
+[07:58] cara kita stop dulu mungkin besok baru
+[07:59] lanjut dan lain sebagainya. Nanti kalian
+[08:01] teman-teman bisa lihat dan perir apa
+[08:03] yang jadi favorit gua nanti kayak
+[08:04] misalkan di EU kah, di GJ kah, di XU kah
+[08:07] itu nanti kalian bisa lihat semua ya.
+[08:08] Semoga bisa bermanfaat lah untuk
+[08:10] teman-teman yang tentunya lagi belajar
+[08:12] ya, lagi bingung kayak trading itu kalau
+[08:14] misalkan dalam kalau profit itu kan ini
+[08:17] ya, kalau misalkan kita misalkan trade
+[08:19] hari ini misalkan gitu hari ini ya udah
+[08:20] hari ini rugi besok profit, besok rugi
+[08:23] besok profit itu kan oh ya udah nih gua
+[08:25] hasilnya segini ya gua hasilnya rugi
+[08:26] segini hasilnya profit segini tapi kan
+[08:27] yang kita cari itu kan bukan profit 1
+[08:29] hari bukan loss 1 hari kan yang kita
+[08:31] cari itu kan konsistensi kan jadi gimana
+[08:33] dalam bukan 1 bulan doang malah kalau
+[08:35] bisa dalam 1 minggu 1 bulan ya siapa
+[08:37] tahu kan mafx mau jalanin ini 1 tahun
+[08:39] gitu kan, jadi bisa panjang 1 tahun itu
+[08:41] yang sebenarnya lebih bagus gitu. Jadi
+[08:42] gimana caranya kita bisa bertahan, kita
+[08:44] bisa survive di market dan bisa dapetin
+[08:46] ya ujungnya ya profit. Karena kalau
+[08:48] misalkan ujungnya rugi rugi rugi rugi ya
+[08:50] kita tahu berarti ada something wrong ya
+[08:52] kita harus belajar lagi gitu.
+[08:54] Oke. Dan buat teman-teman yang masih
+[08:56] punya akun demo aja bisa mengakses fitur
+[08:59] ini mulai tanggal 4 nanti tinggal buka
+[09:00] akun live dan deposit minimal Rp500.000.
+[09:02] Jadi buat yang sudah punya akun live
+[09:04] bisa mengakses fitur ini secara gratis.
+[09:07] Mungkin ee kita lanjut nih Pak ke Pak
+[09:10] Adwi nih, Pak. Gimana nih, Pak kalau
+[09:11] kita sekarang beralih ke live trading
+[09:13] hari ini NFP menurut Pak Adwi gimana
+[09:16] nih?
+[09:17] Oke, siap. Nanti kita lanjut dengan
+[09:20] Denis ya dengan caranya yang cukup bagus
+[09:22] nih 1$.000 dan share ya.
+[09:25] Than thank you.
+[09:28] Oke, langsung ke chat mungkin buat ya.
+[09:31] Boleh, boleh, Pak. Yuk.
+[09:33] Nah, ee dari data nonfar perol, kita
+[09:36] sudah enggak sabar nih. Nonf perol 1930
+[09:38] sekarang 1910 masih cukup waktu
+[09:41] sebetulnya.
+[09:43] Data untuk parol, data untuk big news
+[09:46] seperti sekarang eh tradingnya berbeda.
+[09:48] Kalau saya biasanya hanya untuk
+[09:51] memanfaatkan volatilitas aja. Kalau
+[09:54] nanti setelah data berulang-ulang
+[09:57] diingatin setelah data 193 1945 atau jam
+[10:02] 20 baru transaksinya seperti biasa. Jadi
+[10:05] ee justru ketika ada data hajar masuk
+[10:08] posisi tapi dengan syarat dengan syarat
+[10:12] ee size resikonya dikecilin gitu ya.
+[10:15] Karena tingkat volatilitas itu membawa
+[10:17] peluang di salah satu sisi. Di lain sisi
+[10:19] juga ini ee membawa risiko gitu. I.
+[10:22] Jadi batasi risiko itu ketika
+[10:24] volatilitas meningkat, ketika
+[10:26] volatilitas rilis sudah selesai, kita
+[10:29] lihat market aslinya pelaku pasar
+[10:31] ngambil posisi ya kita follow gitu. Eh
+[10:33] biasanya diidentifikasi dengan technical
+[10:35] analisis ataupun dengan fundamental
+[10:38] analisis jangka menengah, jangka pendek,
+[10:40] dan jangka panjang khusus untuk nonf
+[10:42] perol.
+[10:44] secara garis besar kemarin sudah dibahas
+[10:46] sama saya ee di PC kemarin bahwa transak
+[10:49] apa namanya eh chart di chat ini SAU ya
+[10:52] daily eh merespon dari support yang
+[10:56] cukup kuat di 3250 untuk daily ee belum
+[10:59] terbukti untuk turun ee kencang. Jadi
+[11:02] kalau kita memanfaatkan posisi sekarang
+[11:05] sel itu hanya memanfaatkan secara jangka
+[11:07] pendek. Kemudian ee jangka panjangnya
+[11:10] kalau kita lihat juga belum ee
+[11:13] panjang-panjang banget untuk diprediksi.
+[11:16] Jadi kalau saya turunkan di sini di 15
+[11:18] menit khusus perol biasanya kan. Nah,
+[11:20] ini udah ee yang di sini khusus perol di
+[11:23] 15 menit
+[11:25] ee kelihatan ya.
+[11:28] Ah, staknan justru staknan sudah berapa
+[11:31] hari nih dari kemarin? 1 2 3 4 4 hari
+[11:34] atau yang maksimal terjadi harga hari
+[11:37] ini ee berada di angka eh di atas harga
+[11:40] tengah dari harga kemarin gitu.
+[11:42] Tertinggi dan terendah kemarin
+[11:43] maksudnya. Jadi mau ngapain kita
+[11:45] sekarang? Perol. Nah, palen from perol
+[11:48] mudah-mudahan ada loncatan harga. Kalau
+[11:51] secara jangka pendek ini kan trennya
+[11:53] sudah mulai naik nih. Tren naik ditandai
+[11:55] dengan ee low-nya sudah terbentuk
+[11:58] seperti apa sih? Kayak tangga anak
+[11:59] tangga ya. Ee low sebelumnya di sini,
+[12:02] low sebelumnya di sini. Kemudian ini
+[12:04] sudah break tapi belum close
+[12:06] mengindikasikan ini harga kayaknya mau
+[12:08] ke atas. Sedangkan fundamental nonform
+[12:11] perol ini kan ee cukup bagus
+[12:14] forecast-nya. rilis data forecast eh
+[12:17] kita amati nanti apakah lebih bagus atau
+[12:20] lebih buruk daripada eh angka forecast
+[12:23] yang terjadi. Nah, khusus nonfol kita
+[12:27] manfaatin aja eh posisi strateginya sama
+[12:30] BDS
+[12:32] eh buy stop sell stop ya 15 menit time
+[12:36] frame-nya
+[12:37] eh ketika ambil posisi buy stop-nya
+[12:39] terambil sell stop-nya kita gagalin
+[12:42] cancel atau ketika sell stop-nya
+[12:44] tersentuh berarti buy stop kita gagalin
+[12:47] atau di-cancel. Jadi kalau kayak gini
+[12:49] sebetulnya resistance sudah tertembus
+[12:51] sih. Resistance yang terjadi untuk hari
+[12:53] ini harga tertingginya sudah tembus.
+[12:55] Jadi kita sekarang cari harga tertinggi
+[12:58] yang kita ee amati ke kiri nih. Ada
+[13:00] enggak ke kiri di 15 menit? Cukup jauh
+[13:03] sih memang cukup jauh di ee 3310.63.
+[13:07] Sementara harga low-nya kita di mana
+[13:11] nih? Harga low-nya kita ambil di
+[13:13] sebetulnya confirm-nya ada di bawah juga
+[13:15] 3285.
+[13:17] market itu tidak ee statis. Market itu
+[13:20] sangat dinamis ya. Ingat ya tidak ee
+[13:23] statis, sangat dinamis. Jadi kalau kita
+[13:25] lihat high-nya ada di sini, low di sini
+[13:27] terlalu jauh nih. Terlalu jauh kena apa
+[13:30] enggak. Nah, kalau takut kena kalau
+[13:33] takut untuk stop loss, biasanya kita
+[13:35] ambil posisi buy, stop loss di sini kita
+[13:38] bisa ee apa namanya? ee disesuaikan
+[13:43] diadaptasikan harga yang kita harap dia
+[13:46] naik resistance-nya. Berarti kan harga
+[13:49] tertinggi kita bisa rubah di sini
+[13:51] meskipun ini bukan di harga tertinggi eh
+[13:53] yang terjadi yang cukup kuat. Git
+[13:55] tertinggi cukup kuat saya rasa di
+[13:57] daerah-daerah sini karena apa? Sudah ada
+[13:58] terakumulasi harganya kan dari atas di
+[14:01] tanggal ee 31 kemarin. Harga low-nya
+[14:04] juga di sini sori harga high-nya di
+[14:05] sini. Berarti ini harga terkuat. Kalau
+[14:07] kita ambil posisi di sini ini enggak
+[14:08] terlalu kuat.
+[14:10] Kalau masa masuk ketika volatilitas
+[14:12] berarti eh size slot-nya kecilin gitu
+[14:14] ya. Size slotnya kecilin karena
+[14:16] resikonya cukup gede gitu
+[14:19] ya.
+[14:20] Oke. Nah, kalau kayak gini gimana nih?
+[14:22] Ini saya cenderung saya cenderung ini ee
+[14:25] naik. Kenapa? Analisisnya kayak gini
+[14:28] nih. High-nya sudah terbentuk. Koreksi
+[14:31] terbentuk lagi high-nya. High-nya sudah
+[14:33] tiga terbentuk low-nya dua. Sudah cukup
+[14:35] kuat kan sebetulnya. dikasih ruang.
+[14:38] Dikasih ruang untuk stop loss. Stop
+[14:40] loss-nya di sini. Oke. Kalau langsung
+[14:43] masuk entry tanpa ada berita saya
+[14:45] ngambil posisi buy. Ya kan stop los ada
+[14:48] di bawah. Kalau untuk perol loncatannya
+[14:51] itu loncatannya saya ambil.
+[14:54] Kalau enggak ada kalau enggak ada gua
+[14:56] juga buy.
+[14:57] Iya kan?
+[14:59] Jadi belum tentu orang suka dengan big
+[15:01] news nih Denis ya. Gua ya sometimes
+[15:05] emang banyak people memang suka gitu kan
+[15:07] sama apa sama big news gitu kan. Kalau
+[15:09] gua itu agak fear malah. Eh nanti by the
+[15:11] way teman-teman kita gua pribadi juga
+[15:13] akan trade cuman ini kita yang akun yang
+[15:15] nanti eh gua pakai di trade di hari ini
+[15:19] di NFP ini itu bukan akun yang nanti di
+[15:20] hari Senin ya. Jadi nanti di akun hari
+[15:22] Senin itu kita akan mulainya di hari
+[15:23] Senin yang tadi yang 1500 jadi 2.500 dan
+[15:26] akun itu justru gua akan trade di luar
+[15:29] news sebenarnya gitu. Jadi kayak trade
+[15:30] mungkin Asia sation atau US justru kalau
+[15:32] ada news seperti ini gua agak ee
+[15:34] menghindarin gitu. Tapi yang tadi Pak
+[15:35] Dui bilang agak setuju sih kalau
+[15:37] misalnya hari ini misalkan ini enggak
+[15:38] ada NFV setup untuk BY cakep banget sih
+[15:41] untuk go
+[15:41] ya kan udah confirm semua orang juga oke
+[15:44] gitu. Nah kalau mau ngambil posisi buy
+[15:46] di bawah bisa aja ambil buynya di bawah
+[15:48] di sini kan sudah jelas gitu B di
+[15:50] bawahnya 3288 gitu
+[15:52] ya.
+[15:53] Saya kalau ngambil sekarang sudah
+[15:54] terlalu dekat nih loncatannya kena apa
+[15:56] enggak gitu kan rugi juga.
+[15:59] Coba kita lihat nih
+[16:02] size-nya. Saya kok rada ragu kalau dia
+[16:04] terlalu kena sekarang juga saya turunin
+[16:06] lagi deh.
+[16:08] Artinya saya turun naik turun naik
+[16:10] sizing itu satu strategi juga untuk
+[16:13] mengurangi risiko mengurangi ee beban
+[16:15] mental yang terjadi gitu. Ketika ee
+[16:17] harga tidak sesuai dengan apa yang kita
+[16:19] harapkan. Tapi kalau kita ambil posisi
+[16:21] buy ingat ya, load size-nya saya kecilin
+[16:23] tuh lihat. Oke.
+[16:26] Nah, ini masih cukup jauh sebetulnya
+[16:29] dalam keadaan ee perol. Masih berapa
+[16:32] menit lagi ya, Ustaz?
+[16:34] Masih 13 menit.
+[16:36] 13 menit masih ada waktu sebetulnya.
+[16:38] Enggak apa-apa deh. Seakan-akan ini
+[16:41] asal-asal aja masuk tapi perhatiin
+[16:43] size-nya kita hitung gitu.
+[16:45] Size-nya kita hitung posisi. Karena
+[16:47] tidak ee enggak tahu nih harga mau ke
+[16:49] mana. Saya ambil di harga rata-rata ya
+[16:52] kira-kira.
+[16:55] Nah, daerah sinilah rata-rata kita ambil
+[16:57] ee di situ. Oke, stop loss. Stop loss.
+[17:01] Kasih ruang. Kasih ruang kayaknya saya
+[17:03] tetap stop loss-nya ada di 3285 ya.
+[17:07] 3285.
+[17:09] 3285.
+[17:11] Iya,
+[17:17] kelihatan ya.
+[17:25] Nah, itu berapa dolar tuh kira-kira? Ee
+[17:27] 39 kecil ya. Enggak ada masalah gitu.
+[17:30] Enggak ada masalah. Ee TP-nya 1 banding
+[17:33] 1. 1 banding 1 kira-kira kalau di sini
+[17:35] pasti lewat nih 3285 di 3326.
+[17:40] Iya 3326 barus pips ya. Lewat benar
+[17:43] I kan. Bentar
+[17:44] di atas 1 banding 1.
+[17:45] Heeh.
+[17:51] Eh 32 3386
+[18:00] 3 33
+[18:03] nanti kita tarik lah ya.
+[18:07] Nanti kita tarik.
+[18:08] Oh, enggak jadi.
+[18:16] Oh, itu udah ada yang komen tuh. Udah
+[18:18] buy itu, Pak, dari 3291
+[18:21] ya. Enggak apa-apa. E yang paling
+[18:23] penting kalau forex stop loss dan TP
+[18:24] diukur ya. Diukur dengan diukur dengan
+[18:29] ini apa namanya? Kecukupan dana. Nah,
+[18:31] kebetulan di sini support nih. Saya
+[18:33] ambil support aja deh. Support yang ada
+[18:35] di sini sudah terlewat. Berarti ini kita
+[18:37] anggap ini support menjadikan resistance
+[18:38] dia gitu. Support menjadikan resistance
+[18:41] dia. Karena kita ber transaksi dengan
+[18:44] viral atau di big news berarti eh harus
+[18:47] dijaga profitnya. Harus dijaga dengan
+[18:49] cara trailing stop. Trailing stop
+[18:51] biasanya seperempat atau setengah kita
+[18:52] tempatin training stop untuk aman. Cara
+[18:54] aman gitu ya untuk buy. Untuk sell ya
+[18:58] siapa tahu juga namanya juga big news
+[19:00] bisa loncat ke bawah nih harga gitu ya.
+[19:03] Bisa loncat ke bawah di level berapa?
+[19:05] Saya tetap di level turunnya itu di sini
+[19:07] di harga low terjadi nih ee di sini
+[19:10] low-nya
+[19:11] 32 68
+[19:15] low ya 32
+[19:17] berapa ya di sini tuh coba kita lihat
+[19:20] nanti.
+[19:28] Oke,
+[19:36] sal stop 32 kita samain ya. 32
+[19:40] 31 deh. 328
+[19:44] nolnya kita hilangin.
+[19:47] Bisa enggak tuh?
+[19:51] Terlalu kecil
+[19:55] 15 menit.
+[20:02] Nah,
+[20:06] biar kelihatan jelas ya ininya low-nya.
+[20:09] naikin lagi. Nah, oke. 3284
+[20:15] ee 39
+[20:17] target di harga low yang terjadi eh stop
+[20:20] loss sama di kisaran 3303
+[20:24] ini paling ee Pak DUI akan siapin stop
+[20:26] loss sama take profitnya ya, Pak.
+[20:28] Iya.
+[20:29] Ya, mungkin kita bisa ke layar Denis
+[20:31] dulu biar penasaran juga. Kalau Pak Dwi
+[20:34] kan dari minggu ke minggu biasanya kita
+[20:36] live trading memang strateginya by stop
+[20:38] sell stop nih. Kalau Denis bakal gimana
+[20:40] nih kalau ngelihat malam hari ini?
+[20:42] Gue itu biasa selalu eh mostly itu after
+[20:45] udah masuk ya si screen ya teman-teman
+[20:47] sudah bisa lihat harusnya ini di-save
+[20:48] enggak Bird?
+[20:49] Kalau di-save gua bahas di-save enggak
+[20:51] live-nya? Ya di-save kok teman-teman
+[20:53] bisa lihat nanti.
+[20:54] Kalau kalau di-save gua akan bahas dari
+[20:55] timefame besar dulu karena kalau
+[20:57] misalnya enggak di-save enggak ada
+[20:58] gunanya gitu kan. Enggak enggak relevan
+[20:59] untuk sini. Nah ini gua mungkin dari
+[21:02] daily dulu ya. Oke,
+[21:04] ada waktu sekitar semit. Oke. Nah, ini
+[21:06] teman-teman pertama ya kalau gua itu
+[21:07] tipikal yang selalu mostly mungkin 90%
+[21:10] tuh bukanya e news. Kalau misalnya di
+[21:14] akun yang memang eh akun akun yang
+[21:16] memang kita pakai untuk trading seperti
+[21:18] biasa ya, akun dengan money management,
+[21:19] akun yang memang kita pakai untuk daily
+[21:20] trade. Nah, jadi selalu eh gua opennya
+[21:22] itu after news biar kita lihat kayak
+[21:24] misalkan udah support di mana, udah
+[21:26] resis di mana, udah ada area atau setup
+[21:27] yang menarik. Karena kalau ini kan jujur
+[21:29] ee oke kita lihat kayak arahnya ke atas
+[21:32] gitu. Tapi kalau misalnya NFP nanti
+[21:33] datanya keluar berkata lain kan jebol ke
+[21:35] bawah juga bisa gitu kan. Jadi gua slow
+[21:36] after news. Tapi ee gimana kalau
+[21:38] misalkan yang sebelum-sebelumnya di news
+[21:41] sebelumnya gua lagi pengin trade nih gua
+[21:42] udah menemukan setup yang menarik kayak
+[21:44] misal contoh di MFX itu kan kalian bisa
+[21:45] bikin banyak account gitu kan. Misalkan
+[21:47] ini account A untuk swing, account B
+[21:49] misalkan kalian pakai
+[21:51] untuk daily trade. Nah, kalian mau
+[21:53] pengin banget entry past news ya tapi
+[21:56] kalian enggak mau nih ee mematahkan
+[21:58] misalkan SOP atau sistem trading di akun
+[21:59] utama kalian. Ya udah kalian buat create
+[22:01] new satu account lagi di akun ketiga.
+[22:03] Nah, akun 3 itu kalian top up aja.
+[22:04] Misalkan eh misalnya di akun pertama
+[22:06] kalian itu kalian ris stop loss itu
+[22:08] sekitar 30 atau 50. Nah, dolar itu yang
+[22:11] kalian top up aja ke akun ketiga. Kalian
+[22:13] trade. Mau entrynya sebelum news enggak
+[22:14] apa-apa ya. Tapi jangan ganggu akun
+[22:16] utama. Kenapa? Karena kalau SOP atau
+[22:18] sistem trading kalian memang trade itu
+[22:19] di luar news kalian yang misalkan ambil
+[22:21] fund. Perform segala macam eh segala
+[22:23] macam, kalian memang sudah punya SOP
+[22:26] enggak boleh trading past news nih. Nah,
+[22:27] jadi jangan ganggu SOP tersebut gitu.
+[22:29] Jadi pakai akun yang memang dikhususkan
+[22:30] untuk news gitu kayak top up 30 dolar
+[22:32] atau 50 dolar uang yang memang sudah
+[22:34] biasanya di stop loss-nya kalian. Itu
+[22:35] yang gua lakukan ya. Jadi kalau misalkan
+[22:37] di akun utama 10.000 berarti ris per
+[22:39] trade 100 200 dolar. Gua pengin trade
+[22:40] past news ya udah gua top upin aja 100
+[22:42] 200 dolar ini khusus news gitu. Jadi ya
+[22:44] udah kalau misalnya hit ya jadi 800
+[22:46] dolar jadi 500 dolar atau enggak ya
+[22:47] misalkan habis gitu liquidation
+[22:49] kira-kira seperti itu. Tapi kalau kalian
+[22:51] enggak bisa willing to loss kayak duit
+[22:53] kayak gitu ya enggak mau trade pass news
+[22:54] ya juga enggak masalah. Nah, ini gua
+[22:55] bahas dari frame 4 jam eh dari daily
+[22:57] dulu ya untuk gold seperti yang Pak Dwi
+[23:00] bilang ini ada area yang sangat alot
+[23:02] banget ya area sekitar 3250 nih area ini
+[23:05] harusnya kelihatan ya area eh
+[23:08] di 30 Mei sama di 1 Juli kemarin di awal
+[23:12] bulan ini dua kali week dan rebound-nya
+[23:14] itu sangat impulsif ya even yang ini sat
+[23:16] du ada sedikit ini kalau enggak salahnya
+[23:18] ada gap cukup besar di time frame
+[23:19] kecilnya tiga candle langsung ke atas
+[23:21] kena impulsif dan menurut gua ini area
+[23:23] sangat alot ya. Once ini kebreak ya
+[23:27] mungkin kita bisa lihat ya gold ini bisa
+[23:30] masuk ke area 3.200 ya. Jadi jadi area
+[23:33] 3250 ini menurut gua area yang sangat
+[23:36] ideal kalau misalkan dia konsol atau dia
+[23:38] reject di sana kita bisa cari jadikan
+[23:41] ini setup buy untuk swing play gitu.
+[23:43] Swing play-nya bisa sampai mana? Maybe
+[23:45] kita bisa lihat
+[23:47] sampai 3.430. Nah, cuman di sini nanti
+[23:50] akan teman-teman ada bakal ada yang
+[23:51] bilang kayak tapi di XY kan lagi
+[23:53] menguat. Kalau di XY kan lagi ee lagi
+[23:55] apa namanya? Lagi terbang, Bang. Lagi
+[23:57] rally. Kalau misalnya di XY terbang
+[23:58] berarti gold-nya turun. Jawabannya belum
+[23:59] tentu. Ketika ini gold rally nih, ya.
+[24:01] Ketika gold rally yang di sini dari
+[24:03] 3.000 sampai 3.300, DXY itu enggak turun
+[24:05] dalam kok. Justru ketika DXY kemarin
+[24:07] turun dalam sampai 90 sekian, goldnya
+[24:10] satu wis ya. Jadi enggak korelasinya
+[24:12] mungkin enggak enggak seperti Euro USD.
+[24:13] Kalau euro USD kan sudah pasti ya. DXY
+[24:15] terbang tinggi, EU sudah pasti turun
+[24:17] jauh. DX turun jauh, E sudahudah pasti
+[24:18] terbang tinggi. Tapi kalau gold enggak
+[24:20] seperti itu. Jadi kalau misalkan bisa
+[24:22] masuk ke area sini, ini area yang sangat
+[24:23] menarik untuk kita e melakukan yang
+[24:25] namanya swing play. Ya, mungkin gua
+[24:26] enggak tahu ya, Teman-teman, ada enggak
+[24:27] di sini yang swing play atau cuma
+[24:28] scalping doang atau cuma intrad nanti
+[24:30] boleh komen di kolom chatnya. Jadi, ini
+[24:31] sebenarnya area yang gua sangat tunggu
+[24:33] ya untuk cari setup buy. Nah, itu untuk
+[24:34] time frame daily. Nah, kita akan coba
+[24:36] masuk ke eh time frame yang lebih kecil
+[24:39] ya. Kita akan masuk coba ke 4 jam untuk
+[24:41] kita lihat kondisi sekarang. Nah,
+[24:43] kondisi sekarang ini gold itu kemarin di
+[24:45] tanggal 30 ya, 2 hari yang lalu itu pas
+[24:49] FOMC ya, itu turun ya dalam sampai area
+[24:52] sini ya dan akhirnya sudah kembali
+[24:53] rebound dan eh dan sekarang ada di area
+[24:55] sekitar 3.300 ya. 3.300 ini termasuk
+[24:59] support dan sekaligus psychological area
+[25:01] ya. Dan jujur seperti yang Pak Dwi
+[25:03] bilang, gue tuh sangat amat setuju kalau
+[25:06] misalkan kondisinya hari ini itu enggak
+[25:08] ada NFP, enggak ada news, ya. area tadi
+[25:12] siang itu sudah sangat amat menarik ya
+[25:13] untuk kita ambil buy position di sini
+[25:15] dengan stop loss ya di area 3263 lah ya
+[25:18] something dan kita mungkin bisa ambil
+[25:19] take profitnya bisa lumayan jauh ya
+[25:21] mungkin 3385 3370 cuman balik lagi
+[25:23] ketika ini ada news ya
+[25:27] arah itu bisa berbalik sangat amat cepat
+[25:28] ya dan kalau gua pribadi gua di sini
+[25:31] akan eh ini kita pindah ke time frame
+[25:34] menit ya untuk kita lakuin intrad dayay
+[25:35] trade sekarang atau sculping ya nah
+[25:38] kalau di sini gua prefer untuk nunggu ya
+[25:40] after news. Jadi gua akan lihat ya kalau
+[25:42] misalkan setelah newsnya hasilnya memang
+[25:45] gold ini terbang ya dan area
+[25:49] area kotak yang paling atas ini nih ya
+[25:51] 3310 ini berhasil dibreak ya otomatis ya
+[25:56] gold ini akan eh 3.305 sampai 3.300 300
+[26:00] ini akan jadi new support ya speaker
+[26:02] support dan menurut gua dari nanti malam
+[26:05] ini terserah ya ada tipe trader yang
+[26:07] pengin yang mau nginapin cuma ini kan
+[26:09] kebetulan hari Jumat ya ada yang mau
+[26:10] nginapin sampai hari Senin tapi ada yang
+[26:11] enggak mau juga karena takut ada gap up
+[26:12] gap down segala macam tapi either ini
+[26:15] nanti malam atau misalkan di hari Senin
+[26:17] ya setup b cukup menarik ya dengan kita
+[26:20] jadikan ini area support baru ya dengan
+[26:22] stop loss mungkin kita ambil di ya 3290
+[26:24] dan area entry-nya bisa di area sini ya
+[26:27] itu yang akan terjadi kalau misalkan MFP
+[26:29] ini gold-nya terbang ke atas ya. Jadi,
+[26:30] gua akan jadikan area 3.000 sampai 3.308
+[26:33] lah, 3.307 ini menjadi area by area.
+[26:36] motif kalau misalkan ternyata NF-nya
+[26:38] deras nih turun jebol ke bawah gitu ya,
+[26:40] jebol ke bawah misalkan sampai sini
+[26:42] balik lagi 3270, 3271, 3260 maka gua
+[26:46] akan lihat ya area yang pertama yang
+[26:47] tadi area yang sangat-sangat ideal yaitu
+[26:49] di 3250 yang tadi di kita lihat di daily
+[26:51] gua akan tetap set up by di sana atau
+[26:53] misalkan ternyata dia enggak mau sampai
+[26:54] sana gitu, dia cuman nanti main ee
+[26:56] konsolidasi di sini 3271 ya sampai nanti
+[26:58] jam .00 subuh jam 3. Jam 3.00 pagi. Nah,
+[27:01] mungkin di hari Senin nanti ketika ada
+[27:03] open gap down ke 3250 gua bisa entry
+[27:06] atau misalkan dia enggak ada gap up gap
+[27:07] down dia cuman area sini ya mungkin gua
+[27:09] bisa entry gua bagi dua ya. Jadi,
+[27:10] pertama gua entry di sini mungkin dengan
+[27:12] di 3270 dengan stop loss di eh 3260 ya,
+[27:16] which is ya sekitar sos 10 poin. Dan
+[27:19] kalau misalkan kena stop loss, gua akan
+[27:21] masuk lagi nanti di area 3250. Nanti
+[27:22] stop loss-nya itu agak jauh karena kita
+[27:23] pakai time frame daily mungkin bisa
+[27:26] sampai
+[27:27] 3230 atau 32
+[27:30] 25 mungkin itu di hari Senin ya. Jadi
+[27:32] gua tipikal yang ya udah gua akan open
+[27:35] nanti setelah news dan kita akan lihat e
+[27:36] presectionnya seperti apa. Tapi kalau
+[27:38] misalkan pure ya kita trade ya tanpa
+[27:41] prction eh tanpa prction tanpa news ya
+[27:44] tanpa lihat news segala macam sebenarnya
+[27:45] ini cukup menarik untuk kita lihat gold
+[27:47] ini bisa break area 3310 ini sih gitu
+[27:50] karena sudah lumayan di bawah dan ini
+[27:52] wah news-nya sisa 1 menit 20 detik lagi
+[27:56] gitu. Jadi kalau tadi plan yang Pak Dwi
+[27:59] share untuk buy stop sell stop kalau
+[28:01] jujur ditanya ke gua, gua berharapnya
+[28:03] buy stop aja kena biar ke atas gitu.
+[28:06] Iya. Oh
+[28:06] jadi bisa karena kalau misalkan
+[28:09] karena kalau misalkan teman-teman lihat
+[28:10] ya kalau misalkan di walaupun di daily
+[28:13] kita tahu di 32
+[28:15] nah di area di area sini itu merupakan
+[28:18] area yang sangat alot yang cukup kuat.
+[28:20] Kalaupun misalkan kita ee
+[28:23] entar gua kasih ini. Kalaupun misalkan
+[28:25] kita dapat di area sini area B 325 3250
+[28:30] misalkan itu enggak menutup kemungkinan
+[28:31] bisa ada wik-wik sampai sini. Makanya
+[28:33] sering terjadi banyak kan pertanyaan
+[28:35] kayak masuk, "Bang, kok kenapa sih gua
+[28:36] selalu kena stop loss dulu baru harga
+[28:37] terbang gitu." Karena ya pasti ada
+[28:39] liquidity swip ya di demand area itu
+[28:41] disikat liquidity tempat orang pasang
+[28:42] stop loss disikat dulu semua baru
+[28:44] akhirnya terbang gitu. Jadi kalau
+[28:45] ditanya harapan sih ya gua tetap lebih
+[28:47] berharap ya buy stopnya Pak Dui kena ya
+[28:49] kita bisa lihat gold ke atas dan hari
+[28:50] Senin kita tinggal cari area by di 335
+[28:53] sampai 3.300 dibanding ambil area 3247
+[28:57] ya jatuhnya agak nangkap pisau jatuh dan
+[28:59] bisa ada wik-wik yang cukup ee yang
+[29:02] cukup yang kita enggak mau lihat lah
+[29:03] sebenarnya di area-area sini ya kayak
+[29:04] gini misalkan sampai sini ya sampai sini
+[29:06] ya kayak gitu. Oke ini kita lihat 5
+[29:09] detik lagi ya Pak.
+[29:10] 5 detik lagi kita lihat. Ah, udah
+[29:12] selesai nih. Sekarang belum ada gerakan
+[29:15] nih, Den.
+[29:17] Delay delay
+[29:18] sudah kena. Bentar
+[29:21] naik naik naik
+[29:22] naik naik. Nah, kita tutup sel-nya sudah
+[29:25] selesai.
+[29:27] Kita tutup sel-nya. Stop loss biarin.
+[29:30] Sudah naik tuh. Berarti datanya negatif
+[29:33] untuk US biasanya ya.
+[29:37] Oh, kencang tuh, Pak. 3310.
+[29:38] Oh, 73.000 responnya. eh jauh di bawah
+[29:42] dari prediksi maupun forecast
+[29:46] average hour earning sama eh dengan
+[29:49] bulan lalu sama dengan prediksi
+[29:52] implement rate-nya eh sama dengan
+[29:54] prediksi ini benar buy kita eh siapin
+[29:58] buy nih kayaknya untuk dalam keadaan
+[30:01] normal kayaknya kita
+[30:03] siap dengan bu stop bawah ya
+[30:04] tadi harusnya kita ini ya Pak kita tutup
+[30:07] mata aja ya harusnya anggap gak ada aja
+[30:09] ya kita langsung hajar
+[30:10] Pas tadi kita kan live mulai masih di
+[30:12] sini ya.
+[30:13] Iya. Ini. Nah, kalau dalam keadaan
+[30:16] normal gua tunggu di atas harga
+[30:18] tertinggi kemarin tuh. Nah, sekarang di
+[30:20] harga tertinggi untuk close di atas
+[30:21] enggak? Kalau di atas close sana confirm
+[30:23] untuk buy tetap di bawah.
+[30:25] Iya.
+[30:26] Ini kan manfaatin volatilitas.
+[30:29] Iya.
+[30:30] Nah, naik terus teman-teman. Ada yang
+[30:31] mau ambil posisi buy atau sell nih?
+[30:33] Coba boleh komen. Boleh komen
+[30:35] ya. atau ada yang nonton doang ya enggak
+[30:37] apa-apa karakternya memang kayak gitu.
+[30:40] Ee nunggu berita seperti ee Denis tadi
+[30:47] responnya telat ya harga ya.
+[30:50] Iya
+[30:51] cukup telat. Pasti ada yang nyesel
+[30:53] kenapa cuman 18 dolar ya birunya gitu
+[30:56] ya. Enggak apa-apa namanya juga skenario
+[30:57] ya.
+[31:01] Jadi biasa itu mental-mental kepancing
+[31:03] untuk ee penggunaan lot biasanya, Den.
+[31:07] Iya.
+[31:09] Tadi TP berapa, Pak? 3323 ya?
+[31:11] Ee 3323 80. Ini harga kenapa di situ
+[31:16] alasannya ini kan ada beberapa support
+[31:18] nih kuat 1 2 3 ini ee jadiin support ini
+[31:22] resistance.
+[31:24] Jadi support become resistant targetnya
+[31:26] ke situ
+[31:28] ni
+[31:28] tadi kan kita rencana seperempat atau
+[31:30] setengah kita triling stop ya.
+[31:34] Oke terima kasih Pak jajannya 20 pips
+[31:37] lagi
+[31:40] sudah selesai.
+[31:41] Oke. Profit berapa, Pak? Artinya Pak
+[31:44] hari ini, ya?
+[31:45] Iya. Ini kalau teman-teman tadi aku buka
+[31:47] P
+[31:47] 2 dolar
+[31:48] kenapa?
+[31:49] 25 dolar
+[31:50] lumayan. 25 dolar lumayan.
+[31:53] Ini aku nanya teman-teman di rumah
+[31:55] sejauh ini 94% sih pada buka BY ya.
+[31:58] Harusnya pada menikmati profit juga
+[31:59] malam ini nih.
+[32:01] Oke. Saya lewat apa ee tanda ini.
+[32:03] Iya dari polling nih
+[32:05] supportnya tuh.
+[32:08] Wah pada mantap cuan. Mantap mantap.
+[32:10] Eh Jet langsung TP.
+[32:13] Mantap cuan.
+[32:22] 3321
+[32:24] 3320
+[32:27] lebih mantap ya, Pak daripada kemarin ya
+[32:28] ini, Pak ya.
+[32:29] Oh iya, ini lebih kencang nih. Udah dua
+[32:32] CPI
+[32:33] rada-rada enggak PC lebih parah diamnya.
+[32:36] Nah, sekarang respon
+[32:39] mungkin teman-teman yang di rumah ee
+[32:41] pada ikut cuan atau enggak boleh share
+[32:42] di kolom live chat.
+[32:44] HP itu, Pak 3323.
+[32:46] Udah, udah.
+[32:46] Terima kasih. Tadi kan setengah TP,
+[32:48] setengah TP kita trailing. Sudah kena
+[32:50] trailing sebetulnya tutupnya. Mantap,
+[32:52] Mantap.
+[32:52] Oh, mantap.
+[32:53] 25.
+[32:55] Kalau teman-teman juga punya pertanyaan
+[32:57] juga boleh langsung aja ke Denis, ke Pak
+[32:59] Dwi soal market. Mau request lihat
+[33:01] market apagi, mau tahu analisis dari Pak
+[33:03] Dwi atau Denis boleh banget. Ini dari
+[33:06] Bimoario dia bilang ee 30 dolar lumayan
+[33:09] katanya. Alhamdulillah 30 dolar lumayan.
+[33:12] Mantap.
+[33:13] Mantap banget.
+[33:16] Ini open gap enggak nih, Den?
+[33:19] Ini ee
+[33:20] apa
+[33:20] ada FPG enggak? Sini
+[33:22] Senin maksudnya
+[33:23] enggak FPG value gap udah udah nge-break
+[33:26] tuh.
+[33:26] Iya.
+[33:27] Ada enggak tuh?
+[33:29] Wah, ini candlennya mantap banget.
+[33:31] Waduh, kecek banget, Pak.
+[33:34] Jangan lihat 5 menit dong, Den. 15
+[33:37] menit.
+[33:37] 15. 15 ini. 15. 15.
+[33:39] 15.
+[33:39] 15. Tuh
+[33:42] 1 menit kencang banget
+[33:43] ini 15 kencang banget.
+[33:45] Fransiskus bilang terima kasih cuan TP
+[33:47] dari Zin. Dia bilang udah 700% profit.
+[33:50] Thank you
+[33:51] banget 700.
+[33:52] Luar biasa
+[33:55] gokil.
+[33:57] Kata Bimo gini, "Pak, mantap nih jika
+[33:59] setiap malam live trading seperti ini
+[34:01] ya, Pak. Tiap hari nih, Pak."
+[34:03] Yang tiap-tiap minggu kita trading live
+[34:05] tiap hari harus NFP ya, Pak?
+[34:08] Pak, kalau misalkan mau nanya deh, kalau
+[34:10] misalkan naiknya sekencang ini ya
+[34:11] menurut Pak Dwi kalau misalkan hari
+[34:13] Senin nih, kita bisa enggak masuk ke
+[34:14] area 3312 sampai 330E segini loh are.
+[34:18] Nah, kalau kayak gini terlalu kencang
+[34:20] kayak gini justru enggak masuk ketika
+[34:22] dia lagi ee harga di atas. Tunggu
+[34:25] koreksi kalau gua
+[34:26] e enggak ya. Maksud maksudnya hari Senin
+[34:28] ee bisa enggak e balik lagi ke area 3312
+[34:30] 3310? Posibel
+[34:33] posibel. Possibel semua itu bisa jadi
+[34:35] mindset kita forex apapun bisa terjadi
+[34:37] ya kan apapun bisa terjadi bisa aja
+[34:41] ee yang penting yang penting dijaga
+[34:43] resiko di stop loss-nya itu aja sih
+[34:45] sebetulnya probability kan namanya
+[34:48] I karena
+[34:49] kita enggak bisa ngejamin ini pasti naik
+[34:50] oh enggak tahu enggak ada yang tahu
+[34:54] strategi apapun bisa terjadi ee stop
+[34:57] loss kendalinya di kita gitu
+[35:00] kalau market mah enggak bisa kita
+[35:02] kendaliin
+[35:03] ya kan.
+[35:04] Iya.
+[35:05] Nah, kalau kayak gini gimana ya?
+[35:07] Ee misalnya closing-nya di sini hari
+[35:09] Senin ee ada di level sekarang deh 33230
+[35:13] tunggu koreksi 618 bahkan 50% saya
+[35:16] berani ngambil posisi 50% ya
+[35:18] maksudnya Vibo harga
+[35:20] eh 50% cukup berani di situ di averaging
+[35:24] 50% atau 61.8 8 stop loss-nya di angka
+[35:29] nol tuh Vibonya
+[35:32] IC
+[35:33] dibagi
+[35:34] ini
+[35:35] soalnya open gap-nya kencang nih
+[35:37] dari komen live chat lucu-lucu nih Pak
+[35:39] ada Alfredo bilang makasih Om bisa
+[35:40] beliin yang mama pengin katanya
+[35:43] terus ada Adif mantap besok PCX udah
+[35:46] kebel jos Bang
+[35:47] PCX
+[35:51] ini kalau dilihat dari time frame
+[35:52] besarnya pun di 4 jam ini kelihatan
+[35:54] berarti ya kemarin 31 Juli ini bottoming
+[35:56] Dan ini bisa jadi reversalreversal yang
+[35:58] cukup kuat ya. Harusnya mungkin kita
+[36:01] bisa lihat ya di in the next month ya
+[36:03] bukan Agustus ya di Agustus ini ya kalau
+[36:05] misalkan memang dia lanjut rally kita
+[36:08] bisa lihat gold ini bisa masuk ke area
+[36:10] area res di sih harusnya cuman ya
+[36:13] berarti tugas kita kalau kayak gini ya
+[36:15] untuk teman-teman yang lakuin day trade
+[36:18] atau intraday ya hari Senin ya harusnya
+[36:20] hari ini kan udah kelar ya hari ini udah
+[36:21] kelar harusnya mungkin di hari Senin
+[36:22] kita bisa cari buy area yang ideal ya
+[36:24] entah itu tadi ya kita bisa pakai Vibo
+[36:26] atau kita cari major support atau nanti
+[36:28] pas sudah konsolidasi kita bisa lihat
+[36:29] pattern ataupun trendline ya. Karena ya
+[36:32] ini tadi seperti gua bilang ya, justru
+[36:34] kalau untuk teman-teman yang masih
+[36:35] bullish sama gold, yang masih menganggap
+[36:38] gold ini akan rilis sampai akhir tahun,
+[36:40] justru dengan dia hasil data hari ini
+[36:42] dia spike up dan dia bisa close di atas
+[36:44] 3.3005
+[36:46] tadi itu event jauh lebih bagus karena
+[36:48] kita enggak usah mengalami di 3250 aduh
+[36:50] takut nanti week-nya sampai mana kita
+[36:52] nebak-nebak bottom lagi segala macam.
+[36:53] Justru kayak gini ya udah tapi bukan
+[36:55] berarti kita kejar sekarang gitu ya
+[36:56] apalagi untuk intraday ya. Ya udah kita
+[36:58] mau swing play kita tunggu nanti hari
+[36:59] Senin ada konsolidasi kita bisa cari buy
+[37:01] area ya. ini udah kelihatan bahwa ya
+[37:03] memang area 3270, 3250 ini memang cukup
+[37:06] alot. Yang kita ngomongnya tadi di
+[37:07] sebelum live ya, Pak ya. Area cukup alot
+[37:09] ini ya
+[37:10] memang cukup alot.
+[37:11] Berarti kita bisa lihat di akhir bulan
+[37:13] tuh kemarin jadi bottoming untuk gold
+[37:15] ya. Btoming bukan berarti eh bottoming
+[37:17] di semua time frame ya. Tapi ini kita
+[37:19] ngomongin di kondisi seperti sekarang
+[37:21] dan harusnya hari Senin atau Selasa
+[37:23] depan ketika ada koreksi yang cukup
+[37:25] wajar yang masuk ke area 3300 kita bisa
+[37:27] manfaatin ya. Dan kebetulan juga ya
+[37:29] nanti mulai Senin depan mulai tanggal 4
+[37:32] Agustus ya feature trader MFX itu kan
+[37:34] sudah mulai muncul ya dan gua pribadi
+[37:35] pun akan trade di akun tersebut di akun
+[37:37] yang mungkin kalau teman-teman yang baru
+[37:39] masuk yang telat nontonnya bisa
+[37:41] di-replay nanti setelah live-nya selesai
+[37:43] di MFXnya itu punya fitur baru namanya
+[37:45] feature trader MFX ya dan gua eh akan
+[37:49] trade di akun yang kalian bisa akses
+[37:51] secara transparan nanti di sana jadi
+[37:53] kayak opennya lagi apa, lagi limit
+[37:54] order, lagi pending order atau yang lagi
+[37:56] floating loss, lagi floating profit.
+[37:57] historical trade ya, semua kalian bisa
+[37:59] akses secara transparan di sana secara
+[38:01] real time dan itu akan gua mulai trade
+[38:03] itu nanti di 4 Agustus ya di Senin
+[38:05] depan. Jadi ini cocok banget mungkin
+[38:07] nanti ya hari Senin gua akan coba cari
+[38:09] setup untuk eh buy ya untuk gold ya.
+[38:12] Semoga kita dapat area koreksi ya supaya
+[38:14] area cukup ideal. Jadi stop los-nya
+[38:15] enggak terlalu jauh dan kita bisa nanti
+[38:18] sama-sama lihat ya akunnya gimana. Nanti
+[38:20] kita akan update dan kita ada jadwal
+[38:21] live lagi juga ya bertnya nanti di
+[38:22] minggu-minggu ke depan ya kita nanti
+[38:24] bisa juga ke teman-teman dan mungkin gua
+[38:26] pengin ini sih bert kayak mereka tuh
+[38:27] kemarin ada beberapa yang tanya gitu apa
+[38:29] sih itu feature trader gimana aksesnya
+[38:32] bayar enggak apa segala macam gitu mesti
+[38:34] banyak-banyak teman-teman yang mungkin
+[38:35] belum tahu ada yang punya pertanyaan
+[38:36] mungkin boleh komen kali ya
+[38:38] betul dan em ini buat seluruh pengguna
+[38:42] MFX yang udah selama ini sudah pakai MFX
+[38:44] kalau kalian punya akun Live dan sudah
+[38:46] pernah trading di MFX itu bisa langsung
+[38:49] mengaktif aktifkan fiturnya nanti di
+[38:50] hari Senin nanti tanggal 4. Buat
+[38:52] pengguna baru bisa langsung daftar ee
+[38:54] menggunakan kode Denis SLL. Nah, itu
+[38:57] tadi caranya udah kita pin juga di kolom
+[38:59] live chat. Jadi, buat yang belum bisa
+[39:01] langsung ee baca aja petunjuk yang ada
+[39:04] di kolom live chat. Dan buat yang sudah
+[39:06] pengguna ya tinggal nanti tunggu aja
+[39:07] hari Senin diaktifin eh fiturnya. Nanti
+[39:10] kalian semua bisa lihat eh semua posisi
+[39:13] trading Denis secara real time kalau di
+[39:15] open position eh dan gimana hasilnya
+[39:18] semua transparan dan kita enggak bakal
+[39:21] nyembunyiin apa-apa kalau los ya loss.
+[39:23] Kalau ya kalau untung ya untung. Tapi
+[39:24] balik lagi ini bukan jaminan nih wah
+[39:26] pasti profit. Enggak. Tapi kalau kita
+[39:28] lihat e track record ke belakang 3
+[39:30] minggu kemarin ee hasil Denis ya
+[39:32] lumayanlah sekitar 60% lah untuk win
+[39:34] rate-nya
+[39:35] ya.
+[39:35] Namanya feature trader MFX. Nanti di
+[39:39] hari Senin bisa kalian lihat.
+[39:42] Oke mungkin dari Pak Dui mau ngelihat
+[39:45] market lain atau gimana Pak? Ini kalau
+[39:46] dilihat sih kandang banget Pak Denis.
+[39:48] Cukup menarik nih. Harga tertinggi 2
+[39:50] hari yang lalu sudah tersentuh hari ini.
+[39:52] Artinya cukup kuat nih bullish untuk
+[39:54] benar. Kita pindah ke daily misalkan
+[39:56] iya 2 hari sudah tersentuh. Kemudian
+[39:59] juga ini kita tinggal tunggu koreksi aja
+[40:01] nih
+[40:02] ya.
+[40:02] Ee confirm kalau enggak ada berita utama
+[40:04] lagi. Saya setuju tadi hari setiap
+[40:07] minggu harus dievaluasi
+[40:10] nyawanya itu per minggu kalau saya den
+[40:13] menarik.
+[40:13] Nyawa seminggu hari minggu depan hari
+[40:15] Senin itu nyawanya beda lagi gitu. Oh,
+[40:18] berarti maksudnya akunnya itu berarti
+[40:19] profitnya diwithdraw enggak dikompaun
+[40:21] ya, Pak ya?
+[40:21] Iya, enggak dikompa. Jadi apa sih?
+[40:24] Mental ya setiap orang bikin mental ya.
+[40:26] I
+[40:27] hari Jumat free, hari Senin jalan lagi.
+[40:30] Jadi fokus.
+[40:33] Nah, ini sudah kayak gini. Nah, kita
+[40:35] lihat aja nih
+[40:37] berapa hari tuh. 2 hari kan sudah break.
+[40:40] Nah, ini cukup menarik sih sebetulnya 2
+[40:42] hari. Saya lebih percaya kalau harga
+[40:43] high dan low yang terjadi harian itu
+[40:46] tersentuh berarti itu berubah tren. Ini
+[40:49] kayaknya sudah mulai patah tren tuh
+[40:51] kepala di tanggal 30 Juni eh 30 Juli
+[40:54] kemarin sudah terbentuk kepalanya sudah
+[40:56] ada nih bau kiri sudah tersentuh juga
+[40:59] artinya head and shoulders invers head
+[41:02] and shoulder kemudian sekarang tinggal
+[41:04] koreksi coba kita lihat yang lain tadi
+[41:07] ada yang NASDAQ supaya enggak kecewa
+[41:11] ya NASDAK juga favorit Pak tadi juga
+[41:13] sempat ada yang request analisis Euro
+[41:15] USD juga Pak kalau kau lihat
+[41:17] iya
+[41:17] oh euro USD ya ini Sambil gua buka.
+[41:19] Oke, Pak.
+[41:21] Ya, betul. Nasdak coba, Den. Eh, Nasdak,
+[41:23] Den. Eh, apa? Euro dolar, ya?
+[41:25] Oh, Bapak enggak mau duluan.
+[41:26] Saya dulu.
+[41:27] Oke, Denis dulu. Denis dulu.
+[41:28] Oke, Denis boleh pindah ke layar Denis,
+[41:30] ya.
+[41:34] Oke, ini Euro USD ya. Ini gua pakai ini
+[41:36] gua buka dari frame daily dulu. Jadi,
+[41:38] kita pakai top down seperti biasa nih.
+[41:40] Di daily EU ini sangat bagus. kemarin ya
+[41:44] kita identifikasi di komunity kita juga
+[41:46] ada sell walaupun ya memang bukan untuk
+[41:47] swing play ya karena waktu itu cuman
+[41:49] untuk eh day trade ya jadi di area-area
+[41:52] sini ya kita udah aman kita udah take
+[41:54] profit kita enggak dapat yang langsung
+[41:55] ke bawah karena memang enggak ada plan
+[41:56] untuk swing waktu itu. Cuma kalau ini
+[41:58] kita lihat ya, di sini itu double bottom
+[42:01] yang mungkin eh double top yang mungkin
+[42:02] enggak kelihatan sempurna. Tapi di sini
+[42:04] jelas banget ketika area 1581 ini
+[42:07] kebreak ya, EU ini langsung terjun dalam
+[42:10] banget ya. Ini makan semua a liquidity
+[42:11] di sini ya. Dan target double topnya
+[42:13] juga selesai. Dan ketika news ini keluar
+[42:15] dia rebound. Nah, ini E ini cukup
+[42:17] menarik ya. Kalau kita kan lihat
+[42:18] view-nya gold ini karena kondisi ekonomi
+[42:21] gini nanti kita akan lihat ada potensi
+[42:23] penurunan suku bunga mungkin cuman
+[42:25] enggak tahu kapan. Habis itu kita lihat
+[42:27] seharusnya akan ada ee akan ada QI. Tapi
+[42:29] QI-nya enggak tahu ya bakal yang pasti
+[42:31] enggak mungkin kayak 202021 lah. Tapi
+[42:33] kalaupun ada KI di mana harga emas ini
+[42:36] masih sangat menarik ya. Mungkin kita ee
+[42:38] bisa lihat dari ketika dia rally dari
+[42:42] 3.000 ke 3.300 itu dengan waktu yang
+[42:44] sangat cepat yang artinya kalau misalkan
+[42:45] memang nanti sudah momentum rally-nya
+[42:47] kita bisa lihat ya gold itu ke 3.500,
+[42:49] 3.600 itu ya enggak butuh waktu lama.
+[42:51] Tapi yang lama itu justru sideways-nya.
+[42:53] Nah, itu untuk gold ya. Tapi kan kita
+[42:54] lihat ini walaupun sama-sama pairing-nya
+[42:57] terhadap USD, kita harus paham dulu
+[42:58] bahwa gold itu kan sebuah commodity safe
+[43:00] heaven. Sedangkan kalau kita ngomongin
+[43:03] EU ini kan pairing-nya itu adalah mata
+[43:05] uangnya euro terhadap US Dollar. Nah,
+[43:07] jadi kalau misalkan kita lihat ya
+[43:08] walaupun ini news-nya secara bagus di
+[43:10] XY-nya sudah turun jauh naik eh dan eh
+[43:13] EU-nya ini rebound, ini adalah hal yang
+[43:15] sangat wajar terjadi karena ya apapun
+[43:17] yang turunnya kencang, rebound-nya pas
+[43:18] masih pasti kencang. Itu yang pertama.
+[43:19] Yang kedua, area support yang area ee
+[43:23] support yang sudah dijebol ini di area
+[43:25] satu yang garis yang di bawah ini kotak
+[43:27] yang di bawah area 16 lah ya. 1.16
+[43:31] menurut saya menurut gua bisa jadi area
+[43:33] ee target area di mana EU itu mungkin ya
+[43:36] ganti satu candle nanti di Senin atau
+[43:39] Selasa dua candle mungkin bisa sampai ke
+[43:40] area sini. Nanti di area sini baru kita
+[43:43] lihat apakah ee resistance ini akan
+[43:46] dibreak ya atau dia akan konsolidasi.
+[43:48] Kalau dia konsolidasi dan atau dia
+[43:49] reject ya mungkin menurut gua akan
+[43:51] menarik untuk kita cari eh sell position
+[43:53] ya ketika di area tersebut. Karena kalau
+[43:55] di area sini menurut gua sangat amat
+[43:57] nanggung gitu. Kenapa nanggung? Karena
+[43:59] di kita kan kalau lihat pakai daily ini
+[44:01] belum nyampai target ya untuk retest ya
+[44:03] ke area ke area kotak yang di atas ini.
+[44:06] Jadi kalau misalnya once dia bisa masuk
+[44:07] ke area sini atau mungkin biasa ya Euro
+[44:09] kalau kalian lihat ya di sini ada
+[44:10] week-wick yang eh sering ya sering kali
+[44:12] ketika eh false break ya ataupun
+[44:14] misalkan false break down ya ataupun dia
+[44:16] mau false break out ada weight ya
+[44:18] mungkin kita bisa taruh stop loss-nya di
+[44:19] area sini untuk swing plate. Dan ini
+[44:21] kita bisa ambil target eh profitnya ke
+[44:23] area area-area sini lagi. Kalau enggak
+[44:25] mau sampai bawah sini ya ini bisalah TP1
+[44:26] misalkan TP2, TP3 kalau swing kan bisa
+[44:28] sampai TP4 ya. Area sini sangat ideal
+[44:30] resnya juga sangat bagus dan ris-nya
+[44:32] jadi kecil. Jadi untuk EU ini gua akan
+[44:34] lihat ya mungkin hari Senin nanti bakal
+[44:36] masuk ke area sini dan kalau misalkan
+[44:38] misalkan kalian masih punya posisi by EU
+[44:40] ya, kalian masih punya posisi by euro
+[44:42] USD dari tadi misalkan sebelum news dan
+[44:44] sekarang sudah floating profit lumayan
+[44:46] banget menurut gua eh
+[44:49] kalau misalkan mau hold sampai Senin pun
+[44:51] di trailing stop di sini tuh aman banget
+[44:52] sih harusnya ya di area sini ini gua
+[44:55] kasih buy position-nya bentar misalkan
+[44:59] tadi kalian udah ambil ambil posisi by
+[45:03] euro sebelum news ya berarti di sini
+[45:05] kalian dengan stop loss seperti ini kan.
+[45:07] Nah, kalau misalkan sekarang posisinya
+[45:08] masih running ini jaga dengan trailing
+[45:10] stop misalkan di di
+[45:14] Pin di area sini masih aman banget nih
+[45:16] 14465
+[45:17] ya. Karena seharusnya ya target EU ini
+[45:19] masih sampai ke area sini ya. Jadi kalau
+[45:20] mau close bagian atau misalkan mau close
+[45:23] 75% dari sisanya hold sampai sini masih
+[45:24] sangat menarik. Dan di hari Senin nanti
+[45:26] atau hari Selasa ketika dia masuk ke
+[45:27] area 1 1585
+[45:30] ya mungkin gua akan consider cari setup
+[45:32] sell lagi untuk Euro USD ya. Kira-kira
+[45:35] seperti itu. Itu untuk time frame
+[45:37] daily-nya. Kalau ini time frame kecilnya
+[45:38] ya enggak usah dibahas pasti udah
+[45:39] candle-nya udah udah gila banget candnya
+[45:41] udah kayak gini
+[45:43] udah susah kalau kayak gini ya. Enggak
+[45:44] mungkin kalian kejerbai di kondisi kayak
+[45:46] gini dan kalau sell ya enggak wis ini
+[45:49] trennya jadi udah ke atas udah satu
+[45:50] candle bullis gini ya kan kira-kira
+[45:53] seperti itu sih untuk Euro SD. Jadi gua
+[45:54] tetap akan nunggu di area sini ya. Ini
+[45:56] area yang sangat amat menarik sih
+[45:58] menurut gua mungkin mungkin EU itu agak
+[46:00] pelan ya geraknya mungkin Selasa kali ya
+[46:02] Selasa atau Rabu bisa ke area sana gitu.
+[46:06] Kalau gold kan cepat ya.
+[46:09] Iya. Ini artinya Euro USD kalau dari
+[46:11] analisis Denis seperti itu ya. Ya,
+[46:13] mungkin tadi Pak Dwi gimana, Pak? Nasdak
+[46:16] Pak kita ke layar Pak Dwi lagi.
+[46:18] Oke, Nasdak karena apa namanya? E
+[46:21] nonform perolnya cukup bagus. Jadi
+[46:23] biasanya orang saham ngelihat kalau
+[46:25] tenaga kerja cukup bagus itu memicu
+[46:27] untuk terjadi inflasi kan
+[46:29] biasanya kayak gitu. Nah, kalau terjadi
+[46:31] inflasi NASDQnya takut harga naik ee
+[46:35] membawa terbebani si Nasdaknya.
+[46:38] Kemudian kalau kita padukan dengan
+[46:39] technical analysis yang terjadi ini
+[46:42] balik lagi ke daily. Daily juga
+[46:45] kelihatan masih up tapi sudah patah.
+[46:47] Sudah patah low yang terbentuk di daily
+[46:50] itu sudah sudah apa sih? Sudah tersentuh
+[46:52] nih. Lihat nih.
+[46:55] Kelihatan ya. Low-nya tuh sudah
+[46:57] tersentuh nih. Low yang kemarin sudah
+[46:59] tersentuh, low yang ee kemarin sudah
+[47:02] jauh gitu. sekarang berusaha dia naik
+[47:04] lagi nih, tapi belum cukup kuat untuk
+[47:07] naik gitu. Trennya masih turun, udah
+[47:08] turun nih patah trennya itu yang terjadi
+[47:11] justru ee kemarin.
+[47:14] Sekarang tinggal ngelanjutin tren turun
+[47:16] berarti saya ngambilnya posisi sell aja
+[47:19] secara teknikal. Ini 1 jam di 15 menit.
+[47:22] Kita lihat
+[47:25] 15 menit. Nah, ini berbagai ada beberapa
+[47:28] support nih kan. Support pertama satu
+[47:31] hari ini ya. 1 2 3 maksimal di situ. Ini
+[47:35] nih kelihatan ya ee koreksinya ini
+[47:37] nge-base base pert base pertama, base
+[47:40] kedua, base ketiga. Sekarang ee
+[47:43] wilayahnya itu kena ke base ketiga dari
+[47:45] harga tertinggi 1 2 3 gitu. Mau nge-sell
+[47:49] di mana? Kalau mau nge-sell di wilayah
+[47:51] sekarang pasang limit ee wilayah-wilayah
+[47:54] ini atau nge-sellnya di atas nih.
+[47:57] Ngellnya di ee 23726 ya. Pasang limit
+[48:01] juga.
+[48:02] atau maksimal ee rugi kita di mana? Di 2
+[48:05] 33341
+[48:07] tutup semua. Jadi kalau mau averaging
+[48:10] tinggal atur sizing lot gitu ya. Kalau
+[48:13] sekarang mau ngapain? Sekarang mau
+[48:15] ngapain? Ngikutin posisi sell enggak ya?
+[48:17] Enggak apa-apa. Posisi sell tapi dipecah
+[48:19] lot size-nya ya. Misalnya ee 3% ya 1% 1%
+[48:23] 1% berarti ada tiga posisi. Ambil posisi
+[48:26] sell gitu. Kemudian stop loss-nya bareng
+[48:28] di atas. Kita ambil posisi sekarang.
+[48:30] Saya pecah nih
+[48:34] sel sekarang.
+[48:37] Kemudian ee sel kedua ini jangan
+[48:40] diikutin kalau margin enggak kuat. Kalau
+[48:41] marginnya ee cukup kuat ya ikutin enggak
+[48:44] apa-apa. Sizing load-nya diatur.
+[48:47] Kemudian sel kedua. Sel kedua di sini.
+[48:50] Pasang limit.
+[48:56] Pasang limit. Nah, sel ketiga pasang
+[49:00] limit lagi.
+[49:03] Nah, di situ ada tiga skenario kita
+[49:05] selnya. Maksimal loss yang terjadi itu
+[49:08] di 23340
+[49:11] yang merupakan harga tertinggi yang
+[49:12] terjadi di hari ini. 2 233 2340
+[49:19] semuanya sama tuh. Ini apa ini?
+[49:24] Sell limit.
+[49:28] ya 2 3 340 semuanya sama.
+[49:37] Stop loss dulu.
+[49:50] Nah, sudah ya.
+[49:54] Ini kita tempatin ini sama nih.
+[50:13] ini dipecah
+[50:25] tuh kelihatan kan dipecah TP-nya ini
+[50:28] kelewatan nih.
+[50:35] Nah, TP-nya kita lihat 1 banding 1 1
+[50:38] banding ee berapa?
+[50:42] Kita lihat di harga yang terjadi
+[50:44] sebelumnya. Ada kelihatan enggak harga
+[50:45] low-nya? Nah, lihat di sini low-nya.
+[50:48] Kira-kira kita lihat nih e resistance.
+[50:51] Resistance banyak tuh di mana sih
+[50:53] kira-kira? Kira-kira resistance banyak
+[50:55] di wilayah ini nih 22936
+[50:59] samain
+[51:14] 35 biar enggak terlalu ini ya.
+[51:17] Biasa kalau market structurnya Nasdak
+[51:18] itu stop loss itu berapa ini, Pak?
+[51:22] berapa pips IDL atau berapa persen gitu.
+[51:24] Oh, saya enggak pakai pips-nya. Yang
+[51:26] penting itu harga high, harga low
+[51:28] biasanya kayak gitu.
+[51:29] Oh, berarti kalau misalkan plan tersebut
+[51:31] harga low-nya misalkan misalnya kita mau
+[51:33] bayar harga low-nya terlalu jauh enggak
+[51:34] sesuai dengan modal kita, jangan entry
+[51:36] berarti ya.
+[51:36] Jangan entry atau Iya, betul.
+[51:39] Jadi kita ngelihat kan dari size-nya
+[51:41] juga terhitung
+[51:43] size-nya itu bisa ngegedean, bisa
+[51:44] ngekecilin. Kalau terlalu ee jaraknya
+[51:46] terlalu dekat berarti size-nya kegedean
+[51:48] gitu. Ya, I benar
+[51:51] ya. Samain semua nih TP-nya
+[51:55] 22935.
+[51:57] Udah gitu aja resiko sudah tetap dijaga.
+[52:07] Satu
+[52:14] lagi
+[52:19] ini kencang nih Nasdak nih ee kayaknya
+[52:29] pada takut kebijakan suku bunga.
+[52:34] sudahud NASDK sudah ambil posisi
+[52:36] skenarionya sudah jelas di 15 menit ee
+[52:39] time frame
+[52:43] ee tren turunnya masih cukup kuat. Dia
+[52:46] harus menembus harga tertinggi hari ini
+[52:48] baru dia ee ee apa namanya? berbalik
+[52:50] lagi. Sebetulnya kalau dilihat dasi 1
+[52:53] jam sudah jelas 1 jam ee dia nge-break
+[52:56] yang harga low ini. Sama aja sih
+[52:58] sebetulnya ya, karena time frame-nya aja
+[53:01] kita kecilin. Jadi bisa kelihatan ee
+[53:03] gelombang-gelombang utamanya seperti
+[53:05] apa. Nah, ini ee kalau 1 jam scalpingan
+[53:09] ini ngebuktiin bahwa close-nya enggak
+[53:11] close itu di bawah dari harga candle
+[53:13] yang terjadi di 15 menit ini enggak.
+[53:16] Kalau ini terjadi berarti eh candlestick
+[53:19] yang dominan ini high dan low dan
+[53:21] bodinya juga patah. Artinya di time
+[53:24] frame lebih kecil pasti itu eh terjadi
+[53:27] eh seperti eh berising galving gitu
+[53:30] karakter kayak gitu.
+[53:33] Untuk Nasdak
+[53:35] saya enggak ngambil posisi buy di Nasdak
+[53:37] ya untuk sekarang karena nunggunya di
+[53:39] harga tertinggi yang terjadi hari ini
+[53:41] harus dibreak baru kita ambil posisi
+[53:44] only buy gitu.
+[53:48] untuk Nasdak. Ada pertanyaan lagi enggak
+[53:51] nih?
+[53:55] Oke, mungkin sambil nunggu pertanyaan
+[53:57] teman-teman ee kita aku ingatin sekali
+[54:01] lagi di hari Senin nanti kita bakal ada
+[54:03] fitur baru di aplikasi MFX yang bisa
+[54:05] diakses buat kalian yang buka akun live
+[54:07] dan deposit minimal Rp500.000 aja. Dan
+[54:09] buat kalian yang udah punya akun live di
+[54:11] MFX juga bisa akses fiturnya. Tinggal
+[54:14] diaktifin aja. Nanti fiturnya akan
+[54:15] keluar di hari eh Senin nanti. Pak,
+[54:19] mungkin bisa balik ke PowerPoint
+[54:20] sebentar, Pak.
+[54:21] Iya, bentar.
+[54:24] Nah,
+[54:25] ya nanti kalian akan menemukan fiturnya
+[54:27] di beranda. itu kalian bisa lihat di
+[54:29] sebelah kiri tuh ada tulisan baru
+[54:30] feature trader Denis SLL pantau strategi
+[54:32] trading Denis secara real time. Jadi
+[54:35] setelah kalau kalian klik nanti kalian
+[54:37] akan diarahkan ke sebuah halaman yang
+[54:39] isinya ada rangkuman akun Denis berapa
+[54:41] balance yang dia pakai, berapa
+[54:43] equity-nya saat eh yang paling terkini
+[54:45] itu berapa, win rate-nya berapa, premium
+[54:48] eh premium profit and loss-nya berapa,
+[54:50] total trade-nya berapa sampai semua
+[54:51] posisinya bisa kalian lihat. kalian
+[54:53] tinggal mengaktifkan aja dan fitur ini
+[54:56] bisa kalian ee aktifkan kalau kalian
+[54:59] sudah punya akun live di MFX dan sudah
+[55:01] pernah trading di MFX. Dan buat kalian
+[55:03] yang belum langsung aja buka akun dan
+[55:05] menggunakan kode Denis SLL. Kalian bisa
+[55:08] pakai link yang ada di kolom deskripsi
+[55:11] mungkin ee kalau dari Denis sendiri
+[55:14] mungkin bocoran kira-kira produk favorit
+[55:16] apa aja nih yang bakal trading selama 1
+[55:18] bulan ke depan dan biasanya pakai time
+[55:20] frame berapa bisa di-share ke
+[55:21] teman-teman. Oke, yang pertama kalau
+[55:23] pair favorit ya itu udah pasti yang
+[55:25] pertama itu forex itu di EU atau eurd
+[55:27] karena pertama ya gua 3 tahun pertama
+[55:30] teman-teman mungkin waktu itu kan kita
+[55:31] sempat colab ya berarti ya ada ebook
+[55:35] free yang kalian bisa akses barangx
+[55:38] itu 3 tahun gua trade rugi itu 3 tahun
+[55:40] pertama dari 2016 akhir sampai 2020 3
+[55:43] tahun itu gua trade-nya itu ya 80% di
+[55:45] euro USD loh gua trade tuh banyak sekali
+[55:47] di euro dan akhirnya ya sampai sekarang
+[55:49] tetap jadi pair favorit ya mungkin ya
+[55:52] 30% sampai 35% trade gue itu ada di euro
+[55:54] USD. Itu yang pertama. Yang kedua,
+[55:57] commodi-nya di gold ya XAU ya tent
+[56:00] tentunya juga pasti jadi favoritnya
+[56:02] kalian. Lalu ketiga forex yang satu lagi
+[56:03] GBB JPI ya. GBB GPY. Kenapa GB JPY?
+[56:07] Karena gua sebenarnya melihat kita itu
+[56:10] enggak perlu trade di semua pair ya.
+[56:12] Pair itu banyak banget di MFX misalnya
+[56:13] ada majornya, ada minor, ada exotic
+[56:15] pair, ada banyak sekali pair, ada
+[56:16] indeksnya, ada Heng segala macam. Kita
+[56:18] itu cuman perlu beberapa pair menurut
+[56:20] gua. Kenapa enggak jangan semua? Karena
+[56:23] pertama market structure-nya berbeda,
+[56:24] behaviornya berbeda, karakteristiknya
+[56:25] berbeda. Habis itu kalau kita ngomongin,
+[56:27] "Kenapa enggak cuman satu aja?" Nah, ini
+[56:29] agak susah juga karena kalau misalkan
+[56:30] cuman satu, misalkan kalian cuma mau di
+[56:31] satu pair, ketika kalian lost beruntun
+[56:33] dua kali, tiga kali ya, misalkan kalian
+[56:35] stop eh stop loss beruntunnya itu lagi
+[56:37] buy deh, dia turun ke support, support
+[56:39] kalian buy lagi, eh dia break down lagi,
+[56:41] kalian buy lagi tiga kali. Ketika kalian
+[56:42] udah stop loss tiga kali, kalian analisa
+[56:44] ulang chartnya, ya pasti akan pengin buy
+[56:46] lagi. Kenapa? Karena udah ada support
+[56:47] berikutnya lagi. Jadi bias gitu.
+[56:48] Sedangkan ketika gua punya pair yang
+[56:50] berbeda yang korelasinya euro USD ya,
+[56:53] korelasi terhadap DXY sangat kuat. Yang
+[56:55] satunya lagi GPP GPUY, yang satu lagi
+[56:56] gold. Jadi tiga pair ini punya korelasi
+[56:59] dan market structure serta karakteristik
+[57:01] di chart yang cukup berbeda. Jadi ini
+[57:03] yang bisa buat gua itu mindah ketika gua
+[57:05] lagi oh nih gua lagi lost nih di EU.
+[57:07] Ketika gua analisa gua pengen revens ya
+[57:09] udah gua enggak trade dulu di euro SD
+[57:11] gua pindah GBB GP. Sebenarnya kayak gitu
+[57:12] sih tujuan gua. Jadi favorit gua yang
+[57:14] pertama tap Euro USD, habis itu
+[57:15] commodity ada gold dan yang ketiga GBB
+[57:17] GPY. Jadi kalau ada misalkan nanti di
+[57:19] historical kalian lihat ada ACAT atau
+[57:21] misalkan tiba-tiba ada USDJPY atau AUD
+[57:24] JPY itu paling cuman ya sekali atau dua
+[57:26] kali doang ya jarang sekali pasti mostly
+[57:29] trade-nya ya itu-itu doang ya antara
+[57:31] gold
+[57:34] Nasdak ada juga kemarin gua ada coba
+[57:35] trade di Nasdaq tapi kan cuman sedikit
+[57:37] ya dua satu dua kali open doang setahu
+[57:39] gua di akun nanti kalian bisa akses
+[57:40] mulai hari Senin ya 4 Agustus
+[57:43] dan ee sebelum kita mulai di hari Senin
+[57:46] nanti Denis sebenarnya nya udah trading
+[57:48] juga menggunakan akun yang sama selama
+[57:51] sekitar 3 mingguan. Kalau bisa dilihat
+[57:52] itu win rate-nya ini yang sesuai di
+[57:54] layar 59% hampir 60% dan dari modal awal
+[57:58] dia mulai dengan 1.500 sekarang sudah
+[58:00] 2.511 jadi profit and loss-nya kira-kira
+[58:03] udah akunnya udah grow sekitar 67%. Tapi
+[58:06] balik lagi nih teman-teman aku mau
+[58:07] ngingatin bahwa ini bukan jaminan pasti
+[58:09] profit. ini tidak menggambarkan apa yang
+[58:12] akan terjadi ke depannya karena kita di
+[58:13] sini sama-sama pengin lihat bagaimana
+[58:15] seorang trader bisa menemukan akun dalam
+[58:17] 1 bulan, hasilnya seperti apa dan kita
+[58:19] akan fully transparan. Kalau memang
+[58:20] hasil tradingnya ada yang los, enggak
+[58:22] akan kita tutup-tutupin. Bakal kita
+[58:24] kasih lihat juga hasilnya lost. Dan
+[58:26] harapannya kalian bisa belajar, bisa
+[58:27] ngelihat bagaimana cara trader ee
+[58:30] trading dan menumbuhkan akun dalam waktu
+[58:32] 1 bulan. Kira-kira kayak gitu sih
+[58:34] ya.
+[58:35] Nah, kalau dari Pak Dwi sendiri gimana,
+[58:37] Pak?
+[58:39] Eh, ini mau nanya nih, Denis nih. Ini
+[58:41] leverage-nya pakai berapa, Denis?
+[58:43] Leverage akun ini.
+[58:44] Iya, ikon ini yang ini.
+[58:46] Eh, berapa ya berarti ya waktu itu ya?
+[58:49] Gua screenshot
+[58:49] 100 harusnya.
+[58:50] Sus 100 ya.
+[58:51] 100 saya 100. Ini ultra low ya. Ultra
+[58:53] low. Ultra low. 100.
+[58:55] Satus 100. Oke
+[59:00] ya. Jadi teman-teman sudah bisa mulai
+[59:01] akses fiturnya dari di hari Senin nanti
+[59:04] gratis tanpa biaya apapun. bisa lihat
+[59:06] gimana cara dia ini trading full selama
+[59:08] 1 bulan setiap hari secara real time
+[59:11] bisa kalian lihat. Jadi langsung aja
+[59:12] nanti akses mulai hari Senin nanti.
+[59:15] Mungkin buat ee live trading kita hari
+[59:16] ini cukup. Tadi kita juga kalau dilihat
+[59:19] udah padi udah buka posisi gold dan
+[59:21] profit. Dan tadi aku kalau sempat nanya,
+[59:23] Pak, ke teman-teman di rumah, banyakan
+[59:24] yang buka buy atau gold. Eh, mostly tadi
+[59:27] sekitar 80% lebih pada buka buy juga
+[59:30] harusnya sama-sama profit juga dan
+[59:33] happy.
+[59:34] Pada happy harusnya ya.
+[59:37] Nah, thank you banget Pak Dwi buat e
+[59:39] sharingnya hari ini. Thank you banget
+[59:40] buat Denny sharingnya hari ini.
+[59:41] Sama-sama Deni. Sama-sama. Thank you B.
+[59:44] Mungkin kita bisa ketemu di live
+[59:46] tradingl trading berikutnya. Plus
+[59:47] teman-teman jangan lupa di hari Senin
+[59:49] nanti bakal ada feature trader DSLL
+[59:51] fitur baru MFX. Thank you banget
+[59:53] teman-teman semua. Sampai jumpa di
+[59:54] episode episode berikutnya.
+[59:56] Thank you semuanya. Bye.
+[59:58] Makasih.

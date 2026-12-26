@@ -1,0 +1,11 @@
+label,in_narrative_shares,definition,examples
+macro,yes,"Macro-economy, policy and global events that move the whole market","interest rates, inflation, FOMC, rupiah, fiscal deficit, government policy, tariffs, US-China trade, wars and oil shocks"
+market_flows,yes,"Index-level and flow talk: how the market as a whole is moving","IHSG briefings, seasonality, MSCI/index decisions, foreign net buy/sell, negotiated market"
+banking,yes,"Banks and bank results","BBCA, BBRI, BMRI, BBNI, credit growth, NIM, NPL"
+energy_mining,yes,"Energy, commodities and mining stocks","coal, CPO, gold, Antam, oil, nickel"
+ipo_corporate,yes,"Corporate events and company results","quarterly earnings, dividends and payouts, IPO, right issue, buyback"
+trading_technical,yes,"Technical analysis and trading set-ups","breakout, moving average, support/resistance, entry/stop-loss, timeframe teaching"
+general_investing,yes,"Investing principles and mindset not tied to one market event","Buffett, value investing, wealth mindset, mutual funds, long-term investing"
+general_talk,yes,"Personal stories, opinions and mixed talk about investing without one clear theme","trading anecdotes, price-tick maths, personal views on beating the market"
+non_market,no,"Not about markets or investing","family, lifestyle, politics unrelated to the economy, entertainment"
+non_content,no,"Channel boilerplate","channel intro/outro, notification bell, promo codes, paid-course or webinar advertising, live-stream platform chatter"

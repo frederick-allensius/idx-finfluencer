@@ -1,0 +1,1389 @@
+# BAHAS MARKET DAN SAHAM MENARIK (CI TJOEAY & KO BERNARDUS WIJAYA) SUCORSEKURITAS
+# https://www.youtube.com/watch?v=XlSpf3XheD8
+# channel: Zeplin Nanda Pratama | published: 2025-10-30T01:38:11Z | influencer: Tjoe Ay
+# transcript: auto (id), retrieved 2026-10-27
+
+[00:00] Halo malam Cicu A. Apa kabar?
+[00:02] Baru pulang makan dan separuh mabuk.
+[00:05] Jadi gua pasti jujur banget. Oke, good.
+[00:10] Tahu enggak sih, Ci? Minggu lalu kan aku
+[00:11] full di Jepang
+[00:13] dari hari Jumat sampai Jumat lagi.
+[00:16] Itu market parah banget gila.
+[00:17] I know, I know.
+[00:18] Banyak klien kok kena margin call juga.
+[00:20] Aku pusing di Jepang enggak liburan tapi
+[00:23] margin margin top up kalau enggak for
+[00:25] sell. Aduh, pusing banget sih. Tapi ya
+[00:28] that's market lah. Makanya nih hari ini
+[00:30] kita pengin nanya kan.
+[00:33] Iya. Kenapa nih MSI bisa merubah aturan
+[00:36] dan dampaknya terhadap saham komerasi
+[00:37] seperti apa
+[00:39] itu? Oke ya, to be fair aturan belum Mei
+[00:41] 2026.
+[00:42] Oh, masih Mei 2026. Oke,
+[00:45] jadi kalian enggak usah panik-panik dan
+[00:46] itu dia cuma minta feedback which is
+[00:49] feedbacknya tuh as far as I know semua
+[00:52] emiten yang gede-gede ya maksudnya
+[00:55] emiten di MSCI
+[00:56] itu bakal reply ke MSI enggak setuju
+[00:59] soalnya kayak aturan itu kan bilang
+[01:01] kayak corporate itu enggak boleh
+[01:03] dihitung free float fidelity itu
+[01:05] termasuk corporate we
+[01:07] iya
+[01:08] Norges corporate we
+[01:10] heeh
+[01:11] banyak dana pensiun juga corporate. Jadi
+[01:13] kalau itu di eh diapply actually yang
+[01:16] paling sial tuh yang sekarang sudah di
+[01:17] MSCI outflow-nya gede banget. Terus
+[01:20] waiting Indonesia tadi 1 koma berapa
+[01:21] persen itu bisa jadi 0 koma.
+[01:24] Heeh.
+[01:25] Jadi banyak orang complain actually not
+[01:27] not the konglomerat. Kayak lu kok kalau
+[01:29] ngomong Pak PP brandnya tuh belum masuk.
+[01:32] Yang masuk baru TP TPR cuan sama itu kan
+[01:35] BRPT kan.
+[01:37] Jadi
+[01:38] actually yang komplain tuh yang
+[01:39] emiten-emit big bank.
+[01:41] MSI bukan bukan bukan yang di bawah big
+[01:44] bank. Jadi gua yang gak tahu how the MS
+[01:48] repla soalnya gak evenidity dipik kan
+[01:53] jadi
+[01:56] includ
+[01:57] betul
+[01:58] kan aneh
+[02:00] dan juga kan retail-retail di kita juga
+[02:02] banyak yang pakai nama CV atau PT ya dan
+[02:04] itu kan di juga enggak fair padahal
+[02:05] mereka tuh se
+[02:06] Iya kadang-kadang kan uang-uang
+[02:08] perusahaan nganggur
+[02:09] lu main saham bentar gitu kan
+[02:12] iya betul masa itu enggak ada yang
+[02:13] nge-feat
+[02:15] Makanya jadi ya.
+[02:17] Anyway, enggak usah panik itu 2026.
+[02:20] Oke.
+[02:21] Mei
+[02:22] dan ini masih menunggu review ya, di
+[02:24] mana banyak pelaku pasar seperti Cicuai
+[02:27] pasti tentu saja email ya ke ke mana ke
+[02:30] MSIM mengenai hal ini.
+[02:31] Kayaknya gua enggak perlu email yang
+[02:33] lain sudah email deh. [tertawa]
+[02:36] Eh, jatuh. Sori.
+[02:39] Iya iya iya iya. Engak perlu.
+[02:41] Jadi itu itu menurutku sih ya udahlah
+[02:43] ya. Kalau mau pusing tahun depan.
+[02:45] Terus sebenarnya yang paling yang yang
+[02:48] kayak kongluk-kungluk tuh they have a
+[02:50] way. L have a way.
+[02:52] Oke.
+[02:53] W to solve. Okelah kalau ngin nama PT
+[02:55] nama individu loh. Pegawai gua 16.000
+[02:57] loh.
+[02:59] Benar benar benar.
+[03:00] R.000 30.000 pegawai gitu kan. Gua
+[03:02] keluarin aja isop.
+[03:04] Setuju.
+[03:05] Iya kan?
+[03:06] Oke. Betulbetul si. Jadi untuk ee MSC
+[03:09] perubahan tanggal 5 November ini kita
+[03:10] enggak perlu khawatir ya untuk kaitan
+[03:12] mengenai terutama kandidat besarnya itu
+[03:14] belum implement impl masih yang lama
+[03:18] belum implement implement baru tahun
+[03:20] depan Mei.
+[03:21] Oke.
+[03:21] Dan even then menurut gua ya lu tinggal
+[03:25] isu banyak isop gitu kan MSOP MSOP sama
+[03:28] aja kan.
+[03:29] Iya iya betul. Nah, dengan kaitan
+[03:33] mengenai MSCI ini ada potensi ya masih
+[03:35] potensi perubahan di Mei yang akan
+[03:37] datang. Apakah ini saham-saham
+[03:39] konglomerasi yang dicanangkan untuk ke
+[03:41] depannya masuk MSCI seperti misalnya
+[03:44] contohnya PTRO mungkin ke depannya
+[03:45] pengin dari ee
+[03:46] PTRO kalau November enggak mungkin ya.
+[03:49] November ini cuma ada dua kandidate yang
+[03:51] mungkin
+[03:52] untuk kali ini kan maksudnya
+[03:53] November November ya November mungkin
+[03:55] cuma brand sama BRMS.
+[03:57] Oke.
+[03:58] Yang mungkin yang mungkin
+[03:59] Heeh. PTRO sih enggak masuk November ya
+[04:02] menurutku.
+[04:03] Iya
+[04:03] mungkin Februari
+[04:05] ya. Februari. Nah, kalau misalnya dengan
+[04:09] adanya perubahan aturan ini apakah ada
+[04:11] ketakutan dari investor sehingga mereka
+[04:13] enggak masuk saham-saham yang potensi
+[04:14] untuk masuk
+[04:15] kemarin waktu dikeluarin investor takut
+[04:17] kan sampai si brand ARB ya.
+[04:19] Betul.
+[04:20] Terus langsung jedet naik lagi. Anyway.
+[04:22] Heeh.
+[04:23] Kalau menurutku gini ya, kalau Kongprat
+[04:25] mesti lihat Kongratnya siapa.
+[04:28] Oke.
+[04:29] Iya kan? Are they care about the
+[04:31] minority?
+[04:33] I
+[04:33] kalau mereka care ya aman. Kalau mereka
+[04:35] enggak care ya baru enggak aman.
+[04:37] Betul. Karena brand kita tahu ya Cik ya
+[04:39] di perdagan hari Senin dia sempat ARB
+[04:42] tapi
+[04:42] tutupnya ARB enggak
+[04:43] tutupnya enggak tutupnya ditutup di
+[04:45] cuma minus 3%.
+[04:47] Iya minus 3% doang.
+[04:48] Iya
+[04:48] di angka 8.900.
+[04:52] Oke, oke, oke. Jadi kita perlu khawatir
+[04:55] if you see the broker, if you see the
+[04:57] broker code yang jualan MG yang beli
+[04:58] AKBK.
+[05:00] Betul.
+[05:02] So, ya udahlah.
+[05:04] Dan kemarin ZP pun nampungin brand
+[05:06] makanya.
+[05:08] Oke. Oke. Jadi enggak perlu khawatir ya,
+[05:11] kandidat brand BRMS masih potensi.
+[05:13] Enggak usah khawatir sampai tahun depan.
+[05:15] [tertawa]
+[05:15] Sampai tahun depan ya. Oke.
+[05:17] Tahun depan belum dikit lagilah. Saham
+[05:19] Kongo masih bisa bersinar lagi, Cik.
+[05:20] Karena saya lihat beberapa tren dari
+[05:22] saham cuan, CDI,
+[05:25] terus
+[05:27] PTR sempat mengalami penurunan
+[05:29] signifikan.
+[05:32] Eh, ya mereka kemarin kan worried kan,
+[05:34] tapi ini baru Mei jadi ya udahlah.
+[05:37] And dari sekarang Mei itu masih berapa
+[05:39] bulan? Theyl find a way.
+[05:41] Oke. Jadi untuk trade di Sam Konglo
+[05:44] masih menarik intinya begitu ya.
+[05:46] U sampai akhir tahun sampai November ya.
+[05:48] November kan sudah mau akhir tahun ya
+[05:50] sampai November ini ya masih oke masih
+[05:52] sama masih sama.
+[05:53] Oke.
+[05:54] Tapi habis itu Mei tahun depan kan ini
+[05:57] kan review diacep sampai Desember
+[06:00] so habis Desember mesti hati-hati.
+[06:02] Ngerti enggak?
+[06:03] Heeh. Heeh. Heeh. Heeh. Oke. Oke. C.
+[06:05] Nah, kalau menurut pandangan CC ini ada
+[06:07] tren mulai beralih ke sektor perbankan
+[06:10] atau enggak? Karena dari
+[06:11] actually consumer waktu gua sama my
+[06:15] berapa minggu yang lalu gua udah bilang
+[06:16] kan the next one is consumer and sejak
+[06:20] gua sama MB enggak tahu sudah consumer
+[06:22] sektor naik berapa persen gua enggak
+[06:23] tahu pokoknya naik banyaklah setahu gua
+[06:25] heeh he
+[06:27] actually the next one I think consumer
+[06:28] ya personally ya habis consumer mungkin
+[06:32] gua kan bukan dukun juga kan jadi
+[06:33] iya
+[06:34] consumer mungkin ya waktu itu banknya
+[06:36] mulaiah
+[06:37] he
+[06:37] kalau BCA exception ya dia ada buyback 5
+[06:40] triliun
+[06:41] Jadi ya kalau BCA mungkin naik ya karena
+[06:43] bebek asingnya begitu kedengar kata
+[06:46] bebek asingnya masuk juga. Oh owner PD
+[06:48] bebek gua juga PD gitu kan. Terus in
+[06:51] term of angka bank Mandiri angkanya baru
+[06:54] keluar enggak bagus. By the way yang
+[06:56] bagus cuma so far BCA ya kan yang lain
+[06:59] ya so aja sebenarnya angka bank engak
+[07:02] selain basnya enggak ada yang bagus.
+[07:04] Oke. Oke. Jadi perbankan yang secara
+[07:06] fundamental sudah cukup solid terlihat
+[07:08] di lapuan keuangan Q3 hanya BBCA ya
+[07:10] dibanding perbankan yang lain ya.
+[07:12] Mandiri sudah keluar enggak gitu bagus
+[07:13] biasa aja.
+[07:14] Iya. Iya. Oke. Nah, kalau di pandangan
+[07:18] kuartal 4 ini apakah ada potensi window
+[07:20] dressing di tahun 2025 ini untuk sektor
+[07:22] perbankan?
+[07:23] Kalau menurutku gini window racing yang
+[07:25] mau ngelakuin siapa sih? Yang ada
+[07:27] kepentingan cuma fun kan
+[07:28] fund manager untuk NAVnya biar bagus.
+[07:31] Injaknya 8000 lu ngapain?
+[07:34] H oke
+[07:35] ya kecuali kecuali kecuali kecuali lu
+[07:38] banyak sambang mungkin last minute
+[07:40] trading dinaikin berapa tik gitu kan.
+[07:42] Heeh.
+[07:43] Tapi selain fan yang punya bank heavy in
+[07:47] bank fan yang lain kan udah udah udah
+[07:49] membelo ke keonglo nih.
+[07:51] Heeh.
+[07:52] Lu lihat di Konglo punya fxit eh fun
+[07:54] fact ya. Fun FIT kan banyak sudah punya
+[07:56] sama Konglo nih.
+[07:57] Heeh.
+[07:58] Ya kan I mean they do have bank but they
+[08:01] have Konglo to. Tapi buat mereka bagusin
+[08:04] bank buat apa?
+[08:06] Oke, jadi intinya setelah Konglow ini
+[08:08] atau berbarengan dengan Konglow ini yang
+[08:10] menarik selayotnya adalah consumer
+[08:13] consumer sudah jalan in the past two
+[08:15] three weeks sih.
+[08:16] Three weeks dan kaitan mengenai banking
+[08:18] masih belum lah ya masih belum dulu ya
+[08:20] angkanya belum menunjang kecuali mungkin
+[08:22] BCA ya.
+[08:23] Heeh.
+[08:23] Angkanya tuh belum keluar yang siami
+[08:25] gitu loh.
+[08:26] Oke.
+[08:27] Kalau mau tunggu angka mungkin next next
+[08:29] year gitu. Next year pun I don't think
+[08:31] kayak first quarter gitu enggak sih?
+[08:33] mungkin belakang-belakang lagi.
+[08:36] Heeh.
+[08:37] Tapi consumer itu not too bad. Apalagi
+[08:39] tahun depan kalau dapurnya MBG makan
+[08:42] siang gratis terjadi actually Januari
+[08:45] onward consumer sudah oke
+[08:48] ya. Ya. Ya. Ya. Oke. Nah, Cicuai ini
+[08:52] kaitan mengenai bond yield. Saat ini
+[08:55] bond yield yang 10 tahun itu sempat
+[08:58] menyentuh di angka di bawah 6%. Apakah
+[09:01] dengan di bawah 6% ini ada potensi
+[09:04] dana-dana seperti BPJS, Taspen ataupun
+[09:06] danantara logically itu kan katanya
+[09:10] danantara masukin duit ke bond kan.
+[09:13] Iya.
+[09:14] Logically kalau lu jadi pension manager
+[09:18] lu masuk kan sekarang mostly
+[09:21] equity itu cuman less than 20% mungkin
+[09:23] 13 12
+[09:26] 90% mungkin di actually 80% something
+[09:30] mungkin di bond atau 70% something di
+[09:32] bond kalau bond lu return-nya semakin
+[09:34] kecil sementara lu mesti deliver pension
+[09:36] fund kan ada harder rate
+[09:38] minimal return-nya
+[09:40] ya harusnya lu switch ke equity benar
+[09:41] enggak
+[09:42] betul Pokoknya giniah, rule of time
+[09:45] rumusnya ya. Kalau ada economic growth,
+[09:47] you go equity.
+[09:48] Heeh.
+[09:49] Sekarang pertanyaan yang gua balikin,
+[09:50] Pak Purbaya bisa kasih economic growth
+[09:52] enggak? Kalau kita percaya Pak Purbaya
+[09:54] bisa deliver economic growth above 5%
+[09:57] above 5% karena 5% angkanya SME for the
+[10:01] past two 3 years kan 5 kom berapa 5
+[10:04] berapa. Kalau Pak P bisa break through
+[10:06] di atas 5% to hit 6%
+[10:09] heeh
+[10:10] you go all the way equity. Ngapain
+[10:12] pegang bon?
+[10:13] Oke. Ya, ya, ya, ya.
+[10:16] Oke. Ini aku baca-baca yang punya dada,
+[10:19] maaf Anda harus cut los. Goodbye, tell
+[10:22] bye. Enggak ada harapan.
+[10:24] Itu ada CBRE tuh.
+[10:26] Gua enggak tahu kalau CBRE.
+[10:28] Iya, iya. Oke. Nah, sebelum kita ke situ
+[10:31] nih, Ci, kita bahas mako terlebih dahulu
+[10:33] nih. Entar malam tuh Fede.
+[10:35] Ada semacam pengumuman trade. Kira-kira
+[10:38] pandangan Cici bakal turun atau enggak
+[10:39] nih? Gua belum ngecek yang terakhir sih,
+[10:41] tapi terakhir kan maksudnya kayak angka
+[10:44] inflation-nya enggak enggak off kan.
+[10:47] Enggak off.
+[10:47] Semoga lah ya. Semoga turun. Semoga
+[10:48] turun.
+[10:49] Nah, kalau turun
+[10:50] jujur personally enggak yakin dia turun.
+[10:52] Tapi kalau dia memberi kejutan turun ya
+[10:54] kamcal gitu kan.
+[10:55] Kamu memberikan kejutan.
+[10:55] Kalau gua bilang flat. Kalau gua
+[10:57] personally bilang flat. Tapi bisa salah
+[10:59] loh. Gua bisa salah. Cic bilang flat.
+[11:01] Tapi kalau misalnya turun besok
+[11:02] dampaknya positif dong
+[11:04] banget. Apalagi ke emas.
+[11:07] Oke. Ke emas. Kenapa Ci emas?
+[11:10] Bu ya. Bukan bukan saham emas ya.
+[11:14] Iya. Iya. Kenapa?
+[11:16] Karena emas itu tuh strategic kayak
+[11:18] political move lah. Karena China kan
+[11:21] enggak mau pegang US terlalu banyak.
+[11:23] Heeh.
+[11:24] So, and then dia punya untuk contact ya.
+[11:27] China trading sama Amerika surplus
+[11:29] enggak? Surplus kan.
+[11:30] Iya.
+[11:31] Trading sama Indo surplus enggak?
+[11:32] Surplus juga.
+[11:33] Heeh.
+[11:33] Kalau surplus berarti dia pegang banyak
+[11:35] US dollar. Benar enggak?
+[11:36] Betul. Terus dia punya polisi nih,
+[11:38] politik nih. Dia enggak mau, dia mau US
+[11:43] diturunin. Dia enggak mau ketergantungan
+[11:45] ke US dollar. Jadi dia mau dolarisasi.
+[11:48] Iya.
+[11:49] Makanya dia has been selling the
+[11:50] treasury billnya US pindah ke gold. Eh,
+[11:53] gold dagang masih plus.
+[11:55] Menurut lu mau beli gold lebih banyak
+[11:56] enggak?
+[11:57] Iya dong.
+[11:59] Go and others commodity lah. Mungkin
+[12:01] gogg enggak cukup. Mungkin kan gua gila
+[12:03] gila gua beli 4.000 mungkin dia juga
+[12:05] ngrem gitu kan. Tapi kan bisa ada coper,
+[12:07] ada apa. Pokoknya dia beli commodity
+[12:09] other than US dollar. Pokoknya dia mau
+[12:11] spend the US dollar. Kalau China mau
+[12:14] spend US dollarnya pindah ke gold gua ya
+[12:17] personally okelah gold sekarang begini
+[12:19] begini begini. Mungkin tadi sempat break
+[12:21] 4.000.
+[12:23] To be fair karena itu ya sebagian karena
+[12:25] Trump katanya damai sama si C jing ping.
+[12:28] Pertanyaan gua lagiing damainya lama
+[12:31] enggak? Cepatlah ini langsung damai
+[12:33] menurut aku besok di Korea ini.
+[12:36] T sama siing ping lu dipikir bisa jadi
+[12:37] BFF enggak?
+[12:39] Enggak bisa pasti kucing dan Tom and
+[12:42] Jerry terus-terusan.
+[12:43] Sekarang damai mungkin berapa bulan lagi
+[12:44] enggak damai kan.
+[12:45] Betul itu
+[12:46] karena si gila si gila itu kan basically
+[12:48] mau China menurut dia kan.
+[12:50] Betul maksud
+[12:51] JP enggak mau.
+[12:52] Cic Jimp enggak mungkin mau kan
+[12:54] jadi war damai yang lu lihat ini mungkin
+[12:56] berapa bulan boro-boro bulan bisa minggu
+[12:58] gitu kan.
+[13:00] I ya ya betul betul.
+[13:02] Jadi begitu goncang-cing lagi gol ke
+[13:04] mana?
+[13:06] Emas
+[13:07] menurut gua selama Trump jadi presiden
+[13:09] itu so many uncertainty so many asbun
+[13:12] gitu loh.
+[13:13] Mulutnya dia pengin gootip tapi gak bisa
+[13:15] gitu kan.
+[13:16] He
+[13:17] ya. Kalau dia so many
+[13:19] gopres pasti begini kan.
+[13:21] Betul.
+[13:21] Sekarang damai 4.000 jebol dikit tapi
+[13:24] balik 4.000 ya. Kalau perang lagi 4000
+[13:26] atas. Tapi demand of central bank itu
+[13:28] real. Oke. Central bank selling US
+[13:32] dollar convert to go to real. I
+[13:34] cum ya price berapa mereka beli? I also
+[13:37] don't know.
+[13:38] Maybe maybe 4 is too much. Maybe 4000 is
+[13:43] gitu kan. And jangan lupa loh yang beli
+[13:45] gak cuma ada spekulan.
+[13:48] Waktu dolar turun dari 4000 waktu turun
+[13:51] 4000
+[13:53] itu Cina naikin margin requadingure
+[13:56] dari 14%.
+[13:58] Oke,
+[13:59] jadi need more moneyulqu
+[14:05] the ya kan supaya
+[14:10] gua mesti nambah kan gak ada duit jadi
+[14:12] the take the profit and then makanya gua
+[14:15] turun significantly on the day
+[14:17] and now because Trump damai whatever lah
+[14:20] you tapi my personal opinion I think go
+[14:23] up
+[14:24] oke jadi di sini kita lihat ya Cik
+[14:26] saham-saham emas hari ini juga rebound
+[14:28] sesuai perkilangan sisik di mana Archci
+[14:30] ini berada di atas MA
+[14:33] 20 di angka 1200.
+[14:35] Angka resultnya Aci bagus loh. Profitnya
+[14:37] 1 T lebih loh.
+[14:38] Sudah keluar hari ini.
+[14:40] Tapi kenapa ya Bapak H jualan ya?
+[14:43] Jangan salah dia pegang dari IPO.
+[14:47] Oh ya
+[14:48] dia placement karena dia ada kepenting
+[14:50] yang lain. Lu lupa raja ratu lu.
+[14:53] Iya dong.
+[14:56] kan menurut dia. Ya udah gua udah make
+[14:58] money di sini ya udah kan. Oh tuh
+[14:59] company dia enggak running.
+[15:01] Betul yang benar-benar core-nya dia itu
+[15:03] kan raja ratu jiwanya
+[15:05] dia make money. Ya udah kayak lu sama
+[15:06] gua lah gua beli company make money
+[15:08] emang kita pikirin yang lain
+[15:10] jual.
+[15:11] We don't run the company.
+[15:13] Betul. Kecuali raja-ratu yang emang dia
+[15:16] bangun dari kecil ya
+[15:19] itu kan their own ya.
+[15:20] Heeh.
+[15:21] Kok ini kan nebeng.
+[15:22] Nebeng. Betul. Oh iya iya i ya. Dan BRMS
+[15:25] di sini juga dia sudah rebound dari area
+[15:28] support di kisan 850.
+[15:31] MDKA juga signifikan banget ya C ya. Dia
+[15:35] breakout di area 2.400
+[15:39] next resistance di karea area 2.700. Ini
+[15:41] cukup menarik sekali saham-saham kaitan
+[15:43] mengenai emas. Nah, Cicu A seperti kita
+[15:48] ini aku lagi baca berita nih kaitan
+[15:50] mengenai prediksi banyak pakar bahwa
+[15:53] hari ini potensi ada katrete. Walaupun
+[15:56] memang secara feeling Cic mungkin belum
+[15:58] ya, tapi
+[15:59] aduh kalau feeling gua salah gua sih
+[16:00] kamsia sih.
+[16:02] Iya malah bagus kan di sini NASDAQ
+[16:04] dibuka naik 0,67%,
+[16:06] SNP 0,32 dan DJ di angka 0,53. Nah, di
+[16:10] sini NASDAK mengalami kenaikan yang
+[16:12] lebih tinggi daripada indeks Amerika
+[16:14] Serikat lainnya. Apakah sektor teknologi
+[16:16] ini akan menjadi populer ketika ada
+[16:17] puluhan suku?
+[16:18] Actually kalau lu mau invest di US ya
+[16:21] menurutku ya, you just focus on tech.
+[16:23] He.
+[16:23] Karena kayak lu mau invest apa sih
+[16:25] Walmart gitu-gitu boring lah.
+[16:27] Heeh.
+[16:27] Kita punya Alpamat anj ya kan. And we
+[16:30] can control Alpamat in way we know rame
+[16:33] enggak ramai apa whatever we know gitu
+[16:35] loh.
+[16:35] Kok jauh di sana kita enggak even tahu
+[16:37] dia ramai apa enggak ya enggak.
+[16:39] Heeh. Kalau mau inv ya terserah kalian
+[16:43] ikut apa enggak just focus on karena
+[16:46] kita gak punya quantum computing kita
+[16:47] gak punya AI kita enggak punya what they
+[16:51] call it as a
+[16:53] nuclear nuclear fusion we don't have it
+[16:57] so if you want to invest Indonesia you
+[17:00] invest something Indonesia don't have
+[17:02] which is mostly tech
+[17:03] betul
+[17:04] i kan we don't have it so you sort of
+[17:07] diversify in term of industry choice
+[17:09] gitu loh.
+[17:10] Betul.
+[17:10] Lu kalau consumer Indonesia punya
+[17:12] banyak. Lu kalau ke Amerika masih beli
+[17:14] warm sih bunuh diri aja gitu kan.
+[17:16] Betul.
+[17:16] Lu kalau ke Amerika mesti beli tag
+[17:18] karena kita enggak punya. We don't have
+[17:20] Tesla, we don't have Nvidia, we don't
+[17:22] have all this company that T people US
+[17:26] punya.
+[17:27] Betul, betul, betul, betul, betul. Oke.
+[17:30] Tapi kalau di Indonesia lagi-lagi kita
+[17:32] fokusnya ke emas and comodities ya, Ci.
+[17:34] Karena memang proxi kita di situ. We
+[17:36] have goal, we have other commodities.
+[17:38] Benar enggak sih?
+[17:39] Betul. Setuju
+[17:41] ya. Kalau di Indonesia lu fokus yang we
+[17:43] with duel.
+[17:44] Kalau lu mau invest di Amerika
+[17:47] fokus in. Enggak usah lihat yang lain.
+[17:49] Tag. Lu go deep on tech. Pelajarin
+[17:52] semua. Ini tema berikutnya nih robotik.
+[17:55] I'm telling you guys. Robotik. You go
+[17:57] see everything related to robotic.
+[18:00] Heeh. I ya ya.
+[18:01] Humanoid robotik.
+[18:04] Oke. Oke. Cik. Nah, Cik sekarang kita
+[18:08] akan bahas kaitannya menekolomerat satu
+[18:10] persatu nih yang di saat saham-saham
+[18:13] PPHH dan lain sebagainya itu turun semua
+[18:16] kecenderungannya. Ada saham yang cukup
+[18:18] menarik nih, cukup kuat beberapa saat
+[18:20] ini adalah samsam kaitan mengenaihir
+[18:22] what happen with stock ada ADI, ADO.
+[18:26] Oke semuanya kalau ADMR kan aluminiumnya
+[18:30] produksi
+[18:32] ini impian dari 2023 akhirnya kenyataan
+[18:35] gitu kan. Heeh.
+[18:36] Ya, Chengli lah. Naik.
+[18:39] Benar. Terus ya kalau Adi kan semua
+[18:43] orang bilang murah. Even value investor
+[18:46] bilang Adi murah.
+[18:47] He
+[18:47] ya. Adi kan duitnya kalau dividen ke
+[18:49] Adaro ya itu kan tumpang tinggi.
+[18:52] I
+[18:55] oke oke. Nah kalau kaitan mengenai HH
+[18:57] nih. Hh ini salah satu yang paling
+[18:59] tertekan selain PP Happy HSOR Raja Ratu.
+[19:03] Happy hour.
+[19:04] Iya.
+[19:06] Actually barang dia enggak semua
+[19:07] tertekan. Buva naik Bu.
+[19:08] Bufa naik tapi yang oil malah turun nih.
+[19:12] Yang oil kan orang takut soalnya di
+[19:13] bawa-bawa Pak PP-nya.
+[19:15] Oh iya karena Raja Ratu ada bawa Pak PP.
+[19:18] Betul.
+[19:18] Kok B enggak ada Pak PP naik meljit.
+[19:21] Betul. Betul.
+[19:22] Jadi bukan bukan masalah Samiha lebih ke
+[19:25] arah orang takut MSC whatever samb
+[19:28] kenapa ya orang mengaitkan MSI Pak PP?
+[19:30] Gua juga bingung. Jadi intinya
+[19:32] saham-saham yang kemarin related to MSCI
+[19:35] yang di berpotensi masuk MSCI itu banyak
+[19:37] dijamin orang karena takut peraturan
+[19:39] yang bawa tadi itu ya.
+[19:40] Heeh.
+[19:41] Malah itu sebenarnya opportunity itu
+[19:42] bayak si ya.
+[19:45] Kalau gua sih merasa sampan ya. Kalau di
+[19:48] itu enggak tahu.
+[19:50] Oke, oke, oke. Nah, kemudian kita lihat
+[19:53] kaitan mengenai saham-saham di sektor
+[19:56] yang Cici sebutkan tadi. Ada aman
+[20:00] mineral.
+[20:02] Wah, aman mineral tuh lu lihat enggak
+[20:04] sih shareholdernya ada yang selling
+[20:07] direktornya
+[20:08] power komisarisnya?
+[20:09] Iya.
+[20:10] Jadi, ya kalau insider selling gua
+[20:13] mendingan avoid ya kalau gue ya.
+[20:15] Oke. Insider selling mending avoid.
+[20:17] karena gua enggak tahu what what
+[20:19] insight, right?
+[20:20] Oke. Dan di sini teman-teman eh
+[20:23] dipersilakan untuk bertanya ya di kolom
+[20:26] komentar atau di kolom Q&A. Di sini ada
+[20:29] beberapa pertanyaan yang cukup menarik.
+[20:32] Yang pertama Toba ni C yang heboh hari
+[20:34] ini
+[20:34] Toba karena tadi kan kayak ada
+[20:36] pengumuman dia enggak kepilih W to Man
+[20:39] atau enggak ikutan. dia enggak ikutan
+[20:41] karena kan
+[20:41] ya udah goodby langsung by
+[20:44] selama ini naik kan karena waste to
+[20:46] management story
+[20:48] betul
+[20:48] was management to energy kan
+[20:50] iya kalau itu batal berarti
+[20:54] ya I don't know what is the catal toba
+[20:56] kan
+[20:57] selama ini proxinya kayak waste to
+[21:00] energy gitu kan
+[21:01] betul
+[21:04] oke ok jadi sementara no hope ya
+[21:08] kemudian
+[21:08] oh bukan enggak bisa no hope Tapi karena
+[21:10] tadi ada berita berita mengecewakan,
+[21:12] pasti berapa orang jualan?
+[21:14] Pasti ada aktivitas profit.
+[21:16] Iya, kayak orang kecewalah.
+[21:18] Betul, betul, betul. Sell off gara-gara
+[21:20] kecewa dia enggak jadi ikut. Nah,
+[21:23] kemudian yang lagi heboh juga itu WiFi
+[21:25] ini C di mana dia memenangkan e tender
+[21:28] tapi khusus pulau Jawa saja.
+[21:31] Jawa the most important kan pelanggan
+[21:34] Telkomsel kalau enggak salah 50% Jawa.
+[21:36] He.
+[21:37] Jadi yang paling padat Jawa. Jadi kalau
+[21:39] dia menang Jawa sebenarnya dia sudah
+[21:41] dapat yang the most lucrative pie dari
+[21:44] semua nih. Lu kalau menang Sumatera ya
+[21:46] lu tarik kabelnya panjang pelanggannya
+[21:48] enggak se Jawa. Jawa kan padat. Jadi lu
+[21:51] tarik kabelnya pendek pelanggannya
+[21:53] banyak.
+[21:54] Oke.
+[21:56] Actually that's a positive news karena
+[21:58] lu menang market yang paling gendut gitu
+[22:00] kan.
+[22:01] Betul. Oke. Oke. Dan untuk Wii Cik kita
+[22:05] possibilitas melakukan research report
+[22:06] ya dengan target di atas R9.000. untuk
+[22:09] target price untuk si Wi
+[22:11] 2000 gila sih lu.
+[22:13] Teman-teman nanti bisa buka research
+[22:15] report sok securitas hanya di aplikasi
+[22:17] Spotb Suco Securitas. Caranya gimana?
+[22:19] Buka rekening
+[22:21] seperti itu. Oke.
+[22:23] Nah, kemudian di sini tadi MTEK aku
+[22:26] sudah bahas, SCNA sudah bahas di awal.
+[22:29] Kemudian kaitan salim-saliman nih, Cip.
+[22:32] Bagaimana Dewa?
+[22:36] Dewa tuh gua paling at this point ya gua
+[22:39] suka Dewa karena ada gold di Dewa.
+[22:42] Iya betul di gaya ya.
+[22:44] Iya jadi gua suka gold-nya sih
+[22:46] sebenarnya. Terus dia kan akhir okelah
+[22:48] angkanya mungkin belum bagus dulu karena
+[22:50] mungkin dia punya R off terus ee dia kan
+[22:54] karena hujan whatever lah. Pokoknya dia
+[22:56] kan bakal karena dia dapat suntikan dana
+[22:59] terus dia bakal kayak ngerjain lebih
+[23:02] banyak proyek lah balan lebih kuat. Tapi
+[23:05] sebenarnya crown jualnya dia, gold-nya
+[23:06] dia itu
+[23:07] oke
+[23:09] kan gua kan suka gold ya. Jadi I could
+[23:11] be bias. Tapi gua elemen e emiten ada
+[23:14] gold-nya gua suka.
+[23:16] Heeh. Heeh. Oke.
+[23:19] Oke. Kaitan menaik gold. Oke. Ya. Nah,
+[23:22] Cik ini ada saham yang sekarang lagi
+[23:25] membumbung tinggi nih. Beberapa hari
+[23:26] terakhir adalah kaitannya mengenai saham
+[23:28] bank digital yaitu Arto dia.
+[23:31] Oh, Arto angkanya bagus kannya baru
+[23:33] keluar. resultat baru keluar bagus dia
+[23:35] diapresiasi ya dengan reality.
+[23:37] Iya atau risal-nya bagus kaget kan kayak
+[23:40] profitnya naik lumayan.
+[23:42] Iya dia sekarang menguji resistance 2340
+[23:46] untuk
+[23:50] aman ada gold ada coper cuma aman ada
+[23:53] selling pressure. Jadi secara secara
+[23:55] flow ada yang jualan jadi mending
+[23:57] diam-diam aja dulu.
+[23:59] Nah, kalau bumi nih, Ci. Bumi gimana
+[24:02] nih, Cik? Dia
+[24:03] bumi ada hantunya lah.
+[24:05] Ada hantunya ya dari China ya.
+[24:07] Heeh.
+[24:08] Jadi kalau
+[24:09] hantunya masih banyak, Bu.
+[24:12] Jadi masih di market masalahnya dia
+[24:14] enggak mau dicossing.
+[24:16] Iya. Tunggu dulu, ya.
+[24:19] Tunggulah. Bukhot lah itu. Mesti tunggu.
+[24:22] Sabar.
+[24:23] Heeh. Heeh.
+[24:27] Kemudian
+[24:29] kita lihat
+[24:32] saham NCKL. NCKL ini juga baru saja
+[24:35] masuk LQ45.
+[24:37] Oh, punya mentali. Oke. Kalau nikel kan
+[24:40] sudah bottom banget harga nih. Banyak
+[24:42] perusahaan mulai tutup lah. Kalau dib.
+[24:45] Bisanya mulai rugi.
+[24:46] Iya. Jadi biasanya yang integrated kayak
+[24:48] kayak kan integrated to the nikel sampai
+[24:50] keluar apa eh turunannya nikel apa
+[24:53] namanya sih bukan exp dia ada exp sampai
+[24:56] ada satu lagi pokoknya dia punya turun
+[24:58] nikel jadi dia is a better of position
+[25:01] daripada yang enggak punya ituak yang
+[25:03] yang enggak integrated
+[25:07] Heeh heeh heh heh heeh
+[25:09] oke
+[25:11] kemudian IMPC
+[25:15] IMPC kan lagi mau masuk ke WS.
+[25:18] Iya, betul.
+[25:20] Dia kan butuh plastik. Jadi dia perlu
+[25:21] recycling plastik untuk dapat barang
+[25:25] bikin dia punya apa production yang di
+[25:28] atas itu loh. Dia kan ada APC terus ada
+[25:31] ADon.
+[25:32] Iya aderonnya dia mau pakai recycling P
+[25:35] biar lebih green lah.
+[25:37] Betul. dan dia juga baru saja meresmikan
+[25:41] kolaborasinya dengan dua raksasa Cina eh
+[25:45] China lagi. Jepang
+[25:47] salah satunya adalah Marui.
+[25:50] Okelah tapi ya maksudnya dia ngikutin
+[25:54] cara kayak Pak PP lah. Mahal dulu habis
+[25:56] itu baru akisisi-akuisisi.
+[25:58] Betul. Dan dia supportnya sekarang di
+[26:01] area 2250 dan resistan di 2850. ini ee
+[26:05] cukup stabil ya walaupun tergoncang
+[26:07] sempat ARB tapi sudah mulai ada tahanan
+[26:10] yang cukup kuat saat ini support 2250
+[26:12] dan so far ada rejection di arah situ.
+[26:14] Jadi itu jadi support kuatnya dia 2250
+[26:17] resistance kuat 2850. Nah kaitan
+[26:20] mengenai CDI nih C
+[26:25] gimana pandangan Cic mengenai CDI?
+[26:29] Sabar ya, PR masuk duluah.
+[26:31] Oke. Jadi mod pandangan Cici benar ya,
+[26:34] Cik ya. Banyak orang bilang saat ini
+[26:35] sekarang grup PB ini lagi fokusnya ke
+[26:37] brand dulu supaya dia sukses MSCI.
+[26:40] Makanya dari ARB bisa tahan loh. Yang
+[26:42] lain di biarin dululah istilahnya lah
+[26:45] karena kan enggak ada goal. Yang ada
+[26:47] goal ini. Apakah seperti itu?
+[26:50] Ya gua enggak tahu pikirannya dia gimana
+[26:52] tapi kalau gua jadi dia gua bakal
+[26:55] ngelakuin itu kan. Iya. Enggak.
+[26:57] Betul. Ngapain tuh buang peluru di semua
+[27:00] di semua barang? Benar enggak sih?
+[27:02] Betul.
+[27:04] Betul. Betul. Karena fokusnya sih.
+[27:06] Benar. Dan dia emang yang paling kuat
+[27:08] sih, Cik.
+[27:09] Di saat tekanan kemarin cukup kuat, dia
+[27:11] koreksinya dari puncaknya kisan 10300
+[27:15] masih ke area 8.900-an lah. Hayak turun
+[27:19] berapa belas pers% dari puncak
+[27:23] gitu. Ya sih menurut gua kayak gitu sih.
+[27:25] Kalau gua jadi dia gua fokus satu
+[27:27] persatu enggak sih?
+[27:28] Betul. Setuju. Daripada gagal semua
+[27:31] mending ini udah di depan mata satu dulu
+[27:33] lah.
+[27:34] Iya
+[27:35] ini komen gua fres loh Mas enggak jalan,
+[27:38] enggak jalan ya. Ya udah aku aja yang
+[27:40] bacain. Nah ini yang bagus. Ini ada
+[27:41] pertanyaan nih dari Bandway 1878.
+[27:45] Kalau misalnya brand amit-amit nih
+[27:47] jangan sampai ya sebenarnya gagal MSCI
+[27:50] gimana nasib saham Papa lainnya?
+[27:53] Duh, papa gagal MS itu berapa kali sih?
+[27:58] Udah,
+[27:58] sudah berkali-kali. Weh, [tertawa]
+[28:00] betul.
+[28:01] Kalau gue ya,
+[28:04] ya jujur ya, karena gua udah lihat dia
+[28:06] gagal 1 2 3 kali. Ini ketiga loh.
+[28:10] Iya.
+[28:10] Ya udah loh. Toh setiap gagal naik.
+[28:13] Benarak.
+[28:14] Iya. Balik lagi setiap gagal.
+[28:17] Ya gua cuma pegangin dia punya perkataan
+[28:19] aja di MSI.
+[28:23] Oke, oke, oke. Nah, ini ada komentar
+[28:26] bagus dari Rizki Albab. Dia, dia
+[28:28] ngelihat nih, katanya Cici ketemu Pak
+[28:30] Purbaya ya, Cik ya.
+[28:34] Halo, Ciki.
+[28:45] Cicu A
+[28:48] sepertinya terputus ya, Cicu A ya.
+[29:09] Halo si
+[29:25] halo Ci.
+[29:27] Ini saya coba kontak Cico A ya.
+[29:38] Aku coba exitin cic dulu
+[29:44] nanti aku masukin lagi. Bentar
+[29:56] si request coba bentar ya.
+[30:08] C a bentar
+[30:13] gimana ngeluarinya
+[30:20] ini cicinya udah itu belum sih? Coba
+[30:24] aku keluarin dia dulu bentar.
+[30:37] Siya putus ya, Guys, ya.
+[30:41] Oke, bentar.
+[30:45] Reconnect. Oh, ini.
+[30:48] Oke. Sorry, Gaptek. Ini aku tambahin
+[30:51] lagi. Cicu A
+[30:57] request lagi, Ci.
+[31:01] Hm. Oke, bisa.
+[31:14] Halo, Cicu A.
+[31:23] Coba bentar Cicu A ya.
+[31:31] Ini aku request Cici Cik bentar.
+[31:57] Ci, bisa C?
+[31:58] Oh my God, akhirnya nyambung.
+[32:00] Kok bisa sih? CCK putus ya?
+[32:02] Enggak tahu putus. Internet gua kayak
+[32:04] kena hujan terus langsung kayak bet
+[32:06] gitu.
+[32:07] Oke. Ini kode nih untuk saham Wii
+[32:09] mungkin ya.
+[32:10] [tertawa]
+[32:12] Daerah gua kayaknya enggak lewat deh, by
+[32:14] enggak lewat ya? Dia kan lewatnya di
+[32:15] kereta-kereta api kan.
+[32:17] Makanya ini ngomong apa lu Purbaya tadi?
+[32:21] Ah, Cici habis ketemu Purbaya kan?
+[32:23] Bukan ketemu WA.
+[32:24] Oh, WA. Kira-kira dia ada yang ingin
+[32:27] disampaikan enggak mengenai Indonesia?
+[32:30] Jalah. Di kalau WA kita cuma ngomongin
+[32:33] kayak ya misalnya biaya cukai itu mesti
+[32:36] ngapain gitu aja. Oke. Oke.
+[32:38] Kayak kayak gua kasih contoh ini loh.
+[32:40] Ada penyelundupan
+[32:41] ya cuman kasih bantuin dia aja.
+[32:44] Dia anyway you hear what say in the
+[32:47] public right?
+[32:48] I
+[32:48] eh dia kan orangnya pro. Gua sih cinta
+[32:51] mati. Gua cuma mau tunggu dia deliver
+[32:53] the growth aja.
+[32:55] Oke. Jadi pandangan cicik dia bagus ya.
+[33:10] Cicu a off lagi ya, Guys, ya.
+[33:14] Coba aku cek dari HP sebelah.
+[33:19] Ciju A.
+[33:24] Waduh, ini jadi kode untuk S Wii mungkin
+[33:27] ya, Guys, ya. Kenapa? Karena wifi ini
+[33:30] sudah kembali ke area pullback-nya di
+[33:32] area support di kisaran area
+[33:38] 3.045.
+[33:40] Jadi di area 3045 ini ada support tetapi
+[33:43] disclaimer on. Walaupun target kita
+[33:46] 9.500 tapi teman-teman nanti bisa
+[33:50] perhatikan lebih detail di sekuritas.
+[33:53] Dan di sini aku bakal keluarin CCO dulu
+[33:56] bentar. Aku
+[33:59] bakal tambahin Cicok lagi.
+[34:06] Bentar.
+[34:07] Kok dia saham Wi-Fi nih kayaknya nih.
+[34:16] Gila jelek banget nih internet guys.
+[34:19] Kayaknya ini kode saham Wii C seperti
+[34:22] kode saham wifi apa kita enggak boleh
+[34:24] ngomong Purbaya ini.
+[34:25] Iya. Oh iya enggak boleh ngu Purbaya ter
+[34:28] kamu Purbaya gimana pandangan cici ke
+[34:30] Purbaya
+[34:31] gua cinta gua cinta mati paling enggak
+[34:33] ya sejak dia naik jadi MOF indeks 28000
+[34:37] ya enggak
+[34:38] betul
+[34:39] terus banyak terobosan jadi gua suka
+[34:41] jadi kayak make your make exciting
+[34:46] oke
+[34:48] di sini kita bahas samsam telcoy tadi
+[34:51] kan udah bahas
+[34:51] wifi resultnya jelek by the
+[34:54] apa
+[34:55] resultnya jelek
+[34:56] Kalau misalnya jelek, pantas dia ketahan
+[34:57] di resistance ya.
+[34:59] Hari jelek celek celek jelek cik.
+[35:01] Oke, MTEK tadi sudah aku bahas MTEK,
+[35:03] Guys. Kalau secara support dia ketahan
+[35:06] di area 1000
+[35:10] 100
+[35:12] dan bawah bawahnya 1065. Dia sempat ada
+[35:15] rejection dan kita tunggu result-nya Q3
+[35:19] Mtech ya. Tapi kita lihat buka bagus,
+[35:22] CASS bagus, Superbank bagus, harusnya
+[35:25] konsol KMTKnya bagus ya di Q3 ini. Kita
+[35:29] tunggu besok atau lusa
+[35:33] dan nanti ada kejutanlah tapi aku belum
+[35:35] bisa ngomong kejutannya apa. Bulan depan
+[35:38] MTEK favorit lah.
+[35:40] Iya dong.
+[35:42] Nah, kemudian
+[35:44] DSSA ini sangat luar biasa loh, Cik. Dia
+[35:49] kita susah dapat barangnya tapi dia
+[35:50] masuk LQ45.
+[35:52] Don't ask me. Also, don't understand.
+[35:54] LQ45 bukannya kayak 45 most liquid stock
+[35:58] ya?
+[35:58] Emang betul
+[36:00] yang masuk enggak most liquid stock?
+[36:03] Iya, itu aku juga bingung. Waduh.
+[36:05] Iya. Lu jangan tanya gua lah. Tanya aja
+[36:07] orang yang bikin LQ45.
+[36:09] Oh, oke oke oke oke. Tapi secara
+[36:14] teknikal sih dia ketahan di MA1 ya,
+[36:16] Guys. Di 82.000
+[36:18] 82.600.
+[36:20] Pokoknya harus ketahan di situ. Kalau
+[36:21] enggak better bisa lepas di bawah
+[36:25] R9.000.
+[36:28] Nah, di sini ada pertanyaan C. Kok dari
+[36:31] semua saham Pak PP PO ini yang paling
+[36:35] karena PTRO ada apa petinggi-petingginya
+[36:38] pada beli kan tadi ada berita itu kan.
+[36:41] Heeh.
+[36:42] Kayak si Canda Asri punya petinggi beli
+[36:43] PTRO.
+[36:45] Heeh.
+[36:46] So people think that is the most
+[36:48] exciting. But kontraknya dia sih bakal
+[36:50] bagus terus.
+[36:51] Iya.
+[36:52] Dia bakal dapat big pik big kontrak
+[36:54] gitu. Jadi ya walaupun mahal
+[36:56] fundamentalnya biasa kan PP kan mahal
+[36:58] terus fundamental menyusu.
+[37:00] He betul.
+[37:02] Dan kaitannya mengenai Raja Ratu tadi
+[37:04] banyak yang nanya ya. Raja Ratu ini kan
+[37:07] sudah diumumkan ya kaitan mengenai raja.
+[37:08] Dia akan akuisisi ee tiga perusahaan
+[37:13] untuk berkolaborasi dengan dia dan juga
+[37:15] ada rumor aku juga belum tahu benar atau
+[37:18] enggak karena itu ada di berita-berita
+[37:20] bahwa anak usaha raja akan IPO.
+[37:23] Oh.
+[37:23] Nah. Nah, besok aku bakal coba mampirlah
+[37:26] nanya-nanya kira-kira benar enggak
+[37:28] IPO-nya. Tapi anyway, Raja ini udah
+[37:33] udah ada di support area 3.900 ya, Guys,
+[37:35] ya. Untuk Raj
+[37:40] Kalau Ratu pasti sudah pada dapat cuan
+[37:42] lah ya. udah sampai 10.000 ke atas.
+[37:45] Iya.
+[37:47] Raja juga udah cuan lah. Ah, sempat
+[37:48] 6.000. Jadi ini yang belum yang belum
+[37:50] sempat jual ya udah entar tunggu momen
+[37:52] selanjutnya.
+[37:54] Iya.
+[37:56] Nah, Ci. Yes.
+[37:58] Kalau berdasarkan
+[38:01] ilmu paji, ada
+[38:05] kalau tahun depan ini
+[38:07] akan menarik kaitannya mengenai
+[38:09] renewable. Di sini juga ada yang nanya
+[38:11] PGEO.
+[38:14] Forget forget
+[38:15] forget it.
+[38:17] Forget.
+[38:18] Ja. Better brand ya.
+[38:20] Eh, PGO naik kan karena waktu itu dua
+[38:23] konglomerat interested.
+[38:25] Heeh.
+[38:26] They bought off.
+[38:30] So, they b not interested anymore. So,
+[38:34] forgeted ya. Oke.
+[38:36] Forgeted.
+[38:38] Kalau brand udah tadi sudah dibahas
+[38:40] terus-menerus ya.
+[38:41] Brand tergantunglah. Saya bosan gua MSI
+[38:44] ini enggak tahu kenapa ngecing.
+[38:45] [tertawa]
+[38:46] Iya, mudah-mudahan. Soalnya yang yang
+[38:48] kena terus tuh si Brand loh yang paling
+[38:50] I know aja udah masuk dengan damai
+[38:52] tenang damai gitu kan.
+[38:54] Iya makanya cuma masuk dengan tenang ini
+[38:56] yang selalu drama ini brand
+[38:58] SSA masuk dengan damai.
+[39:00] Betul
+[39:01] gitu.
+[39:02] PRMS I think lancar juga sih.
+[39:04] Heeh. Heeh.
+[39:07] Nah si consumer kan udah rally nih
+[39:10] unilever.
+[39:11] Kalau konsum paling kaitan rokok nih
+[39:13] gimana C
+[39:15] tergantung illegal rokok seberapa banyak
+[39:18] Pak Purb bisa bisa basm tapi lu lihat
+[39:21] deh si gudang garam aja udah mau double
+[39:23] right
+[39:24] betul
+[39:25] 10%
+[39:26] Sampurna juga naik itu lumayan ya ini
+[39:28] semua tergantung Pak Purbaya gimana bisa
+[39:30] bersihin illegal rokok ya enggak
+[39:32] betul
+[39:37] kemudian
+[39:40] kaitan kan mengenai saham-saham
+[39:44] ayam-ayaman. Ada Jaf.
+[39:46] Bagus, bagus, bagus.
+[39:49] Kenapa
+[39:49] harga ayam diprediksi menguat sampai
+[39:51] Maret 2026?
+[39:53] Oh, kenapa?
+[39:55] MBG e makan siang gratis jalan.
+[39:58] Oh,
+[39:58] kan by the end of this year dapurnya
+[40:01] most of them sudah jadi itu dapur kayak
+[40:03] R.000 gak salah ya. Okelah plus minus
+[40:05] lah. Kalau missnya juga missnya banyak.
+[40:07] Jadi demand-nya bakal gaspol kan tahun
+[40:09] depan. Oke. Oke. Java dan a kencang sih
+[40:12] kalau yang masih lewat itu cepin.
+[40:14] Kemarin gua baru meeting Java. Dia
+[40:16] bilang, "Ayam-ayam mau harga ini
+[40:18] diprediksi ya." Prediksi bagus sampai
+[40:20] Maret 2026.
+[40:22] Sampai lebaran.
+[40:22] Tapi lebaran kan?
+[40:24] Heeh. Sampai lebaran.
+[40:25] Iya.
+[40:26] Oke. Nah, kemudian nih komoditas yang
+[40:29] lagi sangat optimisnya ada tetins. Timah
+[40:32] tins tuh gua enggak ngerti kenapa
+[40:33] disuspen. An harga maksudnya tin
+[40:37] beritanya kan bagus-bagus ya. Gua enggak
+[40:38] ngerti kenapa bisa disuspend jujur aja.
+[40:43] Iya,
+[40:43] bingung gua. Padahal dia dapat 500 m
+[40:46] gtimanya bagus, production naik. Why
+[40:48] disuspend is a government own gitu.
+[40:51] Kenapa masih bisa suspend gitu? Gua
+[40:53] bingung.
+[40:54] Iya mungkin biar adil ya C ya banyak
+[40:57] sama saham-saham yang lain.
+[40:59] Jadi gab pun kena suspen gitu kan. Iya.
+[41:01] Kena suspen. Nah, kaitan mengenai
+[41:04] saham-saham dengan yang banyak menarik
+[41:06] perhatian tuh adalah Garuda Indonesia.
+[41:08] Garuda kan only one confirm di inject
+[41:10] kan.
+[41:11] Heeh.
+[41:12] Ya enggak tahu. Pokoknya so far yang
+[41:13] make a highlight Garuda. Yang lain ya
+[41:15] entar dulu.
+[41:16] Heeh.
+[41:16] Ya kita tapi lihat apakah jadi injak itu
+[41:19] performancenya bagus.
+[41:21] Oke. Soalnya baru saja beberapa hari
+[41:24] terakhir ini Danantara ngeluarin report
+[41:25] mengenai Garuda.
+[41:26] Iya. I mean they they have to save it.
+[41:28] Kalau enggak mereka enggak save Garuda,
+[41:30] kita keluar pulau mau apa kapal.
+[41:33] Hm. Betul betul betul. Oke, good. Dan
+[41:37] dia ketahan di MA20 ya, Guys. Perhatiin
+[41:40] MA20 di 104 ini Garuda Indonesia.
+[41:46] Terus saham-saham properti yang heboh
+[41:50] Pika. Yes. Enggak tahu ya, Pani gua kan
+[41:53] bilang gua udah udah enggak punya. Jadi
+[41:56] gua enggak mau nyelek-nyelekin apa, tapi
+[41:58] menurut gua setiap kali mau naik kayak
+[42:01] beritanya buruk keluar gitu kan.
+[42:03] Iya.
+[42:04] Gua enggak tahu lagi dikerjain kayak
+[42:06] apa, gua enggak ngerti.
+[42:08] Oke oke oke oke oke oke.
+[42:16] Tapi market akhir-akhir ini lebih sepi
+[42:19] ya, Ci ya? Berasa enggak sih beberapa
+[42:21] hari terakhir ini atau
+[42:22] ada yang MSCI kan sebelumnya kan kayak
+[42:24] 25T.
+[42:25] Iya benar.
+[42:27] Habis MSCI itu jadi sepi.
+[42:29] Makanya gua bilang kan kalau Sam Konglo
+[42:32] yang main siapa sih? Orang rettail kan.
+[42:34] Betul.
+[42:34] Kalau retailnya enggak make money
+[42:35] langsung pet sepi.
+[42:37] Karena market kita tuh sekarang 58%
+[42:39] retail.
+[42:40] Heeh.
+[42:40] Jadi retail have to make money.
+[42:42] Oke ya. That's why ya kita support
+[42:45] securitas bareng Cici juga terus empower
+[42:47] retail ya untuk kaitannya mengenai
+[42:49] gua mau ril make money juga supaya
+[42:51] rameai kan soalnya asing sudah
+[42:52] meninggalkan kita lu ngapain ngemis sama
+[42:55] mereka ya enggak
+[42:56] i dan
+[42:57] iya to lu ngemis belum tuh mereka balik
+[42:59] loh
+[42:59] heeh heeh heeh heh heh
+[43:01] lu lihat deal dealnya Malaysia ada
+[43:04] berapa barang 0% ke e Malaysia sama
+[43:06] Thailand dapat deal yang beberapa item
+[43:09] dia 0% ke ke US
+[43:12] iya iya betulak
+[43:13] Kayak ngapain kita ngissing sih? Don't
+[43:16] give a with us gitu loh.
+[43:19] When they want to go out, they just get
+[43:20] out.
+[43:21] Ya udah kita pakai kekuatan diri sendiri
+[43:23] kan. Retail harus cuan pokoknya.
+[43:25] He he.
+[43:26] Supaya mereka bisa seru. Kalau lu main
+[43:28] di stock market kan lu enggak balik
+[43:31] lagi.
+[43:32] Kalau lu main di stock market luan pasti
+[43:34] balik. Jadi kita harus make sure retail
+[43:35] tuh cuan.
+[43:38] Nah, Teman-teman sekalian nih, para
+[43:40] troopers dan para investor, kita mau
+[43:42] ngumumin juga nih. Jadi, Teman-teman
+[43:44] harus buka rekening suor transaksi yang
+[43:47] banyak. Nanti top 100 klien
+[43:51] yang sukses
+[43:53] di bulan November nanti itu ada trading
+[43:56] competition juga ya sekalian ya. yang di
+[43:58] bulan November top 100
+[44:01] teman-teman nanti kita undang acara
+[44:04] coaching atau seminar lah bareng Cico ya
+[44:07] Cik ya edukasi barang cic lah
+[44:13] cici mati lagi.
+[44:18] Bentar aku masukin lagi.
+[44:25] Wah, ini Wi-Fi nih.
+[44:29] Putus
+[44:32] disuruh ambil Wi-Fi.
+[44:35] Bangk ini CBN. Gua pakai CBN sudah
+[44:38] paling mahal loh.
+[44:40] [tertawa]
+[44:42] Kesel banget
+[44:43] ini. Kayaknya kode deh, Ci. Saham-saham
+[44:45] telco atau wifi besok naik nih kita
+[44:48] disclaimer on ya, Guys, ya. Di
+[44:49] w gua udah pakai CBN tuh sebulan gua
+[44:51] bayar 800 something pokoknya mau R00.000
+[44:54] Ibu udah paling mentok servisnya masih
+[44:57] mati buang kek.
+[44:59] Sabar Ciki. Aku cuma mau ingatin ya C.
+[45:01] Kan kita sudah ngobrol-ngobrol seru nih
+[45:02] hari ini. Jadi bulan November atau
+[45:05] Desember nanti kita race ya buat top 100
+[45:08] klien sukor. C Desember lu tanggal
+[45:10] berapa?
+[45:11] Terserah Cici kan aku yang ngikutin
+[45:13] Cici.
+[45:13] Oke pokoknya 1 sampai 12 available eh 1
+[45:18] sampai 11 available.
+[45:20] 11 sampai 14 gua di Singapura. Eh,
+[45:23] available sampai akhir. 29 dibalik. Udah
+[45:26] yang lain available.
+[45:27] Oke. 1 sampai 11 aja lah, Ci. Jangan
+[45:29] jaga-deta dekat liburan lah.
+[45:30] Iya tahu.
+[45:33] Nih gua lagi kesal sama yang namanya
+[45:34] CBN. Besok komplain.
+[45:38] Ah, dekat-dekat tanggal 11 ya, Ci.
+[45:40] Soalnya nanti potensally ada listing
+[45:42] dulu tuh.
+[45:42] Oke oke oke.
+[45:43] Desember
+[45:45] entar ngurusin. Oke.
+[45:47] Busnet enggak ada departmen gua.
+[45:49] Departmen gua cuman ada pilihan lu CBN
+[45:51] atau Telkom.
+[45:52] Heeh. Heeh. Heeh. Oke. Bidi OLT.
+[45:58] Jadi apa namanya?
+[46:01] Tanggal 1 sampai 11 ya?
+[46:03] 11 Desember.
+[46:04] Iya.
+[46:05] Dong WA gua entar kita atur.
+[46:07] Oke.
+[46:10] Oke.
+[46:12] Nah, selanjutnya nih Cik kita mau bahas
+[46:16] kaitannya mengenai IHSG sampai akhir
+[46:18] tahun. Kalau pandangan Cik gimana sampai
+[46:20] akhir tahun? Silakan C. Ya, jujur ya
+[46:22] kalau lu ngomong indeks ya sekarang
+[46:24] sudah dekat-dekat all time high atau all
+[46:26] time high angka 8.000 itu kan buat kita
+[46:28] udah fantastik ya enggak sih?
+[46:30] Betul.
+[46:31] Jadi gua harusnya merasa ya kalau gua
+[46:32] jadi fan manager jangan naik
+[46:34] tinggi-tinggi lagiah nanti tahun depan
+[46:36] lebih susah. Benar enggak?
+[46:38] I asking you now. Barang apa yang masih
+[46:40] murah?
+[46:42] Iya
+[46:43] berat kan?
+[46:44] Berat
+[46:45] ya kan? Menurut gua sih Windows Basing
+[46:47] enggak usah ya biasa-biasa aja yang
+[46:49] penting kayak saham-saham ya Konglo yang
+[46:52] most retail punya Konglo kan.
+[46:54] Iya
+[46:54] ya. Jangan hancur-hancur banget gitu
+[46:56] kan.
+[46:56] Heeh.
+[46:57] Satu dua biji masuk masuk MSCI thank you
+[47:00] gitu. Jangan sampai masuk FCA.
+[47:03] Ya ya ya. Dan nanti juga ada foodsi ya
+[47:06] biasanya di penghujung tahun ya Cik ya
+[47:08] di bulan.
+[47:08] Heeh.
+[47:09] Makanya tahun ini I think for me ya we
+[47:12] are blessed enough.
+[47:14] I couldn't ask for more. Save it
+[47:17] everything for next year. Jadi every
+[47:19] year kita dapat kan gak usah ya kayak
+[47:21] mentok tahun depannya suram gitu kan.
+[47:24] I
+[47:24] mendingan kayak pelan-pelan naik gitu.
+[47:27] Oke oke oke. Jadi istilahnya ISG saya
+[47:29] sudah cukup tinggi. Jadi kalau mau
+[47:31] trading ya trading dengan pembatasan
+[47:33] risiko yang ketat ya.
+[47:36] Tiktok tiktok aja lah. TikTok-Tiktok dan
+[47:38] moneynya
+[47:40] dari sekarang sampai akhir tahun enggak
+[47:42] ada katalis gimana kan nih nih result
+[47:45] keluar nih
+[47:46] result gua rasa third quarter tuh
+[47:49] cenderung lemah menurut gua
+[47:50] heeh
+[47:51] karena kan Pak Purbaya naik aja
+[47:54] September
+[47:55] iya
+[47:55] jadi lu gimana bisa mau bagus gitu kan
+[47:58] ter querter l jadi terkoter menurut gua
+[48:00] cenderung lemah Bang Mandiri sudah
+[48:02] keluar biasa enggak bagus gitu alamat
+[48:05] nanti kasih kasih tahu mungkin
+[48:07] gak bagus jadi quer I would say that is
+[48:11] is gna be weak
+[48:14] mungkin quarter better I think ya I
+[48:16] think better tapi kan kalau kter punya
+[48:19] angka result kan baru Maret tahun depat
+[48:21] betul
+[48:22] enggak keluar sampai sekarang kan
+[48:24] iya betul
+[48:25] ya udahlah menurutku asal semoga band
+[48:28] masuk MSCI gitu kan ya udah yang lain
+[48:31] I'm I'm quite happy bersyukur this year
+[48:34] kita indeks hit 8000 kalau aku loh ya
+[48:37] dan banyak yang cuan lah pasti
+[48:39] dan kalian I think most of you guys are
+[48:41] cuan apalagi pemegang PP ya kan pemegang
+[48:44] raja ratu masa enggak cuan sih pernah
+[48:48] kalau lu enggak con berarti luomo di
+[48:49] atas gitu kan kok itu ya mboh lah ya
+[48:52] kita can help
+[48:53] iya iya
+[48:54] we canot help orang pomo oke [tertawa]
+[48:57] kita ngomong rajerat harga berapa
+[48:59] iya ada dari bawah 6000
+[49:00] dari bawah kalau lu di atas ya itu
+[49:03] tangan lu sendiri yang fomuk
+[49:05] iya iya i ya i I
+[49:07] benar kan? Terus ya kayak kita ngomong,
+[49:10] kita ngomong nih ya saham-saham kita
+[49:11] ngomong awal tahun nih review sejenak
+[49:13] kita ngomong kayak apa? Dewa itu
+[49:16] tiba-tiba 100.
+[49:17] Iya
+[49:18] before 100. Sekarang Dewa sudah berapa
+[49:21] ya kan kita ngomong arch sebelum 1000
+[49:25] brand dari 6.000-an ribuan cuan dari
+[49:28] sebelum masuk MSCI malah enggak tahu
+[49:31] cuan tuh dari terpuruk sampai all time
+[49:33] high saya masuk MSI all time high lagi.
+[49:36] Kalau ada yang enggak contoh ini gua
+[49:39] jujur bingung berarti fway kalian enggak
+[49:41] bagus tolong mandi kembang.
+[49:45] I ya.
+[49:46] Kalau ada tahun ini orang bilang C tahun
+[49:48] ini gua rugi. Itu namanya lu perlu mandi
+[49:50] air kembang 7 hari 7 malam.
+[49:54] Iya iya iya iya iya.
+[49:57] Okelah, mandi kembang. Jangan lupa,
+[49:58] Guys, ya, yang masih belum, cuan, ya,
+[50:00] supaya tahun depan kita diberkati cuan
+[50:01] lagi.
+[50:02] Supi, gitu kan, berarti kalian doang
+[50:03] yang bau.
+[50:05] Iya, iya, iya.
+[50:06] Gua bingung loh kayak energi yang gua
+[50:08] tunggu lama aja sekarang tahun ini p
+[50:11] lihat.
+[50:12] Betul.
+[50:13] Buvafa dari berapa ke berapa.
+[50:16] Energi sih gila sih.
+[50:17] Tins dari berapa? Dari di bawah 1000
+[50:19] tins itu.
+[50:22] Iya. Waktu gua ngomong pertama kali
+[50:23] illegal mining mau diberesin yang si
+[50:26] siapa Harvi masuk penjara itu. Itu Tin
+[50:28] enggak sampai 1000 sekarang piro. Jadi
+[50:32] kalau ada Tony bilang, "Ci, gua enggak
+[50:34] con itu pasti lu pegang big bank." Which
+[50:37] is kita sudah jual sudah suruh jual big
+[50:39] bank dari tahun lalu.
+[50:42] Iya.
+[50:42] Iya. Kan kalau sampai rugi pasti punya
+[50:44] big bank.
+[50:45] Betul.
+[50:47] Yaitu bohat kita dari awal tahun lalu
+[50:49] sudah ngomong eh dari fourth quarter
+[50:52] tahun ngomong tolong jangan pegang bank.
+[50:54] Waktu itu kita cuma ngomong BRI terus
+[50:55] awal tahun kita ganti jangan pegang bank
+[50:57] semua.
+[51:00] Iya iya
+[51:00] itu yang boh gitu kan kalau tetap
+[51:02] megang. Terus kalau orang enggak cuan
+[51:04] rokok dari dulu sudah bilang Sri turun
+[51:07] beli rokok Sri turun beli rokok. Itu
+[51:10] rokok sudah mau 7080% loh sejak Pak
+[51:12] Purbaya naik.
+[51:14] Betul. Betul. Jadi kalau tahun ini ada
+[51:15] orang bilang, "Ci, tahun ini gua bocan.
+[51:18] Sorry, guys, lu butuh mandi di kembang.
+[51:20] Do a lot of donation. Pengsu lu jelek
+[51:22] banget."
+[51:24] Ya, ya, ya, ya, ya.
+[51:26] Oke, Cicu A. Mudah-mudahan hari ini kita
+[51:30] akan tunggu ya, Cik ya, pengumuman Fat
+[51:32] Rate malam hari ini ya. Mudah-mudahan
+[51:35] kok harapan saya walaupun cici prediksi
+[51:37] stabil, mudah-mudahan turun sehingga
+[51:39] besok kita setelah Senin kemarin kita
+[51:41] berdarah-darah.
+[51:43] Ya, Senin jujur gua juga berdarah-darah
+[51:45] kaget, syok tapi ujungnya brand cuma
+[51:49] minus 3%. Buka mata waktu itu ARB
+[51:52] anjrit. [tertawa]
+[51:56] Iya. I ya. Dan kita penghujung tahun
+[51:58] seperti pandangan dari Cicu A, kita
+[52:01] masih ada potensi cuan tapi lebih batasi
+[52:04] risiko. Terutama area support-support
+[52:06] kuat. Perhatikan jangan sampai
+[52:08] tertembus. Kalau tertembus ya kita bisa
+[52:11] switching lah karena ISK sudah mencapai
+[52:13] di atas 8.000. Sekali lagi
+[52:16] disclaimer on ya Cik ya buat semuanya
+[52:18] ya.
+[52:19] Disclaimer on. Kalian tenang aja
+[52:21] harusnya kalian aku sih jujur aja
+[52:24] bingung kalau ada Tony yang enggak
+[52:26] bingung indek 8.000 you not kecuali
+[52:29] pegang big bang tapi yang pegang yang
+[52:32] samsam kongl pegang yang lain gimana gak
+[52:34] cu si ratu aja sempat
+[52:36] iya sempat 10.000 R lebih raja 6.000.
+[52:42] Jadi gua juga bingung gitu kok kalau
+[52:44] kayak gitu ya namanya suratan nasib ya.
+[52:48] Oke guys, thank you Cicu A ya. Jadi
+[52:52] thank buat Cicu yang beluman mandi
+[52:55] kembang kita
+[52:56] kita ketemu nanti di eventnya Cico
+[52:59] eventor lah cuma tamu
+[53:01] iya di eventnya Cicoai di bulan Desember
+[53:04] cuman 100 apa pembayar pembayar komisi
+[53:07] terbaik kan diukor kan
+[53:09] top 100 kita akan filter
+[53:11] jangan banyak-banyak main pusing top 100
+[53:12] aja
+[53:13] top 100 kan nanti yang datang enggak
+[53:14] semua pasti kan
+[53:15] oke
+[53:16] oke thank you bye bye by

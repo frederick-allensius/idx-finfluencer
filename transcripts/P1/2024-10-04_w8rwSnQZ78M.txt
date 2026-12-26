@@ -1,0 +1,763 @@
+# Emtrademology: Saham yang Turun setelah naik Vs Naik setelah turun, Mana yang menarik?
+# https://www.youtube.com/watch?v=w8rwSnQZ78M
+# channel: Ellen May | published: 2024-10-04T10:08:09Z | influencer: Ellen May
+# transcript: auto (id), retrieved 2026-11-13
+
+[00:00] mungkin kalau sekiranya sudah
+[00:01] mendengarkan rapi rambut Bang siap
+[00:03] Terima kasih Kak
+[00:05] sudarsoli Selamat sore Kak Pras kabar
+[00:08] luar biasa mantap Kak Olin sip sip aman
+[00:11] aman Oke karena nampaknya sudah cukup
+[00:13] aman langsung saja kita mulai acara
+[00:16] mtretmologi ini sebagaimana seperti
+[00:18] biasanya ingin saya informasikan
+[00:20] terlebih dahulu Bapak Ibu sekalian bahwa
+[00:22] acara mtretmologi ini adalah acara yang
+[00:25] rutin dilakukan oleh MD setiap hari
+[00:28] jumat jam 0.30 16.30 yang sekiranya
+[00:33] nanti kita akan bahas update-update yang
+[00:35] terjadi di market selama sepekan ini dan
+[00:37] juga potensinya di pekan ke depan dan
+[00:39] tentunya nanti saya akan bahas beberapa
+[00:42] saham sebagaimana judul acara m
+[00:44] retmologi kita pada sore hari ini saya
+[00:46] sampaikan terkait dengan yang naik
+[00:49] Setelah turun eh yang turun setelah naik
+[00:52] versus yang naik Setelah turun itu yang
+[00:55] menarik yang mana itu nanti akan saya
+[00:56] bongkar semuanya Apa arti istilah
+[00:59] tersebut dan saham-saham yang menjadi
+[01:01] Case Study dari strategi tersebut
+[01:03] seperti apa Tentunya saya akan buka Case
+[01:05] study-nya di sore hari ini oleh karena
+[01:07] itu tentu stay tune terus sampai dengan
+[01:09] akhir yang sekiranya nanti saya akan
+[01:11] berbagi watchlistwlist yang tentu
+[01:13] mungkin dan berpotensi bermanfaat buat
+[01:15] teman-teman semuanya sehingga Bapak Ibu
+[01:17] tenang saja pasti setidaknya akan ada
+[01:19] Insight di di acara interetmologi pada
+[01:21] sore hari ini sebelum saya mulai maka
+[01:24] kan ada beberapa informasi yang ingin
+[01:26] saya sampaikan kalau sekiranya bapak ibu
+[01:28] ada pertanyaan bisa taruh Tuliskan
+[01:30] pertanyaannya di kolom q&a tidak di live
+[01:31] chat karena kalau di live chat nanti
+[01:33] takutnya tertimbun lalu kalau sekiranya
+[01:35] nanti suara saya dan juga layar saya
+[01:37] putus-putus bisa sampaikan error coach
+[01:41] putus-putus dan lain sebagainya supaya
+[01:43] nanti kita dan tim ngecek kendala apa
+[01:44] yang sedang terjadi agar kita perbaiki
+[01:46] dan lanjutkan Acaranya sampai dengan
+[01:47] akhir lalu selanjutnya disclaimer
+[01:49] disclaimer bahwa segala sesuatu yang
+[01:51] saya sampaikan kode-kode Sam yang saya
+[01:53] Sebutkan event-event mtrade lainnya ini
+[01:56] merupakan bagian dari edukasi bagian
+[01:58] dari Case Study bukan perintah ataupun
+[02:00] paksaan membeli ataupun menjual saham
+[02:02] Oleh sebab itu segala bentuk tindakan
+[02:05] jual beli yang bapak ibu lakukan itu
+[02:06] merupakan tanggung jawab dan juga
+[02:08] kewajiban dari bapak ibu masing-masing
+[02:10] untuk mengantisipasi dan mewaspadai
+[02:12] risikonya secara mandiri kurang lebih
+[02:15] seperti itu yang bisa saya sampaikan
+[02:17] sepekan dua pekan terakhir ihsg ini
+[02:20] cenderung mengalami koreksi tetapi
+[02:22] tetaplah ingat Bapak Ibu sekalian
+[02:24] jalan-jalan ke Pulau Bali Pulangnya
+[02:25] lewat Wonogiri meskipun ihsg mengalami
+[02:28] koreksi ada mthad yang selalu menem asik
+[02:31] sehingga meskipun ihsg-nya mengalami
+[02:33] koreksi Tetap santai tetap senang tenang
+[02:36] Bapak Ibu sekalian karena inilah
+[02:38] fluktuasi harga saham sekiranya turun
+[02:41] kita mulai kurang-kurangin kita agak
+[02:43] ngerem tapi kalau sekiranya nanti mulai
+[02:45] bergerilia lagi mulai naik lagi mulai
+[02:48] uptrend lagi pasti kita akan lebih
+[02:50] agresif lagi yang dilakukan oleh mtrade
+[02:52] selama sepekan dua pekan terakhir itu
+[02:54] cenderung mengamankan profit cenderung
+[02:57] mengamankan modal ada yang membatasi
+[02:59] risiko juga tentunya tetapi setidaknya
+[03:02] Bapak Ibu sekalian mungkin Bapak Ibu
+[03:04] yang baru bergabung bersama dengan
+[03:05] mtrade Setidaknya pernah mendapatkan
+[03:08] Cuan dari stopik-stopik yang ada di
+[03:11] aplikasi mtrade ataupun di menu
+[03:12] rekomendasi stopik mtrade Tetapi kalau
+[03:15] ditanya saat ini strateginya seperti apa
+[03:18] terkait dengan penurunan yang terjadi
+[03:20] dari ihsg ihsg pers sesi 1 ini ataupun
+[03:23] persesi satu ini per minggu pertama ini
+[03:27] mengalami koreksi yang cukup signifikan
+[03:29] secara mingg buannya minus 1
+[03:33] 2,61% yang kalau secara sentimen mungkin
+[03:36] Bapak Ibu sekalian sudah mendengar 2
+[03:38] minggu terakhir sentimennya adalah
+[03:40] terkait dengan stimulus China bahwa
+[03:42] China memberikan stimulus jumbo untuk
+[03:44] pasar sahamnya sekitar 800 bilion bilion
+[03:46] Yuan sekitar rp1700
+[03:49] triliun yang artinya itu akan mendorong
+[03:51] pasar Sam di sana sehingga investor
+[03:54] asing itu cenderung menarik duit yang
+[03:56] ada di sini ataupun di pasar Sam
+[03:58] Indonesia untuk masuk ke sana karena ada
+[04:01] beberapa istilah yang mengatakan bahwa
+[04:03] dengan adanya stimulus jumbo yang ada di
+[04:06] China sana tutup mata pun bisa Cuan
+[04:08] istilahnya seperti itu kenapa karena
+[04:10] didorong dengan stimulus-stimulus
+[04:11] tersebut sehingga orang-orang cenderung
+[04:13] melakukan aksi profit taking di negara
+[04:16] lain ataupun uang-uangnya di negara lain
+[04:18] dimasukin ke China itu sentimen pertama
+[04:20] yang terjadi di 2 minggu yang lalu lalu
+[04:22] di awal pekan ini sentimen yang terjadi
+[04:25] adalah terkait dengan serangan ataupun
+[04:27] kalau pakai bahasa Serang pakai bahasa
+[04:29] perang orang itu nanti dibet sama orang
+[04:31] sosial media jadi bahasanya adalah e
+[04:34] ketegangan geopolitik Bapak Ibu sekalian
+[04:37] jadi seminggu terakhir ataupun awal
+[04:39] Minggu kemarin ataupun awal minggu ini
+[04:42] mulai
+[04:43] terjadi mulai terjadi ketegangan
+[04:46] geopolitik antara mulai kembali memanas
+[04:49] geopolitik antara Iran dan juga Israel
+[04:52] yang kemarin Iran meluncurkan misil
+[04:55] kepada Israel yang akhir-akhir ini mulai
+[04:57] ada potensi Israel menyerang kembali
+[05:00] ataupun memberikan balasan kepada Iran
+[05:02] dengan salah satunya meminta bantuan
+[05:04] terhadap Amerika Tapi Joe biden tadi
+[05:06] pagi kalau Dis salah salah mengatakan
+[05:08] saya sudah nasehati ee Israel untuk
+[05:11] tidak menyerang balik kita tunggu saja
+[05:13] kelanjutannya terkait dengan ketegangan
+[05:16] geopolitik tersebut antara Iran dan juga
+[05:18] Israel tetapi Bapak Ibu sekalian antara
+[05:21] dua sentimen ini memang kalau terkait
+[05:24] dengan China sejauh mata memandang kita
+[05:27] dalam jangka pendek ini melihat investor
+[05:29] as
+[05:30] yang cenderung keluar masuknya ke China
+[05:32] itu pasar saham kita cenderung mengalami
+[05:34] tertekan tapi di balik tekanan yang
+[05:37] terjadi investor asing tersebut tetap
+[05:39] akan ada kesempatan dan tetap akan ada
+[05:42] potensi-potensi saham yang menarik yaitu
+[05:45] salah satunya kalau stimulus China itu
+[05:47] berhasil di di China sana Lalu chinanya
+[05:49] nanti ekonominya bertumbuh maka China
+[05:52] itu butuh bahan baku butuh komoditas
+[05:55] butuh batu bara metals dan
+[05:57] komoditas-komoditas lain dari Indonesia
+[05:59] Jadi kita tetap akan diuntungkan dari
+[06:01] sisi sektor komoditas itu yang pertama
+[06:03] meskipun ada outflow dari asing tapi
+[06:05] akan ada positive impact-nya wis di
+[06:07] sektor komoditas lalu kalau ngomongin
+[06:09] Iran dan juga Israel juga ketegangan
+[06:12] politik yang di sana juga Indonesia akan
+[06:14] sedikit banyak mendapatkan Durian Runtuh
+[06:16] ataupun keuntungan yaitu balik lagi di
+[06:18] sektor komoditas Kenapa karena Iran ini
+[06:21] salah satu negara pemilik ataupun
+[06:23] produsen komoditas khususnya minyak
+[06:27] mentah dunia yang artinya kalau Iran
+[06:29] terjadi ketegangan maka bisa jadi supply
+[06:32] ataupun rantai pasokan dari mereka punya
+[06:35] minyak akan turun atau akan terbatas
+[06:39] akan ketat artinya secara ekonomi kalau
+[06:41] supply terbatas dikala demand ini
+[06:44] berpotensi untuk cukup tinggi di dunia
+[06:46] maka harga komoditas minyak mentahnya
+[06:48] akan berpotensi cukup naik dan Kalau
+[06:51] ngomongin minyak enggak hanya minyak
+[06:53] minyak ini minyak-minyak ibarat kata
+[06:55] seperti itu itu adalah mother of
+[06:58] Commodity
+[06:59] dari semua komoditas jadi nanti batuara
+[07:02] juga dapat ikutan Lalu nanti komoditas
+[07:04] CPO akan ikutan lalu komoditas yang
+[07:06] sekarang belum jalan yang masih di
+[07:09] bawah-bawah itu ada sektor komoditas PP
+[07:11] and Paper walaupun tidak spesifik ber
+[07:14] berkesinambungan ataupun berkoneksi
+[07:16] terhadap sektor energi tetapi dengan ada
+[07:18] sentimen oil yang berpotensi harganya
+[07:21] naik itu juga akan menjadi dampak
+[07:23] positif ke komoditas-komoditas yang lain
+[07:25] Which is Indonesia adalah pemain
+[07:26] komoditas yang cukup tinggi batu bara
+[07:28] kita punya banyak metals kita punya
+[07:30] banyak nikel kita punya banyak CPO kita
+[07:33] punya banyak dan lain sebagainya
+[07:34] sehingga dari kesimpulan yang tadi saya
+[07:37] ceritakan dari cerita-cerita dua
+[07:39] sentimen China stimulus perang Iran dan
+[07:43] juga Israel e perang ketegangan
+[07:45] geopolitik bahasa e halusnya dari antara
+[07:48] Iran dan Israel konklusinya adalah
+[07:51] komoditas itu menjadi makanan ataupun
+[07:53] saham em saham saham yang sekarang
+[07:55] akhir-akhirnya ini mulai bergerak aktif
+[07:57] karena dua sentimen tersebut kalau Bapak
+[07:58] Ibu ngomong in sentimen tapi kalau
+[08:00] ditanya mtrade mtrade beberapa hari
+[08:02] terakhir sudah floating profit dan
+[08:04] beberapa di antaranya Sudah profit
+[08:05] taking indie kemarin kita sudah profit
+[08:08] taking hari ini kita ada profit taking
+[08:09] PTBA Lalu ada admr yang secara teknikal
+[08:13] sebenarnya profit taking yang kita
+[08:15] lakukan itu pure untuk mengamankan
+[08:17] profit kawan-kawan sekalian Bapak Ibu
+[08:18] semuanya tapi kalau ditanya Apakah
+[08:21] secara trend Ind di jadiing uptrend admr
+[08:23] jadi tidak uptrend jawabannya tidak
+[08:25] semua saham batubara semua sahamsaham
+[08:28] semua saham batuba komoditas lain
+[08:30] sebagainya ini tuh baru baru baru baru
+[08:32] uptrend baru mau uptrend keluar dari
+[08:34] stage satunya mau ke stage 2 yang
+[08:37] artinya kalaupun Bapak Ibu enggak dapat
+[08:39] sebelumnya di pekan-pekan lalu bareng
+[08:41] trade di harga bawah wes di stage 1 ada
+[08:44] strategi namanya tunggu retracement
+[08:46] itulah yang saya taruh di judul acara m
+[08:48] teknologi kita pada sore hari ini turun
+[08:51] setelah naik turun setelah naik itu apa
+[08:53] coach turun setelah naik itu namanya
+[08:55] retracement jadi Bapak Ibu mungkin
+[08:57] pernah mendengarkan kata-kata coach yang
+[08:59] yang lain Tungguin retracement-nya
+[09:01] tungguin retracement-nya retracement Itu
+[09:03] artinya adalah penurunan yang terjadi
+[09:05] ketika harga sahamnya bergerak dalam
+[09:07] trend naik sedangkan ada strategi
+[09:09] selanjutnya yaitu naik Setelah turun
+[09:13] kalau naik Setelah turun itu namanya on
+[09:15] weakness sehingga strategi beli itu
+[09:18] sebenarnya ada dua kalau secara umum
+[09:20] yaitu buy on weakness ataupun buy on
+[09:23] Breakout sedangkan kalau turunan dari
+[09:26] dua strategi tersebut Which is by on
+[09:27] weakness yang patokannya support itu ada
+[09:29] nama lainnya adalah buy on retracement
+[09:32] patokannya sama-sama support patokannya
+[09:34] sama-sama lantai secara istilah kata
+[09:36] Bapak Ibu sekalian tetapi bedanya di
+[09:39] situ kalau on retracement itu supportnya
+[09:42] adalah support yang terbentuk ketika
+[09:44] trennya bergerak dalam ternaik sedangkan
+[09:47] saham-saham yang berada di on weakness
+[09:49] itu patokannya adalah support tapi
+[09:51] supportnya yang secara trend dia
+[09:53] bergerak dalam trend sideways ataupun
+[09:55] downtrend itu kesimpulan yang bisa saya
+[09:56] ambil ataupun yang bisa saya sampaikan
+[09:58] di awal dari meknologi pada sore hari
+[10:01] ini maka sekarang selanjutnya kita akan
+[10:03] masuk ke spesifik saham-saham apa sih
+[10:05] sekarang yang sedang berada di on
+[10:07] retracement atau yang kedua berada di on
+[10:09] weakness on retracement dan juga on
+[10:11] weakness itu adalah dua strategi yang
+[10:13] bisa dilakukan kalau harga sahamnya
+[10:15] mantul di area support on
+[10:16] retracement-nya namanya buy on buy on
+[10:19] retracement cara belinya sedangkan kalau
+[10:21] harga sahamnya mantul dari area support
+[10:24] yang terbentuk ketika trennya sideways
+[10:26] ataupun down trend maka itu namanya buy
+[10:28] on weakness dua-duanya bisa dilakukan
+[10:31] dua-duanya merupakan cara beli yang bisa
+[10:33] dilakukan oleh Bapak Ibu sekalian Tetapi
+[10:35] kalau ditanya spesifik strategi super
+[10:38] trader yang baseline itu super trader
+[10:40] nama besarnya adalah Miss Allen mana
+[10:42] yang dipilih antara by on weakness dan
+[10:45] juga buy on retrace mana yang dipilih
+[10:47] jawabannya dua-duanya bisa dipilih
+[10:49] tergantung siklusnya kalau buy on
+[10:52] weakness kita lebih memilih digunakan
+[10:55] ketika harga snya sedang bergerak dalam
+[10:57] trend sideways itu buy on weakness
+[11:00] Jangan sampai kita buy on weakness
+[11:02] ketika harga sahamnya sedang downtrend
+[11:04] parah contoh sekarang yang sedang down
+[11:07] trend contoh apa ya ammn ammn itu harga
+[11:10] sahamnya sekarang sedang downtrend Bapak
+[11:12] Ibu sekalian Nah kalau sekiranya ammn
+[11:15] ini memantul dari area supportnya
+[11:17] support terdekat di ammn ini di area
+[11:19] 8525 8.525 itu adalah area support yang
+[11:23] diperoleh dari low 4 April 2024 itu bisa
+[11:26] dilakukan entry dengan namanya buy on
+[11:28] weakness tapi mtrade tidak memilih cara
+[11:31] yang seperti itu kenapa Karena itu
+[11:33] adalah support yang terbentuk ketika
+[11:36] harga sahamnya masih downtrend Jadi
+[11:39] support ataupun on weakness strategi buy
+[11:41] on weakness bisa dilakukan ketika harga
+[11:43] sahamnya sedang downtrend tapi kalau
+[11:46] kita beli buy on weakness ketika harga
+[11:48] sahamnya sedang downtrend itu risikonya
+[11:50] tinggi jadi di mtrade tidak sarankan
+[11:53] cara-cara yang seperti itu kita lebih
+[11:55] sarankan cara untuk beli buy on weakness
+[11:58] itu adalah ketika dia memantul dari area
+[12:01] support ketika trennya sideways
+[12:03] Contohnya apa contohnya rals rals Ini
+[12:06] secara trend dia bergerak sideways
+[12:09] support yang terjadi saat ini berada di
+[12:11] level
+[12:12] 394 yang diperoleh dari low 5 September
+[12:16] 2024 Oleh karena itu kalau sekiranya di
+[12:19] antara memilih antara ammn dan juga rals
+[12:21] saya tidak ngomongin perusahaan
+[12:23] emitennya ya Bapak Ibu sekalian saya
+[12:25] ngomongin analisis teknikalnya Jadi
+[12:27] kalau sekiranya bapak ibu ada yang kerja
+[12:28] di AMM ada rilas dirals Mohon maaf saya
+[12:31] tidak ngomongin perusahaannya tapi saya
+[12:33] ngomongin analisis teknikalnya kalau
+[12:35] dibandingkan antara ammn dan juga rals
+[12:37] secara teknikal dua-duanya itu bisa
+[12:40] ataupun ada area-area support Tetapi
+[12:43] kalau ditanya mana yang lebih pilih
+[12:45] antara rals dan juga MMN meskipun
+[12:47] sama-sama di area support jawabannya
+[12:49] saya mtrade lebih memilih rals Kenapa
+[12:51] karena support yang ada di rals itu
+[12:53] adalah support yang sedang berada di
+[12:55] stage 1 potensi stage 1 ataupun sedang
+[12:58] berada di STR yang sideways sedangkan
+[13:00] kalau yang berada di downtrend itu
+[13:02] risikonya tinggi memang bisa memantul
+[13:05] tapi istilah pantulan yang terjadi
+[13:07] ketika harga samnya downtrend itu
+[13:09] namanya technical rebound ataupun
+[13:11] deathad cat bounch seperti itu sehingga
+[13:14] masih rawan untuk dia turun lagi atau
+[13:17] konserva konservatif skenarionya dia
+[13:19] rawan terbawah sidewis sehingga itu
+[13:21] kira-kira cara membandingkannya di sini
+[13:23] ada ada penyampaian ataupun saran dari
+[13:26] Kak suliani terkait dengan tampilkan
+[13:29] grafiknya dong Lupa saya menyampaikan
+[13:31] Bapak Ibu semuanya bahwa pada sore hari
+[13:33] ini juga kita selain live di Instagram
+[13:36] kita live di YouTube juga Bapak Ibu
+[13:37] sekalian youtube-nya mtrade jadi kalau
+[13:39] di YouTube mtrade saya share screen Jadi
+[13:41] kalau Bapak Ibu sekalian yang ada di
+[13:43] YouTube mtrade pasti sudah bisa melihat
+[13:44] chart yang saya share screen jadi kalau
+[13:46] sekiranya Bapak Ibu sekalian mau melihat
+[13:49] share screen dari chart yang ingin saya
+[13:51] jelaskan ataupun sam-saham yang saya
+[13:52] jelaskan boleh pindah ke live yang ada
+[13:55] di YouTube karena di YouTube ada share
+[13:56] screen-nya sedangkan kalau di Instagram
+[13:59] pada sore hari ini meskipun tidak ada
+[14:00] layarnya Meskipun tidak ada chartnya
+[14:03] tapi sebisa mungkin saya akan
+[14:04] menjelaskan secara detail meskipun yang
+[14:06] dilihat cuman muka saya doang kurang
+[14:08] lebih seperti itu terkait dengan buy on
+[14:11] weakness yang kita pilih antara buy on
+[14:13] weakness itu adalah on weakness yang
+[14:15] sudah bergerak sideways tidak yang
+[14:17] sedang downtrend karena kalau sedang
+[14:19] downtrend risikonya tinggi dia bisa
+[14:21] menjadi technical rebound sementara
+[14:23] ataupun deadcat bounch kurang lebih
+[14:26] seperti itu Sedangkan kalau on
+[14:28] retracement bagaim mana coach sama
+[14:30] seperti yang tadi saya simpulkan di awal
+[14:32] ketika ngomongin China ketika ngomongin
+[14:34] eh Iran dan juga Israel berperang
+[14:36] ataupun berperang ketegangan geopolitik
+[14:39] itu menjadi katalis positif buat
+[14:41] sektor-sektor komoditas dan itulah yang
+[14:43] sekarang sedang terjadi di sektor
+[14:45] komoditas di Indonesia ataupun
+[14:46] saham-saham sektor komoditas batubara
+[14:49] mulai uptrend lalu oil and gas related
+[14:51] tadi pegas mulai aktif lalu Akra Elsa
+[14:55] kemarin sempat aktif tadi sempat
+[14:57] opening-oping gap up lalu si po mulai
+[14:59] uptrend dan juga ada bad metal juga
+[15:02] sudah mengalami trend yang mulai
+[15:04] bergerak dalam uptrend Nah kalau
+[15:07] ngomongin sekiranya saham-saham
+[15:09] komoditas tersebut konkrit saya bisa
+[15:10] sampaikan hampir semua sektor komoditas
+[15:12] itu sudah uptrend yang kalau bapak ibu
+[15:15] tanya strategi super trader mtrade itu
+[15:17] seperti apa coach strategi super trader
+[15:19] mtrade itu cara belinya cuman ada dua
+[15:22] satu curi start yang berada di stage 1
+[15:25] ataupun yang sedang sideway sama seperti
+[15:27] yang tadi antara by onw ketika dia
+[15:29] berada di stage 1 ataupun sedang
+[15:31] sideways atau yang kedua belinya adalah
+[15:34] ketika dia sudah di stage 2 tapi masih
+[15:37] di awal stage 2-nya contoh seperti mdka
+[15:41] mdka ini secara teknikal dia sudah
+[15:44] berada di stage 2 Kenapa karena
+[15:47] sebelumnya dia sudah break out dari area
+[15:49] 2.500 yang itu menunjukkan dia sedang
+[15:52] dia sudah keluar dari stage 1-nya
+[15:54] ataupun tanda bullish reversal tapi
+[15:56] kalau ditanya Apakah boleh beli MD ka
+[15:59] sekarang jawabannya jangan dulu
+[16:01] jawabannya adalah tungguin turun
+[16:03] tungguin retrace setidaknya dia retrace
+[16:06] ke area 2620 sampai dengan 2.500 di
+[16:10] situlah area yang bisa diwatch untuk
+[16:12] entry di saham mdk yang itulah yang
+[16:15] disebut sebagai area on retracement
+[16:17] ataupun yang kalau nanti ada pantulan
+[16:18] bisa dilakukan entry dengan strategi
+[16:20] namanya buy on retracement itu untuk mdk
+[16:22] ini contoh case stadi yang turun setelah
+[16:25] naik Bedanya apa kalau yang naik setelah
+[16:28] ah turun ataupun turun setelah naik itu
+[16:31] namanya on retracement kalau naik
+[16:32] Setelah turun itu namanya on weakness
+[16:34] Bedanya apa on retracement dan juga on
+[16:36] weakness kalau on weakness kalau kita
+[16:39] curi start di stage 1 untuk on weakness
+[16:41] itu secara ruang upside kenaikannya
+[16:43] lebih lebar Kenapa karena kita beli
+[16:46] benar-benar di bottom ataupun di on
+[16:47] weakness tapi risikonya kalau kita
+[16:50] Belinya di on weakness ataupun di stage
+[16:52] 1 risikonya adalah bisa sideways agak
+[16:55] cukup panjang sehingga itu risikonya
+[16:57] upside-nya lebih best besar kalau
+[16:59] sekiranya on weakness tapi ada risiko
+[17:02] dia bisa sideways berkepanjangan yang
+[17:04] bisa jadi sebulan 2 bulan 3 bulan 4
+[17:06] bulan 5 bulan sedangkan kalau kita
+[17:09] belinya on retracement itu secara
+[17:12] probabilitas kecepatan ataupun secara
+[17:14] Kemungkinan dia lanjut naiknya waktunya
+[17:17] bisa lebih cepat tapi kalau sekiranya
+[17:20] dia gagal lanjut naik maka risiko untuk
+[17:22] turunnya lebih besar dan juga ruang
+[17:26] upside-nya juga terbatas karena kita
+[17:28] belinya sudah terkonfirmasi naik itu
+[17:30] bedanya terkait dengan on weakness dan
+[17:32] juga on retracement yang kalau ditanya
+[17:35] dua-dua itu bisa dilakukan tadi saya
+[17:37] ceritakan on weakness itu ada dua on
+[17:40] weakness yang sedang berada di sideway
+[17:42] stage 1 atau yang sedang downtrend dari
+[17:44] dua itu saya lebih pilih konkrit yang M
+[17:47] lebih pilih adalah yang side yang
+[17:49] weakness sedang berada di stage 1
+[17:51] ataupun side Twist lalu sekarang ada dua
+[17:53] cara beli yaitu sedang on retracement di
+[17:55] stage 2 atau yang on weakness di stage
+[17:58] satu dua-duanya bisa dilakukan tapi
+[18:01] bedanya adalah kalau on weakness kalau
+[18:03] on weakness upside-nya lebih besar
+[18:06] risikonya bisa rawan terbawah sideways
+[18:08] berkepanjangan sedangkan kalau on
+[18:10] retracement sudah di stage 2
+[18:11] probabilitas naiknya bisa lebih cepat
+[18:14] waktunya bisa lebih cepat tapi secara
+[18:17] risiko bisa lebih besar floating
+[18:18] profitnya tidak akan lebih besar
+[18:20] daripada on weakness tentunya karena
+[18:22] kita belinya sudah di atas
+[18:24] tapi di atas dan risikonya juga stop Los
+[18:26] harus lebih lebar karena memang ang
+[18:29] ruang fluktuasi yang harus kita
+[18:30] antisipasi lebih besar itu ya on
+[18:32] retracement dan juga on weakness on
+[18:34] weakness Tadi saya sudah Contohkan salah
+[18:36] satunya rals on weakness apalagi coach
+[18:38] yang bisa dipantau saham yang sedang
+[18:40] berada di di di di di area on weakness
+[18:43] Sebelum saya masuk saham-saham apa aja
+[18:44] yang sedang berada di on weakness
+[18:46] ataupun on retracement pasti Bapak Ibu
+[18:48] bertanya dari antara dua itu antara on
+[18:51] weakness dan juga on retracement mana
+[18:53] yang paling bagus saya bisa simpulkan
+[18:55] dua-duanya bagus hanya saja berbeda
+[18:58] profil risiko kalau Bapak Ibu sekalian
+[19:01] inginnya yang penting Cuan enggak
+[19:04] apa-apa dibawa kelamaan risikonya saya
+[19:07] sukanya yang kecil maka jawabannya
+[19:08] adalah entrynya on weakness tapi tetap
+[19:11] akan ada risiko Tetapi kalau sekiranya
+[19:13] Bapak Ibu Merasa bahwa saya enggak suka
+[19:15] yang lama-lama saya penginnya yang lebih
+[19:18] cepat naiknya Saya pengin lebih cepat
+[19:20] kencang jalannya tapi saya juga siap
+[19:23] dengan risiko yang lebih besar maka ada
+[19:25] namanya on retracement jadi ada risiko
+[19:27] ada reward yang yang harus dihadapi
+[19:29] kalau bapak ibu tanya dan kalau bapak
+[19:31] ibu hanya memilih yang penting Cuan
+[19:33] jangankan bapak ibu semua orang juga
+[19:35] pengin Cuan tapi intinya adalah
+[19:37] bagaimana dan seberapa besar risiko yang
+[19:39] kita siap untuk terima itulah strategi
+[19:42] yang kita bisa gunakan itu antara on
+[19:44] weakness dan juga on retracement Nah
+[19:46] sekarang saya bongkar case tudinya
+[19:47] antara on weakness dan juga on
+[19:49] retracement yang mana on weakness dan
+[19:51] juga on retracement Tadi saya sudah SP
+[19:53] yang on weakness itu ada ral salah
+[19:55] satunya yang sedang berada di stage 1
+[19:58] lalu saham selanjutnya yang sedang
+[20:00] berada di on weakness ataupun on support
+[20:02] di stage 1 itu ada intp intp juga sedang
+[20:05] secara teknikal sedang berada di on
+[20:07] weakness ataupun on support support
+[20:09] sideways di area
+[20:11] 6750 lalu saham yang ketiga yang sedang
+[20:14] berada di on support ataupun on weakness
+[20:16] itu ada itmg itmg juga ada di area
+[20:20] supportnya horizontal Line
+[20:23] 2025.850 yang lagi-lagi kalau Bapak Ibu
+[20:25] baru join di siang hari ini ataupun sore
+[20:27] hari ini saya saat ini live sambil di
+[20:30] YouTube Jadi kalau Bapak Ibu minta chart
+[20:33] minta visualisasi Bagaimana chartnya
+[20:35] kata kach Jose itu on weekness
+[20:37] supportnya Dari mana saya share screen
+[20:39] di live YouTube Jadi kalau Bapak Ibu mau
+[20:40] lihat chart bisa ke YouTube tapi kalau
+[20:42] mau cuman lihat muka saya bisa di live
+[20:44] Instagram pada sore hari ini itu tiga
+[20:46] saham setidaknya yang Bapak Ibu bisa
+[20:48] tontonin bisa intip-intipin on
+[20:50] weakness-nya rolls Lalu ada intp Lalu
+[20:53] ada itmg sekarang kita berpindah ke Sam
+[20:56] yang on retracement yang on retracement
+[20:58] sudah konkrit komoditas Kenapa karena
+[21:00] komoditas kemarin sempat naik Sekarang
+[21:03] Kita tungguin retracement-nya di mana
+[21:05] komoditas yang sedang Kita tungguin
+[21:07] retacement-nya Itu setidaknya ada dua
+[21:09] komoditas pertama komoditas metals yang
+[21:12] kedua adalah komoditas batu bara
+[21:14] komoditas metals apa aja yang sedang
+[21:15] Kita tungguin turunnya ataupun
+[21:17] retracement-nya pertama ada tins tins
+[21:20] secara teknikal dia bergerak dalam tren
+[21:23] naik Kita tungguin retracement-nya di
+[21:25] area support sekitar 1130
+[21:28] sampai dengan
+[21:29] 1095 itu adalah area support bekas
+[21:32] breakout-nya di area high 23 April dan
+[21:35] juga area low sekitar 2 Oktober 2024
+[21:39] Oleh karena itu tungguin retracement-nya
+[21:41] di area tersebut on retracement tungguin
+[21:43] something lalu metal selanjutnya adalah
+[21:46] antam antam berbeda dengan tins kalau
+[21:50] ant kalau tins dia belum ada turunan
+[21:52] sama sekali sedangkan kalau Antam 2 hari
+[21:55] terakhir ini sudah mulai turun jadi di
+[21:58] antara tins dan Antam mana yang lebih
+[22:00] dekat dengan on retracement-nya jawaban
+[22:03] saya adalah Antam jadi alternatifnya
+[22:05] kalau bapak ibu tanya Mana yang sudah
+[22:07] dekat-dekat dengan area support ataupun
+[22:09] area retracementnya ada Antam lalu yang
+[22:11] selanjutnya yang paling dekat dengan
+[22:13] area supportnya ataupun area
+[22:14] retracement-nya untuk sektor metals itu
+[22:17] sebenarnya adalah ada mbma mbma hari ini
+[22:21] konkrit dia dekat dengan area
+[22:23] retracement-nya dan tepat berada di area
+[22:25] retracement-nya area 560 area moving
+[22:28] average 50 daily-nya juga sehingga ada
+[22:30] alternatif kalau di ngomongin sektor
+[22:32] metal tadi ada tins tungguin retracement
+[22:35] Inco juga Tungguin retracement tungguin
+[22:37] retracementnya Inco itu di area support
+[22:39] support support Inco ada di area
+[22:41] retracement Inco ada di area 4.070
+[22:44] Tungguin di situ saja lalu terakhir ada
+[22:46] mdka di sektor metals tungguin
+[22:49] retracement-nya di area bekas
+[22:50] breakout-nya Which is 2620 sampai dengan
+[22:53] 2.500 itu support-support yang tadi saya
+[22:56] Sebutkan yang bisa dipantau sebagai area
+[22:58] on retracement tapi secara kesimpulan
+[23:01] mana yang menarik yang memang per hari
+[23:03] ini ataupun per besok Senin menarik
+[23:05] secara timing level support-nya sudah
+[23:07] dekat level retracement-nya sudah dekat
+[23:10] pertama itu adalah mbma kedua adalah
+[23:13] Antam baru ketiga keempat kelima
+[23:15] keenamnya itu Kita tungguin tins Inco
+[23:18] dan juga mdka clear ya Bapak Ibu
+[23:20] sekalian terkait dengan sektor metals
+[23:22] yang saat ini strategi yang menarik
+[23:24] kalau dilakukan untuk entry di sektor
+[23:26] metals itu adalah on retracement tunggu
+[23:28] di area support-nya tunggu di area
+[23:30] retracementnya clear selanjutnya saya
+[23:32] pindah ke sektor komoditas komoditas itu
+[23:35] yang menjadi pergerakan cukup signifikan
+[23:37] seminggu yang lalu itu ada indie dan
+[23:39] juga PTBA indie
+[23:41] PTBA menjadi saham batubara yang kemarin
+[23:44] sempat aktif bergerak naik mengalami
+[23:46] penguatan tapi Bapak Ibu sekalian 2 hari
+[23:49] terakhir indie ini mengalami koreksi dan
+[23:51] hari ini PTBA mengalami koreksi dan
+[23:54] kalau ditanya mtrade action-nya Seperti
+[23:56] apa untuk Indi PTBA jujurly kita jangkap
+[23:58] pendek jangka menanganya Sudah profit
+[23:59] taking kemarin indie hari ini kita
+[24:01] profit taking PTBA tapi kalau ditanya
+[24:03] Apakah indie dan PTBA ini artinya
+[24:05] trennya jelek teknikalnya jelek jawaban
+[24:07] Saya tidak kita pure untuk mengamankan
+[24:10] profit saja yang nantinya kalau dia
+[24:12] balik ke area retracementnya ke area
+[24:14] supportnya ada potensi kita buyback juga
+[24:16] Bapak Ibu sekalian di mana kita tontonin
+[24:19] di mana kita intip-intipin untuk indie
+[24:20] dan PTBA indie intip-intipin tontonin di
+[24:24] area support 1650 sampai dengan 1590
+[24:28] dari mana itu diperoleh dari area
+[24:31] support low 27 September 16.50 dengan
+[24:34] area support bekas breakout-nya high 17
+[24:37] April di area 1590 sehingga bisa
+[24:39] ditontonin di area 1590 sampai dengan
+[24:42] 16650 yang kalau ada pantulan untuk on
+[24:44] retlacement itu untuk indie sedangkan
+[24:46] PTBA PTBA juga hari ini kita m baru
+[24:49] infokan untuk eh amankan profit terlebih
+[24:52] dahulu bukan karena jelek PTBA trennya
+[24:56] masih naik trennya masih uptrend bapak
+[24:58] ibu sekalian tapi pure balik lagi tadi
+[25:00] saya sampaikan kita mengamankan profit
+[25:01] merealiskan profit terlebih dahulu kita
+[25:03] menginfokan Untuk Bapak Ibu sekalian
+[25:05] ataupun teman-teman us surv bmade untuk
+[25:07] mengamankan profit terlebih dahulu yang
+[25:08] kalau ditanya di mana lagi Kita tontonin
+[25:10] PTBA di mana lagi Kita tungguin
+[25:12] retracement dari PTBA support PTBA ada
+[25:15] di area
+[25:17] 2.950 sampai dengan
+[25:19] 2910 tungguin di area situ kalau ada
+[25:21] pantulan baru di situlah menarik untuk
+[25:24] kita infokan yang tadi lagi saya
+[25:25] ceritakan on retracement kalau di stage
+[25:28] dua itu secara probabilitas naiknya bisa
+[25:31] lebih cepat karena memang dia secara
+[25:32] tren besarnya sudah uptrend tapi ada
+[25:34] risiko juga kalau sekiranya nanti dia
+[25:37] tidak berhasil manukkan bullish
+[25:38] continuation-nya risiko stop loss kita
+[25:40] bisa jadi lebih lebar itu untuk sektor
+[25:43] batubara Indi dan juga PTBA dan satu
+[25:47] lagi batuara batuara batuara itu ada
+[25:50] admr admr juga menarik sektor batubara
+[25:54] ataupun anaknya dari Adaro tapi batubara
+[25:57] antara ITM Indi ada admr dan juga PTBA
+[26:01] ini berbeda kalau admr ini disebut Adaro
+[26:04] minerals karena memang batu bara yang
+[26:05] dipakainya itu berkorelasi terhadap
+[26:07] metals berkorelasi terhadap e
+[26:10] nikel-nikelan dan lain sebagainya yang
+[26:12] disebut sebagai batuara metal lurgi
+[26:15] Bapak Ibu sekalian yang ada di admr ini
+[26:17] sehingga beda secara base-nya beda
+[26:20] secara
+[26:21] eh jenis batu baranya tapi kalau
+[26:23] dingomongin batu bara sama-sama batu
+[26:25] bara sebenarnya kurang lebih seperti itu
+[26:27] terkait dengan bisnis model dari admr
+[26:29] ini yang kalau kita ngomongin secara
+[26:31] teknikal juga sama admr secara teknikal
+[26:35] dia masih bergerak dalam trend naik dan
+[26:37] hari ini mtrade juga profit taking pure
+[26:40] untuk mengamankan profit karena memang
+[26:42] kita ada alasan untuk jualnya Which is
+[26:44] di Made itu cara jualan untuk jangka
+[26:46] menengah ada enam pertama breakdown up
+[26:49] trend Line kedua breakdown Moving
+[26:51] Average 20 daily ketiga breakd eh stage
+[26:54] 3 keempat membentuk lower high kelima
+[26:57] ada ada tanda distribusi keenam sell on
+[27:00] news kalau enggak ada kriteria itu
+[27:02] mtrade enggak akan bisa jualan mtrade
+[27:04] enggak akan infokan enggak akan review
+[27:05] jualan sehingga karena hari ini ada
+[27:08] breakdown dari percepatan uptrend Line
+[27:10] admr PTBA juga breakdown mtuk-muntup
+[27:13] membentuk base kecil di atas yang
+[27:15] menunjukkan tanda reversal turun dalam
+[27:17] jangka pendek kemarin Indi juga Break
+[27:19] Down dari uptrend line sehingga kita
+[27:20] gunakan alasan tersebut ataupun resen
+[27:22] tersebut untuk mengamankan profit
+[27:24] terlebih dahulu tapi konklusinya balik
+[27:26] lagi apakah secara teren jangka
+[27:28] menengahnya jadi jelek jawabannya tidak
+[27:30] biarkan dia mengalami koreksi normal
+[27:32] biarkan dia mengalami retracement
+[27:34] support dari admr itu berada di area
+[27:36] support 1450 sampai dengan
+[27:39] 1395 yang bisa dicermati sebagai area
+[27:42] untuk kita watch untuk dibback nanti
+[27:44] dengan strategi buy on retracement kalau
+[27:46] ada pantulan itu saja yang bisa saya
+[27:48] sampaikan Bapak Ibu sekalian
+[27:50] singkat-singkat saja tapi yang penting
+[27:52] ada maknanya yang pada kesimpulannya on
+[27:55] weakness dan juga on retracement
+[27:57] sama-sama patokan n support tapi bedanya
+[27:59] on weakness itu adalah support pantulan
+[28:01] yang terjadi di area support yang secara
+[28:03] tren dia bergerak dalam trend sideways
+[28:06] sedangkan kalau on retracement support
+[28:08] yang terbentuk ketika dia sedang uptrend
+[28:10] yang sekarang kalau berdasarkan case tud
+[28:12] mana yang on weakness mana yang on
+[28:14] retracement On weakness sekarang ada di
+[28:16] rals ada di intp ada di itmj sedangkan
+[28:19] yang kita tungguin on retracement-nya
+[28:21] apa ada di metals Kita tungguin tins
+[28:24] Kita tungguin eh mdka Kita tungguin Inco
+[28:27] Kita tungguin Antam dan juga si mbma
+[28:30] yang sekarang sudah di own
+[28:31] retracementnya dan di Batubara ada Indi
+[28:33] PTBA admr yang kita tungguin own
+[28:35] retracementnya itu saja yang bisa saya
+[28:37] sampaikan di acara mtetmologi kita pada
+[28:39] sore hari ini Bapak Ibu sekalian mohon
+[28:41] maaf apabila ada salah-salah kata petir
+[28:44] bukan sembarang petir petir menyambar
+[28:46] kota Jakarta terima kasih bapak ibu
+[28:48] semua yang sudah hadir Semoga kita Cuan
+[28:51] semuanya saya coach Jose Terima kasih
+[28:53] Bapak Ibu semuanya Terima kasih
+[28:55] teman-teman semua yang ada di YouTube
+[28:56] juga tetap semangat meskipun ihsg
+[28:59] mengalami koreksi Ingatlah akan ada
+[29:01] selalu mtrade yang selalu menemani saya
+[29:03] coach Jose stay healthy dan salam
+[29:27] profit for

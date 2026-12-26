@@ -1,0 +1,284 @@
+# Akhirnya Tahu Dimana Target Profit! | Chart Pattern Part 2 | Kelas Trading Si Koko Saham Hari Ke-11
+# https://www.youtube.com/watch?v=_Wa6bbK0OC0
+# influencer: andy_senjaya
+# transcript: manual (id), retrieved 2026-10-18T12:27:19.083713+00:00
+
+[00:00] Chart Pattern part ke-2!
+[00:01] Kita akan sama-sama melihat “The Power of Chart Pattern” langsung pada grafik saham
+[00:06] dan kamu akan bisa menentukan langsung pergerakan selanjutnya dari saham tersebut.
+[00:12] Let’s go!
+[00:17] Halo Smart Traders! Apa kabar? Kembali lagi sama saya Andy Senjaya! Selamat datang di Kelas Trading Si Koko saham hari ke-11.
+[00:24] Di kelas trading sebelumnya,
+[00:25] kita sudah sama-sama belajar tentang beberapa Chart Pattern yang sering kita jumpai dan kita temui dalam grafik saham.
+[00:33] Sedikit review dari materi minggu lalu bahwa Chart Pattern tersebut dibagi menjadi 3 kategori.
+[00:39] Yang pertama adalah Reversal Pattern. Yang kedua adalah Continuation Pattern. Dan yang ketiga adalah Bilateral Pattern.
+[00:47] Masih ingat? Buat kamu yang sudah lupa atau mungkin belum hadir di Kelas Trading Si Koko Saham hari ke-10 atau hari sebelumnya,
+[00:55] saya sarankan kamu untuk pause terlebih dahulu video ini dan tonton terlebih dahulu kelas trading hari sebelumnya.
+[01:02] Saya akan taruh linknya di sebelah sini. Karena tentunya materi hari ini merupakan lanjutan dari materi sebelumnya.
+[01:08] Nah buat kalian yang sudah hadir di Kelas Trading Si Koko Saham hari ke-10, hmmm PR nya sudah dikerjain belum nih?
+[01:14] Kalau sudah dikerjain, saya jamin kamu akan mendapatkan manfaat dari Kelas Trading Si Koko Saham hari ini dua kali lipat.
+[01:20] Dan buat kamu yang belum kerjain, kamu bisa pause dulu video ini kemudian kerjakan terlebih dahulu PR di kelas trading sebelumnya,
+[01:28] kemudian kalian bisa tonton kembali video ini dan kalian akan mendapatkan manfaat dua kali lipat.
+[01:33] Nah hari ini kita akan melihat contoh-contoh Chart Pattern secara langsung di dalam grafik saham
+[01:39] dan bagaimana Chart Pattern ini dapat memberikan kita informasi penting dan juga kesempatan kita untuk trading.
+[01:45] Tapi sebelum mulai seperti biasa saya mau ajak teman-teman untuk subscribe dulu di channel ini buat yang belum subscribe.
+[01:51] Bantu saya untuk mengembangkan channel ini agar dapat bermanfaat untuk masyarakat Indonesia.
+[01:55] Dengan kalian berlangganan channel ini, saya akan membantu kalian untuk menjadi Smart Trader dan pastinya langganan ini GRATIS!
+[02:03] Jangan lupa nyalakan juga loncengnya biar kamu enggak lupa dan ketinggalan kelas-kelas trading selanjutnya dari saya.
+[02:09] Oke thank you very much buat support dari kalian, dan langsung kita mulai kelas hari ini!
+[02:13] Oke jadi untuk kelas hari ini kita nggak perlu lama-lama openingnya, kita langsung saja pindah ke layar monitor yang ada di depan saya.
+[02:21] Oke jadi untuk yang pertama kita ada Reversal Pattern, yaitu Double Top dan Double Bottom.
+[02:26] Kita udah bahas di kelas trading sebelumnya, dan sekarang kita akan melihat contoh saham yang membentuk Double Top dan Double Bottom.
+[02:33] Oke jadi di sini sudah ada sebuah chart yaitu BBNI, saham BBNI, dan sekarang saya membuka chart ini menggunakan website tradingview.com.
+[02:42] Jadi buat kalian yang sering bertanya di kolom komentar, ini chartnya menggunakan tradingview.com.
+[02:48] Nah disini kita bisa melihat ada sebuah pattern Double Top di time frame monthly gitu ya atau 1 bulan.
+[02:55] Nah di sini ketika BBNI naik ke atas dari bawah ke atas, di sini ada Reversal Pattern yaitu Double Top di atas sini.
+[03:03] Kalau kalian lihat ini ada area Support kemudian di sini juga kalau kita udah belajar bersama-sama di kelas trading tentang Support Resistance,
+[03:10] di sini ada round number atau angka psikologis di Rp10.000 ya.
+[03:15] Di sini ada Rp10.000, jadi di sini merupakan sebuah Resistance yang cukup kuat.
+[03:19] Dan ketika di sini harganya membuat dua kali rejection, disini kita bisa lihat ada sebuah pola Reversal yaitu Double Top.
+[03:27] Dan seperti yang kita pelajari sebelumnya, di sini ada Neck Line, di sini ada Neck Line.
+[03:33] Dan selanjutnya untuk targetnya sendiri kalau kita melihat structure dari Double Top ini, kita bisa tarik swing yang ada di atas sini.
+[03:41] Oke kita tarik ke Neck Line yang ada di bawah sini, kemudian kita copy kita tempatkan setelah harga berhasil breakdown Neck Line yang ada di sini.
+[03:50] Jadi di sini adalah target dari Pattern Double Bottom.
+[03:54] Kemudian harganya setelah mencapai targetnya, dia kembali naik keatas.
+[03:58] Itu untuk Double Top di saham BBNI di time frame monthly. Nanti kalian bisa check juga di trading platform kalian.
+[04:05] Kemudian untuk saham yang membentuk Double Bottom, kita bisa melihat di saham TKIM.
+[04:11] Oke di chart daily. Nah disini kalau kalian lihat beberapa bulan kemarin, itu harganya sempat membuat yang namanya Double Bottom.
+[04:19] Jadi di sini Rejection pertama, kemudian membuat Support dan di sini kemudian membuat di Rejection kembali dan bentuknya seperti W-Pattern huruf W.
+[04:29] Dan disini adalah Neck Line nya dan untuk target price nya sendiri, kalau dengan pattern seperti ini, berarti kita bisa tarik dari low yang ada di sini,
+[04:38] kemudian kita tarik ke Neck Line, lalu ini akan menjadi potential next targetnya atau jadi target setelahnya.
+[04:45] Oke jadi di sini di sekitar area sini ketika tercapai harganya, kemudian dia kembali koreksi atau turun ke bawah seperti itu kurang lebih.
+[04:54] Jadi ketika kita bisa melihat Chart Pattern seperti ini Double Bottom, dan ketika kita beli “buy on breakout” dari structure ini,
+[05:02] target profitnya kita bisa tahu yaitu sejajar atau seukuran dengan area sebelumnya seperti itu.
+[05:07] Kemudian untuk Reversal Pattern yang kedua, ada “Head and Shoulder” dan “Inverted Head and Shoulder”.
+[05:12] Kita akan melihat sama-sama contohnya yaitu untuk “Head and Shoulder” itu ada di saham Telkom. Kita akan coba lihat saham Telkom.
+[05:20] Nah disini kalau kalian perhatikan, saham Telkom ini membentuk “Head and Shoulder”.
+[05:24] Nah kalau di tradingview sendiri, kita bisa menggunakan tools di sini ada yang namanya “Head and Shoulder” seperti ini ya.
+[05:31] Jadi kita bisa gambar di sini Left Shoulder nya, oke di sini Neck Line nya, kemudian di sini Head nya di sini,
+[05:38] kemudian Neck Line nya juga di sini Right Shoulder nya. Kemudian dia breakdown ke bawah.
+[05:42] Jadi kalau kalian ini pattern nya “Head and Shoulder”, dan kalau kita menemukan pattern seperti ini,
+[05:47] ketika breakdown dari Neck Line yang ada di sini, kemungkinan dia akan turun ke bawah.
+[05:52] Nah untuk target profitnya kita bisa ukur dari kepala atau dari Neck nya disini, kemudian kita copy,
+[05:58] kemudian kita tempatkan di level Neck Line atau ketika harganya break down ke bawah.
+[06:04] Jadi ini merupakan target profit dari pattern Head and Shoulder di Telkom atau di saham Telkom.
+[06:10] Kemudian untuk “Inverted Head and Shoulder”, kita bisa melihat chartnya ini di Unilever beberapa waktu lalu.
+[06:17] Nah kalau misalkan kalian lihat di sini, dia membentuk Head and Shoulder ketika dia turun ke bawah,
+[06:22] kemudian membentuk Neck Line di sini, kemudian di sininya kepala, kemudian di sini Right Shoulder.
+[06:27] Nah lalu kita bisa lihat di sini ada Neck Line nya di area tersebut.
+[06:32] Jadi untuk target profit atau target area dari saham Unilever ini, kita bisa ukur dari Head ke Neck Line nya di sini,
+[06:40] kemudian kita bisa copy, kita bisa paste setelah harganya breakout Neck Line yang ada di sini. Nah ini untuk targetnya,
+[06:47] namun untuk saat ini harga atau saham dari Unilever ini masih konsolidasi atau membentuk Sideways ke kanan seperti itu.
+[06:55] Jadi ini adalah pola “Inverted Head and Shoulder”, kita bisa temukan ketika dia harganya ada di ujung Bearish Trend nya dia,
+[07:03] kemudian terbentuk “Inverted Head and Shoulder”, kemungkinan besar trend nya akan berubah menjadi Uptrend atau Bullish.
+[07:08] Kemudian Reversal Pattern selanjutnya ada Rising Wedge dan Falling Wedge.
+[07:12] Dengan gambar yang seperti ini, kita bisa lihat contohnya di saham ASII.
+[07:17] Oke jadi di saham ASII di chart daily beberapa waktu yang lalu, kalau kita lihat dan perhatikan,
+[07:23] ASII ini membentuk sebuah pola yang dinamakan Rising Wedge seperti ini ya.
+[07:29] Jadi ketika harganya ingin menembus ke atas kemudian terjadi beberapa kali pelemahan dan membentuk pola yang dinamakan Rising Wedge,
+[07:37] ini ada indikasi harganya akan melakukan pelemahan terlebih dahulu.
+[07:41] Jadi untuk targetnya kita bisa ukur dari swing yang ada di sini ke swing low yang ada di sini, kita buat vertical line kemudian kita copy.
+[07:49] Nah kita tempatkan di sini ketika sahamnya berhasil break the pattern, kemudian harganya atau targetnya berada di sekitar sini.
+[07:57] Jadi ketika setelah mencapai target dari Rising Wedge kemudian dia kembali naik ke atas.
+[08:03] Untuk pola sebaliknya yaitu Falling Wedge, kita bisa lihat di saham KAEF ya atau sama Kimia Farma.
+[08:09] Nah kalau kita lihat ini ada di akhir dari penurunan atau dari Bearish Trendnya KAEF.
+[08:15] Jadi kalau kita coba tarik garis dari High yang ada di sini, kita sambungkan ke yang ada di sini ya,
+[08:20] kita sambungkan kemudian sambungkan dua titik di bawah, nah ini adalah sebuah bentuk dari Falling Wedge.
+[08:28] Kemudian ketika Falling Wedge ini berhasil di breakout ke atas,
+[08:31] dia akan melakukan penaikan atau dia berpotensi untuk merubah trend dari Bearish ke Bullish.
+[08:37] Dan untuk targetnya kita bisa ukur atau measure dari swing yang ada di sini ke atas sini, ke titik yang ada di sini ya.
+[08:43] Kemudian kita bisa copy, kita bisa pindahkan setelah dia breakout dari patternya.
+[08:49] Di sini adalah target profit kalau kita ambil posisi atau enter ke posisi buy disini, di bawah sini.
+[08:54] Kemudian kalau kita perhatikan lagi, ini sebenarnya ada another Falling Wedge disini ya. Falling Wedge kecil saja di bawah sini seperti itu kurang lebih.
+[09:03] Nah ini adalah contoh saham untuk pola Falling Wedge, dan sekarang kita akan lihat dan kita akan lanjut ke Continuation Pattern.
+[09:09] Nah untuk Continuation Pattern yang pertama, kita ada Bullish Pennant dan Bearish Pennant.
+[09:14] Kita akan coba lihat contohnya di grafik saham secara langsung.
+[09:18] Untuk pola Bullish Pennant sendiri, kita bisa lihat contohnya di saham TOWR atau Sarana Menara Nusantara di sini ya.
+[09:24] Nah kita bisa lihat ketika dia harganya bergerak Uptrend ke atas, kita bisa menemukan di sini ada sebuah pola Bullish Pennant.
+[09:32] Kalau kita tarik garis dari Swing yang ada di sini ke sini, kemudian kita tarik dari sini ke sini, nah ini adalah pattern dari Bullish Pennant.
+[09:41] Dan kalau kita gambarkan dari sini ke sini, ini satu gerakan, ini 1 kemudian ini 2 kemudian ini 3.
+[09:48] Jadi untuk Bullish Pennant, dia biasanya atau pada umumnya ada tiga gerakan kemudian dia akan lanjut meneruskan penguatannya ke atas.
+[09:55] Untuk target price nya sendiri dari pattern Bullish Pennant ini, kita bisa measure dari high nya yang ada di sini,
+[10:01] kemudian kita tarik ke sebelah sini, saya akan membuat vertical line seperti ini, kemudian saya akan tarik dari sini ke sini ke titik dia breakout.
+[10:08] Nah ini adalah target profit dari pola Bullish Pennant itu sendiri.
+[10:12] Kemudian setelah ia mencapai target profitnya kemudian dia turun ke bawah. Nah ini adalah target profit yang pertama.
+[10:18] Dan seandainya kalau dia lanjut meneruskan ke atas, target profit selanjutnya itu kita bisa gunakan measurement dari sini,
+[10:25] dari titik yang di bawah sini ke titik yang ada di sini kemudian kita copy.
+[10:28] Nah seharusnya kalau misalkan dia bisa melanjutkan penerusan ke atas, target selanjutnya diatas sini seperti itu.
+[10:34] Jadi kalau kita beli di sini, kita bisa take profit pertama di sini, kemudian di level disini Rp1.280 akan menjadi target price yang berikutnya.
+[10:43] Kemudian selanjutnya untuk pola Bearish Pennant, kita bisa melihat di saham TKIM kembali.
+[10:47] Oke kita bisa lihat. Nah di sini kalau kita lihat ketika sahamnya atau harganya melakukan penurunan ke bawah,
+[10:55] kemudian dia membentuk tiga gerakan lagi 1 kemudian 2 kemudian 3, dia melanjutkan penurunannya ke bawah sini.
+[11:04] Nah untuk target profitnya sendiri, bisa kalian ukur dari sini atas sini ke bawah sini, swing yang ada di bawah sini,
+[11:11] kemudian kalian copy pindahkan dan tempatkan ketika dia berhasil breakdown dari garis pattern yang ada di sini. Oke jadi ini target profit pertama.
+[11:20] Nah di sini target profit pertama sempat melakukan koreksi sedikit kemudian melanjutkan penurunan ke bawah seperti itu.
+[11:27] Nah itu adalah contoh dari Bullish dan Bearish Pennant.
+[11:30] Nah kemudian untuk contoh Continuation Pattern berikutnya adalah Bullish Flag dan Bearish Flag.
+[11:35] Kalau kalian lihat, di sini gambarnya itu mirip seperti gambar bendera ya.
+[11:39] Nah kita akan lihat contohnya langsung di dalam grafik saham, di sini saya ada contoh di saham INCO.
+[11:44] Oke nah di saham INCO, di daily chart di sini kalau kita lihat, nah di sini ada sebuah Continuation Pattern yaitu Bullish Flag.
+[11:53] Jadi kalau kalian tarik garis dari sini ke sini, kemudian kalian copy si garisnya, nah di sini dia membentuk Flag Pattern ke bawah.
+[12:00] Jadi ini dari Swing Low nya di bawah sini, kemudian dia membentuk pergerakan di dalam sini, kemudian dia melanjutkan kenaikannya ke atas.
+[12:07] Untuk targetnya sendiri, target pertamanya kalian ukur dari High yang ada di sini, ke Low yang ada di bawah situ.
+[12:13] Nah di sini untuk target pertamanya, nah ini sudah tercapai target pertamanya dan dia langsung koreksi ke bawah.
+[12:20] Dan untuk target selanjutnya, kalian bisa ukur dari Swing bawah sini, oke atas sini kalian bisa copy dan kalian bisa pindahkan tempatkan di sini.
+[12:29] Dan ini akan menjadi target profit yang kedua. Kemudian setelah tercapai target profit dari pattern ini, dia kembali turun ke bawah.
+[12:36] Jadi disini kita bisa melihat bagaimana efektifnya kita bisa menggunakan Chart Pattern ini
+[12:42] untuk menentukan pergerakan selanjutnya dan juga untuk menentukan target selanjutnya itu di area mana.
+[12:48] Untuk pola Bearish Flag nya sendiri kita akan coba melihat saham ITMG di weekly chart.
+[12:54] Oke ini saya pindahkan ke weekly chart.
+[12:56] Ketika dia mengalami penurunan dan membuat trend Bearish ke bawah, di sini ada Continuation Pattern yaitu Bearish Flag ya seperti itu.
+[13:03] Jadi kalau misalkan kita gambar dan kita lihat disini, kita sambungkan dia membentuk Bearish Flag oke kurang lebih seperti itu.
+[13:10] Dan untuk target pertamanya seperti biasa kita ukur dari swing sini ke atas sini,
+[13:15] kita pindahkan ke bawah ketika dia breakdown patternnya di sini target pertama
+[13:20] dan untuk target selanjutnya kita bisa measure dari swing yang ada di atas sini, kemudian kita buat vertical line nya seperti ini,
+[13:28] kemudian kita pindahkan ke bawah. Nah kemudian ini akan menjadi target price kedua kita di area sini.
+[13:34] Dan ketika dia tersentuh dia kembali koreksi seperti itu.
+[13:37] Oke kita lanjut ke Continuation Pattern selanjutnya!
+[13:40] Oke untuk pattern selanjutnya kita ada Bullish Rectangle dan Bearish Rectangle.
+[13:44] Kalo kalian perhatikan disini mirip pergerakkan nya seperti membentuk kotak kecil seperti itu ya.
+[13:50] Dan disini juga Bearish Rectangle membentuk kotak kecil seperti ini, kemudian melanjutkan penurunan kebawah.
+[13:55] Kita akan langsung sama-sama melihat contoh dari Bullish Rectangle dan Bearish Rectangle. Jadi kita akan coba check di saham ASII.
+[14:03] Nah disini di weekly chart, kita bisa melihat ada sebuah rectangle atau sebuah rectangle pattern atau Bullish Rectangle di sebelah sini.
+[14:12] Jadi dia membuat konsolidasi berupa kotak dan kalau kalian menemukan pattern seperti ini,
+[14:17] untuk target profitnya seperti biasa kita bisa ukur dari panjang dari pattern di sini.
+[14:22] Kita bisa copy kita paste dan kita tempatkan setelah dia breakout dari pattern tersebut.
+[14:27] Atau kalau kalian mau make sure target price selanjutnya, kalian bisa dari bawah sini ke High yang ada di sini,
+[14:32] kemudian kalian pindahkan dan tempatkan setelah breakout.
+[14:35] Dan ini untuk target price nya yang ke-2, kurang lebih di sini dan dia hanya hit target price yang pertama.
+[14:40] Nah untuk pattern Bearish nya atau Bearish Rectangle nya, kita bisa melihat di chart saham HMSP atau Sampoerna.
+[14:47] Nah di sini kalau kita lihat di weekly chartnya ketika dia membentuk Reversal atau Rejection dari sini,
+[14:53] dia membentuk base atau konsolidasi atau Sideways kalian bisa namakan itu juga.
+[14:58] Pergerakannya sedang Sideways disini, membentuk Rectangle Pattern ya kotak seperti ini,
+[15:03] dan kalau kalian lihat seperti ini dia ada peluang untuk melanjutkan penurunannya ke bawah. Dan untuk targetnya sendiri, kalian bisa measure
+[15:09] dari range kotaknya di sini kemudian kalian bisa pindahkan dan tempatkan setelah dia breakout di bawah sini.
+[15:15] Dan ini untuk target pertama. Kemudian untuk target berikutnya seperti biasa kalian selalu bisa tarik dari atas sini ke bawah sini.
+[15:24] Saya akan tarik dengan vertical kemudian saya akan pindahkan ke bawah sini.
+[15:29] Setelah dia breakdown dari Bearish Rectangle, nya kemudian ini akan menjadi the next targetnya.
+[15:35] Ini sebenarnya sudah tercapai, jadi ini merupakan kurang lebih area lah disini seperti itu.
+[15:39] Jadi ini untuk Bearish dan Bullish Rectangle. Kalian bisa melihat kalau ada pattern seperti ini, kalian bisa tahu gitu target price selanjutnya ada dimana.
+[15:46] Kemudian untuk Continuation yang terakhir, kita ada Falling Wedge dan Rising Wedge kembali, tapi di sini sifatnya adalah Continuation ya seperti itu.
+[15:55] Kita akan coba melihat contohnya langsung di dalam chart secara langsung.
+[15:59] Nah disini kita ada saham Antam di daily chart dan kalau kalian lihat di sini saya sudah plot di sini ada sebuah pola Falling Wedge.
+[16:05] Nah di sini mungkin kalian bertanya kenapa kita nariknya seperti ini. Seharusnya kan dari ujung-ujungnya.
+[16:11] Nah terkadang kita bisa mengidentifikasi sebuah pattern itu dengan melihat polanya menggunakan Line Chart.
+[16:19] Nah di sini kalau kalian perhatikan, dari Line Chart di sini terlihat jelas bahwa kalau kita tarik garis dari sini ke sini,
+[16:26] kemudian kita tarik juga bawahnya dari sini ke sini, itu sahamnya sedang membentuk Falling Wedge di sini ya.
+[16:33] Dan ini juga merupakan suatu tips atau sebuah tips buat kalian semua. Kalau kalian bingung melihat Candlestick nya sedikit tidak beraturan seperti ini,
+[16:41] dan kalian pengen melihat pattern yang sedang dibentuk itu pattern apa,
+[16:44] kalian bisa selalu ganti ke Line Chart untuk menentukan pattern nya atau menarik garis dari close to close nya.
+[16:51] Dan cara ini juga berlaku apabila kalian ingin membentuk Trendline seperti itu.
+[16:55] Jadi ini untuk Falling Wedge Continuation Patternnya.
+[16:59] Dan untuk target profit nya sendiri kalian bisa measure atau ukur dari High yang ada di sini ke Low yang di bawah sini.
+[17:06] Kemudian kalian pindahkan dan tempatkan di sebelah sini, ini akan menjadi target profit yang pertama
+[17:12] dan untuk yang kedua kalian melihat dari swing yang ada di sini, dari bawah sini ke atas sini atau boleh di atas yang di sini,
+[17:18] kemudian saya pakai vertical line seperti ini, kemudian saya pindahkan ke area setelah dia breakout dari pattern Falling Wedge nya.
+[17:26] Kemudian ini akan menjadi target price yang kedua. Ini sebenarnya mepet gitu ya kurang lebih seperti itu. Nah disini kita belajar juga sebenarnya
+[17:33] kalau kita melihat pattern nya secara langsung gitu atau secara bersih seperti ini terlihat mudah untuk kita define gitu ya.
+[17:40] Tapi kalau kita melihat real chartnya atau pergerakan market secara langsungnya,
+[17:44] kadang-kadang banyak sekali pergerakan yang banyak noise seperti ini ya, ini kita bisa bilang “noise”.
+[17:49] Jadi harganya bergerak dengan volatilitas yang tinggi dan kadang-kadang membentuk pattern yang kemudian sulit untuk dilihat seperti itu.
+[17:56] Jadi kita bisa selalu merubah menjadi Line Chart untuk melihat close to close nya.
+[18:01] Jadi close price nya itu memiliki informasi yang lebih valid gitu.
+[18:04] Nah ini contoh saham untuk Falling Wedge, kemudian kita akan coba cek contoh saham untuk Rising Wedge.
+[18:10] Di sini saya buka saham JPFA dan saya akan rubah ke weekly seperti itu.
+[18:16] Nah disini kalau kalian perhatian, kalian juga bisa merubah ke Line Chart seperti itu,
+[18:20] kemudian kalian bisa tarik dari close to close nya seperti ini, kemudian untuk atasnya seperti ini kurang lebih.
+[18:27] Jadi ini membentuk Rising Wedge Continuation Pattern, dan kalian bisa kemudian pindahkan kembali ke Candlestick Chart
+[18:34] dan untuk target price nya kalian bisa measure dari bawah sini ke atas ini,
+[18:38] kalian bisa tarik ke atas, oke saya tarik vertical line, kemudian kalian bisa pindahkan setelah harganya breakdown dari pattern di sini.
+[18:45] Jadi ini untuk target pertama dan untuk target keduanya kalian bisa dari sini atas ya,
+[18:50] swing yang ada di atas sini kalian tarik ke bawah sini, kemudian kalian pindahkan dan tempatkan setelah dia breakdown.
+[18:56] Oke jadi ini sebenarnya untuk target keduanya. Nah kita nggak tahu ini apakah dia sedang membentuk Continuation Pattern lagi di sini,
+[19:03] bentuknya mungkin bisa Pennant seperti ini atau nanti mungkin akan membentuk Flag seperti ini, kemudian akan melanjutkan ke bawah kita nggak tahu.
+[19:10] Kita masih perlu menunggu Price Action selanjutnya dari saham JPFA ini.
+[19:14] Oke itu kurang lebih untuk Continuation Pattern dari Falling Wedge dan Rising Wedge.
+[19:18] Nah selanjutnya kita akan masuk ke Bilateral Patern.
+[19:21] Jadi kalau kalian menemukan Bilateral Pattern seperti ini, dia bisa ada dua kemungkinan yaitu dia bisa breakout ke atas atau breakdown patternnya ke bawah.
+[19:29] Kita akan melihat Ascending Triangle terlebih dahulu. Di sini ada sebuah contoh yaitu saham ACES atau Ace Hardware.
+[19:35] Nah di sini ketika dia membentuk Ascending Triangle, ketika atasnya ini datar dan low nya ini terus membentuk Higher Low Higher Low di sini kita bisa lihat.
+[19:44] Nah ini juga kita bisa ganti ke Line Chart ya seperti ini.
+[19:47] Nah ini ada potensi dia untuk break ke atas atau break ke bawah, dan untuk case Ace Hardware di sini dia breakout ke atas.
+[19:53] Untuk target profitnya dari sini kita bisa ukur kebawah sini, kemudian kita copy dan tempatkan ke atas sini.
+[19:59] Nah ini untuk target pertamanya. Dan untuk target keduanya kita bisa ukur dari swing yang ada di bawah sini ke swing yang ada di atas sini.
+[20:06] Oke kita bisa copy dan kita bisa pindahkan ke sini. Jadi ini target pertama dan keduanya hit kemudian dia melakukan koreksi ke bawah.
+[20:14] Ini untuk yang breakout ke atas dan untuk yang breakdown kebawah, kita ada contoh di saham INKP.
+[20:19] Oke jadi ini untuk saham INKP, ketika kita lihat dia membentuk Ascending Triangle di area sini
+[20:25] kemudian ada peluang dia untuk breakout atau breakdown.
+[20:29] Dan untuk kasus yang di INKP ini dia membentuk trend Bearish ke bawah. Jadi potensi dia untuk breakdown lebih besar seperti itu.
+[20:36] Untuk targetnya sendiri kita bisa ukur dari sini, range yang ada di sini kemudian kita pindahkan ke bawah sini.
+[20:41] Nah ini untuk target yang pertama dan untuk target yang berikutnya atau yang kedua,
+[20:45] kita bisa ukur dari High yang ada di atas sini ya Swing High yang ada di atas sini ke Low yang ada di bawah sini.
+[20:51] Kemudian kita copy kita pindahkan ke bawah sini, dan ini menjadi target price berikutnya kurang lebih di area sini.
+[20:57] Dan ini harusnya udah tercapai gitu ya kurang lebih di area tersebut. Nah itu untuk Ascending Triangle.
+[21:02] Nah selanjutnya kita akan melihat dan membahas tentang Descending Triangle.
+[21:05] Nah ini ada dua kemungkinan juga dia bisa breakout ke atas atau dia bisa breakdown ke bawah.
+[21:10] Nah kita akan melihat contoh yang pertama ada saham BULL di sini Buana Lintas Lautan,
+[21:15] nah di sini di weekly chartnya kalau kita lihat secara garis besar kalau kita tarik garis dari close to close seperti yang tadi kita lakukan,
+[21:23] ini kalau kita pindahkan ke Line Chart dia berbentuk Descending Triangle seperti itu.
+[21:27] Dan kebetulan untuk saham Bull sendiri sedang bergerak naik ke atas jadi chance untuk dia breakout kata sini lebih besar seperti itu ya.
+[21:34] Untuk target price nya sendiri yang pertama kita bisa ukur dari bawah sini ke Swing Low yang ada di bawah sini,
+[21:40] kemudian kita tarik kita copy ke atas sini.
+[21:42] Oke jadi saat ini kalau kita bisa lihat setelah harganya mencapai target price dari pattern tersebut, harganya melakukan konsolidasi.
+[21:50] Jadi kalau kita bisa beli di bawah sini, kita bisa dapat profit di atas sini seperti itu kurang lebih.
+[21:55] Kemudian untuk contoh selanjutnya ketika dia breakdown ke bawah kita akan coba lihat di saham BRPT.
+[22:01] Nah ketika kita ganti ke Chart Daily, nah ketika dia harganya ada di atas sini kemudian dia membentuk Descending Triangle,
+[22:09] harganya beberapa kali mencoba untuk menembus Support yang ada di sini dan pada akhirnya dia jebol Support atau breakdown  ke bawah.
+[22:16] Untuk target pricenya sendiri, kalian bisa measure dari High yang ada di sini ke Low yang ada di sini,
+[22:20] kemudian kalian copy kalian pindahkan setelah dia breakdown di bawah sini, ini akan menjadi target price yang pertama.
+[22:27] Kemudian untuk target price yang keduanya, bisa jadi dari swing yang ada di sini kalian ukur ke High yang ada di sini, kemudian kalian pindahkan ke sini.
+[22:35] Dan sepertinya ini tidak sampai ke target price yang kedua gitu ya ini sampai di target price yang pertama.
+[22:40] Nah kalau kalian melihat meilhat pattern yang seperti ini, dia sudah breakdown kebawah
+[22:45] sebaiknya kalian hindari terlebih dahulu untuk trading di saham ketika dia breakdown ke bawah.
+[22:49] Nah kemudian untuk pattern Bilateral yang terakhir yaitu Symmetrical Triangle.
+[22:54] Ini juga dia berpeluang untuk breakout ke atas atau ke bawah, kita akan melihat sama-sama contohnya seperti apa.
+[23:01] Nah disini kita ada contoh saham Sido Muncul atau SIDO.
+[23:04] Nah ini beberapa hari yang lalu atau beberapa bulan yang lalu di sini ada sebuah pattern Symmetrical Triangle.
+[23:10] Jadi kita tarik garis dari bawah sini ke bawah sini. Nah ini adalah pattern Symmetrical Triangle.
+[23:14] Dan ketika dia berhasil break structure dari pola tersebut ke atas, dia berpeluang untuk melanjutkan kenaikannya ke atas.
+[23:22] Untuk target pricenya sendiri kita bisa ukur dari atas sini ke bawah sini, saya ukur dengan vertical line.
+[23:28] Kemudian kita bisa tarik dan kita bisa tempatkan di sebelah sini.
+[23:31] Ini sudah mencapai target price yang pertama, ini kita bisa take profit pertama di sini seperti itu.
+[23:37] Dan untuk yang kedua kita bisa ukur dari bawah sini atas sini, kemudian kita bisa pindahkan setelah harganya berhasil breakout dari polanya tersebut.
+[23:44] Jadi masih ada kemungkinan untuk naik ke angka tersebut Rp890 kurang lebih seperti itu.
+[23:50] Nah untuk contoh yang breakdown ke bawah, kita bisa melihat di saham PGAS atau Perusahaan Gas Negara di time frame weekly seperti itu.
+[23:58] Nah di sini kalau kita lihat trendnya sedang bergerak turun ke bawah
+[24:02] dan kemudian melakukan konsolidasi dengan membentuk pola Symmetrical Triangle.
+[24:06] Nah ketika harganya berhasil breakdown area di bawah sini, kemudian ada potensi untuk melanjutkan penurunannya ke bawah,
+[24:14] jadi kalau kita udah tahu harganya turun menembus pola tersebut, sebaiknya kita hindari untuk trading saham tersebut.
+[24:20] Dan untuk target price nya tersebut, kita bisa ukur dari bawah sini ke atas sini, oke kemudian kita bisa pindahkan ke bawah sini.
+[24:26] Jadi ini untuk target price yang pertama dan kalau kita lihat sepertinya masih belum tercapai.
+[24:32] Jadi mungkin ada peluang ini membentuk koreksi kembali kemudian harganya kembali turun ke bawah.
+[24:38] Jadi ketika kita bisa menganalisis menggunakan chart pattern,
+[24:41] kita bisa mendapatkan informasi juga lebih spesifik lagi kemana target price berikutnya yang akan dicapai oleh pattern atau pola tersebut.
+[24:50] Dan ingat selalu mencari pattern-pattern yang sedang dalam Trend Bullish,
+[24:55] dan selalu hindari pattern-pattern yang sedang bergerak bearish ke bawah. Seperti yang tadi kita sudah pelajari.
+[25:00] Nah itu dia Kelas Trading Si Koko Saham hari ke-11! Memang tidak mudah untuk mengingat seluruh chart pattern yang baru saja kita pelajari.
+[25:08] Oleh karena itu untuk mempermudah kalian semua,
+[25:11] saya akan bagikan sebuah Cheat Sheet berupa gambar chart pattern, yang akan saya share di channel Telegram saya.
+[25:18] Kamu tinggal cari di kolom pencarian dengan keyword “Cheat Sheet Chart Pattern”, kemudian bisa kamu download,
+[25:25] kemudian kamu print dan kemudian kamu tempel di sekitar trading room kalian.
+[25:30] Jadi kalau kalian lupa dan kalian ingin melihat kembali tentang Chart Pattern,
+[25:34] kalian bisa melihat ke sebelah kiri, ke bawah atau ke sebelah samping meja kalian untuk melihat kembali Cheat Sheet dari Chart Pattern.
+[25:41] Nah untuk kelas trading hari ini, selamat! Tidak ada PR khusus dari saya. Tapi kamu bisa coba cek PR dari kelas trading sebelumnya,
+[25:50] apakah sudah sesuai dengan contoh-contoh yang tadi barusan kita bahas di kelas trading hari ini?
+[25:55] Oke untuk ilmu selanjutnya yang akan kita pelajari di Kelas Trading Si Koko Saham hari ke-12
+[26:00] adalah elemen keempat dari Teknikal Analisis versi saya yaitu Candlestick Pattern.
+[26:06] Kita akan belajar lebih dalam tentang pola-pola candle dan sedikit sneak peek untuk kalian
+[26:12] bahwa ternyata setiap bentuk candle itu memiliki informasi penting yang bisa kita manfaatkan untuk trading.
+[26:19] Udah gak sabar kan pastinya untuk belajar ke materi selanjutnya? So kita ketemu lagi di Kelas Trading Si Koko Saham hari ke-12!
+[26:26] Kalau kalian masih bingung jangan malu untuk bertanya di kolom komentar
+[26:29] dan saya akan berusaha semaksimal mungkin untuk membalas satu per satu pertanyaan dari kalian.
+[26:35] Oiyaaa buat kalian yang belum follow Instagram saya, silakan kalian bisa follow di @andysenjaya.
+[26:40] Disitu setiap harinya saya rutin memposting informasi dan edukasi seputar saham.
+[26:44] Dan kalau kalian penasaran dengan trading plan saya, kalian bisa join di channel Telegram saya, untuk linknya saya akan taruh di deskripsi di bawah ini ya.
+[26:53] Kalo kalian suka dengan kelas trading saham hari ini, saya mau ajak kalian semua untuk klik tombol like, comment juga dan subscribe
+[27:00] serta share juga ke teman-teman kalian biar mereka pun bisa mendapatkan ilmu tentang trading saham di kelas trading hari ini.
+[27:07] Saya sangat mengapresiasi support dari kalian semua agar channel ini dapat terus berkembang dan mengedukasi seluruh trader di Indonesia.
+[27:14] Dan jangan lupa kalau kalian belum sempat nonton Kelas Trading Si Koko Saham hari ke-10, silahkan curi ilmunya dan videonya ada di sebelah sini.
+[27:22] Akhir kata terima kasih untuk kalian semua yang sudah nonton video ini dan semoga bermanfaat.
+[27:27] Jangan lupa bersyukur hari ini!
+[27:28] Nama saya Andy Senjaya!
+[27:30] Be a Smart Trader!
+[27:31] Salam Cuan!
+[27:32] Ciao!

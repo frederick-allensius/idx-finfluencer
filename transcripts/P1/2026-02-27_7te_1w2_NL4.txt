@@ -1,0 +1,790 @@
+# Emtrademology: Sepekan IHSG Koreksi, Gimana Strateginya?
+# https://www.youtube.com/watch?v=7te_1w2_NL4
+# channel: Ellen May | published: 2026-02-27T10:13:03Z | influencer: Ellen May
+# transcript: auto (id), retrieved 2026-11-13
+
+[00:01] Kembali lagi bersama saya Coach Ibnu
+[00:02] untuk acara M-Trade Mology pada sore
+[00:05] hari ini.
+[00:08] Apa kabar semuanya? Semoga dalam keadaan
+[00:11] sehat ya. Oke, mantap. Selamat sore Kak
+[00:14] Andrean.
+[00:16] Selamat sore teman-teman semua yang baru
+[00:17] join juga.
+[00:20] Oke, nanti silakan saja apabila ada yang
+[00:22] ingin ditanyakan ya Bapak Ibu semuanya
+[00:25] di teman-teman semuanya di acara M-Trade
+[00:27] Mology hari ini
+[00:29] untuk membahas bagaimana kondisi market
+[00:31] dan juga saham-saham yang sekiranya
+[00:33] Bapak Ibu ingin ditanyakan silakan Q&A
+[00:36] ataupun di live chat-nya. Kemudian untuk
+[00:38] pembahasan terkait dengan chart nanti
+[00:39] langsung bisa saja join ke live YouTube
+[00:42] M-Trade ya, kurang lebih seperti itu.
+[00:45] Oke, kita mulai terlebih dahulu eh
+[00:47] sebelumnya saya izin untuk disclaimer
+[00:48] terlebih dahulu. Setiap saham setiap
+[00:50] saham yang akan dibahas di sini menjadi
+[00:51] sebuah case study, bukan perintah untuk
+[00:53] jual beli Bapak Ibu perlu diketahui di
+[00:55] market ada yang namanya risiko sehingga
+[00:57] menjadi tanggung jawab pribadi
+[00:59] masing-masing. Dan apabila ada yang
+[01:00] ingin ditanyakan seperti biasa langsung
+[01:02] saja ke kolom Q&A.
+[01:04] Oke, kita mulai dulu eh pergerakan
+[01:08] indeks bursa Amerika eh bursa Amerika
+[01:09] Serikat indeks i- indeks harga saham
+[01:11] gabungan ataupun IHSG ataupun market
+[01:14] dari Indonesia sendiri yang nampaknya
+[01:17] sepekan ini cenderung terkoreksi ya
+[01:19] Bapak Ibu semuanya har- eh seminggu ini
+[01:21] cenderung terkoreksi sekitar 0,44% dan
+[01:24] hari ini ditutup candle hijau ya,
+[01:27] cenderung stagnan 0,04%.
+[01:31] Per hari ini IHSG tadi sempat terkoreksi
+[01:33] sekitar 1,4% eh yang mendorong adalah
+[01:36] saham-saham hampir semuanya dari
+[01:38] perbankan big cap dan juga konglomerasi.
+[01:41] Halo selamat sore Kak Pengabdi Cuan.
+[01:43] Yang mendorong adalah saham-saham big
+[01:45] cap, konglomerasi dan lain sebagainya
+[01:47] cenderung terkoreksi di awal sesi market
+[01:49] tadi di sesi satu itu karena ada
+[01:52] sentimen terkait dengan eh S&P ataupun
+[01:55] dari Standard & Poor's yang menilai eh
+[01:58] Indonesia, Bapak Ibu semuanya,
+[02:00] memberikan warning untuk Indonesia
+[02:02] terkait dengan risiko fiskal. Jadi, tadi
+[02:05] market-nya sempat dibuka turun 1,4%.
+[02:08] Kemudian ada juga sentimen dari
+[02:09] rebalancing MSCI yang efektifnya berlaku
+[02:13] di awal bulan Maret mendatang tanggal 2
+[02:15] nanti, tapi per hari ini sudah mulai ada
+[02:17] gejolak fluktuasi harga. Jadi,
+[02:20] pergerakan market masih seputar hal
+[02:22] tersebut yang menyebabkan fluktuasi
+[02:24] harga cukup berfluktuasi, tapi untungnya
+[02:26] per hari ini cenderung ditutup eh
+[02:28] menguat. Namun secara persentase memang
+[02:30] cenderung stagnan. Nah, terkait dengan
+[02:33] apa yang terjadi eh terkait dengan S&P
+[02:36] Global Ratings ya,
+[02:37] kemarin sempat eh menyatakan bahwa
+[02:40] Indonesia itu eh cukup berisiko ya,
+[02:43] cukup berisiko
+[02:44] karena ada eh risiko dari sisi fiskal di
+[02:48] mana menyoroti rasio pembayaran bunga
+[02:51] utang yang sudah tembus sekitar 15% dari
+[02:54] pendapatan negara. Angka tersebut eh
+[02:56] dianggap oleh mereka itu mulai riskan.
+[02:58] Namun secara rating masih eh di level
+[03:02] yang cukup aman ya, ini masih sebatas
+[03:04] warning. Istilahnya lampu kuning untuk
+[03:07] pemerintah Indonesia juga. Nanti kalau
+[03:09] mis- tapi kalau misalkan nantinya
+[03:10] ujung-ujungnya di-downgrade ya, itu juga
+[03:13] akan berisiko ke market. Jadi,
+[03:16] secara risiko hari ini enggak cenderung
+[03:18] turun signifikan seperti yang sudah
+[03:20] terjadi di MSCI bulan eh Januari waktu
+[03:23] itu
+[03:24] karena memang sudah ter-price in secara
+[03:26] risikonya. Jadi, beberapa pemerintah
+[03:29] global kan seperti selain dari Moody's
+[03:31] kemarin sudah sempat dari Wells Fargo,
+[03:33] UBS, eh itu juga eh mengubah peringkat
+[03:36] dari Indonesia. Jadi, semakin ke sini
+[03:38] tuh
+[03:39] semakin ter-price in. Jadi, risiko di
+[03:41] market-nya sudah mulai semakin mengecil,
+[03:43] kurang lebih seperti itu. Dan hari ini
+[03:45] cenderung eh menguat ya, IHSG cenderung
+[03:49] rebound ditambah dari sentimen
+[03:50] rebalancing MSCI, beberapa saham eh
+[03:53] cenderung untuk beberapa cenderung untuk
+[03:55] menguat. Namun, eh karena memang di
+[03:58] Februari ini rebalancing-nya tidak ada
+[04:01] yang di eh masukkan ya, Bapak Ibu
+[04:03] semuanya. Istilahnya enggak ada saham
+[04:04] baru yang masuk ke standar globalnya
+[04:06] dari indeks MSCI itu sendiri. Jadi, per
+[04:09] hari ini pun inflow-nya enggak cukup
+[04:10] besar biasanya. Kalau ada rebalancing di
+[04:13] indeks MSCI itu bisa sampai dengan 20
+[04:15] sampai dengan 25 triliun eh inflow di eh
+[04:18] IHSG. Tapi, untuk saham hari ini hanya
+[04:20] sekitar 5 triliun saja, Bapak Ibu
+[04:22] semuanya. Mana berarti itu menandakan
+[04:24] bahwa memang ada perubahan yang cukup
+[04:26] signifikan karena memang belum ada
+[04:28] kejelasan terkait dengan MSCI dan juga
+[04:30] eh
+[04:32] kebijakan yang akan diambil MSCI untuk
+[04:33] Indonesia
+[04:35] masih menunggu sampai bulan Mei nanti.
+[04:37] Jadi, untuk fluktuasi harganya pun tidak
+[04:39] cenderung signifikan. Nah, untuk kondisi
+[04:42] sekarang bagaimana? Karena adanya hal
+[04:44] tersebut, Bapak Ibu semuanya ya. Mana
+[04:46] kalau kita perhatikan, IHSG hari ini
+[04:49] cenderung eh ditutup candle hijau. Dan
+[04:52] kalau kita perhatikan dari chart itu
+[04:54] memantul dari area support sekitar
+[04:55] 8.154.
+[04:59] Untuk saat ini kita masih
+[05:00] mengekspektasikan pergerakan indeks itu
+[05:03] sideways di area 8.154 hingga 8.429.
+[05:08] Yang mana hari ini beberapa saham yang
+[05:11] cukup aktif adalah dari saham komoditas.
+[05:14] Tadi saya ketika dua yang naik adalah
+[05:17] dari komoditas oil. Nah, terkait dengan
+[05:19] komoditas oil ini, sentimennya adalah
+[05:21] berasal dari eh luar ya. Gejolak
+[05:24] geopolitik di luar negeri yang mana
+[05:25] masih banyak eh istilahnya
+[05:29] gesekan-gesekan antara beberapa negara
+[05:31] seperti contoh
+[05:32] Amerika Serikat dan juga Iran yang
+[05:34] mungkin akan eh masih akan bernegosiasi
+[05:37] ya terkait dengan hal tersebut. Karena
+[05:38] memang Iran yang seperti kita tahu
+[05:40] merupakan produsen minyak besar global.
+[05:42] Yang mana kalau misalkan pasokan
+[05:44] minyaknya terganggu akan menyebabkan
+[05:45] harga minyaknya cenderung menguat. Maka
+[05:48] dari itu harga eh
+[05:50] saham-saham minyaknya per hari ini
+[05:51] cenderung juga aktif merespon hal
+[05:54] tersebut. Jadi masih ada potensi
+[05:57] harga minyaknya itu cenderung menguat
+[05:58] kalau misalkan gejolak geopolitiknya
+[06:00] belum mereda. Ditambah eh per hari ini
+[06:03] malam kemarin itu eh Afghanistan dan
+[06:06] juga Pakistan cenderung eh sudah ada
+[06:08] bersitegang juga yang mulai perang juga.
+[06:11] Itu juga mungkin menambah eh
+[06:12] ketidakpastian di market. Biasanya kalau
+[06:14] misalkan hal tersebut terjadi, komoditas
+[06:16] yang diuntungkan seperti oil, eh emas,
+[06:19] kemudian nanti merambat ke batu bara, ya
+[06:21] gas itu juga bisa. Per hari ini yang
+[06:23] aktif adalah dari saham eh oil ya.
+[06:27] Yuk, harga oil globalnya juga naik
+[06:29] sekitar 1%-an. Ini masih dalam tren naik
+[06:32] juga yang artinya masih ada potensi
+[06:34] untuk melanjutkan penguatan. Sehingga
+[06:37] bisa dikatakan bahwa masih potensi untuk
+[06:40] saham-saham oil ya seperti Medco, Akra,
+[06:42] Elsa, Raja Ratu, itu masih ada potensi.
+[06:45] Ini kita akan bahas bersama-sama terkait
+[06:47] dengan saham oil tersebut. Yang jelas
+[06:49] untuk IHSG masih ada risiko terkait
+[06:52] dengan eh gejolak geopolitik ataupun
+[06:53] dari risiko dalam negeri, yaitu tadi eh
+[06:56] mungkin ada penyusul juga rating eh
+[06:58] peringkat global yang lain eh memberikan
+[07:00] rating kepada Indonesia, ya. Itu juga
+[07:03] masih ada potensinya. Jadi masih perlu
+[07:05] kita waspadai akan eh fluktuasi harganya
+[07:08] ya. Kurang lebih seperti itu Bapak Ibu.
+[07:09] Jadi kalaupun memilih saham harus lebih
+[07:11] selektif secara risiko perhatikan saham
+[07:14] yang memiliki risiko yang lebih kecil.
+[07:16] Caranya gimana?
+[07:17] Dengan melihat posisi chart saham
+[07:19] tersebut masih berada di area support
+[07:21] atau tidak. Kalau misalkan saham masih
+[07:23] berada di area support, berarti secara
+[07:26] risiko saham tersebut lebih cenderung
+[07:28] kecil ya, Bapak Ibu. Jadi itu yang bisa
+[07:31] kita gunakan sebagai acuan kalau
+[07:33] misalkan mau membeli saham. Yang kedua,
+[07:35] cari saham yang memang secara likuiditas
+[07:37] itu bagus ya. Likuiditas yang bagus itu
+[07:39] seperti apa? Kalau standar dari MT itu
+[07:42] sekitar 300 juta secara value ya. Jadi,
+[07:44] kalau misalkan di
+[07:45] likuiditas ataupun di order itu sahamnya
+[07:48] di atas 300 juta, maka itu kita bisa
+[07:50] kategorikan sebagai saham yang cenderung
+[07:52] liquid. Jadi, itu penting karena
+[07:54] menunjukkan eh seberapa tinggi
+[07:56] volatilitas harga saham tersebut.
+[07:58] Semakin kecil likuiditasnya, semakin
+[07:59] tinggi volatilitas harganya. Semakin ada
+[08:02] eh potensi untuk saham tersebut,
+[08:04] istilahnya eh secara harga dinaik
+[08:07] turunkan dengan mudah, gitu Bapak Ibu.
+[08:09] Kurang lebih seperti itu. Nah, kita
+[08:10] bahas untuk saham-saham oil yang terlalu
+[08:12] jauh. Di mana per hari ini cenderung
+[08:13] menguat seperti MEDC, TNRG, ya, itu
+[08:16] cenderung aktif karena tadi merespon
+[08:18] yang sudah saya sampaikan di awal tadi,
+[08:20] gejolak geopolitik dan harga emas eh
+[08:22] harga oil-nya masih cenderung menguat.
+[08:24] MEDC saat ini posisi kita tinggal
+[08:26] nge-hold saja. Untuk entry sendiri,
+[08:28] maksimal entry secara 1.735.
+[08:30] Kita tinggal nge-hold.
+[08:32] Karena mengalami pantulan di dekat
+[08:34] dengan area support-nya sekitaran 1620,
+[08:36] Bapak Ibu. Ini yang menarik buat saham
+[08:38] MEDC itu sendiri. Jadi, kita bisa pantau
+[08:41] untuk saham MEDC-nya.
+[08:43] Kalau misalkan mau entry ya, Bapak Ibu,
+[08:45] selama MEDC itu tidak turun dari 1620,
+[08:47] area retracement, ini masih menarik
+[08:49] karena masih di stage 2. Trend naiknya
+[08:52] masih menarik buat dipantau juga, gitu.
+[08:54] Ini adalah salah satu saham eh oil yang
+[08:57] masih menarik. Kemudian untuk saham
+[08:58] ELSA, ELSA itu secara eh chart, dilihat
+[09:01] dari strategi Swing Trader, itu masih di
+[09:03] stage 2. Tapi posisinya sudah mengalami
+[09:05] kenaikan hari ketiga yang mana jangka
+[09:07] pendeknya sudah mulai rawan aksi profit
+[09:09] taking. Kalau kita perhatikan, ELSA ini
+[09:12] sudah mulai ada yang namanya divergent
+[09:14] antara price and volume analisis. Kalau
+[09:16] misalkan divergent gimana
+[09:18] potensinya? Jadi, kalau ada saham yang
+[09:21] mengalami divergent price and volume
+[09:22] analisis, harganya naik, volumenya
+[09:25] cenderung turun, maka ada potensi
+[09:26] pembalikan arah trend. Dari yang dia
+[09:29] cenderung naik, nanti dalam jangka
+[09:30] pendeknya ada potensi untuk berbalik
+[09:32] arah menjadi turun. Sehingga, untuk
+[09:34] saham ELSA sendiri sudah rawan aksi
+[09:36] profit taking dalam jangka pendeknya.
+[09:38] Bagi Bapak Ibu yang mungkin punya untuk
+[09:39] saham Elsa yang jangka pendeknya tidak
+[09:41] siap dengan fluktuasi harga, bisa
+[09:42] bersiap untuk ee take profit terlebih
+[09:45] dahulu. Area resisten terdekat di
+[09:47] sekitar 900. Kemudian untuk energi yang
+[09:49] hari ini juga naik signifikan, Bapak
+[09:51] Ibu. Energinya kencang.
+[09:54] Dia break out dari area resisten kisaran
+[09:56] 1.710, ya. Kita juga on trade posisinya
+[09:58] tinggal nge-hold. Cuan-nya juga sudah
+[10:00] lumayan sekitar 8%an lah, 8 sampai 7
+[10:03] sampai dengan 8%. Ini juga ee posisinya
+[10:06] kita tinggal nge-hold. Yang belum punya
+[10:08] wait and see dulu karena naiknya sudah
+[10:09] signifikan. Kalau misalkan mau memantau
+[10:12] energi, bisa di watch area kisaran 1695
+[10:16] menunggu adanya pantulan terlebih dahulu
+[10:18] di area retracement tersebut. Itu untuk
+[10:20] saham oil, ya. Oh, ya satu lagi adalah
+[10:23] dari saham Akra. Akra ini juga menarik
+[10:26] karena sudah mulai aktif juga. Tapi
+[10:28] secara positif kalau dibandingkan dengan
+[10:29] Medco, Elsa,
+[10:32] energi yang posisinya sudah berada di
+[10:33] stage 2 tren naik, Akra ini cenderung
+[10:36] masih sideways.
+[10:38] Dan sideways-nya tadi bagus mengalami
+[10:39] pantulan di sekitar 1240. Jadi, ini
+[10:42] mungkin bagi Bapak Ibu yang belum punya
+[10:43] saham oil, Elsa ini bisa digunakan
+[10:45] sebagai opsi. Yang belum entry, itu
+[10:49] selama dia tidak turun dari area support
+[10:51] 1.200, Elsa ini masih ada potensi untuk
+[10:53] eh Akra ini masih ada potensi untuk
+[10:55] sideways. Dan tapi kalau misalkan Akra
+[10:57] berhasil break out 1375, maka ada
+[10:59] potensi untuk melanjutkan penguatannya.
+[11:02] Dia break out sudah break out dari masa
+[11:03] sideways-nya. Jadi, ini Akra menarik
+[11:05] buat dipantau juga.
+[11:07] Kemudian ada lagi untuk saham Ratu. Ratu
+[11:09] ini juga korelasi dengan harga minyak
+[11:11] dan hari ini juga memantul dari area
+[11:13] support retracement MA 20 daily dan juga
+[11:15] horizontal line di 6125. Namun,
+[11:17] kenaikannya sudah sekitar 5%. Jadi,
+[11:19] kalau Bapak Ibu yang entry di harga
+[11:20] sekarang di kisaran 7.200 harus siap
+[11:24] fluktuasi harga hingga area support-nya
+[11:26] kisaran 6.100 itu sekitar 15%. Jadi,
+[11:29] yang mau mau nge-hold
+[11:30] untuk saham Ratu harus siap fluktuasi
+[11:33] harga hingga area support 6.200.
+[11:37] Kurang lebih seperti itu, yang bergerak
+[11:39] hari ini adalah dari saham-saham oil
+[11:41] yang mulai aktif Bapak Ibu semuanya.
+[11:43] Kemudian yang menarik juga adalah eh ada
+[11:46] juga dari saham-saham properti
+[11:48] kecil-kecil seperti APLN. APLN ini juga
+[11:51] aktif, tadi sempat memantul di area
+[11:53] retracement berkisaran 140, entry
+[11:56] posisinya tinggal nge-hold saja, eh
+[11:58] maksimal entry di sekitar 147
+[12:01] ya. Untuk APLN sendiri yang Bapak Ibu
+[12:04] bisa pantau area support 140, kalau
+[12:07] misalkan tidak turun dari 140, maka ada
+[12:09] potensi APLN ini masih bergerak di stage
+[12:12] 2 tren naiknya. Sehingga yang menarik
+[12:15] untuk APLN adalah di sini naiknya juga
+[12:17] mulai dengan volume yang cukup
+[12:19] signifikan.
+[12:21] Jadi yang sudah punya APLN tinggal
+[12:22] nge-hold selama tidak turun dari 140.
+[12:25] Kurang lebih seperti itu.
+[12:27] Oke, kita masuk saja langsung ke
+[12:29] pertanyaan ya, karena ini beberapa yang
+[12:31] bertanya juga.
+[12:32] Selamat sore yang baru bergabung.
+[12:36] Selamat sore, selamat sore. Oke, kita
+[12:37] cek untuk pertanyaan yang di live
+[12:39] Instagram terlebih dahulu. Info saham
+[12:41] sawit Bang, mari kita nyawit terlebih
+[12:43] dahulu ya, dekat di di room Round Doni.
+[12:47] Kemudian emiten gold, oke siap. Emiten
+[12:49] gold dari Kak Tiger Song, oke. Kita ke
+[12:52] nyawit dulu. Yang hari ini menarik
+[12:54] adalah dari TAPG Bapak Ibu. TAPG itu
+[12:57] break out dari area sideways-nya dengan
+[13:00] volume tinggi ya, di area-area resisten
+[13:02] 1590.
+[13:04] Dibandingkan dengan saham-saham eh yang
+[13:07] berkorelasi dengan CPO ataupun sawit,
+[13:09] TAPG ini secara chart yang paling
+[13:11] menarik karena dia diawali dari tren
+[13:13] sideways dan sekarang sudah break out
+[13:14] dari sideways.
+[13:16] Disertai dengan volume yang tinggi juga
+[13:18] ketika break out. Maka dari itu secara
+[13:19] probability, saham sawit TAPG ini
+[13:24] masih ada potensi untuk lanjut menguat
+[13:25] dalam jangka pendeknya. Area yang bisa
+[13:27] dipantau di mana untuk area rawan profit
+[13:29] taking-nya? Yaitu di area kisaran 1690.
+[13:33] Yang belum punya gimana, Coach? Kalau
+[13:34] saat ini bagi Bapak Ibu yang belum punya
+[13:36] saham TAPG, posisinya kalau misalkan
+[13:40] entry di harga 1625, itu harusnya
+[13:42] fluktuasi harga sampai di support 1560,
+[13:45] sekitar 4%. Ya, jadi kalau mau yang
+[13:48] entry baru entry di harga sekarang
+[13:49] sekitar 1625, itu harusnya fluktuasi
+[13:52] harga hingga support 1560.
+[13:54] Trader tinggal nge-hold saja, kita entry
+[13:56] masuk sekitar 1610.
+[13:59] Yang belum punya, saran kami untuk wait
+[14:01] and see kalau memang tidak siap dengan
+[14:02] fluktuasi harganya. Jadi, TAPG ini bisa
+[14:05] dipantau untuk area rawan profit taking
+[14:07] jangka pendek di 1690 hingga 1780.
+[14:11] Kemudian untuk kita cek saham
+[14:13] eh sawit ataupun CPO yang lain seperti
+[14:15] LSIP. Seperti apa kalau LSIP ini
+[14:17] cenderung masih sideways ya, belum ada
+[14:18] tanda-tanda pergerakan. Tapi kalau
+[14:20] menariknya ketika LSIP ini breakout dari
+[14:22] 1225. Posisi saat ini sedang menguji
+[14:25] support MA 20 daily di kisaran 1170.
+[14:29] Jadi, wait and see terlebih dahulu.
+[14:31] Kalau breakout dari 1225, mungkin ini
+[14:33] bisa dipantau karena dia sudah breakout
+[14:35] dari masa sideways-nya. DSNG, seperti
+[14:38] apa kalau misalkan untuk saham DSNG di
+[14:41] sini yang beberapa bulan kemarin naik
+[14:44] signifikan. Namun, kalau kita perhatikan
+[14:46] secara stage di sini ya.
+[14:49] Strategi Supertrader masih di stage 4,
+[14:51] cenderung masih dalam tren turunnya. Dan
+[14:53] kemarin terakhir di tanggal 27 26, dia
+[14:57] ter-breakdown dari area support 1370.
+[15:00] Yang artinya kita bisa wait and see
+[15:02] terlebih dahulu untuk saham DSNG-nya.
+[15:04] Kemudian satu lagi adalah dari saham
+[15:05] AALI.
+[15:09] AALI ini
+[15:10] posisinya masih sideways kalau
+[15:12] dibandingkan dengan saham TAPG yang
+[15:13] breakout-nya bagus. Ini belum ada
+[15:15] tanda-tanda aktif juga ya, masih
+[15:16] cenderung sideways. Eh yang bisa
+[15:19] diperhatikan adalah area resisten di
+[15:21] kisaran 7.745
+[15:23] sampai dengan 7.925.
+[15:26] Kalau break out dari area tersebut itu
+[15:28] akan menarik dalam jangka pendeknya.
+[15:30] Tapi harus disertai dengan volume yang
+[15:32] tinggi terlebih dahulu apabila mau
+[15:34] menunggu break out dari saham AALI.
+[15:36] Jadi posisi saat ini masih rawan
+[15:37] sideways. Yang paling bagus untuk saham
+[15:39] IPO adalah dari TAPG. Begitu. Oke,
+[15:42] lanjut ke saham emas.
+[15:45] Eh, gold ini juga masih ada potensi di
+[15:48] tengah gejolak geopolitik saat ini.
+[15:50] Kalau saham gold itu ada beberapa yang
+[15:52] memang masih dalam tren naik. Yang
+[15:54] pertama adalah dari saham emas. Kodenya
+[15:56] adalah emas, EMAS itu sendiri. Ya, ini
+[15:59] masih dalam tren naik. Tapi posisinya
+[16:00] better tinggal hold saja yang sudah
+[16:02] punya jangka menengah di bawah harga
+[16:05] 7.500 posisinya masih boleh tetap di
+[16:08] hold.
+[16:09] Tapi yang belum punya gimana, Coach?
+[16:10] Menunggu adanya pantulan terlebih dahulu
+[16:12] ataupun retracement terlebih dahulu.
+[16:15] Di mana untuk area retracement-nya itu
+[16:18] di sekitar 7.800
+[16:21] ya, dari Fibonacci retracement sekitar
+[16:22] 7.800
+[16:24] yang mungkin Bapak Ibu mau memantau
+[16:25] harga saham emas di 7.800 sampai dengan
+[16:28] area sekitar 7.500.
+[16:31] Itu merupakan area retracement yang
+[16:32] menarik buat dipantau. Yang kedua untuk
+[16:35] saham ANTM ataupun Antam ya. Antam bar
+[16:38] zero di sini posisinya adalah sedang eh,
+[16:42] mengalami retracement juga dan saat ini
+[16:44] kita pantau terlebih dahulu. Tadi sempat
+[16:46] candle-nya mulai hijau, namun secara
+[16:48] posisi jauh dari area support kisaran
+[16:51] 4.120.
+[16:53] Yang mana kalau misalkan turun sampai
+[16:54] dengan 4.120
+[16:56] itu sekitar 5,2%. Kalau Bapak Ibu beli
+[16:58] di harga sekarang di 4.350-an,
+[17:01] maka harusnya book loss di harga sekitar
+[17:03] 5% sampai dengan area support-nya. Gitu
+[17:06] ya. Kemudian untuk saham emas yang lain
+[17:08] seperti ARCI, HARTA
+[17:10] itu bagaimana? Kondisi saham tersebut
+[17:13] masih rawan terbawa sideways.
+[17:16] Tapi kalau kita perhatikan ARCI hari ini
+[17:17] juga memantulnya bagus ya, dia memantul
+[17:19] dari area support sekitaran 7.000 eh
+[17:22] 1.750.
+[17:25] Kalau break out dari area resisten di
+[17:27] 1885 ini cukup menarik. Tapi kalau kita
+[17:30] perhatikan volumenya tadi cenderung
+[17:32] masih dengan volume kecil. Jadi wait and
+[17:33] see terlebih dahulu, nunggu break out
+[17:35] dari sekitar 1885.
+[17:38] Terakhir adalah saham HRTA. HRTA posisi
+[17:40] saat ini cenderung berada masih dalam
+[17:42] tren naik jangka pendek rawan aksi
+[17:44] profit taking. Better wait and see dulu.
+[17:46] Untuk area retracement itu di kisaran
+[17:48] 2.770
+[17:49] hingga 2.880.
+[17:52] AMMN gimana coach? Untuk AMMN sendiri
+[17:56] hari ini cukup fluktuatif dan hari ini
+[17:57] dia cenderung memantul dengan volume
+[17:58] yang tinggi. Bagus untuk diperhatikan,
+[18:01] menarik apabila break out dari 8.000.
+[18:04] Kalau misalkan break out dari 8.000 ini
+[18:05] cukup menarik dan konfirmasi yang paling
+[18:07] bagus lagi kalau misalkan break out dari
+[18:08] 8.275.
+[18:11] Itu yang menarik buat saham AMMN-nya
+[18:13] terkait dari sektor mineral ya ataupun
+[18:16] dari metal sendiri. Kurang lebih seperti
+[18:18] itu. BBIP bagaimana coach? PTRO
+[18:20] bagaimana? Oke.
+[18:23] Persampahan.
+[18:24] Maksudnya adalah eh waste to energy ya
+[18:27] di sini ya. BBIP dan eh Waskita, MH KAI
+[18:30] dan lain sebagainya. Kalau BBIP sendiri
+[18:32] sudah naik signifikan dan 2 hari ini
+[18:34] cenderung mengalami koreksi.
+[18:37] Retracement masih cenderung normal tapi
+[18:39] kalau dilihat dari secara area
+[18:40] retracement berpotensi ke 242.
+[18:43] Itu adalah area retracement horizontal
+[18:45] lain dari high 26 Januari.
+[18:48] Kalau kita pasang Fibonacci
+[18:49] retracement-nya, posisi saat ini juga
+[18:51] sama nih. 246, 242 adalah area yang bisa
+[18:55] dipantau sebagai area retracement. Jadi
+[18:57] kalau Bapak Ibu belum punya saham BBIP,
+[18:58] tungguin di sekitar 242, 246. Itu adalah
+[19:01] area retracement yang menarik untuk di
+[19:03] entry-kan. Tapi sekali lagi saham BBIP
+[19:05] ini likuiditasnya cukup kecil dan risiko
+[19:07] volatilitasnya tinggi, harus
+[19:09] berhati-hati apabila mau entry,
+[19:11] sesuaikan dengan kesiapan risiko eh
+[19:13] menghadapi risiko fluktuasi harganya.
+[19:15] Gitu ya, Bapak Ibu ya. Jadi, bisa
+[19:16] dipantau secara mandiri di WhatsApp area
+[19:19] sekitar 242.
+[19:21] Kemudian untuk ELSA,
+[19:23] itu juga masih menarik, masih di stage 2
+[19:25] juga dan cenderung berada di area
+[19:27] support ya. Saat ini di area support 406
+[19:29] itu bisa dipantau untuk 406
+[19:32] menunggu adanya pantulan terlebih
+[19:34] dahulu. Kurang lebih seperti itu.
+[19:38] PTRO gimana? Kalau misalkan PT E PT R
+[19:41] PTRO diperhatikan di sini posisinya
+[19:45] cenderung PTRO.
+[19:52] Oke. PTRO cenderung sudah mulai
+[19:54] mendekati area support di area kisar
+[19:57] 5.700 hingga 5.550,
+[20:01] yang mana
+[20:03] kalau misalkan terjadi pantulan di area
+[20:04] tersebut menarik karena ada potensi
+[20:06] bentuk double bottom. Tapi, kalau break
+[20:08] down dari 5.550,
+[20:10] PTRO-nya bisa stay away terlebih dahulu
+[20:12] karena ada risiko koreksi lanjutan.
+[20:15] Jadi, yang belum punya dan mungkin mau
+[20:17] entry, pantau adalah di area support
+[20:19] sekitar 5.550 hingga 5.700 menunggu
+[20:23] adanya pantulan untuk saham PTRO ya.
+[20:26] Fluktuasi harganya tinggi, Bapak Ibu,
+[20:27] sekali lagi jadi harus berhati-hati.
+[20:29] Gitu.
+[20:34] Cara volume eh cara baca volume gimana,
+[20:37] Coach? Kalau volume naik karena jualan
+[20:39] distribusi atau volume tinggi karena
+[20:42] kenapa nih?
+[20:43] Oke. Jadi, kalau misalkan cara membaca
+[20:45] volume,
+[20:46] dilihat dari eh grafiknya. Kalau di sini
+[20:49] contoh PTRO ya.
+[20:51] PTRO beberapa waktu lalu sempat naik,
+[20:53] candle hijau volume tinggi, candle hijau
+[20:54] volume tinggi dan ketika di sini candle
+[20:56] merah, volumenya semakin kecil.
+[20:59] Yang artinya kalau misalkan naik dengan
+[21:00] volume tinggi, ya ini terkonfirmasi
+[21:02] cenderung konvergen. Konvergen itu harga
+[21:05] saham naik, volumenya naik menandakan
+[21:07] bahwa adanya potensi untuk melanjutkan
+[21:09] penguatan. Tapi kalau misalkan harga
+[21:11] sahamnya turun, volumenya turun, itu
+[21:13] juga konvergen, ada potensi untuk
+[21:15] mengalami pembalikan arah tren, dari
+[21:17] yang sebelumnya tren turun menjadi tren
+[21:18] naik. Nah, ini semua lebih lengkap Bapak
+[21:20] Ibu bisa pelajari di eh Mtrade Academy
+[21:22] ya. Jadi, join Mtrade yang belum join
+[21:24] bisa dipelajari di Mtrade Academy
+[21:26] terkait dengan price and volume
+[21:27] analisis. Begitu. Jadi, kalau misalkan
+[21:29] Bapak Ibu menjumpai saham yang dipunya,
+[21:32] "Oh, ini saham saya turun, apakah ini
+[21:33] turun sementara atau enggak?" Itu
+[21:35] dilihat dari price and volume analisis.
+[21:37] Kalau misalkan harga sahamnya turun,
+[21:39] volumenya bar bar volume di bawah itu
+[21:41] semakin kecil semakin kecil, maka itu
+[21:42] tandanya konvergen. Ya, itu cenderung
+[21:45] koreksi yang normal. Jadi, itu masih
+[21:47] bisa di-hold terlebih dahulu. Kurang
+[21:49] lebih seperti itu.
+[21:51] Ini ada pertanyaan juga dari Zoom.
+[22:00] Oke, untuk dari ini ada pertanyaan dari
+[22:05] Tekim, bagaimana Ko Tekim Pegas ya,
+[22:07] CNMA, HMSP? Oke. Untuk saham Tekim TKIM
+[22:11] yang naik sudah sangat signifikan 2 hari
+[22:13] hampir arah ya, Bapak Ibu ya. Di sini
+[22:15] posisinya masih lanjut menguat lagi,
+[22:17] tapi posisinya sudah rawan aksi profit
+[22:18] taking, jadi wait and see dulu aja. Yang
+[22:20] sudah punya tinggal di-hold. Resisten
+[22:22] terdekat bisa dipantau di 11.225.
+[22:25] Yang mungkin bisa dijadikan opsi adalah
+[22:27] INKP yang mulai mengalami retracement,
+[22:29] Bapak Ibu ya. Ini sudah ada
+[22:30] candle-candle merah seperti ini,
+[22:32] menunggu adanya retracement terlebih
+[22:33] dahulu. Watch arah pantulan di sekitar
+[22:35] 11.550
+[22:36] untuk saham INKP. HMSP, saham rokok hari
+[22:39] ini juga bergerak aktif, menarik buat
+[22:41] dipantau juga. Masih dekat dengan area
+[22:44] support kisaran 870,
+[22:46] yang mana kalau Bapak Ibu mau entry,
+[22:48] pantau di area sekitar support 870. Hari
+[22:50] ini sudah mulai ada pantulan di area
+[22:53] support-nya lagi. Begitu. Terus Nah,
+[22:56] hari ini juga naik dengan volume tinggi,
+[22:57] jadi HMSP secara probability eh dalam
+[23:00] jangka pendeknya masih ada potensi untuk
+[23:02] lanjut menguat gitu ya. Pegas di mana?
+[23:08] Kalau untuk saham Pegas posisi saat ini
+[23:10] masih dalam tren naik tapi sudah rawan
+[23:13] aksi profit taking better wait and see
+[23:15] dulu karena hari ini selalu candle
+[23:17] volumenya tinggi jangka pendek sudah
+[23:19] dekat dengan area resisten 2440 ini
+[23:21] sudah rawan aksi profit taking. Jadi
+[23:23] bisa wait and see terlebih dahulu ya
+[23:25] Bapak Ibu untuk saham Pegasnya. Jangan
+[23:27] di-entry-kan terlebih dahulu tunggu
+[23:28] retestment sampai dengan 2250.
+[23:31] CNMA CNMA itu risiko volatilitasnya
+[23:33] tinggi likuiditasnya kecil
+[23:36] dan posisi secara analisa teknikal
+[23:38] ataupun dari support trader sendiri
+[23:39] berada di stage 4 tren turunnya. Jadi
+[23:41] better stay away terlebih dahulu
+[23:43] jangan di-entry-kan terlebih dahulu
+[23:45] karena secara risikonya masih terlalu
+[23:47] tinggi. BBCA gimana coach kalau dan juga
+[23:50] ESA bagaimana? Untuk saham BBCA jangka
+[23:53] pendek itu masih rawan sideways Bapak
+[23:54] Ibu ya.
+[23:56] Trading wait and see dulu karena belum
+[23:57] ada tanda-tanda perubahan arah tren
+[23:59] menjadi menguat.
+[24:00] Potensinya fluktuasi harganya itu bisa
+[24:02] sampai dengan 6675 ya untuk area support
+[24:05] di saham BBCA. Jadi besok bisa wait and
+[24:07] see terlebih dahulu.
+[24:08] Kemudian kalau misalkan untuk investasi
+[24:11] gimana? Bisa menggunakan strategi dollar
+[24:13] cost averaging untuk entry secara
+[24:15] bertahap tapi ada risiko untuk sideways
+[24:17] jadi masih ada potensi untuk bergerak
+[24:19] sideways dan belum secara instan dalam
+[24:21] jangka pendek BBCA ini masih berpotensi
+[24:23] untuk menguat. Sentimen jangka pendek
+[24:25] mungkin
+[24:26] pembagian dividen ya. Kalau ESA sendiri
+[24:29] masih rawan sideways jadi wait and see
+[24:31] terlebih dahulu Bapak Ibu semuanya.
+[24:33] Fluktuasi harganya juga cukup tinggi
+[24:35] better wait and see.
+[24:37] Terus ini ada pertanyaan lagi
+[24:40] PTRO tadi sudah dibahas di awal ANTM
+[24:42] sudah dibahas di awal. RAJA bagaimana
+[24:44] coach? CDIA bagaimana?
+[24:46] Kalau diperhatikan RAJA kurang lebih
+[24:49] pergerakannya sama seperti saham Ratu ya
+[24:51] Bapak Ibu.
+[24:53] Karena memang masih berkaitan antara
+[24:55] induk dan juga anak perusahaan dan
+[24:58] korelasinya juga sama di sektor
+[25:00] komoditas juga.
+[25:02] Saham RAJA hari ini juga ada pantulan,
+[25:04] retracement itu di area kisaran 4.000,
+[25:07] tapi volumenya cenderung kecil, masih
+[25:08] rawan sideways di area sekitar 4.000
+[25:10] sampai dengan 5.175.
+[25:12] Yang artinya Bapak Ibu harus siap
+[25:13] fluktuasi harga apabila entry di harga
+[25:15] sekarang sampai dengan area support-nya
+[25:17] itu kisaran 8 sampai dengan 10% yang
+[25:21] Bapak Ibu harus hadapi fluktuasi harga
+[25:22] kalau misalkan
+[25:24] floating loss bisa sampai dengan 80% ke
+[25:26] area support 4.000. Gitu, jadi wait and
+[25:29] see dulu aja untuk saham RAJA-nya.
+[25:31] Kemudian tadi ada untuk saham CDIA, CDIA
+[25:34] kurang lebih pergerakannya
+[25:37] dari sektor aglomerasi ya.
+[25:39] Ini bisa pantau di 950
+[25:43] untuk support-nya. Sama kayak si PTRO
+[25:44] tadi, kalau ada pantulan di sini ya di
+[25:47] 950 untuk saham CDIA ini ada potensi
+[25:50] untuk mengalami menjadi double bottom.
+[25:52] Jadi bisa menarik buat dipantau di area
+[25:55] sekitar 950 untuk saham CDIA.
+[25:59] Begitu.
+[26:03] Lanjut lagi mungkin dua pertanyaan lagi
+[26:05] ya Bapak Ibu di sini
+[26:08] PTRO tadi sudah dibahas, ADRO sudah
+[26:10] dibahas.
+[26:15] SMDR bagaimana coach? SMDR, ARTO dan
+[26:18] KIJA.
+[26:19] Mantap saham-sahamnya
+[26:21] ini ya
+[26:22] yang fluktuasi harganya tinggi.
+[26:26] Kalau diperhatikan saham SMDR itu sedang
+[26:29] sideways
+[26:30] dan mulai mengalami pantulan di kisaran
+[26:33] 382. Ini menarik buat dipantau selama
+[26:36] SMDR itu tidak turun dari 382
+[26:39] Bapak Ibu ya. Jadi kalau misalkan pun
+[26:40] mau entry, yang pertama reason yang
+[26:43] pertama adalah harus siap risiko
+[26:44] sideways
+[26:45] dari area 382 hingga 414.
+[26:48] Tapi kalau misalkan turun dari 382 Bapak
+[26:50] Ibu bisa stop loss terlebih dahulu.
+[26:52] Kemudian untuk saham Kija.
+[26:55] Kija cenderung sideways juga sampai
+[26:58] dengan area support 198.
+[27:01] Yang mau mantau bisa watch area support
+[27:03] 198, tunggu adanya pantulan terlebih
+[27:05] dahulu. Tapi kalau breakdown 198, ada
+[27:08] risiko koreksi lanjutan bisa
+[27:10] dipertimbangkan untuk stoploss terlebih
+[27:12] dahulu. Pemula yang mau bergabung
+[27:13] bagaimana? Langsung saja klik dari bio
+[27:15] Instagram Mtrade, diklik nanti akan ada
+[27:17] link-nya. Bisa join dari situ ya, bisa
+[27:20] tanya-tanya dari situ.
+[27:21] Gitu.
+[27:23] Ataupun DM dari Instagram kami juga
+[27:25] boleh.
+[27:26] Kemudian untuk Arto.
+[27:32] Untuk saham Arto posisi saat ini
+[27:34] cenderung
+[27:35] masih sideways. Eh, salah. Arto di sini.
+[27:41] Cenderung masih sideways, posisinya
+[27:43] berada
+[27:44] dekat dengan area support kisaran 1585.
+[27:47] Tapi kalau turun dari 1585,
+[27:50] masih terkonfirmasi state 4 tren turun,
+[27:52] jadi bisa stay away terlebih dahulu.
+[27:55] Terakhir nih ada yang bertanya untuk
+[27:56] saham Tri. Tren risikonya sangat tinggi,
+[27:58] fluktuasi harganya tinggi, Bapak Ibu.
+[28:00] Kalau untuk saham Tri sendiri secara
+[28:02] chart bagaimana? Posisi saat ini
+[28:08] posisi saat ini cenderung sideways. Yang
+[28:10] bisa dipantau adalah area support di
+[28:14] 890. Kalau breakdown 890, ada risiko
+[28:16] jadi state 4 tren turun. Jadi saat ini
+[28:19] wait and see terlebih dahulu.
+[28:20] Likuiditasnya kecil, fluktuasi harganya
+[28:22] tinggi. Kalaupun mau entry, sesuaikan
+[28:24] dengan kesiapan risikonya. Begitu ya.
+[28:28] Oke. Mungkin seperti itu Bapak Ibu
+[28:30] semuanya untuk Mtrade Mology pada sore
+[28:32] hari ini ya, eh terkait dengan
+[28:34] saham-sahamnya. Tidak banyak berubah
+[28:36] untuk composite juga cenderung masih
+[28:38] rawan terbawa sideways. Bagi Bapak Ibu
+[28:40] yang mungkin mau join Mtrade, silakan
+[28:41] nanti langsung klik saja link link di
+[28:43] bio Mtrade_ID ya, Instagram kami bisa
+[28:46] langsung diklik saja. Untuk join nya
+[28:48] seperti apa dan mungkin ada penjelasan
+[28:50] analisa lebih detail nanti untuk update
+[28:53] market juga disampaikan di morning
+[28:56] briefing di hari Senin. Bagi Bapak Ibu
+[28:58] yang mau join silakan dan juga
+[29:02] bagi yang tertarik juga dengan guest
+[29:03] stock Bapak Ibu silakan juga bisa
+[29:06] ikut dari event kita di hari Sabtu besok
+[29:09] jam 10.00 pagi.
+[29:11] Silakan daftar juga klik link di bio
+[29:13] Instagram Mtrade.
+[29:14] Kurang lebih seperti itu Bapak Ibu
+[29:16] semuanya. Terima kasih yang sudah join,
+[29:17] yang sudah meluangkan waktunya semoga
+[29:18] bermanfaat pertemuan yang singkat ini.
+[29:21] Kita lanjut lagi di morning briefing
+[29:22] bareng Mtrade hari Senin dan juga event
+[29:24] hari Sabtu jam 10.00 pagi besok. Oke,
+[29:26] terima kasih. Stay healthy, salam
+[29:28] profit. Wassalamualaikum warahmatullahi
+[29:30] wabarakatuh.
+[29:31] Bye bye.

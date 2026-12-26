@@ -1,0 +1,1354 @@
+# Emtrademology: Penyebab Dollar Melemah dan Apa Dampaknya?
+# https://www.youtube.com/watch?v=NtIhl9JHhoc
+# channel: Ellen May | published: 2026-08-21T22:29:44Z | influencer: Ellen May
+# transcript: auto (id), retrieved 2026-11-01
+
+[00:08] terlebih dahulu.
+[00:11] Oke, selamat sore Bapak Ibu semuanya
+[00:13] yang nonton dari YouTube juga di sini
+[00:14] sudah bergabung ya di sini. Selamat sore
+[00:17] semuanya.
+[00:18] Di sini ada dari Kak Abdul Salim,
+[00:21] kemudian ada Kak Amirul. BRMS ini gimana
+[00:23] Bang? Nanti kita akan bahas ya mengenai
+[00:25] BRMS dan pertanyaan Bapak Ibu semuanya
+[00:28] di sini. Kemudian ada Kak Larisa. GOTO
+[00:31] gimana? Nah, GOTO ini ada katalis juga
+[00:33] dia dikeluarkan dari MSCI jadi di sini
+[00:36] kalau untuk GOTO sebaiknya nanti kalau
+[00:38] ada pantulan misalnya nyangkut di harga
+[00:40] atas, itu sebaiknya bisa dimanfaatkan
+[00:42] untuk kurangi posisi secara bertahap ya.
+[00:45] Oke. Di sini disclaimer terlebih dahulu
+[00:47] Bapak Bapak Ibu semuanya bahwasanya
+[00:49] adalah layanan edukasi jadi setiap saham
+[00:51] yang nanti kita akan bahas ini merupakan
+[00:52] case study bukan perintah jual ataupun
+[00:55] beli. Perlu diingat di pasar saham ada
+[00:57] sebuah resiko sehingga di sini Bapak Ibu
+[00:58] semuanya perlu belajar terlebih dahulu
+[01:00] di
+[01:01] Emtrade. Jadi di sini agar mendapatkan
+[01:03] pengetahuan dan strategi kita setelahnya
+[01:05] nanti
+[01:06] Bapak Ibu semuanya juga bisa nantinya
+[01:09] itu mengetahui bagaimana perkembangan
+[01:11] market secara detailnya di mana kita
+[01:13] juga update di morning briefing dan juga
+[01:16] daily briefing. Nah, di sini karena ini
+[01:18] adalah akhir pekan jadi kita bahas di
+[01:20] Emtrade teknologi untuk Bapak Ibu
+[01:21] semuanya teman-teman di Instagram live
+[01:23] kemudian juga dari YouTube. Di sini juga
+[01:26] di sini kita bahas mengenai perkembangan
+[01:28] market
+[01:35] sore kali ini. Yang saya bawakan adalah
+[01:37] mengenai pergerakan dari dolar. Jadi
+[01:40] kalau kita melihat itu
+[01:42] dari DXY kita melihat sepekan terakhir
+[01:45] itu DXY-nya mengalami penurunan atau di
+[01:47] sini dolarnya mengalami pelemahan. Nah,
+[01:50] DXY ini ini di dikaitkan dengan enam
+[01:53] mata uang negara lain, negara terbesar.
+[01:57] Nah, di mana itu terdiri dari apa saja,
+[02:00] Coach? Nah, itu terdiri dari beberapa
+[02:03] komponen itu dari Euro, Euro itu
+[02:05] memegang kurang lebih di 57,6%. Kemudian
+[02:07] ada dari Yen Jepang itu 13,6%. Kemudian
+[02:10] Poundsterling atau GBP
+[02:13] [mendengus]
+[02:17] menduduki di 11. Per Swedia itu di 4,2%
+[02:21] dan Swiss Franc dari Swiss itu di 3,6%.
+[02:25] Jadi, dari negara mata uang negara
+[02:27] tersebut itu kemudian di
+[02:30] bandingkan dengan dolar. Sehingga di
+[02:33] sini kalau kita melihat ini DXY-nya yang
+[02:36] turun ini membuat artinya dolar indeks
+[02:38] dari pergerakan indeks dolar itu
+[02:39] mengalami pelemahan. Sehingga di sini
+[02:42] itu kalau kita melihat beberapa nilai
+[02:44] mata uang yang lain, contoh
+[02:49] ini seperti halnya Euro USD, tadi ada
+[02:52] dari Eropa itu kita biasanya bisa
+[02:54] menggunakan dari Euro USD. Karena Euro
+[02:57] ini di depan, ya, jadi di sini simbol
+[03:00] Euro itu di depan berarti kalau di sini
+[03:01] mengalami penguatan artinya Euro ini
+[03:03] mengalami kenaikan atau Euro-nya ini ee
+[03:07] menguat dibandingkan dolar. Jadi,
+[03:09] dolar-nya yang mengalami pelemahan
+[03:10] karena dolar-nya di belakang. Jadi, ini
+[03:12] adalah ee perbandingan antara dua mata
+[03:15] uang negara, ya. Kemudian selanjutnya
+[03:18] kalau untuk GBP, ini dari Poundsterling
+[03:21] tadi, dari sini juga
+[03:23] kalau kita melihat dari GBP di sini,
+[03:25] dari Inggris, GBP ini karena posisinya
+[03:28] di depan maka yang terjadi penguatan ini
+[03:30] adalah mata uang dari negara Inggris.
+[03:32] Sedangkan untuk dolar-nya itu mengalami
+[03:35] pelemahan sejalan dengan yang saya
+[03:37] sampaikan tadi DXY-nya. Kemudian kalau
+[03:39] untuk rupiah kita gimana? Rupiah kita
+[03:41] itu kan di sini ticker-nya adalah USD
+[03:43] IDR.
+[03:44] USD-nya di depan. Karena dolar-nya yang
+[03:46] melemah berarti di sini dolar ini
+[03:49] melemah terhadap rupiah. Berarti di sini
+[03:51] ini yang melemah adalah dolarnya.
+[03:53] Sehingga rupiah kita itu mengalami
+[03:55] penguatan, ya. Yaitu melemah, di sini
+[03:57] dolarnya melemah dan rupiah kita
+[03:59] posisinya sekarang di 17.690
+[04:02] per dolar Amerika Serikat. Jadi,
+[04:04] dampaknya dari pelemahan dari DXY tadi
+[04:07] itu berkaitan dengan namanya currency,
+[04:08] mata uang. Sekarang kita akan mencari
+[04:11] tahu apa yang menyebabkan dari nilai
+[04:14] tukar dolar ini mengalami penurunan, ya,
+[04:16] Bapak Ibu semuanya. Karena di sini ada
+[04:19] beberapa
+[04:20] hal yang disoroti oleh para pelaku
+[04:22] pasar. Yang pertama, di sini investor
+[04:25] itu mulai mempertanyakan kesehatan
+[04:28] fiskal di Amerika Serikat.
+[04:30] Bagaimana cara tahunya kesehatan
+[04:32] fiskalnya itu? Itu dilihat dari namanya
+[04:35] di sini anggaran, Bapak Ibu semuanya.
+[04:36] Jadi, setiap negara itu kan pasti punya
+[04:38] seperti di Indonesia itu punya APBN.
+[04:40] Nah, salah satunya yang disorotin oleh
+[04:43] para pelaku pasar itu adalah posisi
+[04:45] utang Amerika.
+[04:47] Di mana selama pemerintahan Trump itu di
+[04:49] sini untuk utang Amerika itu mencapai 40
+[04:53] triliun US dolar. Dan di sini juga
+[04:56] adanya defisit fiskal yang terus
+[04:58] membesar. Nah, kalau kita melihat ketika
+[05:01] setiap tahun itu Amerika biasanya akan
+[05:03] me menaikkan namanya debt ceiling floor.
+[05:06] Jadi, lantai utangnya itu akan terus
+[05:08] dinaikkan. Sehingga di sini itu membuat
+[05:11] utang Amerika yang terus membengkak,
+[05:13] utang pemerintahnya yang membesar, ini
+[05:14] menjadi satu kekhawatiran. Apakah
+[05:16] nantinya Amerika ini bisa menjaga posisi
+[05:20] utangnya atau di sini debt-nya itu bisa
+[05:22] terjaga atau tidak? Karena kalaupun
+[05:24] nanti semakin
+[05:26] semakin tahun ditambah terus utangnya,
+[05:28] maka ini akan menjadi beban kesehatan
+[05:30] fiskal di Amerika tersebut. Bahkan juga
+[05:32] eh dikhawatirkan nantinya kalau semisal
+[05:34] di sini contoh mudahnya, apakah nanti
+[05:37] utang ini bisa dilunasi atau tidak? Nah,
+[05:39] kalau dalam konteks perusahaan, apakah
+[05:41] perusahaan ini bisa melunasi utang-utang
+[05:44] yang selama ini dilakukan atau tidak?
+[05:46] Nah, utangnya ini bersumber dari mana?
+[05:48] Salah satunya adalah obligasi. Obligasi
+[05:50] itu kan adalah surat hutang. Jadi,
+[05:52] masyarakat yang membeli obligasi Amerika
+[05:54] itu adalah berarti di sini masyarakatnya
+[05:57] itu menaruh uangnya dan
+[05:59] masyarakat memegang namanya obligasi
+[06:02] atau bonds. Sehingga di situ tadi
+[06:04] uangnya itu bisa digunakan untuk nanti
+[06:06] seperti keperluan di sini itulah
+[06:08] keperluan dari negara. Contoh, kalau di
+[06:10] Indonesia Bapak Ibu semuanya ya, saya
+[06:11] korelasikan di Indonesia.
+[06:13] Semisal pemerintah Indonesia di sini ee
+[06:16] memberikan adanya beberapa program ya.
+[06:19] Ada beberapa program seperti di sini
+[06:21] untuk pendidikan, kemudian untuk
+[06:22] kesehatan dan juga untuk infrastruktur.
+[06:24] Nah, kemudian di sini pemerintah sudah
+[06:26] menghitung-hitung, sudah
+[06:28] menghitung-hitung di sini ada RAPBN-nya,
+[06:30] kemudian ada rancangan anggaran
+[06:32] belanjanya juga, kemudian terjadilah
+[06:35] posisi di sini adanya kalau semisal ada
+[06:37] kekurangan dana, maka di situ bisa
+[06:39] diambil dari namanya penerbitan
+[06:41] obligasi. Nah, ketika obligasi ini
+[06:43] diterbitkan kemudian juga beredar di
+[06:46] masyarakat, maka ketika masyarakat
+[06:48] melihat di sini obligasinya ini menarik.
+[06:50] Menariknya dalam konteks adalah
+[06:52] yield-nya. Kalau dirasa yield-nya ini
+[06:54] menarik, maka mereka akan membeli
+[06:56] obligasi tersebut. Sehingga uangnya
+[06:58] masuk nih ke pemerintah dan bisa untuk
+[07:01] membiayai program-program tadi. Nah, di
+[07:03] sini kalau di konteksnya di Amerika itu
+[07:05] untuk hutangnya sudah mulai menembus di
+[07:07] level 40 triliun di mana ini adalah
+[07:09] level rekor tertinggi. Jadi, di sini ini
+[07:13] investor mulai mempertanyakan kesehatan
+[07:14] fiskal
+[07:16] yang ada di Amerika Serikat. Meskipun
+[07:18] kemarin itu juga ada Departemen Keuangan
+[07:21] Amerika Serikat yang menaikkan nominal
+[07:24] operasi pembelian dari obligasi dari
+[07:27] awalnya itu sekitar di 2 miliar kemudian
+[07:29] menjadi 4 miliar US dollar. Ini dirasa
+[07:32] hanya seperti ee obat dalam jangka
+[07:35] pendek saja. Kalaupun nantinya di sini
+[07:37] Departemen Keuangan membeli, membeli
+[07:40] obligasi, berarti di sini Departemen
+[07:42] Keuangan itu menyerap obligasi yang ada
+[07:44] di [tertawa] masyarakat itu diserap,
+[07:46] kemudian uang yang dikeluarkan oleh
+[07:48] Departemen Keuangan itu masuk ke dalam
+[07:50] masyarakat atau di sini menambah namanya
+[07:52] likuiditas. Sehingga kalau nantinya di
+[07:55] sini
+[07:56] apabila ternyata aksi jualannya, aksi
+[08:00] jualan dari masyarakat ini karena
+[08:02] khawatir dengan utang Amerika yang masih
+[08:04] dianggap cukup berisiko tadi, itu
+[08:06] membuat kalau semisal mereka jual-jual
+[08:08] obligasi terus, maka juga ini akan
+[08:10] menambah namanya satu risiko. Maka dari
+[08:13] itu posisinya itu di sini para pelaku
+[08:16] pasar itu posisinya mulai ragu dengan
+[08:20] beberapa instrumen atau aset-aset yang
+[08:23] mengandung di dalamnya adalah dolar.
+[08:26] Karena terjadi keraguan, maka DXY-nya
+[08:28] mengalami pelemahan. Nah, sedikit
+[08:30] ceritanya seperti itu Bapak Ibu semuanya
+[08:32] yang terjadi selama sepekan ini. Lalu,
+[08:35] di manakah di sini
+[08:37] para pelaku pasar itu mulai mengalihkan
+[08:39] uangnya quotes? Nah, ini akan menjadi
+[08:41] tanda tanya besar. Yang pertama, kita
+[08:43] bisa melihat namanya komoditas.
+[08:46] Komoditas yang pertama itu adalah harga
+[08:49] emas, yaitu adalah XAU/USD. Di mana emas
+[08:52] ini menjadi salah satu safe haven juga
+[08:55] selain dari obligasi tadi. Kalau
+[08:56] obligasi itu memang menjadi safe haven,
+[08:58] tapi ada alternatif yang lain, yaitu
+[09:00] adalah emas. Ketika di sini tadi adanya
+[09:03] mungkin melihat adanya juga
+[09:05] ketidakpastian dari Trump yang akan
+[09:07] memberikan ancaman ekonomi terhadap
+[09:09] Iran, kemudian juga di sini ada
+[09:11] kekhawatiran mengenai inflasi. Maka dari
+[09:14] itu masih banyak faktor ketidakpastian,
+[09:15] bahkan juga adanya rilis kinerja dari
+[09:17] Walmart yang menyatakan di sini Walmart
+[09:20] itu bilang kalau masyarakat konsumen itu
+[09:22] tampaknya sudah mulai lebih berhati-hati
+[09:24] dalam spending, dalam membelanjakan
+[09:26] uangnya. Karena apa? Karena di sini
+[09:29] kenaikan harga energi yang terjadi
+[09:31] beberapa bulan yang lalu itu membuat
+[09:34] masyarakat itu juga harus membayar biaya
+[09:36] lebih untuk membeli mungkin 1 liter
+[09:39] bensin. Berbeda dengan di Indonesia,
+[09:40] kalau di Indonesia itu kan masih ada
+[09:42] namanya bensin subsidi. Kalau di Amerika
+[09:44] itu benar-benar menggunakan harga market
+[09:46] Bapak Ibu semuanya. Kalau harga
+[09:47] minyaknya naik di mungkin di 90 sampai
+[09:50] 100 per barel, maka juga membuat harga
+[09:52] minyak di Amerika, harga bensinnya itu
+[09:54] juga akan mengikuti dari harga
+[09:56] pasar tersebut. Sedangkan di Indonesia
+[09:58] itu kan ada namanya beberapa jenis
+[10:00] kategori subsidi seperti halnya
+[10:02] pertalite jenis bahan bakar pertalite
+[10:05] itu adalah bahan bakar yang disubsidi
+[10:06] oleh pemerintah. Nah, kalau di Amerika
+[10:08] itu tidak ada. Sehingga di sini karena
+[10:10] harga energinya naik, maka juga membuat
+[10:13] di sini rumah tangga yang biasanya di
+[10:16] sini spending-nya mungkin di angka 100
+[10:18] karena harga bensinnya naik, maka juga
+[10:20] mereka akan mengurangi, akan cut
+[10:22] spending-nya mungkin di 70 atau mungkin
+[10:25] di 60. Jadi, akan ada namanya di sini
+[10:28] posisi lebih berhati-hati dalam
+[10:30] berkonsumsi atau di sini membelanjakan
+[10:32] uangnya. Nah, di sini ini juga membuat
+[10:35] adanya satu hal eh risiko karena ada
+[10:38] kekhawatiran
+[10:39] kalau dari sisi konsumen itu mereka
+[10:42] mulai lebih berhati-hati dalam spending,
+[10:44] berarti dikhawatirkannya itu adalah
+[10:46] nantinya itu roda perekonomian,
+[10:48] pertumbuhan perekonomian di Amerika juga
+[10:50] bisa mengalami perlambatan kalau dari
+[10:51] sisi eh dari konsumsi dari rumah tangga
+[10:54] tadi, ya. Sehingga karena adanya
+[10:56] beberapa faktor risiko tadi, yang
+[10:59] pertama itu adalah adanya ancaman dari
+[11:02] Amerika terhadap Iran mengenai sanksi
+[11:04] ekonomi yang bila di nyatakan itu akan
+[11:07] menjadi sanksi terbesar, ini menjadi
+[11:09] satu risiko. Kemudian yang kedua adalah
+[11:11] hutang AS yang tembus 40 triliun.
+[11:13] Kemudian yang ketiga adalah ada
+[11:15] kekhawatiran di sini untuk
+[11:18] konsumsi yang ada di masyarakat di
+[11:20] Amerika itu
+[11:21] juga mulai melambat. Jadi, ini menjadi
+[11:22] satu risiko juga. Sehingga di sini
+[11:25] banyak investor itu cenderung di sini
+[11:28] lebih berhati-hati dengan adanya nya
+[11:30] back atau yaitu mata uang dari Amerika
+[11:32] mengenai dolar sehingga itu membuat dari
+[11:34] DXY nya mengalami penurunan. Lalu
+[11:37] uangnya beralih kemana? Uangnya beralih
+[11:39] ke aset alternatif yang lain, safe haven
+[11:41] yang lain itu adalah dari emas dimana
+[11:44] emas itu sebagai komoditas atau
+[11:47] instrumen yang juga bisa melindungi dari
+[11:49] namanya inflasi. Bahkan di tengah adanya
+[11:52] ketegangan geopolitik, ketidakpastian
+[11:54] yang ada di global, bahkan
+[11:55] ketidakpastian ekonomi, emas ini masih
+[11:58] menjadi andalan dan terbukti sejak
+[12:00] tanggal 5 Agustus ini dari pergerakan
+[12:02] harga emas ini mulai masuk ke dalam
+[12:05] uptrend nya. Kalau disini di M Trade ini
+[12:07] sudah mulai masuk ke dalam stage
+[12:09] keduanya. Lalu juga disini
+[12:13] kalau kita melihat untuk dari harga
+[12:15] emasnya ini mulai di level 4.581
+[12:18] per troy ons nya untuk XAUUSD nya. Jadi
+[12:22] disini kalau mungkin Bapak Ibu semuanya
+[12:24] ada yang punya emas, baik emas batangan
+[12:27] atau mungkin juga ada yang punya ETF
+[12:29] emas GLD ya
+[12:31] SPDR Gold Shares ini juga mulai masuk ke
+[12:33] dalam stage keduanya atau masuk ke dalam
+[12:36] posisi uptrend nya ya. Jadi disini juga
+[12:39] GLD itu kita review di US Stock. Jadi
+[12:41] disini strategi kita ini bisa diterapkan
+[12:44] di Indo Stock, kemudian di US Stock dan
+[12:46] juga instrumen komoditi ya. Nah disini
+[12:49] untuk GLD ini juga kita sudah ada review
+[12:51] di tanggal 5 Agustus pada waktu pada
+[12:53] waktu itu kita menggunakan strategi buy
+[12:55] on breakout mulai masuk ke dalam uptrend
+[12:57] nya sehingga disini untuk GLD nya kita
+[12:59] juga masih akan hold. Jadi Bapak Ibu
+[13:01] semuanya kalau mau belajar mengenai ETF
+[13:03] dari Amerika, kemudian saham-saham yang
+[13:05] ada di Amerika, saham-saham dari
+[13:07] komoditas emas itu apa aja, itu bisa
+[13:09] Bapak Ibu semuanya nanti
+[13:11] sebelum join ke eh disini dari M Trade
+[13:14] US maka Bapak Ibu semuanya bisa
+[13:16] mengikuti besok acara di O 2 Trade Stock
+[13:18] The Super Trader Way. Jadi besok kita
+[13:20] akan bongkar bagaimana kita akan bahas
+[13:23] bagaimana sih cara menghadapi market
+[13:24] saat ini karena kan juga disini
+[13:27] marketnya ada namanya ketidakpastian,
+[13:29] tapi kita juga bisa trading, kita bisa
+[13:31] manfaatkan peluang yang ada di Amerika
+[13:33] dan yang ada di Indonesia. Kalau di
+[13:35] Amerika itu saham-sahamnya sudah mulai
+[13:37] ada masuk ke dalam posisi uptrend, oke.
+[13:40] Masuk ke dalam posisi uptrend sehingga
+[13:41] apa yang bisa kita nantikan? Yang kita
+[13:43] nantikan adalah retracement-nya, tapi
+[13:45] bukan sekedar retracement Bapak Ibu
+[13:47] semuanya, tapi kita harus bisa mengukur
+[13:49] bagaimana jarak resiko stop loss-nya,
+[13:52] bagaimana potensial offset-nya itu harus
+[13:54] kita perhatikan juga. Nah, di sini kita
+[13:56] akan bahas besok di acara webinar itu
+[13:59] dari Emtrade Start di jam 10.00. Jadi
+[14:02] bisa luangkan waktu Bapak Ibu semuanya
+[14:03] jam 10.00 sampai jam 12.00 siang di sini
+[14:06] dan juga di sini gratis terbatas untuk
+[14:09] 50 pendaftar tercepat. Jadi Bapak Ibu
+[14:11] semuanya bisa langsung masuk saja nanti
+[14:13] ke
+[14:14] ke halaman di sini yaitu mtrade.id/mt
+[14:17] Bapak Ibu semuanya atau masuk ke dalam
+[14:19] yang di teman-teman di IG live itu bisa
+[14:22] tap di link yang sudah kita pin di situ,
+[14:25] ya. Di sini ini untuk adalah informasi
+[14:27] mengenai Emtrade Start-nya. Kalau
+[14:28] semisal nanti Bapak Ibu semuanya lupa
+[14:30] langsung bisa hubungi admin kita saja,
+[14:32] ya. Kita akan bahas selanjutnya itu
+[14:35] untuk
+[14:36] dari saham Indonesia. Di sini tadi kalau
+[14:39] kita melihat dari DXY yang melemah itu
+[14:41] juga membuat kita punya nilai tukar
+[14:44] rupiah kita mengalami penguatan, ya.
+[14:46] Bisa dibayangkan di periode Juni,
+[14:49] periode Juli, periode awal Agustus
+[14:52] rupiah kita itu berada di level kisaran
+[14:54] 18.000-an, tapi sekarang sudah mulai
+[14:56] bergerak di 17.690.
+[14:58] Jadi kita coba bulatkan ke 17.700. Jadi
+[15:01] ada selisih kurang lebih di 300 perak.
+[15:03] Artinya di sini mulai ada tanda-tanda
+[15:05] perbaikan.
+[15:07] Dan di sini kenapa kok ini menjadi
+[15:09] katalis positif juga? Karena kalau nilai
+[15:11] tukar rupiah kita semakin bisa menguat,
+[15:14] maka ini juga bisa namanya menekan
+[15:16] apabila nanti di sini kita impor bahan
+[15:19] bakar, kemudian di sini itu semisal
+[15:22] impor impor bahan baku dari luar itu
+[15:25] cenderung lebih terjangkau dibandingkan
+[15:26] kondisi ketika nilai tukar kita itu di
+[15:29] level 18.000, tapi dengan catatan Bapak
+[15:32] Ibu semuanya penguatan yang terjadi saat
+[15:34] ini dalam beberapa waktu terakhir ini
+[15:36] kan kalau dalam 3 hari terakhir ini kan
+[15:37] didorong oleh DXY nya yang melemah
+[15:39] sehingga
+[15:40] jangan di sini kita melihat
+[15:43] dari faktor eksternal saja, tapi kita
+[15:44] juga harus melihat dari faktor domestik.
+[15:46] Faktor domestiknya seperti apa? Faktor
+[15:48] domestiknya adalah mengenai defisit
+[15:50] APBN. Apakah di sini nanti defisit APBN
+[15:53] kita bisa terjaga? Jadi kalau di sini
+[15:54] konsisten di tahun 2026 ini defisit kita
+[15:58] di bawah 3% maka ini bisa mengembalikan
+[16:00] kepercayaan investor asing terhadap
+[16:03] market yang ada di Indonesia. Kalau
+[16:05] mereka membawa uangnya ke Indonesia
+[16:07] mereka switch dari dolar menuju rupiah
+[16:11] jual dolar kemudian beli rupiah ini
+[16:12] membuat rupiah kita juga akan semakin
+[16:14] kuat. Dampaknya apa? Dampaknya tadi
+[16:16] salah satunya adalah bahan baku atau di
+[16:19] sini kita impor energi itu cenderung
+[16:20] lebih terjangkau dibandingkan ketika
+[16:22] nilai tukar kita mengalami pelemahan ya.
+[16:26] Ini mengenai USD IDR nya. Selanjutnya di
+[16:28] sini tadi dampak dari pelemahan dolar
+[16:31] itu juga dari harga emas, harga emasnya
+[16:32] mengalami kenaikan sehingga kalau kita
+[16:35] bisa simpulkan
+[16:37] itu untuk pelemahan dari dolar ini ini
+[16:39] juga berdampak pada sektor-sektor yang
+[16:41] ada di Indonesia. Sektor-sektor sahamnya
+[16:43] itu adalah salah satunya dari komoditas
+[16:45] yaitu ada dari metals khususnya juga ada
+[16:47] dari gold. Di mana saham yang beberapa
+[16:50] waktu terakhir kita tradingkan ada dari
+[16:51] Antam. Antam di sini kita sudah
+[16:54] tradingkan yaitu di tanggal
+[16:58] di sini itu di tanggal 19 Agustus. Apa
+[17:01] yang menjadi dasar pada waktu itu di
+[17:02] tanggal 19 Agustus kita melakukan review
+[17:05] buy untuk Antam? Karena kalau kita
+[17:07] melihat banyak sekali saham-saham yang
+[17:08] di Indonesia itu secara metode super
+[17:11] trader di sini low yang terbentuk ini
+[17:13] semakin meningkat.
+[17:14] Oke.
+[17:15] Jadi bisa dilihat low nya ini semakin
+[17:17] tinggi. Artinya, di sini mulai ada
+[17:19] tanda-tanda [tertawa] perbaikan tren.
+[17:21] Dibandingkan kondisi beberapa waktu lalu
+[17:23] di periode Mei, ya. Jadi, low-nya
+[17:25] semakin meningkat, low-nya semakin
+[17:27] meningkat, maka ini menarik untuk kita
+[17:28] review. Tapi, ada satu catatan khusus,
+[17:30] Bapak Ibu semuanya. Satu catatan
+[17:32] khususnya adalah mengenai volumenya.
+[17:34] Apakah volumenya ini divergen atau
+[17:36] tidak? Nah, di sini kalau kita melihat
+[17:38] dari Antam di sini, volumenya ini masih
+[17:40] cenderung cukup oke, belum terjadi
+[17:42] divergensi, Bapak Ibu semuanya. Jadi, di
+[17:44] sini masih eh worth it untuk di sini
+[17:46] kita trading-kan. Dan kita juga
+[17:48] bisa dilihat dari ID kami di mana untuk
+[17:51] ID Mtrade di sini untuk Indostocks-nya
+[17:54] itu juga kita tektok-tektok trading nih,
+[17:57] Bapak Ibu semuanya. Jadi, congrats buat
+[17:58] Bapak Ibu semuanya yang di sini eh
+[18:00] mungkin member Mtrade yang nonton, ya.
+[18:02] Di sini ada beberapa tektok-tektok. Di
+[18:03] sini juga nanti bisa disampaikan untuk
+[18:06] eh mungkin di sini sharing testimoninya,
+[18:09] ya. Sedangkan apakah ada pembatasan
+[18:10] risiko? Jawabannya tetap ada, Bapak Ibu
+[18:12] semuanya. Trading itu tidak 100% juga di
+[18:15] sini kita
+[18:16] bisa eh langsung semuanya hijau, tapi
+[18:19] juga ada namanya beberapa mungkin
+[18:20] terkena pembatasan risiko. Dan
+[18:22] pembatasan risiko itu bukan hal yang
+[18:23] tabu, Bapak Ibu semuanya. Karena itu
+[18:25] adalah salah satu cara untuk mengamankan
+[18:28] kita dari adanya kita nyangkut atau
+[18:31] mungkin di sini kita mengalami penurunan
+[18:33] yang semakin dalam. Contohnya ada PTRO,
+[18:35] Cuan, BRMS, Antam, kemudian juga ada
+[18:38] TINS dan beberapa saham lain yang sudah
+[18:40] saya bukakan di sini. Unilever, BMMA,
+[18:42] BBRI, Bumi, BNBR dan Antam, ya. Nah,
+[18:45] kenapa beberapa waktu lalu kita melihat
+[18:47] di saham-saham seperti adanya dari saham
+[18:50] grup eh Barito di sini. Karena kalau
+[18:52] kita melihat saham Cuan ini bisa
+[18:54] diperhatikan pada waktu itu kita
+[18:55] nge-review di tanggal 11 Agustus dan
+[18:57] saat ini kita masukkan ke dalam
+[18:58] watchlist. Jadi, kalau Bapak Ibu
+[18:59] semuanya mau lihat watchlist yang biasa
+[19:01] kita sampaikan di morning briefing, di
+[19:03] day briefing setiap harinya, maka juga
+[19:05] Bapak Ibu semuanya bisa pelajari di
+[19:07] Mtrade Academy. Nah, di sini Cuan itu
+[19:10] beberapa waktu lalu kita sempat review
+[19:12] karena secara metode Supertrader ini
+[19:14] kita melihat namanya adanya tanda-tanda
+[19:16] akumulasi. Seperti yang saya sampaikan
+[19:18] tadi, di mana dari Cuan ini secara
+[19:21] sistemnya ini low-nya ini semakin tinggi
+[19:23] juga.
+[19:25] Low-nya semakin meningkat. Banyak
+[19:26] modelannya seperti ini dan kalau kita
+[19:28] melihat secara price and volume-nya ini
+[19:29] konvergen. Konvergen-nya gimana, Coach?
+[19:32] Contoh di sini harganya mengalami
+[19:33] kenaikan di tanggal 12 Agustus naik
+[19:36] dengan volume meningkat dibandingkan
+[19:37] volume sebelumnya, kemudian setelah
+[19:40] terjadinya retracement ini turunnya
+[19:41] dengan volume kecil juga. Jadi
+[19:42] volume-nya ini cenderung melandai juga.
+[19:44] Artinya ini price and volume-nya
+[19:45] konvergen. Jadi masih bisa di-take
+[19:47] profit untuk trading. Sehingga itulah
+[19:49] yang membuat hasil kita trading eh
+[19:52] sepanjang bulan ini itu banyak
+[19:54] saham-saham yang di sini kita berhasil
+[19:55] membukukan profit. Jadi meskipun ada
+[19:58] faktor ketidakpastian di global itu
+[20:01] tidak membuat kita harus berhenti, Bapak
+[20:03] Ibu semuanya, untuk trading. Tapi kita
+[20:05] harus berada di market, kita memantau
+[20:07] pergerakan market. Di sini kalau pun
+[20:08] nanti ada kesempatan untuk kita secara
+[20:11] sistem Supertrader untuk membeli, maka
+[20:13] kita bisa membeli. Jadi trading-nya itu
+[20:15] adalah buy system.
+[20:18] Bukan di sini asal-asalan. Jadi kita
+[20:21] harus melihat namanya sistem
+[20:22] Supertrader-nya dan selengkapnya sistem
+[20:24] Supertrader ini akan kita bahas di acara
+[20:26] besok. Jadi Bapak Ibu semuanya agar
+[20:28] mendapatkan landasannya lebih dahulu.
+[20:30] Karena kalau di sini hanya sekadar buy
+[20:32] on support, kemudian jual di eh area
+[20:35] resistance semisal seperti itu, Bapak
+[20:36] Ibu semuanya tidak menentu menentukan
+[20:38] area stage-nya, area siklusnya itu juga
+[20:41] akan membuat Bapak Ibu semuanya ini
+[20:43] cenderung mengalami kebingungan. Jadi
+[20:45] harus eh urut mengenai sistem
+[20:47] Supertrader-nya, sistem trading-nya itu
+[20:49] juga harus diurutkan dan tidak hanya
+[20:51] mengetahui di mana kita beli, tapi
+[20:53] adalah bagaimana cara menentukan
+[20:55] nominalnya. Contoh di sini kalau kita
+[20:57] menentukan untuk area stop loss-nya di
+[20:59] 5%. Kira-kira kalau di nominalkan itu
+[21:02] berapa eh berapa nilai yang bisa saya
+[21:05] taruh di saham tersebut. Maka itu kita
+[21:07] juga akan ajarkan Bapak Ibu semuanya di
+[21:09] M-Trade. Contoh di sini
+[21:12] modal Bapak Ibu adalah 100 juta, oke.
+[21:15] Kemudian di sini dipecah
+[21:17] dalam 10 keranjang, 10 eh posisi atau di
+[21:21] sini ada 10 slot. Kemudian di sini Bapak
+[21:23] Ibu semuanya untuk per satu kali
+[21:25] trading-nya itu adalah 10%. Berarti satu
+[21:27] kali trading itu adalah 10 juta. Semisal
+[21:30] kalau di sini kita melihat ada kita ukur
+[21:32] resikonya jarak ke stop loss-nya ini
+[21:34] sekitar 5%. Maka
+[21:36] dari 10 juta itu tadi 5%-nya berapa?
+[21:39] Nah, di sini kita bisa hitung 5% dari
+[21:43] 10 juta itu kan berarti kan di 500 ribu.
+[21:46] Kira-kira siap tidak kalaupun nanti di
+[21:48] sini trading trading-annya itu terkena
+[21:50] [berdehem] pembatasan resiko 5%. Kalau
+[21:52] semisal tidak siap, maka bisa diturunkan
+[21:54] ke 500 eh dari ke 10 juta ke 5 juta.
+[21:57] Maka itu juga membuat dari eh nominal
+[22:00] dari jarak ke stop loss-nya itu juga
+[22:02] cenderung lebih kecil, tidak mencapai
+[22:04] 500 ribu. Jadi itu sangat detail juga.
+[22:06] Jadi itu juga merupakan bagian dari
+[22:09] sistem trading. Jadi trading itu tidak
+[22:11] hanya menentukan kapan kita bisa beli,
+[22:13] kemudian kapan kita bisa jual, tapi kita
+[22:15] harus tahu bagaimana kita menentukan
+[22:17] risk dan money management-nya. Karena
+[22:19] ada di sini saatnya kita ngegas, ada
+[22:21] saatnya di sini kita juga mulai ngerem.
+[22:22] Nah, seperti itu yang biasa kita bahas
+[22:25] setiap harinya di morning briefing dan
+[22:27] di day briefing. Ini untuk cuan.
+[22:29] Kemudian selanjutnya untuk IHSG
+[22:33] kalau Bapak Ibu semuanya perhatikan
+[22:34] untuk IHSG kita itu juga mulai ada
+[22:36] tanda-tanda perbaikan. Tanda-tanda
+[22:38] perbaikannya gimana Coach? Nah, di sini
+[22:39] juga sama.
+[22:41] Tanda-tanda perbaikannya adalah dari low
+[22:42] yang terbentuk di sini low-nya semakin
+[22:44] tinggi.
+[22:45] Oke, low-nya semakin tinggi.
+[22:48] Dari dua titik low di sini ini bisa kita
+[22:50] hubungkan namanya garis trend. Jadi
+[22:53] garis trend itu bisa membutuhkan dua
+[22:54] titik untuk kita tarik garis seperti
+[22:56] ini. Nah, Bapak Ibu semuanya pasti sudah
+[22:58] tahu Coach itu berarti garis uptrend
+[23:00] line. Jawabannya betul Bapak Ibu
+[23:01] semuanya ini adalah garis uptrendline.
+[23:03] Di mana garis uptrendline itu
+[23:05] menghubungkan dari titik low pertama dan
+[23:08] titik low kedua dihubungkan, ketemulah
+[23:10] garis berwarna merah di sini. Sehingga
+[23:12] kalau kita melihat dari pergerakan di
+[23:15] dari 9 Juni kemarin hingga posisi saat
+[23:17] ini, ini masih bertahan di atas garis
+[23:20] uptrendline-nya. Masih bertahan di
+[23:23] posisi pergerakan saat ini. Berarti
+[23:25] menunjukkan dari IHSG kita, ini juga
+[23:27] sudah mulai ada tanda-tanda perbaikan.
+[23:30] Dan itulah IHSG ini didorong oleh
+[23:33] beberapa saham.
+[23:35] Ada kalanya didorong oleh saham-saham
+[23:36] dari perbankan, ada kalanya itu didorong
+[23:39] oleh saham-saham komoditas dan juga ada
+[23:41] beberapa itu kondisi didorong oleh
+[23:43] saham-saham blue chip konglomerat. Jadi
+[23:45] setiap hari itu pasti akan ada namanya
+[23:47] rotasi atau mungkin dalam beberapa hari
+[23:49] itu pasti ada namanya rotasi sektoral.
+[23:51] Maka dari itu, di sini kalau kita
+[23:53] melihat dari perbankan, ini juga mulai
+[23:56] ada tanda-tanda penguatan [tertawa]
+[23:57] salah satunya BBCA. BBCA hari ini
+[24:00] menguat 0,78%. Dan kalau kita melihat
+[24:02] BBCA sejak tanggal di posisi
+[24:07] 19 Juni dan di beberapa waktu lalu di
+[24:10] sini masih cenderung mulai ada
+[24:11] pergerakan sideways. Bahkan juga sama,
+[24:13] low-nya ini juga semakin meningkat. Oke.
+[24:16] Low yang terjadi di sini, ini low-nya
+[24:17] semakin tinggi.
+[24:18] Nah, ini low-nya semakin tinggi. Berarti
+[24:20] juga menandakan dari BBCA sebelumnya
+[24:23] sempat terjadi penurunan di sini, ini
+[24:26] mulai ada perbaikan. Ini juga mendorong
+[24:27] dari pergerakan IHSG kita. Kemudian
+[24:29] BBRI.
+[24:31] BBRI hari ini mengalami penguatan 2,87%.
+[24:35] Artinya di sini BBRI-nya juga sudah
+[24:38] mulai jalan duluan nih, Bapak Ibu
+[24:40] semuanya. Mulai masuk ke dalam stage
+[24:41] kedua dan di sini kita sudah titip sedal
+[24:43] di tanggal 7 Agustus kemarin. Bagaimana
+[24:46] caranya? Pada waktu itu kita juga
+[24:47] melihat di sini namanya dari siklus,
+[24:50] kemudian siklus, kemudian dari trend dan
+[24:51] kita lihat secara real time market-nya
+[24:53] ada accumulation atau tidak. Nah, di
+[24:55] sini dari BBRI pada waktu itu ada
+[24:57] namanya entry by on breakout. Jadi,
+[25:00] tanggal 7 Agustus pada waktu itu kita
+[25:01] review buy on breakout untuk trading.
+[25:04] Tapi setelahnya di sini tugas kita
+[25:06] adalah membaca chart. Jadi, kita tidak
+[25:07] menebak harga harus besok setelah
+[25:10] tanggal 7 Agustus harus langsung naik di
+[25:11] 3310. Kita tidak seperti itu, Bapak Ibu
+[25:14] semuanya. Tapi kita berdasarkan melihat
+[25:16] dari apa yang chart sampaikan.
+[25:19] Setelahnya di sini mulai ada pergerakan
+[25:20] sideways.
+[25:21] Nah, kita sebagai traders adalah
+[25:23] merespon apa yang terjadi di dari
+[25:26] informasi yang disampaikan oleh chart.
+[25:28] Jadi, di sini sudah eh kalau kita
+[25:30] melihat dari pergerakan dari BBRI ini
+[25:32] masih bertahan di atas area 3080.
+[25:34] Berarti kalau masih berda- tahan di atas
+[25:37] area 3080 belum terkena pembatasan
+[25:40] resiko di 2960, maka action-nya apa?
+[25:42] Action-nya adalah masih bisa di-hold.
+[25:44] Seperti itu. Nah, cara penentuan trading
+[25:46] plan-nya ini juga cukup penting. Contoh
+[25:48] di sini kita review di 3080.
+[25:51] Kita sudah tentak- tentukan terlebih
+[25:53] dahulu untuk trading plan-nya. Di sini
+[25:55] trading plan-nya contoh di 2960 untuk
+[25:58] stop loss-nya. Maka
+[25:59] oke, ternyata di sini kita sudah peroleh
+[26:02] kurang lebih untuk eh dari trading plan
+[26:05] kita adalah 1:2. Artinya kalau kita
+[26:08] meresikokan 3,8%,
+[26:10] maka ketika nanti di sini kita melihat
+[26:14] ada san- adanya satu area resistan
+[26:16] sebagai area lampu kuning, maka kita
+[26:18] mendapatkan di 7,7%. Artinya di sini
+[26:22] profit-nya itu dua kali lipat
+[26:24] dibandingkan resikonya. Resikonya 3,8%,
+[26:27] maka keuntungannya adalah 3,7%
+[26:30] tu- eh 7,7% maksud saya. 7,7% berarti
+[26:33] itu adalah 1:2.
+[26:35] Jadi, kalau semisal di sini kena
+[26:37] stop loss-nya 3%, maka keuntungannya
+[26:39] adalah di 6%. Jadi, tinggal dikalikan
+[26:41] seperti itu saja. Dan ini kita juga akan
+[26:44] ajarkan di
+[26:45] webinar besok, Bapak Ibu semuanya,
+[26:47] mengenai trading plan. Jadi, trading
+[26:48] plan ini juga cukup penting. Dan untuk
+[26:51] penentuan stop loss itu ada beberapa.
+[26:53] Ada technical stop loss, ada juga dari
+[26:54] mathematical stop loss. Tapi di sini
+[26:56] kita juga akan bahas secara terpisah
+[26:58] agar Bapak Ibu semuanya di sini tidak eh
+[27:00] terlalu banyak informasi dan di sini
+[27:02] juga tidak kebingungan mengenai
+[27:04] bagaimana cara menentukan stop loss.
+[27:06] Yang pertama yang kita gunakan dari BBRI
+[27:08] ini, ini adalah technical stop loss.
+[27:10] Kemudian untuk mathematical stop loss,
+[27:11] kita akan bahas di kesempatan terpisah,
+[27:14] seperti itu. Jadi, trading plan itu
+[27:15] dibuat dari awal. Dan setelah dibuat,
+[27:18] itu juga kita melihat dari cara resiko
+[27:20] stop loss-nya itu seperti apa. Tapi
+[27:22] sebelum menentukan trading plan, kita
+[27:24] harus tahu sistemnya terlebih dahulu.
+[27:25] Jadi, sistem trading-nya seperti apa,
+[27:28] kemudian baru kita buat trading
+[27:29] plan-nya. Karena kalau trading plan itu
+[27:31] dibuat berdasarkan kalau secara
+[27:34] sistemnya itu sudah bilang oke, ini
+[27:36] menarik. Kalau ternyata tidak menarik,
+[27:37] maka kita tidak perlu membuat trading
+[27:39] plan karena kita tidak akan trading-kan.
+[27:41] Contoh adalah saham-saham yang mungkin
+[27:44] seperti halnya di sini ada CPIN. Nah,
+[27:47] CPIN di sini secara sistem kita, ini
+[27:50] posisinya terjadi break down. Kalau
+[27:52] terjadi break down, maka kita tidak
+[27:53] perlu membuat namanya trading plan
+[27:54] karena ini tidak menarik secara sistem
+[27:56] super trader-nya. Berbeda dengan
+[27:58] saham-saham yang tadi saya sebutkan
+[27:59] contoh di BBRI. BBRI ini menarik secara
+[28:02] sistem super trader karena terjadi break
+[28:03] out. Nah, tapi di sini kita perlu
+[28:05] melihat. Di sini kita harus setelahnya
+[28:07] itu membuat namanya trading plan.
+[28:09] Seperti itu, Bapak Ibu semuanya. Dan
+[28:11] juga jangan pernah takut namanya stop
+[28:13] loss karena di sini kinerja portofolio
+[28:15] Bapak Ibu semuanya itu tidak ditentukan
+[28:17] oleh satu kali transaksi, tapi
+[28:19] ditentukan oleh di sini usianya. Jadi,
+[28:21] di sini ada 1 tahun atau 2 tahun,
+[28:23] kemudian ada yang 3 tahun sampai 5
+[28:24] tahun. Jadi, jangan melihat dari satu
+[28:26] kali transaksi saja karena kalau satu
+[28:28] kali transaksi saja, itu akan membuat
+[28:30] Bapak Ibu semuanya di sini merasa
+[28:33] ada yang di sini nanti mengalami cuan,
+[28:35] akan langsung di sini eh greedy.
+[28:37] Kemudian di sini ketika terjadi terkena
+[28:39] pembatasan resiko, itu langsung takut
+[28:41] Bapak Ibu semuanya. Sehingga di situ
+[28:43] perlu saya sampaikan melihat kinerja
+[28:45] portofolio Bapak Ibu semuanya itu bisa
+[28:47] di-review kurang lebih di satu tahun
+[28:49] atau mungkin lebih dari satu tahun.
+[28:50] Jadi, jangan lihat dari satu kali
+[28:51] transaksi saja, ya. Oke, ini tadi untuk
+[28:54] BBRI. BBRI menguat 2,87% sehingga ini
+[28:57] juga membuat dari eh IHSG kita untuk per
+[29:00] hari ini menguat 0,37%. Kemudian untuk
+[29:02] BBNI seperti apa?
+[29:05] BBNI juga sama. BBNI, nah, di sini nih
+[29:07] saya spill satu nih, Bapak, Ibu semuanya
+[29:09] di mana tadi kita ada trading-an untuk
+[29:11] BBNI-nya juga.
+[29:13] Kita sudah buatkan di mana untuk secara
+[29:15] sistem super trader-nya, ini terjadi
+[29:17] break out dari level 3660. Dan kita
+[29:19] melihat di mana secara volume-nya di
+[29:21] sini, volume yang terjadi dari BBNI dari
+[29:24] periode Juni hingga sekarang, itu lebih
+[29:27] didominasi oleh volume-volume akumulasi.
+[29:29] Tapi coach, di periode 17 Juni ini
+[29:31] sempat ada volume merah. Tapi kalau kita
+[29:33] melihat pada akhirnya dari masa
+[29:35] sideways-nya diakhiri dengan break out,
+[29:37] berarti menandakan kekuatan dari buyer,
+[29:40] kekuatan dari bullish itu cenderung
+[29:41] lebih kuat dibandingkan dari kekuatan
+[29:43] bearish-nya. Ketika kita melihat di
+[29:46] tanggal 11 Agustus turun, ini turunnya
+[29:48] dengan volume kecil dan hari ini terjadi
+[29:50] break out. Terjadi break out, kemudian
+[29:52] ada entry reason untuk strategi buy on
+[29:54] break out, maka kita bisa
+[29:56] melakukan review buy on break out.
+[29:58] Kemudian kita setelahnya itu mengukur
+[30:01] juga menggunakan
+[30:03] trading plan. Contoh di sini kita akan
+[30:04] berikan namanya range review buy atau di
+[30:07] sini kita berikan untuk range harganya.
+[30:11] Jadi, di sini itu ada namanya untuk base
+[30:14] price-nya ya. Base price-nya itu kan di
+[30:15] 3660. Kemudian itu contoh di max buy-nya
+[30:18] itu di kisaran di 37, di sini 3750.
+[30:21] Sehingga di sini kita berikan range
+[30:23] untuk di Mtrade itu kita berikan risk
+[30:25] agar Bapak, Ibu semuanya itu bisa pilih
+[30:27] kira-kira mau titip sendal atau di sini
+[30:29] mau beli di harga berapa. Jadi, kita
+[30:31] berikan beberapa lantai. Contoh di sini
+[30:33] saya semisal beli di 3720. Kemudian
+[30:36] untuk jarak teknikal secara teknikal
+[30:38] stop loss-nya itu di 3540.
+[30:42] Oke, diukur nih, diukur di sini tadi
+[30:45] saya beli di 3720 kemudian untuk stop
+[30:48] loss-nya saya mau taruh di 3540 sesuai
+[30:50] dengan Mtrade. Berarti di sini untuk
+[30:52] letak resikonya di 4,8% karena di sini
+[30:55] batasan saya punya eh resiko adalah di
+[30:58] 5% berarti masih masuk secara profil
+[31:00] resiko saya. Berarti saya masih oke,
+[31:02] masih berani untuk membeli dari
+[31:04] BBNI-nya. Kemudian di sini area resisten
+[31:07] itu bukan sebagai area target kita tapi
+[31:08] sebagai area lampu kuning. Di sini kita
+[31:11] melihat untuk resisten terdekatnya di
+[31:12] 3980 kemudian saya coba set di sini di
+[31:15] 3980.
+[31:16] Kemudian di sini 3980 maka
+[31:20] bisa kita lihat kalau terkena pembatasan
+[31:23] pembatasan resiko itu di 4,8% kemudian
+[31:25] kalau terkena profit itu di 6,9% dengan
+[31:28] perbandingannya 1 banding 1,4. Kira-kira
+[31:31] siap atau tidak? Kalau dirasa di sini
+[31:33] saya siap maka di sini tinggal saya beli
+[31:35] untuk saham BBNI-nya. Jadi di sini kita
+[31:38] mengajarkan mengena mengenai bagaimana
+[31:40] cara mengatur dari risk management-nya
+[31:42] di awal. Kemudian kalau untuk nominalnya
+[31:44] gimana coach? Nominalnya tergantung
+[31:45] modal Bapak Ibu semuanya karena ada yang
+[31:47] modalnya 100 juta, ada modalnya 500
+[31:49] juta, ada modalnya juga 1 miliar. Setiap
+[31:52] modal itu pasti juga memiliki perbedaan
+[31:54] untuk resiko yang siap ditanggung secara
+[31:56] angka rupiahnya. Karena ada yang mungkin
+[31:58] siap rugi di 50 juta, mungkin ada yang
+[32:02] siap di 20 juta. Maka dari itu di sini
+[32:04] kita akan ajarkan bagaimana menghitung
+[32:07] nominal angka yang bisa kita masukkan di
+[32:10] saham yang kita review. Seperti itu, ya.
+[32:13] Oke. Kemudian saya akan masuk ke
+[32:15] pembahasan tadi mengenai
+[32:18] beberapa saham dari Kak Clarissa
+[32:20] mengenai GOTO ya. Jadi di mana dari
+[32:24] BEI itu ada kabar ya Bapak Ibu semuanya
+[32:27] untuk saham-saham yang di perdagangkan
+[32:30] di harga 50 ya, tidak hanya GOTO tapi di
+[32:33] saham-saham yang lain juga ada. Itu ada
+[32:35] ruang, ada potensi itu bisa
+[32:36] diperdagangkan sampai di level Rp 1.
+[32:38] Jadi, artinya yang selama ini mungkin
+[32:42] yang beredar di luaran sana, kalau sudah
+[32:44] sampai di saham saham sudah sampai 50,
+[32:46] maka sudah ada tidak ada lagi namanya
+[32:49] posisi di di paling bawah lagi. Tapi di
+[32:52] sini karena adanya kebijakan baru, maka
+[32:53] ada potensi
+[32:55] di sini saham-saham yang 50 ini juga
+[32:57] bisa bergerak ke Rp 1. Dan untuk satu
+[33:00] saham ini, ini juga eh kalau kita
+[33:02] melihat itu dikeluarkan dari indeks
+[33:04] MSCI. Jadi, sebaiknya kalau Bapak Ibu
+[33:07] semuanya sempat punya di harga atas,
+[33:08] kalau nantinya ada pantulan, ada
+[33:10] penguatan, sebaiknya bisa
+[33:11] dipertimbangkan untuk kurangi posisi
+[33:13] secara bertahap. Dan ini disclaimer ya,
+[33:15] Bapak Ibu semuanya, kita berdasarkan
+[33:17] dari pembacaan chart yang ada di sini.
+[33:19] Ya, ini untuk Goto-nya. Kemudian
+[33:21] selanjutnya tadi BRMS.
+[33:24] Tadi berkaitan dari dengan adanya emas,
+[33:26] emasnya menguat. Dan kemarin BRMS ini
+[33:29] juga terjadi penguatan. Nah, BRMS
+[33:31] kemarin itu breakout, Bapak Ibu
+[33:32] semuanya. Menguat 9,6% dan kita juga
+[33:35] sudah titip sendal. Seperti yang saya
+[33:36] sampaikan tadi, di sini kita tidak hanya
+[33:38] melihat mengenai satu saham breakout
+[33:40] atau satu saham memantul area support,
+[33:42] tapi kita melihat secara sistem.
+[33:44] Bagaimana secara sistemnya? Itu adalah
+[33:46] mengenai secara siklusnya, berada di
+[33:48] siklus 1, 2, 3 atau 4. Nah, siklus 1 itu
+[33:51] adalah siklus akumulasi. Di mana siklus
+[33:53] 1 itu biasanya ditandai dengan namanya
+[33:55] trend sideways.
+[33:57] Trend sideways itu adalah kondisi di
+[33:59] mana big wheel atau di sini eh big
+[34:03] money, itu sedang mengumpulkan barang.
+[34:05] Big money itu, itu adalah salah satu di
+[34:08] sini itu bisa kita melihat kelompok yang
+[34:10] punya uang besar atau mungkin juga nanti
+[34:11] institusi yang punya uang besar,
+[34:13] kemudian membeli saham tersebut. Karena
+[34:15] di sini eh mungkin nominal yang mereka
+[34:18] miliki cukup besar, maka akumulasinya
+[34:20] itu pelan-pelan.
+[34:21] Ketika terjadi penguatan, kemudian ada
+[34:24] di sini turun dalam jangka pendek, ini
+[34:26] dibeli lagi, naik lagi, kemudian di sini
+[34:28] juga bisa dibeli lagi. Nah, hal Hal bisa
+[34:30] dilihat dari mana? Ditergambar dari
+[34:32] namanya volume.
+[34:34] Kalau kita melihat
+[34:35] volume sejak tanggal 1 Juli di sini, itu
+[34:37] volume hijaunya semakin mendominasi. Ada
+[34:40] 1 Juli, ada di 14 Juli, 21 Juli,
+[34:43] kemudian setelahnya di sini juga sempat
+[34:46] ada terjadi penurunan, tapi penurunannya
+[34:48] itu dengan volume kecil. Volume merahnya
+[34:50] itu volume-volume merah kecil saja.
+[34:52] Kemudian di sini terjadi akumulasi lagi,
+[34:53] terjadi penguatan, akhirnya ini terjadi
+[34:55] breakout. Dan kita titik sinyalnya itu
+[34:58] di tanggal 12 Agustus karena secara
+[35:00] sistem Super Trader, ini terkonfirmasi
+[35:02] breakout. Kemudian tadi untuk pembahasan
+[35:05] mengenai price and volume, ya, saya coba
+[35:06] bahas sebentar. Harganya naik, di sini
+[35:09] juga volumenya ini konvergen.
+[35:10] Konvergennya adalah di sini harga dari
+[35:13] volumenya juga mengalami kenaikan. Maka
+[35:15] dari itu di sini menarik untuk BRMS
+[35:16] kemarin kita tradingkan. Semoga Bapak
+[35:18] Ibu semuanya yang
+[35:20] sudah punya barang emiten. Selanjutnya
+[35:22] untuk level support terdekatnya ada di
+[35:23] area 650,
+[35:26] ya. Itu dari Kak Amirol tadi bertanya
+[35:28] untuk BRMS-nya.
+[35:30] Oke. Kemudian selanjutnya tadi berbicara
+[35:33] mengenai DXY yang melemah. DXY yang
+[35:36] melemah berarti kan tadi kan kita sudah
+[35:38] belajar nih mengenai cara pembacaan dari
+[35:41] beberapa mata uang. Ada dari rupiah,
+[35:43] kemudian ada dari Eropa juga. Salah satu
+[35:45] yang diuntungkan adalah juga dari BTC
+[35:48] USD.
+[35:50] Di mana
+[35:51] BTC USD mungkin Bapak Ibu semuanya ada
+[35:53] yang sudah melihat di mana pergerakan
+[35:55] dari Bitcoin ini. Berarti Bitcoin
+[35:57] dibandingkan dolar, artinya Bitcoin-nya
+[35:59] ini menguat dibandingkan dolar karena
+[36:01] DXY-nya yang turun, berarti di sini
+[36:03] Bitcoin itu mengalami penguatan. Nah,
+[36:05] Bitcoin, ya, ini merupakan aset yang
+[36:08] cukup high risk, Bapak Ibu semuanya.
+[36:10] Jadi, di sini juga para pelaku pasar,
+[36:13] investor, itu juga boleh berburu namanya
+[36:16] beberapa aset-aset berisiko. Yaitu salah
+[36:18] satunya mungkin ada di Bitcoin dan juga
+[36:20] ada di komoditas. Karena apa? Karena
+[36:21] selain dari
+[36:23] adanya tadi alternatif dari untuk
+[36:26] trading dan investasi, mereka bisa mem
+[36:28] memerlukan adanya imbal hasil. Jadi di
+[36:31] sini mereka juga memburu untuk aset-aset
+[36:33] yang bisa memberikan nilai
+[36:36] yang mungkin bisa menyamai ataupun
+[36:38] melebihi dari yield obligasi Amerika
+[36:40] saat ini, ya. Di mana untuk dari
+[36:43] obligasi Amerika saat ini untuk
+[36:44] yield-nya itu di kisaran 4,7%
+[36:48] sehingga kalau semisal di sini untuk
+[36:50] aset-aset seperti stock market atau
+[36:53] mungkin seperti Bitcoin tadi bisa
+[36:54] memberikan
+[36:56] semisal ini percontohannya di eh 10% 8
+[36:58] sampai 9%, maka ketika di sini untuk
+[37:01] yield-nya itu di 4 4,7%, maka selisihnya
+[37:04] itu masih cenderung menarik
+[37:06] dari dari aset-aset yang tadi seperti
+[37:09] Bitcoin dan komoditas. Tapi ketika nanti
+[37:11] yield-nya mengalami kenaikan, contoh
+[37:13] yield-nya naik nih ke 5% dan spread atau
+[37:16] jarak selisih antara imbal hasil return
+[37:19] yang diberi diberikan oleh stock market
+[37:21] dan untuk obligasi itu cenderung mulai
+[37:23] eh di sini mulai mulai cenderung dekatan
+[37:26] atau di sini selisihnya tidak terlalu
+[37:27] jauh, maka investor atau para pelaku
+[37:29] pasar juga cenderung akan lebih memburu
+[37:32] aset yang cenderung low risk karena bisa
+[37:34] memberikan imbal hasil yang cenderung
+[37:36] bisa menyerupai dari aset-aset yang
+[37:39] eh berisiko tadi seperti stock market
+[37:41] dan juga salah satunya adalah dari
+[37:43] komoditas dan juga Bitcoin. Nah, Bitcoin
+[37:45] ini seperti apa? Kalau untuk Bitcoin di
+[37:47] sini
+[37:48] ini sudah mengalami penguatan beberapa
+[37:50] hari, Bapak Ibu semuanya. Jadi sudah
+[37:51] mulai 1 2 3 4 5, kenaikannya sudah cukup
+[37:54] vertikal. Kalau jawabannya kalau belum
+[37:56] punya, ini wait and see terlebih dahulu
+[37:58] saja untuk Bitcoin-nya. Karena waspadai
+[38:01] adanya aksi profit taking dalam jangka
+[38:03] pendek dan bisa dibayangkan, semisal nih
+[38:05] Bapak Ibu semuanya atau mungkin ada
+[38:07] trader di luaran sana tidak pas dapat di
+[38:10] tanggal 16 Agustus, tapi taruhlah misal
+[38:12] di sini mereka punya di harga
+[38:15] di 66.000
+[38:16] ya 66.000, kemudian terjadi penguatan
+[38:19] menguat di hari ketiga cuman 17%. Maka
+[38:23] secara secara
+[38:25] secara di sini dari posisi trader-nya
+[38:29] itu kan sudah mengalami namanya floating
+[38:30] profit. Maka mereka juga akan
+[38:32] merealisasikan profit terlebih dahulu
+[38:33] karena sudah 3 hari cuan 17%. Maka ini
+[38:36] cukup menarik sehingga mereka akan
+[38:38] namanya itu profit taking terlebih
+[38:40] dahulu. Jadi jawabannya kalau Bapak Ibu
+[38:42] semuanya belum punya untuk Bitcoin-nya,
+[38:44] maka jangan dikejar di harga atas. Tetap
+[38:46] perhatikan namanya sistem. Sistem itu
+[38:47] adalah yang menyelamatkan Bapak Ibu
+[38:49] semuanya. Demikian juga untuk namanya
+[38:51] risk dan money management itulah yang
+[38:53] membuat Bapak Ibu semuanya bisa bertahan
+[38:55] di market dan di segala kondisi market
+[38:57] apapun. Market naik, market turun Bapak
+[38:59] Ibu semuanya itu
+[39:00] bisa juga survive di market tersebut,
+[39:03] ya. Jadi ketika nanti ada belokan,
+[39:05] ketika marketnya mulai ada recovery,
+[39:07] Bapak Ibu semuanya sudah bisa mulai
+[39:09] trading dan itu juga menyelamatkan
+[39:10] portofolio Bapak Ibu semuanya. Jadi
+[39:12] sistem itu sangat penting sekali, ya.
+[39:14] Ini untuk Bitcoin sudah mengalami
+[39:16] penguatan beberapa waktu terakhir. Jadi
+[39:19] kalaupun nantinya di sini itu terjadi
+[39:22] namanya candle reversal itu menandakan
+[39:24] adanya aksi profit taking dalam jangka
+[39:25] pendek dan itu cukup normal saja untuk
+[39:28] Bitcoin-nya, ya. Oke, kemudian
+[39:31] selanjutnya saya mau bahas lagi
+[39:32] pertanyaan dari
+[39:35] eee berikutnya. Itu dari
+[39:40] Di sini tadi ada pertanyaan tadi BRMS
+[39:42] sudah saya bahas.
+[39:43] Kemudian ada pertanyaan kembali.
+[39:47] Sebentar.
+[39:49] Bentar Bapak Ibu semuanya saya coba baca
+[39:50] pertanyaannya di sini yang banyak
+[39:52] ditanyakan kira-kira apa nih setelahnya
+[39:53] tadi perbankan sudah saya bahas
+[39:54] perbankannya.
+[39:56] Kemudian tadi grup beberapa dari grup
+[39:58] Bakrie kemudian grup Barito juga sudah
+[40:00] saya bahas. Saya coba cek lagi
+[40:02] pertanyaan yang lain itu mengenai
+[40:06] Di sini
+[40:07] ada pertanyaan yang masuk. Kita coba cek
+[40:09] lagi. Nah, di sini nih ada pertanyaan
+[40:11] menarik juga nih. Mengenai pertanyaan
+[40:14] dari saham
+[40:18] Di sini coba ini bacanya apa nih? Saham
+[40:22] ada saham
+[40:24] di sini
+[40:26] itu adalah
+[40:28] saham grup Adaro. Oh ya, oke grup Adaro.
+[40:31] Grup Adaro itu ada beberapa Bapak Ibu
+[40:32] semuanya, ada ADMR dan ada ADRO. Kita
+[40:34] coba cek ya untuk beberapa sahamnya, itu
+[40:37] ada dari ADRO alam free. Di mana Mtrade
+[40:40] ini sudah cek top beberapa waktu lalu.
+[40:43] Untuk ADRO-nya, jadi di sini bisa dicek
+[40:44] juga di historikal kita. ADRO kita
+[40:47] sempat review di sini itu terakhir di
+[40:50] review-an tanggal 10 Juli. Apa yang
+[40:53] terjadi di tanggal 10 Juli? Tanggal 10
+[40:54] Juli kalau Bapak Ibu semuanya melihat
+[40:56] ini juga terjadi breakout. Oke.
+[40:59] Jadi di sini itu Mtrade menemani Bapak
+[41:02] Ibu semuanya. Nah, kalau secara
+[41:04] sistemnya, secara sistem super trader
+[41:05] ini menarik ada entry sistemnya, maka
+[41:08] kita akan review buy menggunakan
+[41:09] strategi buy on breakout. Seperti yang
+[41:11] saya sampaikan tadi, kita tidak melihat
+[41:13] dari breakout atau mungkin masuk ke area
+[41:15] support saja, tapi kita perhatikan
+[41:16] namanya sistem. Kemudian setelah kita
+[41:18] me-review, kita juga sampaikan di sini
+[41:20] untuk namanya jarak dari stop loss-nya
+[41:23] itu berapa persen. Nah, itu juga
+[41:24] ditentukan. Tapi sebelum Bapak Ibu
+[41:26] semuanya melihat dari trading tips kami,
+[41:28] kita akan edukasi Bapak Ibu semuanya
+[41:30] dari Mtrade Academy agar Bapak Ibu
+[41:32] semuanya selaras punya strategi dengan
+[41:34] kita ya. Ini untuk Adaro-nya, Adaro
+[41:37] ininya ini sudah masuk ke dalam stage
+[41:38] kedua, masuk dalam posisi uptrend dan
+[41:40] saat ini sedang membentuk namanya masa
+[41:42] konsolidasi kembali.
+[41:44] Jadi kalau saya gambarkan ini sedang
+[41:46] membentuk namanya masa konsolidasi atau
+[41:49] masa sideways. Apakah masa sideways itu
+[41:51] cukup penting? Masa sideways ini cukup
+[41:52] penting. Karena ini adalah pembentukan
+[41:56] di sini sedang adanya pertarungan bull
+[41:57] and bear. Kalau nantinya terjadi
+[41:58] breakout lagi, berarti menarik secara
+[42:01] sistem super trader, kita bisa beli eh
+[42:03] secara buy on breakout. Tapi kalaupun
+[42:05] ternyata
+[42:06] di sini dikasih harga diskon lagi dekat
+[42:09] dengan area support, maka kita bisa
+[42:11] menggunakan strategi namanya buy on
+[42:12] retracement, seperti itu. Ini untuk
+[42:14] ADRO, kemudian untuk ADMR juga sama.
+[42:17] ADMR beberapa waktu lalu di sini juga
+[42:20] mulai jalan. Nah, ini ADMR kita beberapa
+[42:22] waktu lalu juga sempat punya waktu di
+[42:23] sini. Saat ini juga tinggal nge-hold.
+[42:25] Karena secara sistem super trader ini
+[42:27] juga terjadi breakout tanggal 14
+[42:28] Agustus. Sama juga di sini kita menunggu
+[42:31] retracement-nya dan kita posisinya untuk
+[42:33] ADMR ini kita coba cek terlebih dahulu
+[42:35] untuk ADMR-nya. Kita masih nge-hold dan
+[42:37] cuan di 2%-an. Oke. Ini untuk ADMR.
+[42:41] Kemudian tadi untuk cuan
+[42:43] cuan yang kita review itu 23% sampai
+[42:45] 24%.
+[42:47] Oke. Ini untuk dari grupnya Adaro. Saya
+[42:50] cek lagi pertanyaan yang lain. Semoga
+[42:51] menjawab ya, Bapak Ibu semuanya. Di sini
+[42:54] untuk pertanyaannya kita coba cek lagi.
+[42:56] OASA dari Kak Selvi Elit.
+[42:58] OASA ini cenderung kita masih wait and
+[43:01] see terlebih dahulu. Kenapa? Karena OASA
+[43:03] ini secara sistem super trader-nya
+[43:05] fluktuasi harganya cukup tinggi.
+[43:07] Meskipun di sini memang ada pembentukan
+[43:08] sideways-nya, tapi di sini tidak
+[43:10] semuanya kita beli, Bapak Ibu semuanya.
+[43:12] Kita perhatikan namanya sisi likuiditas.
+[43:16] Jadi setelah dari sistem super trader,
+[43:17] kemudian tadi kita juga tambahkan
+[43:19] likuiditas, kemudian barulah kita buat
+[43:21] namanya trading plan. Kalau secara
+[43:23] likuiditasnya itu cenderung kurang oke,
+[43:24] bolong-bolong, mungkin di satu lantai
+[43:27] harganya hanya mungkin di 50 juta, maka
+[43:29] kita akan wait and see terlebih dahulu,
+[43:31] ya. Dan dalam jangka pendek untuk
+[43:33] OASA-nya ini masih ada potensi bergerak
+[43:35] sideways di area 310
+[43:37] hingga di area 370.
+[43:40] Kemudian dari Kak Bernadeta mengenai
+[43:41] ESA.
+[43:42] ESA di sini secara sistem super
+[43:44] trader-nya juga sama. Untuk ESA di sini
+[43:47] sedang mengalami retracement di area 605
+[43:49] yang diperoleh dari low 28 Juli.
+[43:52] Seperti itu, Bapak Ibu semuanya.
+[43:54] Kemudian untuk Kota dari Kak Rifki. Kita
+[43:56] bahas mengenai Kota, saham-saham BMS
+[43:58] Properti Indo. Kota ini juga fluktuasi
+[44:01] harganya cukup tinggi, terlihat dari
+[44:02] ekor-ekornya yang cukup panjang. Jadi
+[44:04] untuk Kota kita juga belum sarankan,
+[44:07] belum kita review di sini karena juga
+[44:10] di sini kita melihat fluktuasi yang
+[44:11] cukup tinggi ini cukup beresiko. Jadi
+[44:14] kita hindari terlebih dahulu saham-saham
+[44:16] yang modelannya seperti ini, ya.
+[44:18] Oke, ini disclaimer ya Bapak Ibu
+[44:20] semuanya.
+[44:22] Kemudian di sini mengenai saham Java.
+[44:26] Nah, saham Java ini hari tadi kita ada
+[44:28] review karena secara sistem super
+[44:30] trader-nya ini menarik. Dari Java ini
+[44:33] sedang namanya mengalami satu
+[44:35] retracement.
+[44:36] Sedang mengalami satu retracement dan
+[44:37] kita bisa tarik namanya satu garis.
+[44:40] Nah, kita hubungkan pas Bapak Ibu
+[44:42] semuanya. Posisinya dekat dengan area
+[44:43] garis berwarna merah, garis uptrend
+[44:45] line-nya sehingga untuk Java-nya tadi
+[44:47] kita ada review menggunakan strategi buy
+[44:50] on retracement. "Puts, kenapa kotakannya
+[44:52] berada di situ?" Nah, kita akan jawab di
+[44:54] Mtrade start besok Bapak Ibu semuanya.
+[44:55] Jadi bisa langsung saja join di di sini
+[44:58] itu di mtrade.id/mt.
+[45:00] Jadi bisa diketikkan Bapak Ibu semuanya
+[45:01] bisa langsung klik daftar sekarang nanti
+[45:03] akan di arahkan ke
+[45:06] ke WA admin kita, ya.
+[45:09] Di sini kita juga menggunakan strategi
+[45:11] namanya nawar Bapak Ibu semuanya. Nah,
+[45:13] nawarnya seperti apa? Kita akan bahas
+[45:15] besok, ya. Itu saja Bapak Ibu semuanya
+[45:18] mengenai pembahasan Mtrade Morning
+[45:20] Update sore kali ini. Jadi saya
+[45:21] simpulkan untuk mengenai dolarnya. Jadi
+[45:24] DXY kita mengalami DXY dari Amerika itu
+[45:27] mengalami penurunan dalam beberapa
+[45:29] sepekan terakhir karena yang pertama
+[45:32] adanya kekhawatiran utang Amerika yang
+[45:34] mencapai 40 triliun US dollar. Kemudian
+[45:36] yang kedua adalah ancaman dari Donald
+[45:38] Trump terhadap Iran. Jadi di sini kalau
+[45:40] kita melihat dari Donald Trump itu mulai
+[45:43] menggeser strateginya. Dari semula
+[45:45] perang militer itu
+[45:46] berubah menjadi perang ekonomi. Karena
+[45:48] apa? Karena kalau perang militer itu kan
+[45:50] membutuhkan namanya biaya yang cukup
+[45:52] besar.
+[45:53] Kalau biaya yang cukup besar, maka di
+[45:55] sini akan membebani namanya dari
+[45:58] anggaran Amerika.
+[46:00] Oke, ini akan membebani anggaran Amerika
+[46:03] sehingga di sini juga mungkin Trump juga
+[46:06] mulai mengalihkan strateginya itu
+[46:08] menggunakan adalah sanksi ekonomi. Kalau
+[46:10] sanksi ekonomi mungkin secara biayanya
+[46:12] itu jauh lebih rendah dibandingkan
+[46:13] dengan menggunakan senjata atau perang
+[46:16] secara militer. Kemudian selanjutnya
+[46:18] adalah yang poin ketiga. Poin ketiga
+[46:20] adalah mengenai rilis kinerja dari
+[46:22] Walmart. Walmart itu kemarin itu ada
+[46:25] rilis laporan kinerja Bapak Ibu semuanya
+[46:27] di mana untuk pertumbuhannya itu nilai
+[46:30] tidak
+[46:32] menyenangkan dari pasar dan dinilai
+[46:33] cenderung lebih melambat dibandingkan
+[46:35] tahun-tahun sebelumnya. Sehingga dari
+[46:38] Walmart juga menyampaikan di sini yang
+[46:40] terjadi itu kenapa kok penjualan kita
+[46:42] itu tidak terlalu eee terlalu menarik
+[46:46] atau di sini penjualannya tidak terlalu
+[46:47] signifikan karena adanya kenaikan harga
+[46:49] BBM. Yaitu [berdehem] adalah harga US
+[46:51] oil dan juga oil, harga energi yang
+[46:53] mengalami kenaikan di Amerika itu akan
+[46:54] berdampak juga ke masyarakat mengenai
+[46:56] harga bensin.
+[46:57] Sehingga itu juga membuat dari konsumsi
+[47:00] rumah tangga itu akan cenderung lebih
+[47:01] berhati-hati dalam mereka spending
+[47:03] uangnya untuk membelanjakan uangnya
+[47:05] lebih berfokus pada kebutuhan-kebutuhan
+[47:07] pokok yang mungkin adalah
+[47:08] kebutuhan-kebutuhan dasar. Itu sehingga
+[47:11] dengan adanya kombinasi tersebut itu
+[47:13] muncul adanya kekhawatiran mengenai
+[47:16] kesehatan fiskal di Amerika Serikat
+[47:18] sehingga mereka juga mulai memburu
+[47:19] namanya aset yang lebih aman, safe
+[47:21] heaven salah satunya adalah dari harga
+[47:23] emas. Salah satunya tadi adalah XAU/USD
+[47:26] itu untuk harganya dalam beberapa waktu
+[47:28] terakhir itu mengalami penguatan dan
+[47:30] berada dalam trend line-nya atau
+[47:32] bergerak dalam trend kenaikannya.
+[47:34] Sehingga kenaikan harga komoditas kalau
+[47:35] kita tarik ke bawah, kita langsung
+[47:37] kerucutkan ke Indonesia dampaknya apa?
+[47:39] Itu adalah yang pertama itu mengenai
+[47:41] saham-saham di Indonesia itu banyak
+[47:43] saham-saham komoditas dari metals, dari
+[47:45] emas itu ada dari Antam, BRMS, kemudian
+[47:48] juga ada dari Archi Besap dan juga ini
+[47:51] penguatan dari saham-saham dari
+[47:53] komoditas dari gold ini ini juga bisa
+[47:54] memicu
+[47:56] saham-saham dari metals yang lain itu
+[47:57] juga merespon positif. Contohnya ada
+[47:59] dari MBMA, PTKL, Harum dan juga
+[48:02] saham-saham yang lain. Maka dari itu,
+[48:04] kenaikan dari harga gold itu juga
+[48:06] menguntungkan dari kita posisi di sini
+[48:09] punya market di Indonesia karena kita
+[48:10] masih punya beberapa saham-saham di
+[48:12] sektor komoditas. Jadi garis besarnya
+[48:14] seperti itu Bapak Ibu semuanya,
+[48:15] dampaknya langsung ke saham-saham juga
+[48:17] dan juga mengenai nilai tukar rupiah
+[48:19] kita. Nilai tukar rupiah kita yang
+[48:21] menguat itu adalah didorong karena
+[48:22] DXY-nya yang melemah. Masih ada
+[48:24] tantangan yaitu adalah bagaimana cara
+[48:26] kita menjaga defisit APBN kita. Kalau
+[48:28] defisit kita masih di bawah 3%, harga
+[48:30] minyak juga mungkin di sini harapannya
+[48:33] terus lebih stabil dan juga eh investor
+[48:36] mulai melirik market di Indonesia, ini
+[48:37] juga bisa membuat nilai tukar rupiah
+[48:40] kita bisa mengalami penguatan. Jadi
+[48:41] harapannya di sini juga dari domestik
+[48:44] terus berbenah agar kita punya nilai
+[48:47] tukar rupiah semakin menguat dan juga di
+[48:49] sini ketika investor asing masuk ke
+[48:51] dalam Indonesia, itu juga menarik secara
+[48:53] iklim investasinya. Itu saja Bapak Ibu
+[48:55] semuanya mengenai Mtrade Morning Outlook
+[48:56] di sore kali ini. Terima kasih untuk
+[48:57] antusiasmenya buat Bapak Ibu semuanya
+[48:59] yang
+[49:00] ada di Instagram live dan juga ada di
+[49:03] YouTube live dan jangan lupa besok kita
+[49:05] ada acara Bapak Ibu semuanya bisa join.
+[49:07] Jangan lupa di jam 10.00 sampai jam
+[49:09] 12.00. Cara daftarnya mudah saja, itu
+[49:11] langsung saja ketikkan mtrade.id/mt,
+[49:14] ya. Di sini nanti langsung masuk ke
+[49:16] dalam landing page kita. Nah, maka Bapak
+[49:19] Ibu semuanya langsung klik daftar di
+[49:20] sini nanti bisa di arahkan ke
+[49:23] nomor admin, ya. Itu saja, terima kasih
+[49:25] dan salam profit. Dadah Bapak Ibu
+[49:27] semuanya, terima kasih.
+[49:36] Thank you Bapak Ibu semuanya.
+[49:59] Eh.

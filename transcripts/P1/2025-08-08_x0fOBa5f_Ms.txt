@@ -1,0 +1,1082 @@
+# Emtrademology: Rilis Daftar Saham Rebalancing MSCI ,Gimana Potensinya?
+# https://www.youtube.com/watch?v=x0fOBa5f_Ms
+# channel: Ellen May | published: 2025-08-08T10:23:00Z | influencer: Ellen May
+# transcript: auto (id), retrieved 2026-11-10
+
+[00:00] SPF. Oke, ada Kak Herni Firdaus, Kak
+[00:04] Maid Mubarak. Oke, ada, wih ada Kak
+[00:07] siapa nih? Kui
+[00:09] SNDR, ada Kak Musuh Sosial, mantap
+[00:11] namanya. Kemudian ada Kak Somingen,
+[00:14] halo, selamat sore Kak Somingen, ada Kak
+[00:17] Cindi Wijaya, Kak Issan. Halo, selamat
+[00:19] sore teman-teman semuanya. Jumpa lagi di
+[00:21] MTR Mologi di sore kali ini ya, di akhir
+[00:24] pekan di pekan kedua di bulan Agustus
+[00:28] ya. Oke, kemudian di teman-teman
+[00:30] YouTube, halo teman-teman YouTube juga
+[00:32] ada nih di sini yang sudah hadir
+[00:34] barengareng kita di YouTube streaming
+[00:35] kita ya dan juga ini ada teman-teman di
+[00:37] IG live kita juga ya. Saya mau sapa-sapa
+[00:40] terlebih dahulu nih ya Bapak Ibu semua
+[00:42] yang ada di IG live. Kemudian juga
+[00:44] sambil menunggu teman-teman yang lain
+[00:46] buat join lebih banyak lagi agar mereka
+[00:48] enggak ketinggalan banyak informasi
+[00:50] terlalu jauh. Jadi bisa nanti ee bisa
+[00:54] tetap e mengikuti sampai akhir nanti
+[00:56] juga ya. Oke, selamat sore Kak Ari
+[00:59] Bagus. Sore. Kemudian ada Kak Eldestro,
+[01:03] ada Kak Yamuna, Kak Acep Gunawan, ada
+[01:05] Kak Jimmy Darmawan, Kak Michael Suham
+[01:08] Hamdi ya. Oke. Oke. Tampaknya sudah
+[01:11] banyak yang bergabung dan di sini juga
+[01:13] ada Kak Yohana ya. Halo, Kak Yana,
+[01:15] selamat sore. Thank you ee sore hari ini
+[01:19] sudah join di MTMologi. E oke. Dan Bapak
+[01:22] Ibu semuanya, saya ingin ee ngasih ya e
+[01:25] sedikit ee disclaimer juga nantinya dan
+[01:29] kalau Bapak Ibu semuanya ingin lihat
+[01:30] chartnya itu bisa untuk e nanti beralih
+[01:33] ke YouTube streaming. Jadi atau nanti
+[01:34] bisa ambil dua device, satu di IG live,
+[01:37] satu juga di YouTube streaming kita di
+[01:39] YouTube nanti akan ada terlihat chartnya
+[01:42] juga ya. Oke, selamat sore juga Kak Roni
+[01:45] eh Kak Ronide, Kak Karima Ripin, ada Kak
+[01:48] Dita, Kak E Fikri ya, Kak Fikri. Halo,
+[01:51] Kak Fikri. Kemudian ada Kak Kak
+[01:54] Sigitnanik ya, selamat sore. Oke. Baik,
+[01:57] jika sudah ee banyak yang sudah
+[01:59] bergabung dan sudah siap semuanya, saya
+[02:02] disclimer terlebih dahulu bahwasanya MT
+[02:04] adalah layanan edukasi. Jadi setiap
+[02:05] saham yang nanti akan saya bahas ini
+[02:07] merupakan case study, bukan merupakan
+[02:09] perintah jual ataupun beli. Perlu
+[02:11] diingat di pasar saham ada sebuah risiko
+[02:12] dan ini menjadi tanggung jawab
+[02:14] masing-masing traders maupun investor.
+[02:16] Dan segala bentuk ee keputusan
+[02:17] pembelian, penjualan, maupun hold saham
+[02:19] juga kita kembalikan lagi ke Bapak, Ibu
+[02:22] semuanya ya. Oke, jika sudah saatnya
+[02:24] saya ingin share screen terlebih dahulu
+[02:26] mengenai chart yang akan saya gunakan.
+[02:29] Itu adalah yang pertama itu kita akan
+[02:32] bahas terlebih dahulu dari IHSG-nya
+[02:34] terlebih dahulu. kira-kira marketnya
+[02:35] hari ini itu seperti apa ya? Oke, Bapak,
+[02:39] Ibu semua yang di IG live yang mau lihat
+[02:41] chart-nya bisa nanti untuk lihatnya di
+[02:43] YouTube streaming atau buka YouTube
+[02:45] kita. Kita juga ada live streaming di
+[02:46] sana nanti bisa terlihat untuk chartnya
+[02:48] ya. Jadi kalau mau nonton chartnya ada
+[02:51] di YouTube streaming kita ya. Tak perlu
+[02:53] berlama-lama langsung kita gas ya Bapak
+[02:55] Ibu semuanya. Kalau nanti ada pertanyaan
+[02:57] juga bisa dituliskan di kolom Q&A di IG
+[02:59] Live. di sini ee bisa ditulis nanti
+[03:01] Q&A-nya apa agar saya tahu nanti
+[03:03] pertanyaan yang banyak ditanyakan apa.
+[03:05] Ya, juga demikian untuk teman-teman yang
+[03:07] di YouTube nanti bisa nanti tulis di
+[03:09] kolom live chat ya. Di live chat-nya
+[03:11] nanti akan dibantu tim juga untuk ee
+[03:13] mengumpulkan pertanyaan-pertanyaan dari
+[03:14] Bapak Ibu semuanya. Oke. Nah, yang
+[03:16] pertama Bapak, Ibu semuanya hari ini itu
+[03:19] ada rilis yaitu saham-saham yang sudah
+[03:23] ee potensi memasuki ke Morgan Stanley
+[03:25] yaitu MSCI. Dan kira-kira nanti kita
+[03:28] akan lihat seperti apa pergerakan dari
+[03:30] saham-saham yang ee masuk masuk dari
+[03:33] indeks MSCI, kemudian juga ee dari
+[03:36] keluar dari ee indeks MSCI itu nanti
+[03:39] pergerakan harga sahamnya seperti apa.
+[03:41] Nah, namun sebelumnya Bapak, Ibu
+[03:42] semuanya di sini kita akan mencermati
+[03:45] terlebih dahulu mengenai IHSG-nya di
+[03:47] mana untuk hari ini IHSG itu secara
+[03:50] opening dibuka gap up Bapak, Ibu
+[03:52] semuanya yaitu opening-nya itu di harga
+[03:55] 7.631. 1639.
+[03:57] Nah, sebelumnya di hari Kamis kemarin
+[03:59] itu ditutup di level 7.490.
+[04:02] Sehingga di sini sangat terlihat jelas
+[04:03] adanya opening gap up dari IASG. Dan
+[04:06] tadi ketika sepanjang sesi perdagangan
+[04:08] dari sesi 1, sesi du itu secara
+[04:11] persentase itu mulai mengalami
+[04:13] penurunan. Jadi di sini ceritanya tadi
+[04:15] di awal pagi hari untuk openingnya itu
+[04:17] dibuka gap didorong oleh saham-saham
+[04:19] Grup Barito. Karena juga di sini para
+[04:21] pelaku pasar merespon adanya beberapa
+[04:24] saham-saham dari Grup Barito ini masuk
+[04:26] ke dalam indeks MSCI. Sehingga itulah
+[04:29] yang membuat adanya ee sentimen tersebut
+[04:32] membuat saham-saham yang ada di grup
+[04:33] barito seperti PTRO cu opening-nya juga
+[04:37] dibuka kepenger
+[04:39] saham Pak PP ini atau ee Pak Pray Gopah
+[04:43] mengestu ini, ini memiliki bobot yang
+[04:44] cukup besar juga di IHSG kita. Nah,
+[04:48] sehingga ketika nantinya untuk hari ini
+[04:50] itu sepanjang perdagangan itu cenderung
+[04:53] relatif digerakkan oleh dari saham saham
+[04:55] di Grup Barito. Tapi ada satu saham yang
+[04:58] posisinya itu masih menghuni dari ee
+[05:02] indeks MSI yaitu di global standard
+[05:04] index list itu yaitu di SSA yang tadi
+[05:07] juga langsung opening-nya dibuka secara
+[05:09] arah ya. Nah, di sini untuk IC-nya kalau
+[05:12] kita mencermati itu secara pergerakan
+[05:14] tadi sudah saya jelaskan itu untuk
+[05:16] opening-nya dibuka gap up. Kalau kita
+[05:18] masuk ke dalam 15 menitnya ini sangat
+[05:20] terlihat sekali di mana di 15 menit awal
+[05:23] atau di jam 09.00 tepat ini dibukanya
+[05:25] tadi di area 7.639.
+[05:28] Kemudian seiring berjalannya waktu
+[05:29] mengalami penurunan secara persentase
+[05:31] untuk IHSG-nya. Kemudian di sini untuk
+[05:34] IHSG-nya diperdagangkan di posisi 7.521
+[05:38] 21 hingga posisinya di area 7.561.
+[05:42] Ini untuk IC-nya setelah dari opening
+[05:45] tadi di jam 09.00. Nah, di sini kita
+[05:47] bisa melihat untuk hasil akhirnya si
+[05:49] IHSG ini ditutup di level 7.53
+[05:53] sehingga masih ada potensi IHG-nya ini
+[05:56] bergerak setis terlebih dahulu di area
+[05:58] 7465 hingga area 7.646
+[06:02] untuk si ISG-nya. Nah, di mana tadi saya
+[06:04] sudah menyebutkan itu ada beberapa
+[06:07] saham-saham dari grup PAP PP itu secara
+[06:09] opening dibuka gap. Yang pertama itu
+[06:11] dari brand di mana untuk si brand di
+[06:14] sini kita bisa buka. Oke, di sini saya
+[06:17] akan buka chart-nya untuk brand kita
+[06:19] ambil di time frame 5 menit agar nanti
+[06:22] kita bisa lihat sama-sama tahu kira-kira
+[06:25] seperti apa sih tadi kejadiannya di jam
+[06:27] 09.00 dan pagi di hari Jumat ketika
+[06:29] adanya sentimen yaitu adanya ee
+[06:33] rebalancing yaitu dari MSCI. Kemudian
+[06:36] selain dari brand kemudian ada dari
+[06:37] Cuan. Oke, di sini saya akan buka
+[06:40] chart-nya untuk si Cuan dan time
+[06:42] frame-nya juga sama 5 menit dan yang
+[06:44] terakhir itu ada dari PTRO. Sebenarnya
+[06:46] masih bisa saya buka empat layer tapi
+[06:48] nanti terlalu kecil. Jadi saya cukup
+[06:50] buka ee tiga contoh saja untuk kita
+[06:52] melihat ee kira-kira di 5 menitnya atau
+[06:54] di intraday-nya seperti apa ya. Oke.
+[06:58] Nah, di sini kita bisa lihat, kita bisa
+[07:00] ee cermati bersama-sama di mana
+[07:03] modelannya itu sama Bapak, Ibu semuanya
+[07:05] untuk si Brand, si PTR, kemudian si cuan
+[07:08] di sini itu di 5 menitnya tadi itu
+[07:11] secara openingnya dibuka gap up. Nah,
+[07:13] sehingga di sini seperti yang saya
+[07:14] sampaikan tadi bahwasanya untuk ISG hari
+[07:17] ini itu secara kecenderungan lebih
+[07:20] didorong oleh dari grup Barinto. Nah,
+[07:22] ini bisa kita lihat tadi opening-nya
+[07:24] langsung dibuka GU up kemudian ditarik
+[07:26] turun di 5 menit atau di opening
+[07:29] awalnya. Demikian halnya di PTRU juga
+[07:31] sama di jam 09.00 tepat ya. Di jam 09.00
+[07:33] tepat di sini tadi openingnya dibuka up
+[07:36] juga kemudian mulai muncul ekor atas
+[07:38] kemudian ditarik turun untuk si cuannya.
+[07:41] Kemudian si PTRO di sebelah kanan di
+[07:43] sini paling kanan ini juga sama
+[07:45] modelannya. Ini tadi juga openingnya
+[07:47] dibuka di atas kemudian ditarik turun.
+[07:48] Sehingga kita bisa simpulkan dari ketiga
+[07:51] ee dari ketiga saham ini ternyata secara
+[07:53] pola pergerakannya itu sama.
+[07:55] Meskipun kalau kita melihat secara ee
+[07:59] sentimen ya tadi sentimen dari MSCI itu
+[08:02] dari beberapa saham Grup Barito itu yang
+[08:04] masuk ke indeks MSCI itu ada dari PTRO
+[08:08] di mana PTRO ini menghuni MSCI Small Cap
+[08:11] Index. Kemudian untuk MSI Global
+[08:14] Standards itu ada dua saham yaitu DSSA
+[08:17] dan Cuan. Nah, sehingga kita simpulkan
+[08:19] tadi di sini meskipun dua saham GR
+[08:21] Barito ini masuk ke MSI, ini juga
+[08:24] berimbas pada saham ee saham-saham Grup
+[08:26] Barito yang lain yaitu adanya si brand,
+[08:29] kemudian juga adanya si BRPT ya. Oke,
+[08:32] sehingga di sini kita bisa melihat juga
+[08:33] langsung aja kita masuk ke BRPT-nya
+[08:35] seperti apa.
+[08:37] Oke, di sini kita coba cek untuk si
+[08:39] BRPT-nya di 5 menit awalnya juga sama
+[08:42] tadi open-nya langsung dibuka gap up
+[08:43] kemudian juga ditarik turun sepanjang
+[08:46] atau setelah 5 menit sesudahnya yaitu di
+[08:48] BRPT. Kemudian kalau CDI gimana Coachs?
+[08:51] Nah, kalau CDI Bapak, Ibu semuanya kita
+[08:53] bisa melihat sendiri untuk si CDI ini
+[08:56] itu merupakan saham baru atau saham yang
+[08:59] baru listing. Dan kalau kita melihat di
+[09:00] intraday-nya tadi untuk CC CDI ini juga
+[09:03] sama tadi openingnya sempat dibuka
+[09:05] menguat di ee posisi tadi itu untuk si
+[09:08] opening-nya itu sempat di harga 1.700.
+[09:11] IEP-nya atau IEP dari si CDIA tadi ee di
+[09:14] awal pagi itu 1700, tapi setelahnya juga
+[09:17] malah terjadi penurunan si CDI-nya. Jadi
+[09:20] di sini juga ee berimbas pada si saham
+[09:23] CDI yang meskipun saham ini merupakan
+[09:25] saham baru dan ini merupakan saham yang
+[09:27] ee dalam kategori atau dalam satu grup
+[09:30] dengan PA PP e samsama Papa PP tadi.
+[09:33] sehingga sini tadi juga si CDIA itu
+[09:36] mengalami impact yang sama juga secara
+[09:38] opening dibuka kepup sehingga di sini
+[09:41] meskipun IHSG-nya secara candle berwarna
+[09:43] merah tapi secara persentase ini masih
+[09:46] berada di zona hijau atau menguat 0,58%.
+[09:50] Lalu gimana K tadi? kan si ee saham ada
+[09:54] satu saham tadi yang menghuni dari
+[09:56] standar indeks MSCI itu ada di si DSSA
+[09:59] di mana untuk si DSSA ini secara opennya
+[10:01] langsung itu terjadi arah 20% untuk si
+[10:04] DSSA-nya sehingga kalau mau dilan tadi
+[10:07] si ee saham yang menghuni di global
+[10:10] standard indeksnya MSI seperti DSSA ini
+[10:13] terjadi ara kemudian si cuan tadi secara
+[10:16] persentase menguat 7,19%
+[10:19] dan openingnya tadi dibuka gap untuk si
+[10:21] cuannya. Kemudian selain dari cuan,
+[10:23] kemudian ada yang keluar dari standard
+[10:25] indeks itu ada dari Adaro. Nah, di mana
+[10:28] untuk si Adaro di sini itu hari ini
+[10:30] terjadi
+[10:32] breakdown Bapak, Ibu semuanya untuk si
+[10:34] Adaroon-nya yaitu breakdown dari level
+[10:37] supportnya. Di sini kita bisa melihat
+[10:39] supportnya di area 1845.
+[10:41] Lalu selanjutnya untuk saham-saham yang
+[10:44] lain di small caps index itu kabarnya
+[10:46] seperti apa? Dan di sini itu ada dari
+[10:48] ADI. ADI itu di sini masuk ke small caps
+[10:51] indeksnya si MSCI dan posisinya tadi itu
+[10:55] juga dibuka gap up untuk ADI-nya. Dan di
+[10:58] sini untuk si ADI kalau kita melihat
+[10:59] secara tektikalnya itu sudah mulai dekat
+[11:01] dengan area resistancenya di 7.400
+[11:04] Sehingga di sini waspada terjadinya aksi
+[11:06] profit taging dalam jangka pendek dan
+[11:08] bisa jadi juga momentum ketika ADI ini
+[11:11] masuk ke MSI ada beberapa pelaku pasar
+[11:14] yang mulai merealisasikan profit ee yang
+[11:16] sudah dimiliki di saham ADI ini.
+[11:19] Kemudian untuk selain dari ADI itu yang
+[11:22] masuk ke small cap index itu ada dari
+[11:24] Adaro tadi sudah saya bahas Kepik PtrO
+[11:27] Ratu TAPG. Nah, kalau untuk si Kepik ini
+[11:29] KPIG di sini ini merupakan saham yang ee
+[11:34] grup MNC yaitu dari Kepik di sini. Dan
+[11:37] untuk si Kepik ini di sini sedikit ada
+[11:40] perbedaan di mana untuk si Kepik ini
+[11:42] meskipun masuk ke small cap indeksnya
+[11:44] dari si MSCI seperti yang saya
+[11:46] sampaikan. Jadi sentimen-sentimen
+[11:48] seperti MSCI seperti ini ini bisa
+[11:51] menjadi informasi tambahan saja. Tapi
+[11:53] untuk action-nya kita melakukan buy,
+[11:55] sell maupun hold itu kita memperhatikan
+[11:58] secara chart. Nah, di mana untuk si
+[12:00] Kepik di sini ini hari ini terjadi
+[12:02] penurunan 1,94%
+[12:04] meskipun secara sentimen tadi untuk si
+[12:06] Kepik ini masuk ke small cap indeksnya
+[12:08] si MSI sehingga di sini kita bisa
+[12:10] melihat bahwasanya para pelaku pasar
+[12:12] yang sudah punya barang di kepik ini ini
+[12:15] ee melakukan ASI profit taging meskipun
+[12:17] juga di beberapa hari lalu itu di
+[12:19] tanggal 5 Agustus terjadi penguatan
+[12:21] sebesar 24,29%
+[12:23] tapi kita bisa hitung Bapak Ibu semuanya
+[12:26] bayangkan kalau mungkin
+[12:28] di sini ini pelaku pasar sudah punya di
+[12:30] bawah harga 190 atau di bawah 189. Kalau
+[12:35] kita menggunakan infoline di sini kita
+[12:37] coba ambil di sini itu sudah posisinya
+[12:40] profit 30-an% sehingga di sini ada ee
+[12:43] potensi tadi itu para pelaku pasar
+[12:45] memanfaatkan sentimen yang terjadi ini
+[12:47] untuk melakukan aksi profit taking
+[12:49] sehingga di sini untuk action-nya kita
+[12:51] tidak berdasarkan sentimen tapi
+[12:53] menggunakan chart ya. Oke, selanjutnya
+[12:58] di sini
+[12:59] kita coba cek lagi. Tadi ada kepik, jadi
+[13:03] ke yang masuk ke small cap index itu ada
+[13:05] kepik. Terus ada PTRO, Ratu dan TAPG.
+[13:09] Nah, PTRO tadi sudah saya bahas. PTRO
+[13:12] tadi secara posisi, secara persentase
+[13:15] itu masih mengalami penguatan 9% tapi
+[13:18] secara warna candle itu berwarna merah.
+[13:21] Nah, perlu diingat untuk persentase itu
+[13:23] dihitung dari posisi harga sekarang itu
+[13:27] dihitung juga dengan closing di harga
+[13:30] sebelumnya. Contoh di sini kita
+[13:32] menggunakan infoline di mana untuk si
+[13:35] PTRO ini kemarin closing-nya di harga
+[13:37] 3440.
+[13:39] Sedangkan untuk hari ini closing-nya di
+[13:41] harga 3750. Sehingga di sini secara
+[13:44] persentase ini si PTRO masih mengalami
+[13:46] penguatan sebesar 9%. Sedangkan untuk si
+[13:49] warna candle-nya, si warna candle itu
+[13:51] dibentuk dari opening market sampai
+[13:54] closing market. Ya, jadi itulah yang
+[13:56] membedakan kenapa kok persentasenya
+[13:58] masih positif tapi warna candle-nya itu
+[14:01] masih cenderung berwarna merah. Nah,
+[14:03] reason-nya adalah di sini. Jadi,
+[14:05] persentase ini dihitung melibatkan
+[14:07] closing di harga sebelumnya. Sedangkan
+[14:10] untuk si candle-nya ini, ini dibuka dari
+[14:12] opening di sesi perdagangan di hari ini
+[14:15] aja ya. Itu yang membedakan kenapa
+[14:17] koperasinya positif. Kemudian secara
+[14:19] warna candle itu justru mengalami e
+[14:23] warna merah. Selanjutnya selain dari
+[14:25] PTRO ada ratu dan TAPG yang masuk ke
+[14:27] small cap indekscisi MSI. Siratu di sini
+[14:30] juga sama itu secara persentase itu
+[14:34] mengalami penguatan 5,43%
+[14:36] tapi secara warna candle ini juga
+[14:38] berwarna merah untuk si ratunya dan
+[14:40] opening-nya juga dibuka gap up sehingga
+[14:42] di sini tadi juga kita bisa melihat
+[14:44] untuk si ratu ini juga terjadi aksi
+[14:46] profit taging dan secara teknikal Bapak
+[14:49] Ibu semuanya kita bisa mencermati untuk
+[14:50] si Ratu di sini ada satu area resistance
+[14:53] yang belum bisa terbreakout di area 7850
+[14:56] dan ini sudah diuji selama tiga kali
+[14:58] sehingga ya untuk si Ratu di sini
+[15:00] posisinya ee kita wait andcat terlebih
+[15:02] dahulu untuk ratunya. Kemudian satu
+[15:05] saham lagi yang masuk ke small caps
+[15:07] index itu ada dari TAPG. Nah, untuk si
+[15:10] TAPG di sini juga sama modelnya tadi
+[15:12] untuk company-nya dibuka gap up tapi
+[15:15] mulai muncul ekor atas ini menandakan
+[15:17] adanya aksi profit taging dalam jangka
+[15:19] pendek untuk si TAPG-nya. Dan perlu
+[15:21] diingat juga untuk TAPG di sini nantinya
+[15:23] di hari Selasa tanggal 12 Agustus akan
+[15:25] ada momen XD dividen. Dan kalau kita
+[15:28] menghitung, kita ee proyeksikan yaitu
+[15:31] untuk dividen yield yang dibagikan kalau
+[15:33] kita mengacu di harga hari ini itu kita
+[15:36] bisa coba hitung ee Rp39
+[15:39] dibagi dengan 14.485
+[15:42] kemudian kita kalikan 100 itu dividen
+[15:44] yield-nya kisaran di 2,6% sehingga
+[15:47] ketika nanti memasuki momentum x dividen
+[15:50] itu ada fluktuasi harga untuk si
+[15:52] TAPG-nya ya. Kemudian Coach yang keluar
+[15:55] itu ada MBMA dan PNLF. Oke, untuk MBMA
+[15:59] saya bahas juga di mana MBMA ini keluar
+[16:02] dari small cap indeks CMSCI dan kita
+[16:04] bisa juga melihat
+[16:06] untuk si MBMA ini secara pergerakan
+[16:09] harga itu sudah patah dari garis up
+[16:11] trend line di garis merah ini. Sehingga
+[16:13] di sini untuk si MBMA ada potensi untuk
+[16:16] MBMA ini ee menguji support berikutnya
+[16:19] di area 376 untuk si MBMA-nya. sehingga
+[16:22] untuk si MBMA di sini kita juga masih
+[16:24] wait andc terlebih dahulu. Dan yang
+[16:26] terakhir itu untuk PNLF itu untuk si
+[16:29] PNLF ini tadi juga terjadi opening-nya
+[16:32] itu dibuka gap down untuk PNLF di mana
+[16:35] level support sebelumnya itu di area 252
+[16:37] tapi untuk opening hari ini itu di harga
+[16:39] 250 sehingga ini terjadi opening e
+[16:42] opening-nya gap down dan ini juga
+[16:44] mengindikasikan untuk si PNLF ini sudah
+[16:47] break down dari level di 252 sehingga
+[16:50] bisa saya simpulkan ya dari posisi untuk
+[16:53] si ee sentimen MSI ini saham-sahamnya
+[16:57] sudah saya bahas di awal tadi. Itu
+[16:59] beberapa saham yang masuk ke indeks MSCI
+[17:02] itu secara opening-nya dibuka gap up,
+[17:05] tapi secara candle-nya sampai di
+[17:07] penghujung sesi perdagangan itu itu
+[17:09] cenderung berwarna merah karena juga
+[17:12] adanya tadi aksi profit taking para
+[17:14] pelaku pasar yang ee dalam jangka pendek
+[17:17] mereka ingin melakukan TP terlebih
+[17:19] dahulu. Kemudian untuk beberapa saham
+[17:21] yang keluar dari indeks MSCI seperti
+[17:23] MBMA dan PNLF itu juga direspon
+[17:26] terjadinya tadi breakdown dari
+[17:28] uptrendline untuk MBMA kemudian untuk
+[17:30] PNLF breakdown dari level support-nya
+[17:32] dan itu tadi juga dibuka secara gap
+[17:34] down. Jadi beberapa saham yang keluar
+[17:36] dari MSCI itu dibuka gap down. Kemudian
+[17:39] beberapa saham yang masuk ke MSCI itu
+[17:40] pembukaannya secara gap up. Tapi perlu
+[17:43] saya tekankan kembali Bapak Ibu semuanya
+[17:45] untuk action ya untuk action untuk kita
+[17:48] mungkin hold jual atau melakukan
+[17:50] pembelian saham kita itu berdasarkan
+[17:52] dari teknikal. Kalau teknikalnya memang
+[17:55] ada reason untuk buy on breakout atau
+[17:57] breakout dari charge pattern, breakout
+[17:59] dari area resistance itu ada eh ada
+[18:02] potensi kita akan review buy on
+[18:03] breakout. Tapi kalau memang tidak ada
+[18:06] reason-nya untuk mungkin tidak ada
+[18:07] pantulan, tidak terjadi breakout, maka
+[18:10] Bapak, Ibu semuanya tidak perlu
+[18:12] terburu-buru untuk melakukan pembelian.
+[18:14] Jadi sentimen dari MSCI ini bisa kita ee
+[18:18] jadikan informasi dalam hati. Kita bisa
+[18:20] ee tambahkan saja jika nanti ee beberapa
+[18:23] saham-saham ini bisa menjadi perhatian.
+[18:25] Dan perlu diingat untuk si MSCI ini
+[18:28] nantinya kan efektifnya di kisaran
+[18:30] tanggal ee sebentar tadi untuk
+[18:33] kisarannya tanggal di 26-27 Agustus
+[18:35] untuk si MSCI ini. Jadi nantinya
+[18:39] biasanya sedikit ee saya jelaskan juga
+[18:42] untuk MSCI ini ee kenapa kok MSCI ini
+[18:45] cukup penting karena si MSI ini adalah
+[18:47] penyedia indeks global. Jadi ada
+[18:49] beberapa aset management manager
+[18:51] investasi yang benchmark-nya dari si MSI
+[18:53] ini mereka juga akan melakukan
+[18:55] rebalancing portofolio mereka. Nah, ini
+[18:58] nanti akan ada potensi itu effective
+[19:00] date-nya itu di kisaran
+[19:03] ee 27 Agustus. Berarti di H-1-nya atau
+[19:07] di tanggal 26-27 Agustus ini akan ada
+[19:10] fluktuasi market yang cukup tinggi. Nah,
+[19:13] ini juga terjadi di tahun sebelumnya di
+[19:16] tahun 2024 juga sama di mana pada waktu
+[19:18] itu untuk nilai transaksi di pasar IHSG
+[19:23] itu posisinya di kisaran 10 sampai 15
+[19:26] triliun. ketika memasuki MSI, memasuki
+[19:29] rebalancing MSI ini H-1 effective
+[19:32] date-nya itu menjadi 20 sampai 25
+[19:35] triliun di pasar atau di total semua
+[19:39] pasar direosiasi
+[19:41] semua menjadi 25 triliun. Nah, itu
+[19:43] kejadian di tahun 2024 yang lalu. Jadi,
+[19:46] ada nantinya potensi ee fluktuasi harga.
+[19:49] Kemudian juga nanti akan ada inflow
+[19:51] masuk ya di saham-saham yang ee mungkin
+[19:55] mungkin yang sudah memasuki di ee
+[19:57] indeks-indeks MS seperti global
+[19:59] standards index atau nanti juga small
+[20:01] caps. Tapi juga ini belum tentu ada
+[20:03] beberapa juga saham-saham yang masuk ke
+[20:06] ee indeks tersebut tapi justru mengalami
+[20:08] penururan. Nah, jadi ada beberapa
+[20:11] mungkin aksi dari aset manajemen yang
+[20:13] lain juga dia ketika mungkin sudah tahu
+[20:15] ada satu saham yang masuk ke MSCI index
+[20:18] mereka justru melakukan profit taking
+[20:20] juga ya di eh H-1 effective date dari si
+[20:24] MSCI ini. Jadi kita sebagai traders
+[20:26] retel senjata kita adalah eh di sini
+[20:28] kita menggunakan chart. Jadi segala
+[20:30] bentuk keputusan kita kita melihatnya
+[20:32] secara chart ya. Dan itu tadi itu
+[20:35] mengenai pembahasan dari MSI dan di
+[20:38] tahun 2024 ee lalu itu untuk nilai
+[20:41] transaksi marketnya itu mencapai 20
+[20:43] sampai 25 triliun. Jadi ee mungkin di
+[20:46] jam 15.50
+[20:48] itu contoh pada waktu itu ditutupnya
+[20:51] nilai transaksinya itu 10 atau 11
+[20:53] triliun. Bisa ketika 16.00 di jam 16.00
+[20:57] itu menjadi 20 triliun atau R5 triliun.
+[21:00] karena tadi ada beberapa rebalancing dan
+[21:03] ee aset-aset manajemen ini mulai juga
+[21:06] memburu saham-saham yang ee dilakukan
+[21:08] rebalansi portofolionya tadi ya. Oke,
+[21:11] sudah cukup jelas mantap. Sip. Kalau
+[21:14] sudah cukup jelas. Dan di sini ee sudah
+[21:17] saya sampaikan tadi jangka pendeknya
+[21:19] saham yang masuk indeks biasanya akan
+[21:20] mengalami kenaikan volume transaksi dan
+[21:22] potensi harga menjelang efektif date
+[21:24] karena ada penyesuaian portofolio global
+[21:26] dan MSCI ini merupakan indeks yang eh
+[21:29] menjadi benchmark aset management global
+[21:32] dan mereka akan melihat seperti apa
+[21:34] nanti ee ketika menjelang efektif
+[21:37] date-nya dari si MSCI ini. Selanjutnya
+[21:39] ee nanti selain dari MSCI kita juga akan
+[21:42] menanti dari Foodsi. Jadi di global itu
+[21:45] ada dua indeks yang eh biasanya
+[21:47] dijadikan benchmark itu selain dari MSCI
+[21:49] ada ada juga itu dari FUTS dan FUTS ini
+[21:52] nanti ee mungkin di pertengahan Agustus
+[21:54] juga nanti akan ada rilis-nya. Jadi kita
+[21:56] akan tunggu saja dari FUTS nanti seperti
+[21:59] apa dan kalau mungkin ee melihat dari
+[22:03] efective date antara si MSI dan FUTSI
+[22:06] itu lebih besar MSI di mana kalau MSCI
+[22:09] tadi pada di tahun 2024 itu kisarannya
+[22:12] untuk nilai transaksinya itu bisa di 20
+[22:14] sampai 25T. Kalau Foodsi dulu dulu itu
+[22:17] di 2024 itu bisa di kisaran 15 sampai
+[22:20] mungkin 181 triliunan kalau untuk si
+[22:23] foodshipip memang lebih kecil
+[22:24] dibandingkan si MSCI ya. Oke,
+[22:27] selanjutnya saya akan masuk lagi itu
+[22:30] untuk ee membahas pertanyaan Bapak Ibu
+[22:33] semuanya. Nah, jadi untuk hari ini itu
+[22:35] si IHSG-nya lebih ditopang oleh Sam-SAM
+[22:38] dari grup Barito. Dan tadi Samsam yang
+[22:41] masuk ke indeks MSI itu openingnya di
+[22:42] bawah gap up tapi secara warna k menjadi
+[22:44] merah karena adanya aksi profiting dalam
+[22:47] jangka pendek. Dan hari ini itu saham
+[22:49] yang bergerak aktif itu dari PP and
+[22:51] paper Bapak Ibu semuanya. Yang pertama
+[22:53] itu dari TKIM
+[22:55] di mana untuk si TKIM hari ini terjadi
+[22:57] breakout. Di sini untuk CKIM bisa kita
+[23:00] lihat bersama-sama kalau di chat-nya di
+[23:02] YouTube streaming kita itu untuk CKIM
+[23:04] breakout dari level 650 dan kita MT
+[23:07] sudah tektok berapa kali ini di TKIM
+[23:10] karena juga di sini untuk si TKIM-nya ee
+[23:13] kembali ada tanda-tanda ee keaktifan
+[23:15] untuk si TKIM dan untuk hari ini bisa
+[23:18] kita lihat volume di tanggal 8 Agustus
+[23:20] ini lebih tinggi dibandingkan
+[23:21] volume-volume sebelumnya sehingga hari
+[23:23] ini tadi juga kita ada review by on
+[23:25] breakout untuk TKIM-nya sehingga di sini
+[23:27] kalau mungkin Mungkin Bapak, Ibu
+[23:28] semuanya di eh IC live, di YouTube
+[23:31] streaming sudah punya TKIM di sini.
+[23:33] Untuk view-nya, TKIM ini dalam jangka
+[23:35] pendek berpotensi menguji ke area yang
+[23:38] terkat di area 7.400 untuk C TKIM-nya.
+[23:41] Lalu kalau kita mencermati juga untuk C
+[23:43] TKIM ini sudah mulai bergerak dalam
+[23:45] stage keduanya atau siklus
+[23:48] partisipasinya. Dan di sini sebelumnya
+[23:49] kenapa kok saya juga melihat untuk si
+[23:51] TKIM ini menarik? karena sudah mulai ada
+[23:54] eh low yang lebih tinggi atau ada
+[23:57] terbentuknya higher low sehingga di sini
+[23:59] mengindikasikan si TKIM mulai memasuki
+[24:01] dalam tren bullis-nya. Kemudian untuk
+[24:04] INKP gimana, Coach? Untuk si INKP ini
+[24:07] secara persentase itu juga terjadi
+[24:09] penguatan untuk INKP-nya menguat 8,11%.
+[24:13] Tapi untuk si INKP ini kita masih WNC
+[24:16] dulu karena apa? Untuk si INKP ini
+[24:20] posisinya dekat dengan area resis di
+[24:21] area 8.000. 1225
+[24:24] dan hari ini memang bergerak aktif juga
+[24:26] tapi kalau kita bandingkan dengan si
+[24:27] TKIM tadi itu lebih signifikan si TKIM
+[24:30] bisa kita compare jadi dua saja untuk si
+[24:34] INKP dan TKIM di sini biar kita lihat
+[24:36] kira-kira seperti apa sih ee
+[24:38] perbedaannya yang saya maksudkan itu
+[24:40] yang pertama dari sisi volume dan juga
+[24:42] dari sisi persentase
+[24:45] di sini itu untuk si TKIM bisa kita
+[24:47] lihat itu breakout-nya hari ini cukup
+[24:49] cakep sekali. Oke, saya coba ee di sini.
+[24:53] Nah, ini si TKIM-nya di sini itu menguat
+[24:56] 11,5%
+[24:59] hampir 12%. C INKP hari ini itu ee
+[25:03] menguat 8,11%.
+[25:05] Dan ini bisa terlihat juga untuk si
+[25:07] INKP-nya dekat dengan area resis. Dan di
+[25:09] sini untuk si TKIM-nya itu masih ada
+[25:12] upset dia menguji ke area resistance
+[25:13] yang saya maksudkan tadi. Sehingga di
+[25:15] sini untuk si TKIM kita titip sendalnya
+[25:17] di TKIM terlebih dahulu. Dan untuk
+[25:19] INKMP-nya kita masih weight and seat
+[25:21] terlebih dahulu. Seperti yang saya
+[25:22] sampaikan tadi, kalau memang tidak ada
+[25:24] entry reson-nya, dia tidak record dari
+[25:26] level resistance, lebih baik kita wait
+[25:28] and seat terlebih dahulu. Jangan
+[25:30] dipaksakan, ya. Oke, selanjutnya ee
+[25:35] di sini kita coba cek lagi. Ada yang
+[25:39] bertanya ee tadi sudah ada Excel. Nah,
+[25:42] Excel ada yang bertanya Excel. Oke, kita
+[25:44] coba bahas untuk Excel-nya di mana hari
+[25:46] ini kita juga ada review Excel Bapak,
+[25:48] Ibu semuanya. Karena Excel ini secara
+[25:51] siklus itu bergerak dalam siklus kedua,
+[25:54] siklus partisipasi. Di mana kalau siklus
+[25:56] partisipasi itu tren yang terjadi itu
+[25:58] adalah tren bullish. Nah, di sini si
+[26:01] Excel ini hari ini dia breakout dari
+[26:03] pola bullish continuation-nya untuk si
+[26:06] Excel-nya. Dan kita sebelumnya untuk di
+[26:09] beberapa waktu lalu kita juga ada review
+[26:11] di ee tanggal 15 Juli dan posisi saat
+[26:13] ini untuk si tanggal 15 Juli kita
+[26:16] tinggal holdold dan kita hari ini tadi
+[26:18] ada review on breakout untuk Excel-nya
+[26:21] dan di sini disclaimer on Bapak Ibu
+[26:23] semuanya
+[26:25] di sini tadi kita berikan review untuk
+[26:28] si Excel-nya itu di range 2530 hingga
+[26:31] 2640 untuk Excel karena secara teknikal
+[26:33] menarik sekali dia break out disertai
+[26:35] volume yang tinggi juga. Dan kalau kita
+[26:37] melihat secara press and volume untuk si
+[26:38] Excel ini dia juga press and volume-nya
+[26:41] ini convergen. Ketika harganya naik
+[26:43] volumen-ya ini juga naik volume di bawah
+[26:44] di sini naik kemudian terjadi
+[26:46] retracement volumenya juga mulai turun
+[26:48] melandai dan di sini ketika terjadi
+[26:50] breakout ini volumen-ya juga terjadi
+[26:53] penguatan di sini. Nah, inilah yang
+[26:55] disebut press and volume-nya convergen.
+[26:57] Dan materi press and volume convergen
+[26:59] ini, ini bisa Bapak, Ibu semuanya
+[27:01] pelajari di Mtrade Academy. Dan kalau
+[27:04] mungkin masih bingung, tenang aja, besok
+[27:06] ada acara kita ada acara itu MD start
+[27:10] yaitu super trader for stock and crypto.
+[27:13] Jadi ee materi super trader ini tidak
+[27:16] hanya untuk digunakan ee di saham-saham
+[27:18] Indonesia, tapi bisa digunakan untuk
+[27:20] instrumen lain, mau crypto atau mungkin
+[27:22] US ST itu bisa digunakan. Dan jangan
+[27:24] lupa acaranya itu di hari Minggu di jam
+[27:27] .00 sore. Jadi besok kalau Bapak, Ibu
+[27:29] semuanya, teman-teman di IG live di
+[27:31] YouTube streaming kalau besok ada waktu
+[27:33] free atau mungkin ternyata e enggak ada
+[27:35] agenda ke mana-mana di hari Minggu di
+[27:38] jam .00 sore bisa join MT start bareng
+[27:40] kita. kita akan bahas mengenai ee
+[27:43] strategi yang saya sampaikan di sini.
+[27:45] Karena kalau di MT Teknologi ini
+[27:46] waktunya sangat terbatas, jadi saya
+[27:48] langsung melakukan update market aja ya
+[27:51] di jam .00 sore bisa dicatat. Kalau
+[27:52] masih bingung daftarnya ke mana bisa
+[27:55] nanti DM ke ee Instagram kita di Mtrade
+[27:58] atau nanti juga bisa daftarin di
+[28:00] mtrad.id/yt
+[28:02] untuk ee acara besok di jam .00 sore ya.
+[28:05] Oke, selanjutnya saya coba mau cek
+[28:08] terlebih dahulu di sini untuk
+[28:09] teman-teman di IG live ada yang pertama
+[28:12] dari Kak Denjo Julan eh bertanya, "Metko
+[28:16] Esa Antam, Coach?" Oke, saya akan bahas,
+[28:18] Kak untuk Metco Esa Antamnya dari Kak
+[28:21] Denju Ju Chulen. Oke, untuk Metco di
+[28:25] sini saya akan cek terlebih dahulu. Kita
+[28:27] chart-nya bisa dilihat di YouTube
+[28:29] streaming ya. Di sini untuk simetnya
+[28:32] kita coba cek di sini chartnya sangat
+[28:35] terlihat. Nah, untuk sico di sini itu
+[28:38] sebelumnya breakdown level support. Oke,
+[28:40] saya coba gambar ulang lagi.
+[28:43] Di sini dia sebelumnya breakdown dari
+[28:45] level support di area 1230.
+[28:48] Tapi Coach di hari kemarin, di hari
+[28:50] Kamis kemarin itu ada ee candle warnanya
+[28:54] hijau, volumenya juga oke, memuat 5%
+[28:57] lagi. Nah, kalau sebelumnya ini terjadi
+[29:00] breakdown, kemudian ada candle berwarna
+[29:02] hijau seperti ini, Bapak, Ibu semuanya
+[29:04] jangan terburu-buru untuk entry. Karena
+[29:07] apa? Karena sebelumnya ini terjadi
+[29:08] breakdown, maka candle yang seperti ini
+[29:11] ini masih ada potensi dia terjadi
+[29:13] penurunan atau itu sifatnya kalau kita
+[29:16] nyebut itu tchtikal rebond saja,
+[29:18] pantulan sementara. Jadi pantulan
+[29:20] sementara itu artinya ketika di sini
+[29:23] sudah terjadi breakdown kemudian terjadi
+[29:25] kenaikan sementara ada potensi nanti
+[29:27] melanjutkan penurunan lebih lagi.
+[29:30] Sehingga untuk si MECO ini untuk upset
+[29:32] selanjutnya atau downset-nya maksud saya
+[29:35] untuk si Metco ini berpotensi menguji ke
+[29:37] area support berikutnya di area 1095
+[29:40] sehingga kalau Kak Dejo Julen tadi punya
+[29:43] saham MECO maka bisa kurangi muatan
+[29:45] secara bertahap terlebih dahulu untuk
+[29:47] Metcoya.
+[29:49] Kemudian untuk Antam seperti apa? Nah,
+[29:51] untuk Antam saya akan bahas di mana
+[29:53] untuk Antam di sini.
+[29:55] Oke, di sini untuk Antam itu posisinya
+[29:59] masih relatif bergerak setwis di atas
+[30:01] untuk Antamnya dan hari ini itu untuk
+[30:04] Antam terjadi penurunan 1,90%.
+[30:06] Nah, kalau kita melihat ya kemarin itu
+[30:09] Antamnya Coach kemarin Antamnya itu ee
+[30:12] terjadi breakout dari garis warna
+[30:13] merahnya yang ee Coach Gambar. Nah, di
+[30:16] sini saya coba ee hapus lagi gambarnya
+[30:18] di sini.
+[30:20] Nah, meskipun di sini terjadi breakout
+[30:22] Bapak Ibu semuanya di tanggal 7 Agustus,
+[30:24] tapi kita bisa melihat posisinya itu
+[30:26] ternyata dia tertahan area resis di 3250
+[30:29] sehingga kemarin kita antem masih wed
+[30:31] terlebih dahulu dan bahkan hari ini
+[30:34] untuk Antamnya malah terjadi penurunan
+[30:35] sebesar 1,90%
+[30:37] sehingga view-nya untuk Antam ini masih
+[30:40] ada potensi nanti dia bergerak saya
+[30:42] terlebih dahulu di area 2850 hingga area
+[30:44] 3250 sehingga untuk Antam kita juga
+[30:47] masih wed terlebih dahulu dahulu ya.
+[30:50] Oke, semoga menjawab Kak Denju Culan.
+[30:53] Kemudian Kak Balai Sembiring Java Bumi
+[30:56] gimana, Coach? Oke, Java saya akan bahas
+[30:58] untuk Javanya
+[31:04] di mana untuk si Java di sini ini
+[31:08] secara posisi ini sedang setbis-nya itu
+[31:10] di area bisa kita lihat untuk si Java
+[31:12] ini setbis-nya di area 1575.
+[31:16] dia area 1725 untuk si Javanya. Oke,
+[31:20] putus-putus Coach. Oke, saya coba ulang
+[31:23] untuk si Jaf ini ini posisinya masih
+[31:25] bergerak servis di area 1575 hingga 1725
+[31:29] sehingga untuk Java saat ini kita masih
+[31:32] white and terlebih dahulu. Kemudian
+[31:34] bumi. Oke,
+[31:37] kita coba bahas buminya di sini. bumi
+[31:40] hari ini itu posisinya masih ee di dekat
+[31:43] area retracementnya di area 110 sehingga
+[31:47] untuk si bumi di sini itu juga masih ada
+[31:49] pergerakan servis jadi kita masih wc
+[31:51] terlebih dahulu untuk buminya juga
+[31:54] kemudian dari PTRO sudah saya bahas, Kak
+[31:57] eh untuk PTRO-nya. Kemudian dari Kak Yen
+[32:00] untuk MBMA tadi saya sudah bahas di awal
+[32:03] MBMA itu secara kesimpulan dia breakdown
+[32:04] dari uptrend line. Kemudian saya coba
+[32:06] langsung ke saham yang lain dari Kak eh
+[32:10] Yi itu saham ARM BRMS mungkin ya, bukan
+[32:14] ARMS dari Kak YCEN. Mungkin untuk BRMS
+[32:18] saya akan sedikit bahas untuk BRMS.
+[32:20] Kalau untuk BRMS ini juga sama, dia
+[32:22] posisinya masih cenderung bergerak
+[32:24] setwis, yaitu untuk area setwisnya di
+[32:27] kisaran area 420 hingga area 474.
+[32:30] Sehingga untuk si BRMS ini kita masih
+[32:33] wcat terlebih dahulu juga ya, Kak Yen
+[32:36] ya. Oke, dari I live sudah saya kemudian
+[32:39] masuk ke YouTube streaming yang sudah
+[32:41] dikumpulkan pertanyaannya. Di sini
+[32:45] ada Kak Jonathan Pramana. Pani, gimana,
+[32:47] Coach? Oke, Pani ini merupakan saham
+[32:50] yang ee juga berikan memberikan cuan
+[32:53] buat kita juga untuk si panik ini. Dan
+[32:55] di sini untuk si paninnya itu cenderung
+[32:57] bergerak setwis aja untuk pani itu di
+[32:59] area 14.150 hingga area 16.700 untuk
+[33:04] paninya. Sehingga untuk pani ini kita
+[33:06] masih wc terlebih dahulu juga untuk
+[33:08] pani. Selanjutnya selain dari Kak
+[33:10] Jonatan Pramak dari Kak Andi Pranoto
+[33:13] join nah koin. Oke koin CDI ini
+[33:16] merupakan saham-saham yang baru. Nah
+[33:19] siin ini atau si koin-koin ini ee kalau
+[33:22] kita bahas ya ini merupakan saham baru
+[33:24] sehingga memang secara teknikalnya belum
+[33:26] ee terlihat terlalu sempurna
+[33:28] pergerakannya. Tapi kalau kita
+[33:29] menggunakan intraday-nya si koin ini
+[33:32] kita juga menggunakan 15 menit.
+[33:35] itu cukup volatil juga untuk hari ini.
+[33:38] Di mana siin ini tadi sempat itu di jam
+[33:41] 09.00 sempat ada opening gap up juga
+[33:43] kemudian ditarik turun untuk si coin
+[33:45] hingga penutupannya di area 1600. Nah,
+[33:48] kalau mungkin Bapak, Ibu semuanya tanya
+[33:50] kepada saya untuk saham-saham IPO
+[33:51] seperti ini, kalau Bapak, Ibu semuanya
+[33:53] sudah punya seperti CDI dan Coin ini
+[33:57] kalau mungkin posisinya Bapak, Ibu
+[33:58] sekalian sudah cukup, sudah cukup dengan
+[34:01] posisi profit yang didapatkan, maka bisa
+[34:03] untuk melakukan aksi profit taging. Nah,
+[34:05] aksi profit taging-nya ini juga bisa
+[34:07] dalam ee dua opsi. Yang pertama itu bisa
+[34:10] sepenuhnya di profit taking atau mungkin
+[34:13] sebagian. Contoh kalau CDI, CDI itu kan
+[34:16] ee beberapa ee orang ini pasti punyanya
+[34:19] cuma 10 lot ataupun penjatahannya cuma
+[34:21] dapatnya 10 lot. Ini sebagai misal
+[34:23] karena banyak e secara umum itu hanya
+[34:25] mendapatkan 10 lot di CDI. Maka kalau
+[34:28] mungkin di sini Bapak, Ibu semuanya
+[34:30] ingin melakukan profiting, maka bisa 5
+[34:33] lotnya profit taking terlebih dahulu.
+[34:35] Kemudian liad-nya bisa di-hold terlebih
+[34:37] dahulu, tapi mesti siap dengan fluktuasi
+[34:39] harganya. Jadi ketika nanti ee oke deh
+[34:42] yang penting saya modalnya sudah balik
+[34:44] dulu. Jadi kalau modalnya Rp10.000 itu
+[34:47] bisa ee balik dulu, diamankan dulu.
+[34:50] Kemudian lima lotnya yang tadi itu kan
+[34:53] posisinya tinggal profit Bapak, Ibu
+[34:54] semuanya. Sehingga ee ketika nanti
+[34:56] mungkin terjadi penurunan lagi, Bapak,
+[34:58] Ibu semuanya masih tenang-tenang saja
+[35:00] karena sudah mengamankan profit
+[35:02] sebagian, modalnya juga sudah diambil
+[35:03] dan 5 lot yang sisanya tadi itu adalah
+[35:06] profit dari Bapak Ibu semuanya. Jadi ee
+[35:08] tetap Bapak Ibu semuanya hargai kata
+[35:11] cukup. Kalau memang mungkin dirasa sudah
+[35:13] cukup untuk profitnya maka bisa profit
+[35:15] taging itu enggak masalah. Jadi banyak
+[35:17] sekali juga tadi beberapa pertanyaan ee
+[35:20] di saham-sahamp kira-kira gimana ya
+[35:22] Coach? Ee kalau saya profit taking nanti
+[35:24] naik lagi nanti sayang dong tapi kalau
+[35:26] turun juga profitnya nanti turun. Saya
+[35:28] juga aduh bingung juga. Nah maka dari
+[35:30] itu opsinya ada namanya opsi self. Dan
+[35:33] pastikan Bapak Ibu semuanya ee hargai
+[35:35] adanya kata secukupnya atau mungkin
+[35:37] kalau mungkin sudah saya sudah cukup ee
+[35:39] buat Bapak Ibu semuanya itu maka bisa
+[35:42] profiting terlebih dahulu ya dan segala
+[35:44] konsekuensi itu juga Bapak Ibu semuanya
+[35:46] bisa untuk ee terima. N jadi kalau
+[35:48] mungkin nanti kalau naik ya mungkin bisa
+[35:50] bersyukur turun juga Bapak Ibu semuanya
+[35:52] tinggal tadi kan masih ada ee yang diold
+[35:54] itu cuma profitnya aja ya itu Kak Andi
+[35:58] ee Pranokah. Kemudian selanjutnya
+[36:02] kita coba cek lagi ee mengenai SSI. Oke
+[36:07] SSI saya akan bahas untuk si SSIA-nya di
+[36:10] sini. Untuk si SSIA itu masih terjadi
+[36:13] retracement aja untuk si SSI-nya itu
+[36:16] dekat di area 2420 untuk SSI. Bahkan
+[36:19] kalau kita tarik dengan Fibonacci
+[36:21] retracement, jadi Fibonacci retracement
+[36:23] ini bisa kita gunakan ketika nanti
+[36:24] harganya sudah vertikal seperti si SSIA
+[36:26] ini. Ini bertepatan di area 0,5 ya.
+[36:30] Untuk si SSIA-nya ini bertepatan di
+[36:32] Fibonacci retracement di 0,5. Sehingga
+[36:34] di sini untuk SSIA ee posisinya kalau
+[36:37] sudah punya ee mungkin barang entrate
+[36:39] tinggal nghold aja untuk SSI-nya karena
+[36:41] masih berada dekat dengan area
+[36:43] retracement-nya. Ya, itu juga tadi
+[36:45] menjawab mengenai ee saham Koin dan CDI,
+[36:48] saham-saham yang baru hype untuk IDO-nya
+[36:51] itu menjawab dari pertanyaan Kak Duta
+[36:53] tank ya. Oke, kemudian Kak Alvin Effendi
+[36:57] Cuan sudah saya bahas itu untuk cuannya
+[37:00] sudah saya bahas dan saya coba lagi
+[37:02] masuk ke IG live di sini coba pertanyaan
+[37:05] tadi ada pertanyaan apa lagi yang perlu
+[37:08] saya bahas?
+[37:10] Oke, di sini tadi
+[37:13] eh Kak Yenling Fang Pani tadi sudah saya
+[37:17] bahas Kak Yenling jadi kalau ketinggalan
+[37:18] nanti bisa lihat recording-nya aja.
+[37:20] Kemudian ada fore, ada MTEK, ada Wii,
+[37:24] SSIA, CDI. Nah, kebetulan SSIA CDI juga
+[37:27] sudah saya bahas. Saya masuk ke Forex,
+[37:29] MTEG dan Wii saja, Kak Yen Link Fang ya.
+[37:32] Untuk fore ya di sini untuk Fore ini
+[37:36] merupakan ee saham yang secara
+[37:39] likuiditas itu cukup kecil atau
+[37:41] likuiditasnya itu gampang dicabut-cabut.
+[37:43] Dan ini juga sudah saya bahas kemarin,
+[37:46] sudah saya tulis juga untuk Kak Yen
+[37:47] Lingfang di mana untuk si Fore ini di
+[37:50] hari kemarin saya sudah menyebutkan
+[37:51] bahwasanya ada potensi menguji ke area
+[37:54] support di 560 itu di morning briefing
+[37:56] atau mungkin juga di debriefing kemarin
+[37:58] sudah saya bahas. Dan di sini untuk si
+[37:59] fore-nya hari ini itu sangat tepat
+[38:01] sekali dia ee menguji ke area support di
+[38:05] 560. sehingga untuk si Fore ini kenapa
+[38:07] kok kemarin saya statement-nya itu
+[38:09] menguji level support karena sebelumnya
+[38:11] dia juga sudah breakdown dari up
+[38:13] trendlinya sehingga untuk si ini ee
+[38:16] masih ada potensi ee lawan melanjutkan
+[38:18] penurunan bahkan kalau besok hari Senin
+[38:21] itu terjadi breakdown area 560 ini
+[38:24] sebagai area saat ini terjadi breakdown
+[38:26] maka masih ada potensi nanti akan
+[38:28] melakukan penurunan ke area 525 yang
+[38:30] diperoleh dari Wibonacci retracement-nya
+[38:33] kemudian MTEK. Nah, untuk grup MTEK itu
+[38:36] ee di menjelang sore hari itu terjadi
+[38:40] penguatan Bapak, Ibu semuanya. Di mana
+[38:41] untuk si MTEK sendiri ini menguat 9,32%.
+[38:45] Kita bisa saksikan bersama-sama itu di 5
+[38:47] menit di chart 5 menit itu terlihat
+[38:50] sekali di jam 15.30 seperti yang saya
+[38:52] sampaikan di akhir-akhir menjelang sesi
+[38:55] perdagangan berakhir itu mulai terjadi
+[38:57] penguatan. MTEK buka SMA itu juga sama
+[39:00] tadi terjadi penguatan di 15.30 30 ya.
+[39:04] Di mana untuk si MT ini ini tadi juga
+[39:06] bisa kita lihat untuk si MTEK ini ada
+[39:08] dua candle terjadi penguatan dan di
+[39:10] akhir ee sesi perdagangan menguat 9,32%
+[39:14] sehingga kalau mungkin Kak Yen Lif sudah
+[39:15] punya B Mrade maka tinggal ng-hold aja
+[39:18] untuk MTEK-nya. Kemudian selain dari
+[39:20] MTEK tadi seperti yang saya janjikan itu
+[39:22] SCMA dan Bukalapak di mana kita juga
+[39:25] akan masuk ke 5 menit langsung to the
+[39:27] point saja saya itu untuk si SMA-nya.
+[39:31] Nah,
+[39:33] ini terlihat jelas untuk 5 menitnya itu
+[39:35] di kisaran 1520 terjadi penguatan 3,51%.
+[39:40] Kalau si MTEK tadi 1530, kalau si SMA
+[39:42] ini 1520. Jadi untuk SMA ini juga hari
+[39:45] ini ee ditutup menguat 3,51%.
+[39:48] Kemudian untuk si buka lapak, buka lapak
+[39:51] ini juga sama itu secara persentase kita
+[39:54] bisa lihat itu juga menguat 1,74%.
+[39:58] kita masuk ke 5 menitnya itu juga sama
+[40:01] itu di 155.
+[40:03] Jadi di jam .00 setelah jam .00 itu
+[40:06] grup-grup dari MTEK itu mulai ada
+[40:08] penguatan MTEK buka SC ya. Oke. Terus
+[40:11] kemudian tadi SSIA sudah kemudian Wii.
+[40:14] Oke si Wii ini ya saya jelaskan lagi
+[40:18] untuk si Wii ini juga menjawab dari
+[40:20] pertanyaan Kak siapa tadi di YouTube ada
+[40:22] itu Kak Vito Ahmad. Nah, si Wii ini hari
+[40:26] ini terjadi breakdown dari MA20
+[40:28] daily-nya disertai volume yang cukup
+[40:30] gede, volum buangannya cukup gede.
+[40:33] Sehingga untuk si Wii di sini eh Bapak
+[40:35] Ibu semuanya bisa white and seat
+[40:36] terlebih dahulu. Nah, ketika posisinya
+[40:39] sudah terjadi breakdown dari MA20 da,
+[40:41] maka ada potensi si Wii ini menguji ke
+[40:44] area berikutnya di area 2330
+[40:46] atau mungkin di area berikutnya itu di
+[40:49] area 2250. 2250 hingga area 2.300.
+[40:52] Sehingga di sini wifi masih ada potensi
+[40:55] menguji ke area support tersebut.
+[40:56] Sehingga saat ini kita wait and seat
+[40:58] terlebih dahulu untuk wifi-nya ya. Oke,
+[41:02] mungkin begitu saja Bapak Ibu semuanya
+[41:05] untuk MTM sore kali ini tampaknya sudah
+[41:08] lebih 10 menit ya, lebih dari jam .00
+[41:10] Mungkin Bapak, Ibu semuanya juga ingin
+[41:12] ee melanjutkan pulang ya, pulang ke
+[41:14] rumah. Dan seperti yang saya sampaikan
+[41:16] tadi di mana kesimpulannya untuk
+[41:18] saham-saham yang masuk ke indeks MSCI
+[41:20] untuk yang sudah masuk ke standard atau
+[41:22] mungkin ke small cap indeks MSCI itu
+[41:24] tadi openingnya dibuka gap up. Namun
+[41:26] secara warna kedelnya itu justru
+[41:28] mengalami warna merah karena juga adanya
+[41:31] tadi mungkin beberapa para pelaku pasar
+[41:33] melakukan aksi profit taking di
+[41:35] saham-saham tersebut ya atau mungkin
+[41:37] bisa kita bilang posisinya sell or news
+[41:39] juga karena MSCI mungkin ada eh para
+[41:42] traders yang melakukan aksi profit
+[41:44] taking sedangkan saham-saham yang keluar
+[41:46] dari indeks MSI tadi secara opening-nya
+[41:48] justru dibuka gap down dan untuk hari
+[41:51] ini itu ee penggerak dari IHSG itu
+[41:54] didominasi oleh saham-saham Grup Barito
+[41:58] di mana saham-saham Grup Barito ini
+[42:00] seperti si PTRO dan CAN ini merupakan
+[42:02] saham yang masuk ke indeks MSCI di
+[42:05] review bulan Agustus ya. Terima kasih
+[42:08] Bapak Ibu semuanya yang sudah hadir di
+[42:10] MTologi kali ini dan jangan lupa besok
+[42:14] ada acara di hari Minggu di jam .00 sore
+[42:16] kita akan bahas lagi mengenai strategi
+[42:19] yang saya sampaikan tadi mengenai press
+[42:21] and volume itu akan dibahas di besok di
+[42:24] jam .00 Sore karena kalau di MTMI di
+[42:25] sini karena tadi temanya yang saya
+[42:27] bawakan itu adalah MSI nanti ee takutnya
+[42:30] terlalu panjang, terlalu lama sehingga
+[42:32] nanti kita split dua sesi saya ee untuk
+[42:35] berikutnya bisa nanti join di MT Start
+[42:37] di hari Minggu besok di jam .00 sore ya
+[42:41] bisa dicatat kalau bingung nanti bisa DM
+[42:43] ke admin kita. Terima kasih Bapak Ibu
+[42:45] semua yang join di YouTube streaming
+[42:47] MTE. Terima kasih sudah ee bergabung
+[42:50] dengan kami di MTR Tekmologi dan semoga
+[42:53] apa yang saya sampaikan ini bisa
+[42:54] bermanfaat dan menjadi berkat buat Bapak
+[42:56] Ibu semuanya dan segala bentuk keputusan
+[42:58] juga saya kembalikan lagi ke Bapak Ibu
+[43:00] semuanya ya. Oke, thank you semuanya
+[43:03] yang YouTube streaming. Thank you,
+[43:04] terima kasih. Kemudian di IG live di
+[43:07] sini terima kasih Kak Fenseng. Kemudian
+[43:10] ada Kak Dedi terima kasih yang sudah
+[43:12] join di acara MTMI sore kali ini. Saya
+[43:16] Coach Abi mohon pamit undur diri dan
+[43:18] salam profit. Thank you semuanya ya. Oke
+[43:22] dari Kak Gregorius Coach, bagaimana cara
+[43:25] untuk menambah muatan di suatu saham
+[43:26] apabila sudah naik tinggi? Nah, tinggal
+[43:29] dilihat porsinya kira-kira ee masih ada
+[43:32] space enggak? Kalau ternyata memang
+[43:34] enggak ada space atau base-nya sudah 10%
+[43:36] contoh, maka enggak perlu tambah muatan
+[43:38] ya ke agricorius. Jadi tadi kalau sel
+[43:41] half itu kan tadi kan untuk strategi
+[43:43] kita jual sebagian terlebih dahulu.
+[43:47] Oke untuk Saratoga dari Kak Meka Faiz eh
+[43:50] Saratoga tadi juga terjadi breakdown Kak
+[43:52] Meka jadi wet and terlebih dahulu.
+[43:55] Terima kasih Bapak Ibu semuanya selamat
+[43:56] sore. Saya coba scrollsroll lagi siapa
+[43:59] tahu nemu pertanyaan. Sama-sama Kak Yen
+[44:01] Lingang.
+[44:03] Oke, BWPT Coach eh Kak Ylingfang ini
+[44:06] kelihatannya member MTR nanti bisa untuk
+[44:08] e konsul porto aja ya karena di sini e
+[44:12] sesinya sudah habis ya nanti kita bisa
+[44:14] lanjut lagi ke tanya saham. Oke, terima
+[44:16] kasih Kak Gregorius. Jangan lupa besok
+[44:18] ada acara. Oke, terima kasih semuanya.
+[44:21] Saya izin akhiri ya untuk etmologis kali
+[44:24] ini. Saya Coach Abi mohon pamit diri.
+[44:26] Dadah.
+[44:28] Thank you semuanya.
+[44:37] [Musik]
+[44:43] Malam ini
+[44:55] malam ini hujan turun lagi. lagi

@@ -1,0 +1,229 @@
+{
+ "rules": {
+  "window": [
+   "2024-01-01",
+   "2026-10-25"
+  ],
+  "min_duration_s": 180,
+  "min_subscribers": 10000,
+  "source_categories": [
+   "brokerage",
+   "media",
+   "own",
+   "podcast"
+  ],
+  "min_videos": 10,
+  "dup_share": 0.5
+ },
+ "videos": 1566,
+ "persons": 16,
+ "videos_per_person": {
+  "Ellen May": 730,
+  "Rivan Kurniawan": 206,
+  "Ryan Filbert": 104,
+  "Timothy Ronald": 96,
+  "Michael Yeoh": 81,
+  "Emir Parengkuan": 73,
+  "Andry Hakim": 55,
+  "David Noah": 52,
+  "Hengky Adinata": 40,
+  "Theo Derick": 28,
+  "Tjoe Ay": 25,
+  "Om Ben": 25,
+  "Lo Kheng Hong": 21,
+  "Dennis SLL": 10,
+  "Gema Goeyardi": 10,
+  "Raymond Chin": 10
+ },
+ "excluded_by_reason": {
+  "1 no transcript file": 6,
+  "1 not pulled": 218,
+  "2 person dropped": 10,
+  "3 outside date window": 22,
+  "5 source not allowed": 8,
+  "6 channel under 10k subscribers": 10,
+  "7 same video under another person": 1,
+  "8 near-duplicate or cut of a longer video": 23,
+  "9 person under 10 videos": 8
+ },
+ "monthly_videos_min_max": [
+  31,
+  62
+ ],
+ "monthly_hours_min_max": [
+  20.5,
+  48.0
+ ],
+ "monthly": {
+  "2024-01": {
+   "videos": 44,
+   "hours": 24.3,
+   "persons": 6
+  },
+  "2024-02": {
+   "videos": 41,
+   "hours": 23.0,
+   "persons": 6
+  },
+  "2024-03": {
+   "videos": 42,
+   "hours": 29.6,
+   "persons": 7
+  },
+  "2024-04": {
+   "videos": 32,
+   "hours": 20.5,
+   "persons": 4
+  },
+  "2024-05": {
+   "videos": 42,
+   "hours": 26.4,
+   "persons": 7
+  },
+  "2024-06": {
+   "videos": 39,
+   "hours": 24.4,
+   "persons": 6
+  },
+  "2024-07": {
+   "videos": 54,
+   "hours": 36.4,
+   "persons": 7
+  },
+  "2024-08": {
+   "videos": 48,
+   "hours": 34.5,
+   "persons": 9
+  },
+  "2024-09": {
+   "videos": 39,
+   "hours": 30.8,
+   "persons": 11
+  },
+  "2024-10": {
+   "videos": 42,
+   "hours": 32.8,
+   "persons": 7
+  },
+  "2024-11": {
+   "videos": 38,
+   "hours": 23.5,
+   "persons": 6
+  },
+  "2024-12": {
+   "videos": 31,
+   "hours": 22.7,
+   "persons": 7
+  },
+  "2025-01": {
+   "videos": 38,
+   "hours": 28.1,
+   "persons": 7
+  },
+  "2025-02": {
+   "videos": 50,
+   "hours": 34.3,
+   "persons": 12
+  },
+  "2025-03": {
+   "videos": 37,
+   "hours": 24.6,
+   "persons": 5
+  },
+  "2025-04": {
+   "videos": 41,
+   "hours": 22.3,
+   "persons": 10
+  },
+  "2025-05": {
+   "videos": 39,
+   "hours": 25.0,
+   "persons": 9
+  },
+  "2025-06": {
+   "videos": 50,
+   "hours": 23.1,
+   "persons": 7
+  },
+  "2025-07": {
+   "videos": 51,
+   "hours": 28.1,
+   "persons": 8
+  },
+  "2025-08": {
+   "videos": 41,
+   "hours": 27.3,
+   "persons": 8
+  },
+  "2025-09": {
+   "videos": 47,
+   "hours": 37.4,
+   "persons": 9
+  },
+  "2025-10": {
+   "videos": 52,
+   "hours": 36.9,
+   "persons": 9
+  },
+  "2025-11": {
+   "videos": 51,
+   "hours": 33.0,
+   "persons": 10
+  },
+  "2025-12": {
+   "videos": 57,
+   "hours": 39.1,
+   "persons": 8
+  },
+  "2026-01": {
+   "videos": 59,
+   "hours": 48.0,
+   "persons": 12
+  },
+  "2026-02": {
+   "videos": 60,
+   "hours": 44.8,
+   "persons": 13
+  },
+  "2026-03": {
+   "videos": 43,
+   "hours": 28.1,
+   "persons": 9
+  },
+  "2026-04": {
+   "videos": 48,
+   "hours": 37.0,
+   "persons": 10
+  },
+  "2026-05": {
+   "videos": 46,
+   "hours": 29.2,
+   "persons": 11
+  },
+  "2026-06": {
+   "videos": 62,
+   "hours": 42.8,
+   "persons": 11
+  },
+  "2026-07": {
+   "videos": 54,
+   "hours": 38.4,
+   "persons": 12
+  },
+  "2026-08": {
+   "videos": 54,
+   "hours": 35.7,
+   "persons": 10
+  },
+  "2026-09": {
+   "videos": 56,
+   "hours": 41.9,
+   "persons": 13
+  },
+  "2026-10": {
+   "videos": 38,
+   "hours": 27.0,
+   "persons": 7
+  }
+ }
+}

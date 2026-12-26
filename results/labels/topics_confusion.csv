@@ -1,0 +1,11 @@
+coder_A,banking,energy_mining,general_investing,general_talk,ipo_corporate,macro,market_flows,non_content,trading_technical
+banking,2,0,0,0,0,0,0,0,0
+energy_mining,0,1,0,0,0,0,0,0,0
+general_investing,0,0,3,0,0,0,0,0,0
+general_talk,0,0,0,2,0,0,0,0,1
+ipo_corporate,0,0,0,0,2,0,0,0,0
+macro,0,0,0,0,0,4,0,0,0
+market_flows,0,0,0,0,0,0,2,0,0
+non_content,0,0,0,0,0,0,0,4,0
+non_market,0,0,0,1,0,0,0,0,0
+trading_technical,0,0,0,0,0,0,0,0,4

@@ -1,0 +1,4 @@
+model,n_topics,coherence_cv,topic_diversity,outlier_share
+"BERTopic, outliers left out",26,0.7462035906380357,0.7923076923076923,0.7971103066773229
+"BERTopic, outliers reassigned",26,0.6994524675855812,0.6653846153846154,0.0
+LDA,26,0.5315358071886553,0.9807692307692307,

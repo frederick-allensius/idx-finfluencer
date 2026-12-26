@@ -1,0 +1,545 @@
+# BANDARMOLOGY INTRODUCTION - AKUMULASI & DISTRIBUSI
+# https://www.youtube.com/watch?v=58effGQ098I
+# influencer: william_hartanto
+# transcript: auto (id), retrieved 2026-10-18T12:48:59.222404+00:00
+
+[00:02] Oke, halo semuanya. Welcome back to
+[00:03] William Martologi
+[00:07] Introduction yang mana ini harusnya jadi
+[00:10] part 2, tapi saya enggak akan tulis part
+[00:12] 2 karena saya juga enggak tahu akan
+[00:13] berakhir jadi berapa video. Rencananya
+[00:15] sih enggak banyak-banyak tapi kalau
+[00:17] misalnya harus jadi banyak pun ya tidak
+[00:19] perlu ditulis part karena aneh kok part
+[00:20] 10, 11, 12 ya merasa kepanjangan aja
+[00:24] sih. Anyway, thank you. Respon Anda juga
+[00:27] jumlah view-nya dari video kemarin cukup
+[00:30] banyak. Walaupun harus diakuin kalah
+[00:32] sama topik mungkar rahasia, tapi seya
+[00:35] saya tahu saya bikin konten yang sesuai
+[00:37] harapan. Karena kalau yang enggak sesuai
+[00:39] harapan biasanya view-nya kecil banget
+[00:40] ya. Jadi ya itu kelihatan kan dari minat
+[00:43] orang untuk melihat juga ya jelas saya
+[00:44] senang. Tapi saya senang pun saya
+[00:47] berharap bukan pada senang dapat
+[00:49] adsense-nya, tapi juga berharap bisa
+[00:52] kasih impact dan menambah insight Anda
+[00:54] juga untuk mengerti bandarmologi dengan
+[00:57] cara yang mungkin dari poov-nya saya
+[01:00] yang mungkin lebih mudah atau tidak
+[01:01] nanti ujung-ujungnya kembali ke Anda
+[01:03] juga ya. Saya selalu ingatin apapun yang
+[01:05] saya sampaiin di video ataupun di
+[01:07] website-nya WH Project juga itu
+[01:10] sebenarnya adalah semuanya data tambahan
+[01:12] yang mana Anda harus cocokin lagi dengan
+[01:15] ee skill dan risk profile Anda sendiri
+[01:18] apakah layak diikuti atau tidak. Jadi ya
+[01:21] enggak ada salahnya untuk belajar banyak
+[01:23] tapi ujung-ujungnya harus cek lagi
+[01:25] apakah Anda bisa ikuti atau tidak.
+[01:28] Karena walaupun satu orang bisa, tidak
+[01:30] berarti semuanya bisa kan gitu. Makanya
+[01:33] akhirnya metode atau ilmu analisa saham
+[01:35] itu banyak sekali ya, karena setiap
+[01:37] orang punya kemampuan dan keunikannya
+[01:39] masing-masing. So, di video kali ini
+[01:43] sesuai dengan thumbnail-nya kita
+[01:44] membahas tentang akumulasi dan
+[01:46] distribusi.
+[01:48] Ya, mungkin sebenarnya video ini udah
+[01:50] banyak saya pernah bikin terutama di
+[01:53] topik bongka rahasia karena kan kita
+[01:54] pernah bahas yang versi distribusinya
+[01:56] juga. Tapi itu kan lebih ke teknisnya
+[01:58] ya. Di sini saya lebih ke konsepnya.
+[02:00] harapan saya karena ee mungkin ya
+[02:03] menurut saya kalau kita ngerti konsep
+[02:05] itu akan lebih mudah dalam praktiknya
+[02:08] daripada menghafal. Kalau menghafal
+[02:10] lupa, kita harus cari lagi sumbernya dan
+[02:13] harus mencocokkan lagi dengan kondisi di
+[02:14] lapangan. Sedang kalau kita dengerti
+[02:15] konsepnya itu bisa seperti orang yang
+[02:17] disebut genius. Itu otomatis bisa
+[02:19] adaptasi dengan kondisi lapangan.
+[02:20] Makanya ee di lapangan maksudnya di
+[02:22] market gitu ya, karena kita bahas saham
+[02:25] gitu. Eh, jadi saya coba bikin yang ini,
+[02:28] Bandarmologi Introduction dengan
+[02:29] fokusnya ke konsepnya dengan harapannya.
+[02:32] Kalau nanti pas Anda praktik dari apa
+[02:34] yang saya sampaiin dari sini, kalau Anda
+[02:36] sudah ngerti kan pas ngelihat market
+[02:37] bisa langsung kira-kira udah lebih
+[02:39] ngerti. Pasti berasa sih bedanya antara
+[02:41] ngerti sama hafal ya. Oke, kita mulai
+[02:44] aja langsung.
+[02:46] Seperti biasanya saya bikin video ini
+[02:49] seperti webinar tapi webinar saya adanya
+[02:51] karena saya jalanin sendiri. Eh, ya,
+[02:53] semoga desain atau editing dari videonya
+[02:57] enggak dinilai terlalu parah ya, karena
+[02:59] saya harapin orang melihat dari isinya
+[03:01] aja. Ya, seperti biasa bagian depannya
+[03:03] perkenalan sedikit tentang saya karena
+[03:06] anggapan saya kalau nanti banyak
+[03:10] trader-trader generasi baru yang baru
+[03:12] nyari topik termologi, kalau satu hari
+[03:14] ketemu video ini, jangan ngira saya anak
+[03:15] kemarin sore tiba-tiba ngaku-ngaku
+[03:17] pintar, ya. At least tahulah
+[03:18] background-nya gitu kan. Biar lebih biar
+[03:20] ada sedikit lebih rasa tenang gitu.
+[03:22] Jangan sampai salah dapat, salah, salah
+[03:25] nemu video. Kan saya juga ngerti gimana
+[03:27] rasanya waktu dan kuota terbuang untuk
+[03:29] nonton konten yang enggak ada
+[03:32] substansinya.
+[03:33] Ya gitulah. William Martanto, founder WH
+[03:36] Project Praktisi pasar modal dan penulis
+[03:38] buku investasi.
+[03:40] Dan ini adalah enam buku yang saya sudah
+[03:43] tulis ya. Ada dua yang bertopik tentang
+[03:46] bandarmologi, the of bandarmologi dan
+[03:48] bandarmologi versus technical.
+[03:51] Di mana kedua buku ini di tahun 2021
+[03:54] adalah bestseller sepanjang tahun, baik
+[03:56] e-book-nya maupun buku fisiknya. Saya
+[03:59] sebenarnya bukan mau suruh orang nguber
+[04:02] buku ini banget, tapi kalau misalnya
+[04:04] memang Anda
+[04:06] merasa
+[04:07] ingin tahu lebih banyak tentang band
+[04:10] termologi, ya mungkin enggak ada
+[04:11] salahnya untuk punya. mau itu ebook
+[04:13] ataupun ee fisiknya. Karena kan ya
+[04:15] dengan memiliki buku fisik juga kan kita
+[04:18] bisa membukanya kapan aja. Sedangkan
+[04:19] kalau melalui video dan lain-lain
+[04:22] walaupun mungkin penjelasan saya yang
+[04:23] sekarang akan lebih bagus gitu ya
+[04:24] dibanding waktu saya dulu masih nulis
+[04:26] kan saya masih umurnya berapa tahun yang
+[04:27] lalu gitu. Ee tapi kan internet harus
+[04:30] ada listrik dan lain-lain ya. Mungkin
+[04:32] effort-nya akan lebih ringan kalau Anda
+[04:34] dengan buku.
+[04:36] Oke, akumulasi dan distribusi yang mana
+[04:40] itu adalah esensi dasar dari
+[04:43] bandarmologi ya. Beda dengan teknikal
+[04:45] dan fundamental yang sebenarnya
+[04:47] masing-masing juga punya esensi dasarnya
+[04:49] sih. Misalnya fundamental ngukur margin
+[04:51] of safety, em nilai wajar
+[04:55] dan ya aspek lain yang berhubungan angka
+[04:58] aman atau jangka panjang. Saya enggak
+[04:59] bisa ngomong banyak karena saya enggak
+[05:00] terlalu paham dengan fundamental. Tapi
+[05:03] kira-kira kayak gitu kan. Nah, kalau
+[05:05] untuk analisa teknikal ada support
+[05:07] resistance dan lain-lain, tapi intinya
+[05:09] selalu tentang trend identification dan
+[05:11] trend following. Bentuknya banyak,
+[05:13] indikator, support resistance, pattern,
+[05:16] indikator, forecasting lagi dan segala
+[05:18] macamnya.
+[05:20] Tapi kalau pandemologi sangat simpel,
+[05:23] akumulasi dan distribusi itu aja enggak
+[05:25] lebih mungkin malah kurang. Dan tugas
+[05:27] kita adalah mencari tahu salah satu dari
+[05:30] kedua itu yang sedang terjadi pada saham
+[05:32] yang kita incer. Tujuannya apa? Ya,
+[05:34] meningkatkan
+[05:36] akurasi. Sori, mau bilang akumulasi.
+[05:39] Meningkatkan akurasi dari analisis kita
+[05:41] dan penerapan trading plan dengan
+[05:43] harapan
+[05:45] em pembuktiannya, pencapaian terhadap TV
+[05:48] ataupun SL-nya tidak perlu nunggu lama.
+[05:50] Karena mengetahui adanya akumulasi atau
+[05:52] distribusi itu berarti kita mengetahui
+[05:54] ada peran orang lain di saham itu. Ya,
+[05:57] seperti video pertama saya sudah
+[05:58] ngomong, jangan sampai kita jadi
+[05:59] satu-satunya yang beli saham itu. Karena
+[06:03] kalau enggak ada orang lain yang bantu
+[06:04] beli, ya selain harga tidak bisa
+[06:07] terbentuk, tren juga akan lama sekali
+[06:09] untuk dibentuk. Karena untuk membentuk
+[06:13] suatu ketertarikan terhadap saham harus
+[06:15] ada awareness. awareness itu bisa dari
+[06:18] banyak hal gitu ya, termasuk dari adanya
+[06:19] akumulasi itu. Selain dari akumulasi ke
+[06:22] bawah mimpi pun bisa aware kan
+[06:23] sebenarnya kan. Jadi ee harus bisa
+[06:26] ketemu itu baru ditempelin ke kita punya
+[06:29] trading plan. Jadi ujung-ujungnya bisa
+[06:30] enggak tetap digabungin ke teknikal kita
+[06:32] ukur support resistance? Sangat bisa
+[06:34] sebenarnya. Apalagi kalau misalnya
+[06:35] memang akumulasinya terjadi di harga
+[06:37] yang sama dengan pembentukan support. Ya
+[06:39] udah klop itu analisis teknikalnya. Jadi
+[06:42] cari tahu salah satu antara akumulasi
+[06:44] dan distribusi itu adalah esensi
+[06:45] dasarnya. nya dan kemudian terapkan
+[06:49] trading plan yang sudah Anda buat.
+[06:52] Tugasnya sederhana banget ya, tapi
+[06:54] praktiknya tidak terlalu gampang. Jadi
+[06:57] nanti di video selanjutnya ya, bukan di
+[06:59] video ini saya akan jelasin ragam
+[07:02] bentuknya untuk mengidentifikasi
+[07:05] terjadinya akumulasi ataupun distribusi.
+[07:08] Mungkin habis itu kita bikin remake lagi
+[07:10] dari analisis broker summary. Tapi ya
+[07:12] saya usahakan setiap kali ada remake
+[07:15] saya berikan isi atau pembahasan yang
+[07:18] lebih membantu lagi. Karena pasti tiap
+[07:21] kali bikin video ada aja teman-teman ada
+[07:22] yang kelupaan ngomong gitu. Next-nya,
+[07:26] akumulasi dan distribusi itu sebuah fase
+[07:28] atau aturan baku.
+[07:31] Nah, biasanya ada ya yang kayak begini
+[07:33] ya, sering ngomong kalau saham itu harus
+[07:37] ada akumulasi atau kalau ada distribusi
+[07:39] tidak akan bisa naik dan segala macamnya
+[07:40] seolah-olah itu aturan baku. Memang
+[07:43] kalau dalam praktiknya terasa seperti
+[07:44] itu, tapi sebenarnya itu adalah fase ya.
+[07:47] Jadi ee fase saham sedang diakumulasi,
+[07:50] lalu ketika sudah naik terjadi
+[07:51] distribusi dan sebaliknya kalau sudah
+[07:53] turun terjadi yang namanya reakumulasi.
+[07:55] Dalam bahasa Inggrisnya reacumulation
+[07:57] gitu ya. Itu sebenarnya fase yang selalu
+[08:01] terjadi saat bersamaan ya. Akumulasi itu
+[08:04] sederhananya adalah pembelian,
+[08:06] distribusi atau penjualan. Dan harga
+[08:08] terbentuk karena pertemuan dari
+[08:10] akumulasi dan distribusi itu sendiri.
+[08:12] Enggak mungkin ada akumulasi sendiri,
+[08:14] distribusi sendiri. Ya bisa aja sih
+[08:16] orang nge-bit doang atau kasih off
+[08:17] doang, tapi enggak bakal bisa terjual
+[08:19] kalau tidak ada counterparty-nya.
+[08:22] Ya, makanya di saham itu kalau dibilang
+[08:24] zero sam game agak-agak benar. Karena
+[08:27] kalau enggak ada orang yang nguber harga
+[08:28] atas, ya Anda yang jual di atas tidak
+[08:31] bisa cuan dan akhirnya kan cuma
+[08:33] muter-muter antara pembeli duluan sama
+[08:34] pembeli belakangan. Tapi zero Sun game
+[08:37] di saham sih menurut saya untuk
+[08:38] perdagangan 1 hari berlaku. Tapi kalau
+[08:40] dalam jangka panjang dengan jumlah
+[08:42] pelaku pasangan semakin banyak mungkin
+[08:44] zero Sun game-nya terlihat tidak ada
+[08:46] gitu ya. Tapi hampir semua perdagangan
+[08:48] pasti zero sugame sih.
+[08:51] Yang penting saya mau tahu bahwa itu
+[08:53] adalah fase yang berkesinambungan dan
+[08:55] selalu terjadi. Ya, ada yang akumulasi
+[08:57] pasti karena ada yang distribusi dan ada
+[08:59] yang bisa distribusi karena ada yang
+[09:01] bersedia mengakumulasi saham tersebut.
+[09:04] Kalau cuma muter-muter terus kita tahu
+[09:06] ee itu diakumulasi atau distribusi dari
+[09:09] mana, Pak? Kita tahunya dari
+[09:11] dominasinya.
+[09:12] Ibarat perang kayak catur.
+[09:15] Pion jumlahnya sama-sama
+[09:18] delapan ya. Ya, sama-sama segitulah
+[09:20] pokoknya. Pion pion sama ee seluncur,
+[09:24] kuda, benteng, raja, ratu. Jumlahnya
+[09:26] sama antara putih sama hitam. Tapi kalau
+[09:29] dengan jumlah yang sama, kalau kita
+[09:32] hitung dua jumlah harusnya kan draw
+[09:33] dong, enggak mungkin ada yang menang.
+[09:35] Tapi kan ketika strategi pemainnya beda,
+[09:37] bisa ada yang mendominasi, kan. Nah,
+[09:39] kurang lebih ee imajinasinya seperti
+[09:41] itu. Bahwa walaupun akumulasi dan
+[09:44] distribusi terjadi bersamaan, tapi mana
+[09:46] yang lebih dominan itu pasti kelihatan.
+[09:48] Makanya ee ini adalah sebuah fase yang
+[09:52] bisa kita pakai untuk melihat dom
+[09:54] kekuatan dominasinya itu sendiri ya.
+[09:57] tools-nya lihat dari mana biasanya sih
+[09:58] broker summary ya. Pokoknya nanti video
+[10:00] berikutnya kita akan ajarin lah
+[10:02] praktiknya lah ya. Yang penting Anda
+[10:04] ngerti konsep-konsep yang dulu yang
+[10:06] seperti ini. Nextnya konsepnya dari
+[10:09] akumulasi. Jadi sebagaimana akumulasi
+[10:13] adalah bentuk pembelian untuk mengetahui
+[10:16] itu adalah dominasi dari perdagangan,
+[10:20] kita coba asumsikan kalau Anda lagi mau
+[10:23] borong sesuatu di pasar yang penjualnya
+[10:27] lagi kasih diskon. Sebenarnya kan itu
+[10:31] sudah praktik nyata dari akumulasi dan
+[10:33] distribusi yang bertemu kan. Tapi ketika
+[10:35] si distributornya menjual dan Anda
+[10:39] mengambil itu semua, maka stok barang
+[10:42] yang dia jual habis dan
+[10:46] Anda yang mengakumulasi jadi punya itu
+[10:48] barang semua. Nah, di situ Anda yang
+[10:50] mendominasi. Padahal kita ngomong kan
+[10:52] itu cuma pertukaran doang. Sama kan
+[10:54] kayak saham dengan uang. Anda
+[10:55] menggunakan uang membeli saham dan
+[10:56] menjual saham tuh diuangkan kembali.
+[10:58] Jadi konsep dasarnya seperti itu ya.
+[11:00] Untuk mengetahui dominasinya ya tinggal
+[11:02] banyak-banyakan belinya aja siapa yang
+[11:04] lebih banyak dan itu akan menjadi
+[11:05] akumulasi dan ketika ada yang lebih
+[11:07] banyak dari sisi penjual sampai dari
+[11:10] pihak akumulasinya tidak sanggup ya itu
+[11:13] saham sedang didistribusi. Jadi dengan
+[11:15] saya menjelaskan seperti ini, kita
+[11:17] ngelewatin dua slide karena harusnya ada
+[11:19] konsep distribusi ya, yang mana berarti
+[11:22] ee tekanan jualnya lebih dominan,
+[11:24] pengembalian saham ke pasar itu lebih
+[11:28] banyak dan biasanya distribusi disertai
+[11:31] dengan ee atau diawali dengan profit
+[11:35] taking ataupun panic selling yang
+[11:37] biasanya mengarah pada penurunan harga.
+[11:39] Jadi sederhananya kalau Anda ketemu
+[11:40] saham yang diakumulasi maka potensi
+[11:43] harga sahamnya naik itu cukup besar.
+[11:45] Sebaliknya kalau ketemu sahamnya
+[11:46] distribusi kemungkinan harga sahamnya
+[11:48] akan turun.
+[11:51] Nah, kesinambungannya tadi. Jadi, Anda
+[11:54] harus tahu proses ini sebenarnya selalu
+[11:56] terjadi setiap hari, setiap detik di
+[11:59] hari market sih lebih tepatnya ya. Jadi
+[12:01] kalau setiap hari entar Sabtu Minggu
+[12:02] dihitung lagi. Setiap hari market setiap
+[12:05] detiknya selalu terjadi. Tapi inilah ya
+[12:08] yang kemudian berhubungan juga dengan
+[12:10] supply and demand yang membuat tren bisa
+[12:13] terbentuk. Kesinambungan terus. Semakin
+[12:16] ada orang yang bersedia mengakumulasi di
+[12:17] harga yang lebih tinggi maka orang yang
+[12:20] mendistribusi di harga yang lebih tinggi
+[12:21] juga akan mengalami profit. Dan suatu
+[12:24] ketika pihak yang mengakumulasi pasti
+[12:26] habis dong uangnya. Ya, habisnya itu
+[12:27] bukan karena merugi, tapi karena sudah
+[12:30] bertukar bentuk menjadi saham. Ya, ingat
+[12:32] tadi ilustrasinya Anda borong barang
+[12:34] diskon. Ya, saat Anda membayar barang
+[12:36] tersebut, uang Anda habis berubah bentuk
+[12:40] gitu ya. Mungkin harusnya bukan bilang
+[12:41] habis ya, lebih tepatnya ee bertukar ya,
+[12:44] bertukar bentuk. Anda membayar dapat
+[12:46] barang yang senilai dengan yang Anda
+[12:48] bayarkan. Tapi berarti kan dana Anda
+[12:50] pada waktunya ya memang habis ya, enggak
+[12:52] bisa beli lagi. Mau enggak mau Anda
+[12:53] harus jual lagi ke orang baru ya. jual
+[12:56] aja ke orang yang baru. Tapi itu
+[12:58] ditutukan oleh tren apakah di pasar
+[13:01] ternyata banyak peminatnya atau enggak.
+[13:03] Kalau misalnya banyak, Anda bisa jual
+[13:05] lagi ke orang baru atau mungkin ke
+[13:07] penjual yang sama dengan harga yang
+[13:08] lebih tinggi. Ya, kalau di market sih
+[13:11] kita enggak akan tahu ya yang beli orang
+[13:12] yang sama atau enggak. Tapi anggap aja
+[13:14] bisa dijual kembali karena adanya harga
+[13:17] yang sedang naik. Mungkin yang bersedia
+[13:18] membeli berpikir, "Gua beli sekarang,
+[13:20] gua bisa jual lagi dan harga lebih
+[13:21] tinggi." Tapi kalau ternyata trennya
+[13:25] mati, Anda akan menjadi distributor dari
+[13:28] barang tersebut atau distributor dari
+[13:30] saham tersebut dengan harga lebih murah
+[13:32] dengan pikiran apa? daripada harga yang
+[13:34] makin turun. Ini terjadi kira em contoh
+[13:38] nyatanya itu 5 tahun yang lalu pas
+[13:40] pandemi Covid-19.
+[13:42] Ya, ini terjadi juga teman-teman saya
+[13:46] juga pernah lakukan tiba-tiba akumulasi
+[13:49] masker ya. Masker yang tadinya buat kita
+[13:52] enggak ada nilainya tiba-tiba bernilai
+[13:54] begitu pandemi semua pengin punya.
+[13:57] Akhirnya ide bisnis datang bukannya beli
+[14:00] buat dipakai sendiri, beli di timbun.
+[14:03] Harapannya bisa dia jadi reseller. Nah,
+[14:06] pada waktu orang masih ketakutan mahal
+[14:08] sama pandemi, harga masker bisa naikin.
+[14:11] Lu butuh kan gua jual harga lebih
+[14:13] tinggi. Tapi ketika orang sudah mulai
+[14:15] bisa
+[14:17] terima, udah berdamai gitu ya sama
+[14:19] pandemi tetap toh ada enggak ada gua
+[14:21] tetap harus hidup gitu ya. Penggunaan
+[14:24] masker mulai berkurang. Oke. Ada yang
+[14:25] tetap nekat, ada yang mungkin kerjanya
+[14:27] di lapangan pabrik gitu enggak kuat
+[14:29] napasnya sekali-sekali lepas. mungkin
+[14:31] penggunaan masker mulai ee kebutuhan
+[14:33] akan penggunaan masker mulai menurun,
+[14:35] orang mulai kurang mau beli. Nah, yang
+[14:37] nimbun ini panik, mau enggak mau dia
+[14:38] harus jual di harga yang lebih rendah.
+[14:40] Di saham bisa itu konsepnya sama persis.
+[14:43] Jadi ketika dilihat bahwa satu trendnya
+[14:45] sudah berakhir, harga kemungkinan turun,
+[14:48] distribusi di harga yang lebih rendah
+[14:49] itu sangat mungkin untuk dilakukan. Dan
+[14:51] di situ sudah pasti dominasinya
+[14:52] distribusi. Anda mau beli seperti
+[14:54] apapun, Anda hajar terus offnya,
+[14:56] habisin. Selama yang distribusi masih
+[14:58] kuat, diisi terus offnya kan akhirnya
+[15:00] makin turun. Sayang sih, saya enggak
+[15:03] bikin video, enggak cari rekaman untuk
+[15:05] gambarin off atau bit yang diisi mulu.
+[15:07] Tapi next time kalau ketemu akan ada
+[15:10] video berikutnya.
+[15:13] Nah, inilah kira-kira
+[15:16] gambarannya tentang akumulasi dan
+[15:18] distribusi.
+[15:20] That's why slide slide-nya habis.
+[15:23] Seperti yang saya beli di awal sangat
+[15:25] sederhana, enggak lebih mungkin malah
+[15:27] kurang karena memang cuma tentang
+[15:28] akumulasi dan distribusi aja.
+[15:30] mengidentifikasi sampai di sana. Habis
+[15:33] itu sudah itu akan mendasari kemungkinan
+[15:36] terbentuknya suatu tren.
+[15:39] Karena akumulasi itu dasarnya adalah
+[15:41] pembelian, maka saham yang diakumulasi
+[15:43] potensinya adalah menguat dan saham yang
+[15:45] didistribusi potensinya adalah menurun.
+[15:48] Mengingat IHSG kita adalah market yang
+[15:50] sulit untuk short selling karena enggak
+[15:52] semua orang bisa. Even saya juga enggak
+[15:54] pernah sampai sekarang short selling.
+[15:56] Kemungkinan kita hanya akan fokus pada
+[15:58] saham-saham yang diakumulasi aja ya.
+[16:01] Walaupun begitu di video berikutnya saya
+[16:04] akan tunjukin cara ngebaca akumulasi dan
+[16:06] distribusi saat bersamaan.
+[16:09] dapat dari situ, Anda bisa mulai siapin
+[16:11] trading plan di saham-saham yang yang
+[16:13] bukannya saya contohin pastinya nanti
+[16:15] yang akan Anda lirik sendiri
+[16:16] masing-masing. Anda coba identifikasi
+[16:19] itu diakumulasi atau distribusi dan
+[16:21] mulailah siapkan trading plan Anda untuk
+[16:25] mencoba menjaga Anda terhindar dari
+[16:28] resiko atau mulai mencari cuan dari
+[16:32] sana. mengerti akumulasi akumulasi dan
+[16:35] distribusi juga membantu kita untuk
+[16:38] menyusul strategi untuk investasi jangka
+[16:40] panjang dan membuatnya menjadi jangka
+[16:42] menengah. Maksudnya gimana tuh? Jadi
+[16:44] gini, investor tuh umumnya kan nyimpan
+[16:47] saham atau instrumen investasinya dalam
+[16:50] jangka panjang ya. Ya, kalau kita ngemu
+[16:52] investor, kita ingat sosok Warren Buffet
+[16:54] lah, mungkin Lokenghong, Pak Lokenghong
+[16:57] maksud saya dan lain-lainnya yang mana
+[17:00] mereka selalu investnya jangka panjang.
+[17:03] Tapi kalau misalnya
+[17:05] misalnya Anda ngitung-ngitung secara
+[17:07] fundamental, harga saham ini harusnya
+[17:09] naik 300% diestimasikan 10 tahun,
+[17:11] tahu-tahu dalam 10 minggu nyampai
+[17:13] targetnya, masa enggak mau gitu kan.
+[17:16] Jadi kalau misalnya bisa mencapai target
+[17:20] jangka panjang dengan waktu yang lebih
+[17:22] singkat kan orang enggak mungkin nolak
+[17:24] dong. Ada emang yang kayak begitu aneh.
+[17:27] Tapi kalau misalnya ada ya saya enggak
+[17:29] tahu sih ya. Intinya saya cuma pikir
+[17:31] gini kalau kita bisa membuat target
+[17:33] untuk jangka panjang tapi ternyata dalam
+[17:36] waktu yang lebih singkat bisa tercapai
+[17:37] pasti mau gitu. Kenapa enggak? Gua
+[17:40] enggak nunggu lama-lama ya, mumpung
+[17:43] masih nikmatin bisa diikutin terus
+[17:45] tahu-tahu ada biaya kebutuhan datang
+[17:47] pasti mau kan. Nah, bagaimana cara
+[17:48] mempercepatnya? Carilah saham yang
+[17:50] diakumulasi. Jadi, akumulasi distribusi
+[17:53] ini enggak cuman kombinasi sama
+[17:54] teknikal. Anda bisa kombinasikan juga
+[17:57] sama fundamental. Cari saham yang secara
+[17:59] fundamentalnya bagus, pastiin
+[18:00] diakumulasi. Artinya apa? Anda bukan the
+[18:03] one and only yang ngelihat saham itu
+[18:05] fundamentalnya bagus. Anda tahu bahwa
+[18:07] ada orang lain yang mau beli juga.
+[18:09] sehingga kemungkinan harga sahamnya
+[18:11] naiknya lebih cepat. Semakin kuat
+[18:13] akumulasinya, mungkin enggak target
+[18:15] harga wajarnya tercapai? Sangat mungkin.
+[18:17] Bisa lewat malah jadi harga enggak
+[18:18] wajar. Ya, jadi sebenarnya walaupun
+[18:22] dibilang bandarmologi introduction ini
+[18:24] sebenarnya bisa masih bisa
+[18:27] dikombinasikan dengan analisis yang Anda
+[18:30] kuasain baik itu fundamental, teknikal
+[18:32] atau yang lainnya. Karena akumulasi dan
+[18:34] distribusi itu bukan memisahkan dirinya
+[18:36] sebagai bagian dari bandologi doang,
+[18:38] tapi merupakan mekanisme perdagangan
+[18:40] saham yang normal. Kita cuma mau tahu
+[18:43] dominasi yang mana yang ee mempermudah
+[18:46] tercapainya satu target atau
+[18:48] terbentuknya satu tren. Kalau udah kayak
+[18:51] gitu udah sudaha ketemu akumulasi atau
+[18:53] distribusinya selesai. Anda bisa aja
+[18:55] kembalikan itu ke metode awal Anda. Yang
+[18:57] penting tahu bahwa memang banyak
+[18:59] peminatnya. Anda bisa cek dengan metode
+[19:01] awal yang atau metode yang base-nya Anda
+[19:04] ya misalnya itu fundamental technical
+[19:07] untuk mulai disiapkan trading plannya
+[19:10] atau investment plannya. Enggak tahulah
+[19:12] yang mana yang Anda pikirin yang Anda
+[19:14] akan pakai dan itu akan membuat
+[19:17] pencapaian hasilnya menjadi lebih cepat.
+[19:20] Ya, bukan berarti kita mau
+[19:21] cepat-cepatan. Tapi saya percaya satu
+[19:23] hal gini. Kalau sebagai makhluk ekonomi,
+[19:25] manusia ekonomi, kita selalu butuh uang
+[19:28] untuk biaya hidup. Dan trading saham itu
+[19:30] kan tidak merusak alam juga ya. Jadi
+[19:32] kalau misalnya kita bisa mencapai
+[19:34] keuntungan lebih cepat ya, cepatnya pun
+[19:38] bukan cara yang merusak ataupun
+[19:40] kecurangan, kita benar-benar mengikuti
+[19:42] emosi pasar. Sebenarnya enggak ada
+[19:44] salahnya kalau kalau kita fokuskan ke
+[19:46] sana gitu. Dan ujung-ujungnya kan ini
+[19:49] tidak bersifat menjebak. Siapa yang bisa
+[19:51] cepat ngikutin tren mau mau realisasi
+[19:54] profit duluan? Ya, itu hak dia. Soalnya
+[19:56] orang-orang yang beli terakhir sebelum
+[19:58] harga turun itu kan timing orang
+[20:01] masing-masing ya kan. Jadi menurut saya
+[20:03] sih belajar akumulasi dan distribusi
+[20:05] yang mana nanti akan kita lanjutkan di
+[20:07] video selanjutnya itu tidak akan membuat
+[20:10] Anda menjadi ee mengecualikan
+[20:13] metode-metode yang lain. Sebenarnya ini
+[20:15] kesinambungan dan sifatnya seperti yang
+[20:17] saya bil komplementer alias melengkapi.
+[20:20] Bisa melengkapi membuat jadi lebih baik
+[20:22] tapi kalau Anda tidak pakai pun tidak
+[20:24] jadi masalah sama sekali. Oke, sekian
+[20:28] video saya untuk bagian kedua dari
+[20:32] Bandologi Introduction. Silakan like and
+[20:34] dislike sebagai respond video ini dan
+[20:36] kita ketemu lagi pada video selanjutnya.
+[20:39] See you again.

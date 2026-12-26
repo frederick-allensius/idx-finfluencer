@@ -1,0 +1,551 @@
+# Cara Benar Menarik Fibonacci Retracement untuk Trading Saham! Kelas Trading SKS Hari ke-19
+# https://www.youtube.com/watch?v=r09H3yOqDmI
+# influencer: andy_senjaya
+# transcript: auto (id), retrieved 2026-10-18T12:28:13.669338+00:00
+
+[00:00] Video yang paling banyak di request
+[00:02] adalah cara menarik Fibonacci untuk
+[00:05] trading saham dan ini adalah videonya.
+[00:08] So, langsung aja. Let's go.
+[00:14] Halo smart trader, apa kabar? Balik lagi
+[00:15] sama saya Andy Senjaya dan selamat
+[00:18] datang di kelas trading SKS ke-19.
+[00:21] Mungkin ini sudah lama banget ya dari
+[00:22] kelas trading SKS yang ke-18 dan di situ
+[00:25] kita sudah jauh banget belajar sampai ke
+[00:27] divergence. Dan ini kita hari ini akan
+[00:30] membahas satu topik yang paling banyak
+[00:32] banget di request sama kamu yaitu
+[00:34] tentang Fibonacci. Ya, jadi ini adalah
+[00:36] alat bantu kita yang bisa menentukan di
+[00:39] mana sih harmonic support dan
+[00:40] resistance-nya. Nah, seperti yang sering
+[00:42] saya bilang kalau kelas trading SKS ini
+[00:45] adalah kelas trading yang berlanjut ya
+[00:47] dari hari pertama terus kedua dan sampai
+[00:50] ke-19. So, buat kamu yang belum nonton
+[00:52] di hari pertama sampai ke-18, kamu wajib
+[00:55] nonton dulu jadi video ini bisa di pause
+[00:57] dulu especially kamu harus nonton dulu
+[00:59] yang kelas trading hari ke-8 dan 9
+[01:01] karena itu tentang support dan
+[01:03] resistance. Dan di video kali ini kita
+[01:05] akan membahas tentang support dan
+[01:06] resistance. Oke, jadi saya yakin kamu
+[01:08] sudah enggak sabar banget gimana sih
+[01:10] cara menggunakan Fibonacci dan gimana
+[01:12] cara narik yang benar ya? Itu biasanya
+[01:14] pertanyaan yang sering masuk ke saya.
+[01:15] Langsung aja enggak perlu lama-lama kita
+[01:17] akan mulai kelas hari ini tapi
+[01:18] sebelumnya jangan lupa untuk like,
+[01:20] comment, subscribe dan share ke semua
+[01:22] teman trading kamu biar mereka juga bisa
+[01:24] belajar di channel ini terutama di kelas
+[01:26] trading SKS playlist-nya ada, kalian
+[01:29] bisa cek di situ. Dan thank you banget
+[01:31] untuk support-nya selama-selama ini agar
+[01:33] channel trading ini bisa menjadi channel
+[01:35] trading nomor satu di Indonesia. Oke,
+[01:37] langsung aja kita mulai kelas hari ini.
+[01:39] Let's go. Oke, smart trader saya yakin
+[01:41] banget kamu semua yang nonton hari ini
+[01:43] ya at least sudah lulus SMA, sudah lulus
+[01:46] kuliah dan saya yakin dulu waktu kamu
+[01:48] ada di bangku SMA kamu sudah pernah
+[01:51] belajar tentang Fibonacci. Ya, kalau
+[01:54] enggak salah di pelajaran matematika
+[01:56] kita semua belajar tentang Fibonacci.
+[01:57] Jadi sebenarnya enggak terlalu asing
+[01:59] banget lah ya kita mengenal tentang
+[02:01] Fibonacci ini. Jadi saya enggak akan
+[02:02] terlalu benar-benar bahas detailnya
+[02:05] Fibonacci itu apa, kamu bisa Google
+[02:07] sendiri aja karena informasinya banyak
+[02:09] banget. Nah, untuk membahas tentang
+[02:11] Fibonacci saya akan mulai dari satu
+[02:14] fakta yang harus kamu ketahui terlebih
+[02:16] dahulu ya. Seperti yang kita tahu kalau
+[02:17] analisis teknikal ini dulunya itu
+[02:19] ditemukan oleh seorang Charles Henry
+[02:22] Dow. Beliau dari abad ke-19 itu sudah
+[02:24] mulai untuk melakukan riset dan juga
+[02:26] observasi tentang pergerakan harga
+[02:28] saham. Dan beliau berhasil menemukan
+[02:31] beberapa poin penting yang sampai hari
+[02:33] ini kita kenal dengan istilah Dow
+[02:34] Theory. Jadi sekarang kita akan kembali
+[02:36] ke monitor dan kita akan melihat
+[02:38] terlebih dahulu salah satu prinsip
+[02:40] daripada Dow Theory. Ya, jadi di sini
+[02:42] ada enam basic sebenarnya. Kita akan
+[02:45] highlight yang pertama ya, the market
+[02:46] has three movement. Kemudian di sini
+[02:49] kita lihat the main movement atau biasa
+[02:51] kita sebut dengan primary movement atau
+[02:52] major trend. Ini bisa berlangsung kurang
+[02:54] lebih satu tahun sampai beberapa tahun
+[02:56] ke depan ya dan ini bisa bullish atau
+[02:58] bearish. Nah, yang perlu kita note
+[03:00] adalah di sini selain main movement ada
+[03:02] medium swing. Medium swing di sini
+[03:04] seringkali disebut dengan secondary
+[03:06] reaction juga atau intermediate reaction
+[03:08] dan ini bisa berlangsung 10 hari sampai
+[03:11] tiga bulan ya. Ini based on observasi
+[03:13] seorang Charles Henry Dow. Nah, ini yang
+[03:16] perlu kita perhatikan bahwa generally
+[03:18] retrace from 33% sampai 66%
+[03:24] dari primary movement yang sebelumnya
+[03:26] terjadi. Jadi sebenarnya seperti ini,
+[03:28] kalau misalkan kita dalam sebuah
+[03:30] pergerakan ya. Jadi di sini sudah ada
+[03:32] TradingView seperti biasa dan kita akan
+[03:34] coba untuk mentranslate Dow Theory punya
+[03:37] sentence atau statement ya yang tadi.
+[03:39] Jadi kalau kita lihat di sini, let's say
+[03:41] marketnya bullish dan di sini ada yang
+[03:43] namanya primary movement ke atas. So,
+[03:46] ini adalah major trend-nya lagi bullish.
+[03:48] Kemudian selain ada major trend ada juga
+[03:51] yang namanya secondary reaction. Oke,
+[03:53] jadi secondary reaction-nya ini biasanya
+[03:55] akan turun dan retrace. Dan retrace-nya
+[03:58] di sini, itu biasanya di kisaran 33%
+[04:02] sampai 66%.
+[04:04] Jadi di sini saya akan coba tulis saja
+[04:06] 66% dan seperti biasa di kelas trading
+[04:09] SKS ini saya benar-benar pengin
+[04:11] ngejelasinnya sejelas mungkin ya,
+[04:14] sebertahap mungkin biar teman-teman
+[04:16] semua sekali nonton sudah bisa ngerti.
+[04:17] Nah, di sini adalah retrace-nya 33
+[04:20] sampai 66%. Nah, kenapa dia menemukan
+[04:22] bahwa retrace-nya ini 33 sampai 66%.
+[04:25] Ternyata kalau kita mau coba untuk bahas
+[04:28] dulu tentang Fibonacci sequence ya.
+[04:30] Teman-teman pasti sudah belajar ya
+[04:31] sebelumnya tahu bahwa deret angka
+[04:33] Fibonacci itu adalah dimulai dari 0 ya.
+[04:36] Jadi 0, 1, kemudian 0 + 1 = 1, 1 + 1 =
+[04:41] 2, 1 + 2 = 3, 2 + 3 = 5, kemudian
+[04:45] berlanjut, berlanjut lagi. Ini semua
+[04:47] ditambahin saja ya. Jadi angka terakhir
+[04:49] di jumlahkan dengan angka kedua
+[04:52] terakhir, kemudian dapatlah angka-angka
+[04:54] selanjutnya. Oke, ini salah ya harusnya
+[04:55] 13, kemudian 21, 34, 55, 89, dan
+[05:02] sebagainya. Nah, ini adalah Fibonacci
+[05:05] sequence atau deret angka Fibonacci.
+[05:08] Nah, dari deret angka Fibonacci ini yang
+[05:09] menarik adalah Nah, kalau kita coba
+[05:11] untuk menghitung di mana angka yang
+[05:14] pertama kita coba untuk bagi angka yang
+[05:16] kedua, itu akan menghasilkan sebuah
+[05:18] rasio yang paten dan berulang-ulang dan
+[05:20] semuanya itu sama. Kita akan coba di
+[05:22] sini. Oke, di sini kita sudah ada
+[05:23] kalkulator. Kita akan coba bagi angka 2
+[05:26] dengan 3. Jadi di sini 2 / 3. Oke,
+[05:29] rasionya adalah 0,66. Kemudian kita akan
+[05:32] coba lagi 5 / 8. Di sini kurang lebih
+[05:36] 0,6 juga ya, tapi 0,625 semakin kecil.
+[05:39] Tapi kalau kita terus coba untuk bagi
+[05:41] angka yang lebih besar, misalkan 21 /
+[05:44] 34. Oke, nah di sini ketemu 0,617 atau
+[05:48] kalau kita buletin ke atas 0,618. Kita
+[05:51] akan coba lagi 55 dibagi 89. Jadi ini 55
+[05:56] dibagi 89, kita akan coba. Di sini juga
+[05:58] sama 0,617
+[06:01] ya atau mendekati kita buletin ke atas
+[06:03] 0,618.
+[06:05] Nah nanti kelanjutannya pun sama punya
+[06:07] rasio kurang lebih 0,618
+[06:10] dan itu yang kita sebut dengan golden
+[06:12] rasio 0,618.
+[06:15] Nah sekarang yang uniknya lagi kita coba
+[06:17] untuk bagi angka yang pertama dengan
+[06:20] angka yang ketiga ya. Contohnya di sini
+[06:22] 3 dibagi 8. Jadi angka yang ada di sini
+[06:25] kita bagi dengan 8 yang ada di sini ya.
+[06:27] Jadi ini ketemu 0,37 ya. Di sini kurang
+[06:30] lebih 0,37. Kemudian kita akan coba lagi
+[06:33] dengan angka yang lebih besar. Misalkan
+[06:35] di sini 21 dibagi 55 ya. Di sini bisa
+[06:38] dilihat 21 dibagi dengan 55. Kita ketemu
+[06:42] 0,381.
+[06:43] Ya kita coba lagi 34 dibagi 89. Nah di
+[06:47] sini ketemu 0,382
+[06:50] dan selanjutnya kalau kita teruskan itu
+[06:52] semua sama dapat hasil yang pertama
+[06:55] adalah 38,2%
+[06:58] yang kedua adalah 61,8%
+[07:02] dan Fibonacci ini sebenarnya rasio
+[07:04] Fibonacci ini atau Fibonacci sequence
+[07:06] yang ada di sini itu sebenarnya flight
+[07:08] sekali dengan apa saja unsur yang ada di
+[07:11] dunia ini. Jadi kalau misalkan kita coba
+[07:13] hubungkan dengan keilmuan biologi atau
+[07:16] geografi atau apapun itu pasti ada
+[07:18] sesuatu yang mengandung unsur Fibonacci
+[07:20] tadi atau the golden rasio tadi. Di sini
+[07:22] kita akan coba untuk melihat Fibonacci
+[07:25] fotografi ya. Setelah saya pelajari juga
+[07:27] karena saya suka fotografi sedikit ya
+[07:29] dulu. Nah ternyata fotografi ini kalau
+[07:32] misalkan di dalam sebuah karyanya
+[07:34] tersebut mengandung rasio Fibonacci itu
+[07:37] akan menghasilkan sebuah foto yang jauh
+[07:39] lebih enak dilihat oleh mata. Contohnya
+[07:41] seperti ini. Ini ada satu gambar. Nah,
+[07:43] di sini kalau kita perhatikan, di sini
+[07:45] ada sebuah pohon, kemudian di sini ada
+[07:47] seperti padang rumput. Kalau misalkan
+[07:49] kita perhatikan, nah di sini ada
+[07:50] mengandung sebuah unsur dari Fibonacci
+[07:53] tadi. Sehingga sebenarnya kalau kita
+[07:55] lihat ini menjadi sebuah karya yang
+[07:56] bagus ya. Daripada kalau misalkan si
+[07:59] pohonnya ada di tengah, kemudian ada
+[08:00] padang rumput yang di bawah di sini itu
+[08:02] lebih menonjol ke atas, saya yakin
+[08:05] enggak semenarik ini gitu gambarnya.
+[08:07] Karena tidak ada unsur Fibonacci di
+[08:09] sana. Nah, kalau teman-teman fotografi
+[08:11] juga pada tahu ya kalau kita kenal
+[08:12] dengan yang namanya rule of third. Jadi,
+[08:14] kalau teman-teman lihat di kamera HP
+[08:16] atau di kamera apapun, kadang-kadang ada
+[08:18] sebuah garis yang membagi menjadi tiga
+[08:20] bagian di kamera ya. Contohnya seperti
+[08:23] yang ada di layar di sini. Nah, rule of
+[08:25] third ini itu digunakan untuk sebagai
+[08:27] guideline kita mengambil sebuah objek.
+[08:30] Seharusnya itu yang bagus itu kalau
+[08:32] misalkan ada di sebuah rasio yang
+[08:34] mengandung Fibonacci. Satu dibagi tiga
+[08:36] itu adalah 0,33 dan 2 dibagi 3 adalah
+[08:40] 0,66. Dan itu akan menghasilkan sebuah
+[08:42] foto yang jauh lebih menarik untuk
+[08:44] dilihat mata. Kemudian selain fotografi
+[08:46] juga ada di seni musik. Kalau kita
+[08:48] perhatikan di sini, ini chord C ya.
+[08:51] Kalau chord C itu kita coba tekan, itu
+[08:53] mengandung notasi 1, 3, 5, dan 8. Dan
+[08:56] kalau kita pencet bersamaan itu menjadi
+[08:58] chord C. Nah, secara enggak sadar di
+[09:00] sini juga merupakan sebuah Fibonacci
+[09:02] sequence ya 1, 3, 5, dan 8. Itu adalah
+[09:05] angka-angka Fibonacci. Dan pernah ada
+[09:07] satu video juga ya di sini. Teman-teman
+[09:09] nanti coba bisa dengerin lah ya di sini.
+[09:12] Views-nya aja udah 6 juta lebih. Dia
+[09:13] mencoba untuk bermain piano itu
+[09:15] menggunakan semua Fibonacci sequence dan
+[09:18] hasilnya itu sangat-sangat indah. Jadi,
+[09:20] Fibonacci ini kenapa kita sebut dengan
+[09:22] sesuatu yang harmonis? Karena itu adalah
+[09:24] sesuatu yang berkaitan dengan nature dan
+[09:26] itu applied ya bukan cuman di fotografi,
+[09:29] bukan cuman di musik, bukan cuman
+[09:30] biologi, di financial market juga itu
+[09:34] apply. Oke? Nah, sekarang kita balik
+[09:36] sedikit ke Dow teori. Jadi di sini
+[09:38] medium swing-nya atau secondary
+[09:40] reaction-nya di sini kalau kita coba
+[09:42] tarik Fibonacci dari bawah ke atas sini,
+[09:45] itu biasanya berhenti di 61,8 atau di
+[09:49] 38,2.
+[09:50] Di sini antara 33 sampai 66, tapi mostly
+[09:54] dia akan sesuai dengan Fibonacci either
+[09:56] di 38,2 atau 61,8
+[09:59] di area tersebut. Jadi enggak
+[10:01] benar-benar di titik itu, tapi ini
+[10:02] merupakan sebuah area. Nah, 50% di sini
+[10:05] juga biasanya sering ya. Jadi 50 di sini
+[10:07] setengah daripada primary movement yang
+[10:09] sebelumnya atau di sini kalau secara
+[10:11] Fibonacci 1 dibagi 2 itu sebagai 50%
+[10:15] juga. Jadi ini sometimes 50% juga bisa
+[10:17] membuat harganya rebound dan kemudian
+[10:20] naik lagi ke atas, melanjutkan primary
+[10:22] movement yang sebelumnya. Nah, sekarang
+[10:24] kita akan belajar gimana caranya menarik
+[10:27] Fibonacci. Nah, ini paling sering banget
+[10:29] ditanyakan karena kalau saya lihat masih
+[10:31] banyak sekali yang salah untuk menarik
+[10:34] garis Fibonacci. Jadi di sini
+[10:35] teman-teman samakan dulu setting-annya
+[10:37] sama yang punya saya. Tinggal di-double
+[10:39] klik aja di TradingView Fibonacci-nya.
+[10:41] Kemudian teman-teman nyalakan 0, 0,382,
+[10:45] 0,5, 0,618, dan 1. Nah, di sini artinya
+[10:49] 0 itu adalah titik yang di atas, 1 itu
+[10:52] atau 100% itu adalah titik yang di
+[10:54] bawah. Kemudian rasio yang ada di
+[10:56] antaranya itu adalah berapa persen
+[10:58] penurunannya dari titik yang ada di atas
+[11:00] ya. Jadi kalau sepertiga itu 33%, kalau
+[11:03] misalkan 2/3 di bawah itu adalah 66% ya.
+[11:07] Jadi cara menariknya adalah kalau
+[11:09] market-nya bullish, kalau primary
+[11:11] movement-nya itu naik ke atas, artinya
+[11:13] kita tarik dari swing yang ada di bawah.
+[11:15] Ini swing yang ada di bawah, kita tarik
+[11:17] ke swing yang ada di atas di sini ya.
+[11:19] Kita tarik ke sini. Jadinya di sini kita
+[11:21] bisa menentukan di mana sih support
+[11:24] harmonik di saham tersebut. Biasanya
+[11:26] kita bisa pay attention di 38,2%
+[11:30] dan 61,8%.
+[11:32] Kalau dia rebound di 38,2%
+[11:35] biasanya itu mengindikasikan bahwa
+[11:38] trennya itu sangat strong ya atau masih
+[11:40] strong naik ke atas. Tapi kalau misalkan
+[11:42] sebuah saham itu penurunannya atau
+[11:45] retracement-nya itu sampai 61,8
+[11:48] itu menandakan bahwa tren tersebut
+[11:51] tergolong standar saja gitu enggak
+[11:53] strong, enggak juga lemah ya tapi
+[11:55] dibilang standar saja. Jadi menurut saya
+[11:57] ini sudah cukup clear kita sudah mulai
+[11:58] dari basic dan sampai sekarang kita
+[12:00] sudah tahu teman-teman gimana caranya
+[12:02] menarik garis Fibonacci. Nah ini kan
+[12:04] situasinya ketika sahamnya bergerak
+[12:07] bullish gimana kalau misalkan sahamnya
+[12:09] bergerak bearish. Kita tahu kalau saham
+[12:11] yang bergerak bearish adalah saham yang
+[12:13] konsisten membentuk low, lower high,
+[12:16] lower low, lower high, lower low, lower
+[12:19] high dan sebagainya ya. Ini adalah
+[12:21] ciri-ciri saham yang bergerak bearish.
+[12:24] Nah bagaimana caranya kita menarik garis
+[12:26] Fibonacci ketika harganya sedang ada di
+[12:29] dalam sebuah tren bearish. Kita harus
+[12:31] tentukan dulu kalau misalkan primary
+[12:33] movement-nya itu adalah yang bergerak
+[12:35] turun ke bawah ya jadi ini adalah
+[12:36] primary movement. Saya akan kasih warna
+[12:39] merah saja di sini biar kelihatan. Ini
+[12:41] adalah primary movement, ini primary
+[12:43] movement ke bawah, ini juga primary
+[12:45] movement ke bawah dan secondary
+[12:47] movement-nya adalah atau secondary
+[12:49] reaction-nya adalah pergerakan naik ke
+[12:51] atasnya. Di sini adalah secondary
+[12:53] movement-nya. Saya akan kasih warna
+[12:55] hijau di sini ya jadi ini adalah
+[12:57] secondary movement-nya, secondary
+[12:59] movement-nya, secondary movement-nya.
+[13:01] Nah bagaimana cara kita menarik garis
+[13:03] Fibonacci dan bagaimana cara kita tahu
+[13:05] di mana sih harmonic resistance-nya.
+[13:08] Caranya adalah kita menarik dari swing
+[13:10] high yang ada di sini ke swing low yang
+[13:13] ada di bawah sini. Jadi yang kita tarik
+[13:15] adalah swing daripada si primary
+[13:18] movement-nya ya. Kalau ini adalah
+[13:20] primary movement nah kita tarik dari
+[13:22] swing tersebut. Oke jadi ini jelas ya
+[13:24] dan biasanya secondary reaction di sini
+[13:26] di atas itu akan terpantul diantara 38
+[13:31] atau 61,8%
+[13:34] jadi kalau ternyata koreksinya 38,2%
+[13:37] itu trend bearish-nya masih dibilang
+[13:39] strong tapi kalau misalkan sampai 61,8
+[13:42] itu the strength of the trend itu masih
+[13:44] stabil atau standar. Nah, kira-kira
+[13:47] seperti itu menurut kamu susah atau
+[13:48] gampang cara menarik Fibonacci kalau
+[13:50] teman-teman masih ada yang belum jelas
+[13:52] tolong tulis komen di bawah nanti kita
+[13:53] akan bantu untuk menjelaskan lagi. Jadi
+[13:55] di kelas trading SKS ke-19 ini kita
+[13:57] mencari yang namanya internal
+[13:59] retracement. Oke, nanti ya habis ini
+[14:02] mungkin di kelas trading hari ke-20 kita
+[14:04] akan belajar gimana sih cara tahu
+[14:06] terluar yang ada di sini berhenti. Ya,
+[14:08] jadi kalau ini internal retracement
+[14:10] nanti kita akan belajar eksternal
+[14:12] retracement-nya seperti apa. Jadi kita
+[14:14] bisa tahu nih kira-kira dia berhenti
+[14:16] untuk turunnya di mana kalau market-nya
+[14:18] bearish kalau market-nya bullish kita
+[14:20] tahu nanti stop di atasnya itu di mana.
+[14:22] Biasanya itu digunakan untuk mencari
+[14:24] resistance yang ada di atasnya kalau
+[14:26] misalkan saham tersebut sedang ada di
+[14:28] level all time high yang ada di atas.
+[14:30] Tapi sabar dulu kita simpan untuk
+[14:32] hari-hari berikutnya. Jadi untuk lebih
+[14:34] jelasnya lagi kita akan langsung melihat
+[14:36] di sahamnya secara langsung. Oke, nah di
+[14:39] sini ada satu saham yang waktu itu
+[14:40] sempat saya analisis juga kalau enggak
+[14:42] salah saya bikin IG reels-nya ya tentang
+[14:44] Fibonacci juga dan ini adalah saham MDKA
+[14:48] nanti saya akan coba untuk kasih lihat
+[14:49] ya di video ini IG reels-nya seperti apa
+[14:51] teman-teman biar bisa lihat
+[14:53] cara menarik Fibonacci check
+[14:56] Pertama tentukan dahulu swing high dan
+[14:58] swing low dari sebuah wave atau
+[14:59] gelombang. Kedua tarik garis Fibonacci
+[15:01] dari bawah ke atas. Mari kita lihat tuh
+[15:04] kan harganya reject Fibonacci 61,8%.
+[15:07] Sekarang mari kita coba tarik Fibonacci
+[15:09] dari sini ke sini. Nah, fokus di 61,8%
+[15:13] karena merupakan golden ratio jadi
+[15:15] harganya memiliki peluang untuk mantul
+[15:17] di Fibo 61,8. Selamat mencoba follow,
+[15:19] like and share untuk tips lainnya semoga
+[15:21] bermanfaat. Nah, ini adalah saham MDKA.
+[15:24] Kita akan coba lihat di weekly time
+[15:26] frame dulu deh biar terlihat jelas ya.
+[15:28] Nah, kalau misalkan pertama kita
+[15:30] perhatikan ini sudah jelas banget
+[15:32] trennya itu bergerak uptrend ya
+[15:33] teman-teman. Nah, di sini sebenarnya
+[15:35] kita bisa melihat ada yang namanya
+[15:37] primary movement dan secondary reaction.
+[15:40] Oke, jadi primary movement yang tadi
+[15:43] adalah kalau misalkan marketnya bearish
+[15:45] berarti dia bergerak naik ke atas.
+[15:47] Kurang lebih seperti ini. Ini saya kasih
+[15:49] warna hijau ya di sini. Oke, kemudian
+[15:52] primary movement-nya lagi adalah ini
+[15:55] naik ke atas. Kemudian ke bawahnya di
+[15:58] sini adalah secondary reaction. Kemudian
+[16:00] dia naik lagi ini primary movement dan
+[16:02] ini juga sekarang lagi primary movement
+[16:04] lagi naik ke atas. Oke, jelas ya. Nah,
+[16:07] setelah primary movement ketika dia
+[16:09] turun ini kita sebut dengan secondary
+[16:11] reaction atau koreksi istilah gampangnya
+[16:14] ya. Nah, ini adalah koreksi kemudian dia
+[16:16] naik lagi marketnya kemudian koreksi
+[16:18] lagi ke bawah. Kemudian naik lagi
+[16:20] kemudian koreksi lagi ke bawah. Ya, ini
+[16:23] saya kurang lebih hubungkan seperti ini
+[16:25] jadi biar jelas saja. Saya akan coba
+[16:27] untuk close dulu di sini. Nah, untuk
+[16:30] penurunan yang di sini seperti yang tadi
+[16:32] kita sudah belajar gimana sih cara
+[16:34] mencari harmonic support-nya. Ya,
+[16:37] caranya adalah kita tarik dari bawah
+[16:39] swing yang paling bawah ke swing yang
+[16:41] ada di atas ini daripada primary
+[16:42] movement-nya. Ya, kurang lebih seperti
+[16:44] ini cara menariknya. Ya, kemudian kita
+[16:46] lihat lagi dan ternyata marketnya itu
+[16:48] rebound di antara 38,2 sampai 50%. Ya,
+[16:52] jadi ini masih strong dia punya trennya.
+[16:55] Kemudian ketika dia naik ke atas kita
+[16:57] bisa lihat ini juga marketnya naik ke
+[16:59] atasnya secara strong ya. Kemudian
+[17:00] terjadilah primary movement dan saat ini
+[17:03] turun membentuk yang namanya secondary
+[17:05] reaction. Kalau kita bingung di mana sih
+[17:07] secondary reaction-nya? Di sini kita
+[17:09] akan clear dulu. Kita bisa menggunakan
+[17:11] yang namanya Fibonacci ya untuk mencari
+[17:13] di mana sih support yang harmonic-nya.
+[17:16] Kita akan tarik dari swing yang ada di
+[17:17] bawah sini, swing low yang ada di bawah
+[17:19] sini. Kita tarik ke swing high yang ada
+[17:21] di atas sini. Jadi kita tarik seperti
+[17:23] ini dan kalau kita perhatikan exactly di
+[17:25] 61,8%
+[17:27] harganya itu melakukan rejection.
+[17:30] Kemudian dia kembali naik lagi ke atas.
+[17:33] Nah teman-teman kalau misalkan ingat ya
+[17:34] di kelas trading SKS hari ke-8 saya
+[17:36] bilang kalau misalkan semakin banyak
+[17:38] support yang ada di satu area ya kita
+[17:40] coba pakai alat bantu Fibonacci, kita
+[17:43] coba pakai alat bantu daripada
+[17:44] historical price ya atau classic support
+[17:47] itu akan menambah probability di mana
+[17:50] area tersebut itu bisa dibilang atau
+[17:52] dikatakan memiliki area support yang
+[17:54] valid atau yang stronger ya. Jadi kalau
+[17:57] kita perhatikan di sini juga ada yang
+[17:58] namanya classic support sebelumnya ada
+[18:01] di sini dan persis banget di 61,8.
+[18:04] That's why harga MDKA ketika turun ke
+[18:06] area di sini bisa melakukan rejection
+[18:09] dan melanjutkan primary movement-nya ke
+[18:11] atas. Nah sekarang kita akan lanjutkan
+[18:13] lagi. Di sini kita tarik lagi dari
+[18:15] bawah. Kita tarik ke atas. Caranya
+[18:18] seperti ini. Biar lebih jelas kita tarik
+[18:20] dari swing yang ada di sini. Kita tarik
+[18:22] ke swing yang ada di atas sini ya biar
+[18:25] teman-teman bisa belajar lebih jelas
+[18:27] juga. Kemudian kalau kita perhatikan dia
+[18:29] retrace 61,8
+[18:31] di mana di situ merupakan the golden
+[18:33] ratio dan akhirnya marketnya kembali
+[18:36] naik ke atas. Jadi kalau kita bisa
+[18:37] menarik gambar Fibonacci kemudian kita
+[18:40] lihat lagi di situ ada yang namanya
+[18:42] support area dari sini itu akan menambah
+[18:45] probabilitas harganya untuk bisa reject
+[18:48] di area tersebut. Nah kemudian kalau
+[18:50] kita coba lihat di sini di daily time
+[18:52] frame itu juga ada swing-swing kecilnya
+[18:54] ya dan teman-teman juga bisa tarik yang
+[18:55] namanya Fibonacci. Kalau kita perhatikan
+[18:58] di sini ada primary movement naik ke
+[19:00] atas kemudian dia koreksi ke bawah. Nah
+[19:02] di sini kita bisa coba menggunakan
+[19:04] Fibonacci untuk mengukur di mana sih
+[19:06] probability harganya akan melakukan yang
+[19:09] namanya rebound. Ternyata ketika dia
+[19:11] turun marketnya di 38,2%
+[19:14] dia sudah naik ke atas. Artinya trennya
+[19:16] ini saat ini sedang strong. Jadi ini
+[19:18] bisa diantisipasi sebagai level kita
+[19:20] untuk beli atau buy on weakness. Ya,
+[19:23] sekali lagi Fibonacci ini salah satu
+[19:25] alat bantu yang merupakan favorit saya
+[19:27] dan biasanya saya gunakan karena pertama
+[19:29] mudah, simpel, dan juga bisa membantu
+[19:31] kita lebih akurat lagi dalam menentukan
+[19:34] support dan resistance. So, gimana
+[19:36] menurut kamu apakah materi hari ini
+[19:38] sangat jelas, ya? Kalau menurut kamu
+[19:40] sangat jelas, boleh dong di-like
+[19:42] videonya, di-share, di-subscribe juga ke
+[19:44] teman-teman yang lainnya. Biar channel
+[19:46] ini dan saya semangat untuk mengedukasi
+[19:48] para trader yang ada di Indonesia. Dan
+[19:50] jangan lupa nyalakan juga lonceng
+[19:52] notifikasinya karena kita akan buat part
+[19:54] yang kedua di kelas trading hari yang
+[19:56] berikutnya, ya, di hari yang ke-20. Dan
+[19:59] kita akan melihat bagaimana cara kita
+[20:01] menentukan di mana sih resistance yang
+[20:03] ada di atas ketika saham tersebut all
+[20:05] time high seperti MDKA saat ini. Kalau
+[20:08] kita coba lihat ke kiri kan enggak ada
+[20:10] resistance lagi, tapi kita bisa
+[20:12] menggunakan Fibonacci untuk melakukan
+[20:14] yang namanya antisipasi terjadinya
+[20:16] rejection di level atas biar kita bisa
+[20:19] taking profit secara optimal. Jadi
+[20:21] segitu aja video kali ini, semoga
+[20:22] bermanfaat buat kamu smart trader yang
+[20:24] menonton. Nah, buat kamu yang belum
+[20:26] nonton kelas trading SKS sebelumnya di
+[20:28] hari ke-18, kamu bisa nonton videonya
+[20:30] ada di sebelah sini dan di sebelah sini
+[20:32] juga ada video lainnya yang tidak kalah
+[20:34] menarik tentang trading yang bisa kamu
+[20:36] curi ilmunya. Akhir kata, thank you so
+[20:38] much for watching. Jangan lupa bersyukur
+[20:39] hari ini. Nama saya Andy Senjaya, be a
+[20:41] smart trader, salam cuan.
+[20:43] Ciao.

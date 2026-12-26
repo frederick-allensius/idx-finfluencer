@@ -1,0 +1,422 @@
+# How to Create a Portfolio Tracker Dashboard Using Spreadsheets
+# https://www.youtube.com/watch?v=zeytDRLo_yY
+# influencer: verdi_ikhwan
+# transcript: auto (id), retrieved 2026-10-18T12:47:38.969507+00:00
+
+[00:00] hai hai
+[00:07] the lounge Assalamualaikum
+[00:10] warahmatullahi wabarakatuh Selamat
+[00:12] datang kembali di channel keislaman yang
+[00:14] menyejukkan kepo Syariah
+[00:16] Hai teman-teman ya diseris investasi
+[00:20] Syariah kali ini kita akan membahas
+[00:23] tentang bagaimana memonitor portofolio
+[00:26] investasi Syariah kita Nah kita sudah
+[00:29] membuat
+[00:31] di dashboard ya dashboard yang sangat
+[00:34] custom gitu ya untuk memonitor baik itu
+[00:38] dari sisi investasi saham kemudian ada
+[00:43] juga dari trading saham ya Temen temen
+[00:45] bisa lihat disini dan ini sangat dinamis
+[00:47] ya gan nanti kita akan lengkapi lagi
+[00:49] dengan reksadana dan seterusnya sehingga
+[00:52] temen-temen bisa mudah dalam memonitor
+[00:56] portofolio investasinya Kenapa sih kita
+[01:00] perlu membuat dashboard sendiri dengan
+[01:03] desain sendiri ya yang mudah kita pahami
+[01:06] yang pertama ini dibutuhkan karena
+[01:10] tempat kita berinvestasi itu beda-beda
+[01:12] nah sehingga kita dapat mengumpulkan di
+[01:14] satu dasbor ini jadi kita bisa memonitor
+[01:17] keseluruhan keuangan kita di dalam satu
+[01:20] dashboard seperti itu itu yang pertama
+[01:23] Nah yang kedua sebenarnya teman-teman UX
+[01:27] atau user experience dari
+[01:28] aplikasi-aplikasi lain
+[01:31] Hai saham dan Reksadana terutama yang
+[01:34] saham ya ini usnya adalah membuat kita
+[01:39] mengkoreksi kita untuk lebih
+[01:42] Hai banyak bertransaksi Kenapa karena
+[01:44] pesan-pesan sekuritas akan lebih banyak
+[01:46] untungnya kalau kita banyak bertransaksi
+[01:48] namun bagi yang investasi akan lebih
+[01:51] mudah kalau teman-teman mengontrol
+[01:53] sendiri agar lebih clear
+[01:56] pengeluaran-pengeluaran yang teman-teman
+[01:58] lakukan seperti itu contoh yang jarang
+[02:01] sekali ada di user experience nya
+[02:05] sekuritas itu adalah broker fee nah yang
+[02:09] ini Nah teman-teman sudah mengeluarkan
+[02:11] beberapa broker fee selama teman-teman
+[02:14] jual-beli saham itu tidak pernah
+[02:16] tercatat gitu ya mungkin jarang Saya
+[02:19] kurang tahu ada atau tidak karena saya
+[02:20] sudah mencoba 4 sekuritas untuk membuat
+[02:23] tutorial berbagai tutorial Kami mencoba
+[02:26] 4 sekuritas itu belum belum ketemu
+[02:29] seperti itu Nah jadi kalau biar lebih
+[02:32] clear lebih jelas berapa untung-ruginya
+[02:34] teman-teman perlu membuat dashboard
+[02:37] sendiri seperti itu
+[02:39] Hai nah di dashboard yang ini tutorial
+[02:42] kali ini kita akan share semuanya tidak
+[02:44] ada yang ditutup-tutupi ya tutorialnya
+[02:47] gratis bahkan menemani bisa mendapatkan
+[02:51] spreadsheet ini juga kalau mau secara
+[02:54] instan gitu dapatnya gituin nanti
+[02:56] temen-temen bisa custom sendiri jadi
+[02:59] tidak ada yang di lock disini tak perlu
+[03:01] password dan sebagainya teman-teman bisa
+[03:05] mengubahnya dengan warna maupun tata
+[03:09] letak yang teman-teman sukai seperti itu
+[03:11] oke teman-teman disini ini hanya contoh
+[03:14] ya contoh transaksi ini bukan real ini
+[03:17] contoh sebenarnya teman-teman bisa
+[03:20] menemukan tutorial ini dengan mudah di
+[03:21] internet namun kebanyakan adalah
+[03:23] berbahasa Inggris dan settingan
+[03:27] settingan nya adalah untuk bursa saham
+[03:31] internasional gitu ya terutama York
+[03:35] stock exchange dan lain-lain itu
+[03:37] sehingga adat
+[03:39] kode-kode di Google Speech ini yang
+[03:42] tidak kompatibel atau khawatirnya salah
+[03:45] dalam mentranslasikan kebutuhan
+[03:49] teman-teman sehingga saya membuat versi
+[03:51] Indonesianya versi Indonesia stock
+[03:55] exchange nya gitu idx gitu ya Sehingga
+[03:58] harapannya bisa mempermudah teman-teman
+[04:00] dalam berinvestasi lagi-lagi Kami
+[04:05] menghimbau teman-teman untuk menggunakan
+[04:07] atau menteri prestasi secara Syariah
+[04:10] gitu tentunya tapi ini juga bisa
+[04:13] diterapkan bagi temen-temen yang punya
+[04:17] preferensi komisioner juga silahkan
+[04:19] memanfaatkan seperti itu nah
+[04:22] hai Sebelumnya silahkan subscribe dulu
+[04:24] semoga jika merasa ini penting dan
+[04:27] bermanfaat silakan subscribe dan share
+[04:30] video ini sehingga lebih banyak
+[04:32] teman-teman kita yang dapat manfaatnya
+[04:34] gitu ya Pernahkan kita dari Kepo jadi
+[04:36] aku percaya adalah sebuah media yang
+[04:38] mempertemukan penanya dengan ustadz gitu
+[04:41] yang site yang menyejukkan yang capable
+[04:44] dibidangnya gitu ya Nah teman-teman bisa
+[04:47] bertanya via website di
+[04:48] www.kostjakarta.com kemudian dari
+[04:50] YouTube di komen diblog berbagai video
+[04:54] di channel ini silahkan Comment and kita
+[04:55] akan meneruskannya kepada Ustadz
+[04:58] kemudian juga bisa via Instagram di link
+[05:02] ini ya kemudian juga bisa bermain game
+[05:07] ya kita dari kapur sirih sudah
+[05:09] mengeluarkan game namanya tombak surah
+[05:11] silahkan mencobanya gitu ya sebagai
+[05:14] dukungan untuk channel ini juga kemudian
+[05:16] Eh donasinya teman-teman bisa berdonasi
+[05:20] di Bank Mandiri 158
+[05:22] 2007 16167 atas nama Eko and Reza donasi
+[05:27] akan dipergunakan untuk kebutuhan
+[05:29] operasional dakwah kepo Syariah Jadi
+[05:32] selama ini kepercayaan sedang membantu
+[05:33] ribuan ya ribuan remaja ibu-ibu muda
+[05:35] yang bertanya dan sudah dijawab oleh
+[05:38] para Ustadz yang secara ikhlas Nah
+[05:41] dengan donasi nanti kita akan
+[05:42] menggunakannya untuk berbagai kebutuhan
+[05:44] termasuk insentif sedikit sebagai ucapan
+[05:48] terimakasih kepada para Ustadz seperti
+[05:50] itu Nah langsung ya langsung ke
+[05:51] pembahasan terkait cara membuat dasboard
+[05:55] ini jadi dasbor ini sudah sangat dinamis
+[05:58] ya ini angka-angkanya sudah otomatis
+[06:00] otomatis ini bergerak kalau ada
+[06:03] perubahan harga langsung bergerak namun
+[06:06] dari Google Finance ini yang Google
+[06:10] spreadsheet ini akan berubah dalam waktu
+[06:13] yang
+[06:15] Hai paling lama 20 menit seperti menjadi
+[06:18] ini untuk memonitor saja lebih bagi
+[06:20] baiknya tidak digunakan sebagai media
+[06:23] atau monitoring trading opini monitornya
+[06:26] untuk investasi elemen trading silahkan
+[06:28] gunakan sekuritasnya langsung
+[06:30] warna-warna ini juga akan langsung
+[06:32] berubah jika misalnya ya Misalnya ini
+[06:36] Bridge atau and tambahan Tamini nantinya
+[06:39] turun gitu nilai investasi kita
+[06:41] Katakanlah harga jual dengan harga
+[06:44] sekarang itu lebih mahal harga beli
+[06:46] dengan harga sekarang itu lebih mahal
+[06:47] misalnya saya beli 2.500 ya maka angka
+[06:52] disini akan langsung berubah seperti itu
+[06:53] berarti saya sedang merugi di portofolio
+[06:57] emiten Antam seperti itu sebesar 2,2
+[07:01] juta edit sudah sangat mudah bahkan ini
+[07:03] juga didukung dengan deviden Desember
+[07:08] dulu yang tadi ya
+[07:09] Hai Nah kalau nanti Antam misalnya
+[07:13] mengeluarkan deviden teman-teman bisa
+[07:17] isikan disini sehingga passive income
+[07:20] teman-teman pertahun juga akan terdata
+[07:23] kita buka yang baru ya Misalnya
+[07:26] teman-teman di sini nanti akan
+[07:28] ditempatkan sebagai logo slahkan gitu is
+[07:32] dulu di logonya silahkan menyesuaikan ya
+[07:36] oke
+[07:38] Hai Tekanlah aja teman-teman sekarang
+[07:41] ada fitur baru discussed ngingetin sel
+[07:43] dari dalam sel untuk never sell kita
+[07:45] pakai overclock aja di sini nanti akan
+[07:47] ditempatkan untuk logo gitu ya silahkan
+[07:53] Hai akan menemani sesuaikan ukurannya
+[07:56] untuk tampilan belakangan lah yang
+[07:59] penting fungsi-fungsinya dulu ya
+[08:01] teman-teman nanti silahkan menyesuaikan
+[08:03] masing-masing ya yang pertama portofolio
+[08:08] yah
+[08:09] Hai kemudian nama perusahaannya tatulis
+[08:13] kompanye empatnya ya kemudian
+[08:18] Hai berapa teman-teman Beli itu
+[08:21] di sela-sela pada menulislah Nggak
+[08:24] ditulis karena prize harga saat ini
+[08:31] hai hai
+[08:34] the keys to harga saat ini teman-teman
+[08:37] bisa oh
+[08:43] hai nance sini berapa watt ya
+[08:46] teman-teman berapa Lord
+[08:51] Hai kemudian baik live
+[08:57] Hai by value of
+[09:01] Kyuhyun saat ini
+[09:07] Hai kemudian temen-temen silahkan bisa
+[09:11] ditulis change perubahannya
+[09:17] Hai chiecha kemudian
+[09:22] Hai besar persen ching's Jadi udah
+[09:26] berubah berapa persen itu
+[09:35] hai hai
+[09:37] I make
+[09:39] ah ah ah
+[09:43] hai magazine temanan tisu akan dihias
+[09:45] sendirilah tampilannya sesuai keinginan
+[09:48] masing-masing ini sebagai contoh cepat
+[09:53] kain seperti Oke Katakanlah teman-teman
+[09:56] punya Antam ya Tamri seperti tadi contoh
+[10:03] ya kemudian ini lever head solid
+[10:09] Hai Telkom tampil contoh 4 gitu ya
+[10:12] kemudian nama perusahaan nah menemen di
+[10:15] Google sphere sini ada i
+[10:17] the function yang namanya remix ya
+[10:21] mengesahkan Jadi teman-teman kalau belum
+[10:24] punya Antam dress never ini tidak
+[10:28] terbaca di gua Finance Kenapa karena
+[10:31] bisa jadi ada emiten yang berbeda di
+[10:34] negara-negara lain atau di pasar saham
+[10:36] di luar negeri seperti itu itu menemani
+[10:38] perlu menambahkan agar dideteksi ini
+[10:42] khusus dari pasar Indonesia menambahkan
+[10:44] AIDS tips2 jadi setiap memberikan kode
+[10:49] tulis aja di exit sebagai pria setelah
+[10:52] itu untuk mendapatkan nama perusahaannya
+[10:54] temennya perlu menuliskan secara manual
+[10:56] mendapat menggunakan function Google
+[10:59] Finance
+[11:01] nge-rap salah
+[11:04] Hai ke Finance ya kemudian
+[11:09] klik
+[11:11] Hai kolomnya ya bloknya kemudian koma
+[11:15] ngetik Neng
+[11:20] hai oke muncul ya nekat tambang Tbk PT
+[11:24] itu nama kampanyenya ya Nah untuk
+[11:28] nama-nama yang lain Silahkan ditarik
+[11:30] bawah gampang otomatis akan muncul Oke
+[11:35] kita perbesar dulu biar teman-teman
+[11:38] lebih mudah melihatnya makanya
+[11:40] I hope Syarief
+[11:43] kmudian by prize membeli di berapa ini
+[11:46] teman-teman sendiri yang tahu emangnya
+[11:47] di sini 1800 kemudian
+[11:54] Hai brush diet 150 Misalnya ini lever di
+[12:01] 7500 Telkom i3200 ya mirman teman yang
+[12:06] tahu bisa dulu ini sebagai warna
+[12:10] transisi
+[12:15] Hai met malam untuk selangkangan
+[12:16] garis-garis ini biar biar lebih cantik
+[12:19] ya teman-teman bisa gunakan view dari
+[12:23] lainnya di bisa lebih bersih terlihat
+[12:28] kita mengedit
+[12:30] Hai nah
+[12:32] Hai Oke kalau prize
+[12:36] hai oke
+[12:37] hai hai
+[12:39] Hai Jadi sekarang harga berapa nih dan
+[12:42] ini yang perlu sangat dinamis itu kenapa
+[12:44] Karena harganya berubah-ubah terus itu
+[12:47] perlu menyetor secara lebih gampang gitu
+[12:50] tanya ilmu telah function = Google
+[12:53] Finance gila-gila Friends langsung klik
+[12:56] disini ya ini secara default adalah
+[13:00] menjelaskan prize secara default Nah
+[13:04] untuk mempelajari lebih detailnya
+[13:05] teman-teman bisa buka di function list
+[13:09] help function list
+[13:13] yo yah ketik
+[13:16] OK Google Finance
+[13:19] I learn more clearly lanjut Nah harusnya
+[13:23] lebih lengkap mau lihat Dedek harga
+[13:27] Kapan nih saya kemudian transaction
+[13:30] market.cap ini lebih lengkap mening bisa
+[13:33] berkreasi seluas mungkin untuk membuat
+[13:37] kalau dashboard teman-teman sendiri
+[13:39] kemudian brescia ini langsung ditarik
+[13:41] saja oke
+[13:45] kmudian di tengah Kang tim ya waktu 5
+[13:53] wafah itu ya kemudian by value Jadi
+[13:56] teman-teman waktu belinya itu Harga
+[13:58] berapa gitu ya nah
+[14:01] Hai aberapa tepat uang yang keluar
+[14:03] ketika teman-teman membeli itu nah
+[14:06] memang bisa menggunakan rumus harga
+[14:08] waktu beli kali jumlah lot yang
+[14:12] teman-teman punya ya kemudian kali 100
+[14:16] karena
+[14:19] Halo Keke otomatis semuanya karena harga
+[14:23] eh bukan hanya karena satu lot itu
+[14:25] berisi seratus lembar dikali 100
+[14:27] sedangkan inilah harga perlembarnya
+[14:30] value saat ini dikali jumlah Lord dikali
+[14:38] Oh yes nah kemudian berapa nih
+[14:42] perubahannya gitu kan
+[14:44] Hai sutarmidji tal formatnya kita
+[14:47] benarin dulu nih
+[14:49] the key
+[14:54] hai hai
+[14:55] Hai nah
+[14:57] the value perubahan harga atau filmnya
+[15:00] resmi sekarang seri warga saat ini
+[15:02] dikurangi harga ketika membeli berarti
+[15:07] teman-teman positif semuanya Katakanlah
+[15:09] yang dinilai selain level kita bikin
+[15:12] rugi Ya dan ada contohnya nah ini kita
+[15:15] rugi 2,6 juta saat ini value-nya ya
+[15:18] belum tentu rugi kalau kita belum jual
+[15:21] Hai Nah teman-teman jadi ini berapa
+[15:25] persen gitu Oke send a = ini dibagi
+[15:30] harga saat pertama kali
+[15:35] the key
+[15:38] Hai persenkan saja nah road cocobristle
+[15:44] untung 200-n ih temen-temen Mayan ya nah
+[15:50] Hai kemudian mau bikin warna yang lebih
+[15:53] dinamis ya bikin warna yang dinamis
+[15:55] teman-teman silahkan
+[15:58] Hai silahkan eh blog soalnya di sini
+[16:05] Hai Umar menu otomatis ketika harganya
+[16:09] diatas
+[16:13] Hai Nah bisa dipilih conditional
+[16:16] formatting
+[16:19] Hai greater Dens
+[16:21] Oh ya Kalau lebih dari not hijau
+[16:24] warnanya formatnya ya kalau di bawah
+[16:31] the last dance
+[16:35] Hai maka warnanya merah
+[16:42] Hai deh selesai jadi ini sudah tomatis
+[16:46] menarik kalau misalnya Bridge rugi juga
+[16:50] langsung berubah gitu ya nah ini sudah
+[16:53] sangat mudah namun bisa menyusunnya
+[16:56] sendiri dan menghiasnya sendiri yang
+[16:59] penting ini sudah full dinamis belum
+[17:01] bisa berkreasi kalau kita buat full
+[17:03] seperti contoh yang ini mungkin akan
+[17:06] makan waktu yang panjang ya tapi
+[17:08] teman-teman saya berikan contoh untuk
+[17:10] grafiknya ya
+[17:12] The Doctor folio breakdown seakan
+[17:15] teman-teman drop emiten dan tekan
+[17:19] kontrol sambil juga memblok karena value
+[17:24] oh karena pesen change untuk mengetahui
+[17:28] yang mana yang paling Untung setelah
+[17:31] deadlock Insert chart
+[17:35] The Key Silahkan pilih untuk pay chart
+[17:39] nah
+[17:42] Oh ya Nah yang paling untung ini yang
+[17:45] berisi itu teman-teman mau ngubah lagi
+[17:48] ini performance ya
+[17:51] Hai ubah lagi blog lagi Kemudian pilih
+[17:56] by value temen-temen inversnya paling
+[17:59] besar di mana Itu di Twitter yang mana
+[18:03] gitu ya desert
+[18:07] hai hai
+[18:08] Hai pilih picek
+[18:13] Hai marah
+[18:18] hai hai
+[18:19] hai hai
+[18:21] hai hai
+[18:22] Hai nah disini terlihat Huang
+[18:24] teman-teman 53 persennya di investor ke
+[18:27] brush itu kemudian 16 persen Telkom 10%
+[18:32] lever dan Antam memang bisa
+[18:36] mengkreasikan sendiri customize gencar
+[18:40] style background nya warna ini misalnya
+[18:44] kemudian Ini judulnya mau dihapus terus
+[18:51] di bawah mau ngubah pandangan
+[18:54] Hai font juga bisa saya mesinnya Legend
+[18:57] font roboto kemudian mau di bolt
+[19:02] Hai Nah kita hapus dulu
+[19:05] Hai merek fokus ke sini lo
+[19:09] Hai bisa Nah sudah terlihat lebih bagus
+[19:13] meninggal menyusunnya
+[19:16] kmudian mau melihat yang mana yang
+[19:19] paling untung salahkan diblog lagi ya
+[19:24] Hai kemudian value change bisa melihat
+[19:27] performansi gitu ya Insert Cut lagi
+[19:34] Hai nah terlihat yang paling penting
+[19:35] adalah Bridge sekian puluh juta
+[19:38] teman-teman bisa biar lebih hemat Space
+[19:41] bisa mengurangi bagian judul Dihapus
+[19:46] dulu
+[19:48] Hai naik Nasution ini juga bisa
+[19:50] diberikan diskalakan ini kalau jutaan di
+[19:54] Indonesia akan sangat besar sananya ini
+[19:56] satuan dalam jutaan waktu sekitar kita
+[19:59] yang mungkin teman-teman mengerti dengan
+[20:01] dashboard yang nemuin bikin sendiri
+[20:02] terhenti Silahkan di sesuaikan lagi
+[20:05] namun bigmo dibedakan lagi customize
+[20:10] style caddy ubah background jadi ini
+[20:15] kemudian font nya Semuanya langsung
+[20:17] robot Ulya Selatan
+[20:22] Hai kemudian Mau diubah warna ini
+[20:24] menjadi orange
+[20:26] Hi Ho
+[20:36] Hai nah
+[20:40] Hai ini kandungan aman untuk video kali
+[20:42] ini silahkan dikreasikan selamat mencoba
+[20:47] harapannya teman-teman bisa mentracking
+[20:51] dengan baik sehingga keuangan yang teman
+[20:53] bisa lebih
+[20:55] Hai baik itulah jangan sembarangan
+[20:57] investasi juga gue bisa melihat berbagai
+[20:59] faktor berbagai Matrix metode ingin
+[21:01] teman-teman ukur di dashboard ini jangan
+[21:04] terpengaruh dengan kondisi-kondisi di
+[21:06] luar Kalau teman-teman
+[21:08] ia melihat macet di sini masih banyak
+[21:10] merah-merah yang itu musik carikan
+[21:12] strategi-strategi dan bisa memonitor
+[21:14] dengan lebih baik lagi seperti itu Nah
+[21:17] mungkin bisa ingin menambahkan sedikit
+[21:19] terkait yang trading itu yang trading
+[21:21] juga sudah otomatis ya kita mendata
+[21:25] persegi ritas malah ya sekuritas untuk
+[21:28] sekuritas ada senang Scotland sekuritas
+[21:31] dengan kode emiten tanggal pembelian ya
+[21:33] kapan jual kapan belinya berapa di
+[21:36] terdeteksi dengan baik seperti itu yaitu
+[21:38] mencerahkan
+[21:41] Hai dimanfaatkan cacar link-nya jika
+[21:43] dibutuhkan dan teman-teman bisa
+[21:45] mengkreasikan sendiri seperti yang Kami
+[21:48] buatkan tutorial yang ini semuanya
+[21:50] gratis terima kasih teman-teman
+[21:52] assalamualaikum warahmatullahi
+[21:54] wabarakatuh

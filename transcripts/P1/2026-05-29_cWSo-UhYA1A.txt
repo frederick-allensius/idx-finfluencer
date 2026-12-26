@@ -1,0 +1,717 @@
+# Emtrademology: Post-MSCI Strategy for Traders & Investors
+# https://www.youtube.com/watch?v=cWSo-UhYA1A
+# channel: Ellen May | published: 2026-05-29T10:27:30Z | influencer: Ellen May
+# transcript: auto (id), retrieved 2026-11-13
+
+[00:00] MZ Mologi. Halo, gimana nih kabarnya?
+[00:03] Dan juga teman-teman yang ada di YouTube
+[00:06] juga. Halo, selamat sore. Halo Kak Budi,
+[00:09] halo Kak Voy, Kak Bima, ada Kak Resa.
+[00:14] Halo, sore semuanya. Gimana nih kabarnya
+[00:17] sore hari ini? Hari ini ada salah satu
+[00:19] hal yang cukup penting kaitannya ini
+[00:21] adalah berkaitan dengan MSCI ya kan.
+[00:25] Halo, selamat sore Kak Novi, ada Kak
+[00:28] Erwan, ada Kak Wawa, dan juga
+[00:30] teman-teman yang di sini yang ada di
+[00:33] YouTube juga. Halo Coach, BBCA-nya
+[00:36] 5.700.
+[00:37] Oke, oke, oke. Nanti kita bahas ya.
+[00:39] Jadi, di tema kesempatan di MC Mologi
+[00:42] kita kali ini, Teman-teman semuanya,
+[00:44] kita mau ngebahas soal strateginya
+[00:46] gimana sih setelah ada
+[00:50] rebalancing MSCI itu strateginya seperti
+[00:53] apa gitu ya. Halo, selamat sore Kak
+[00:56] Mega. Kemudian di sini yang bobot naik
+[00:59] pada turun, yang dikeluarin pada naik.
+[01:02] Nah, nanti kita bahas gimana nih. Terus
+[01:04] di sini juga ada dari Kak Cia, ada Kak
+[01:09] Arci juga, Kak Uy. Halo, selamat sore.
+[01:14] Oke, dari Kak Muhammad SMD. Sehat dan
+[01:17] hijau selalu. Wah, luar biasa nih,
+[01:19] Teman-teman. Teman-teman yang di YouTube
+[01:21] juga, Teman-teman. Halo, Kak Lina. Halo,
+[01:24] Kak Anggi. Selamat sore semuanya. Oke,
+[01:26] saya izin ya, Teman-teman. Kalau
+[01:28] misalkan Teman-teman mau lihat buat
+[01:31] share screen saya itu boleh kalau
+[01:33] misalkan Teman-teman mau lihatnya adalah
+[01:36] lihat dari
+[01:39] YouTube ya, Teman-teman. Jadi, share
+[01:40] screen saya yang saya share screen di
+[01:42] sini itu dari YouTube gitu ya. Oke, di
+[01:46] sini biar lebih kelihatan karena saya
+[01:49] enggak bisa jadi enggak bisa nonton
+[01:51] komen komen-komennya nih. Bentar saya
+[01:53] agak scroll ke bawah dulu ya. Ini buat
+[01:55] komen-komennya teman-teman yang udah
+[01:57] pada join dari Kak Luffy, Kak Sahala.
+[02:00] Oke, tanpa berlama-lama teman-teman
+[02:02] semuanya, halo Kak Veronika dari Kak
+[02:05] Sahidin Kak Veronika. Oke, oke, oke. Kak
+[02:09] Sung juga, Teman-teman saya share screen
+[02:11] ada di YouTube. YouTube kita di YouTube
+[02:14] kita, Teman-teman. Jadi, kalau misalkan
+[02:16] pengin lihat untuk share screen-nya
+[02:18] teman-teman boleh langsung aja join ke
+[02:20] YouTube kita juga gitu ya. Oke, ini
+[02:23] karena marketnya sepi, Teman-teman pada
+[02:26] WMC nungguin atau malah ini jadi
+[02:30] kesempatan nih coach buat belajar gitu.
+[02:32] Halo Kak Ancan. Oke, perkenalkan saya
+[02:35] Kochanin teman-teman semuanya nanti kita
+[02:37] bahas LSIP dan WWPT Kak Linda dan juga
+[02:42] Kak Fajar. Halo, selamat sore. Nanti
+[02:44] kita akan bahas. Tapi sebelumnya saya
+[02:46] mau share dulu terkait dengan ee per
+[02:48] sore ini dari adanya MSCI itu gimana sih
+[02:53] market per sore ini? Terus strateginya
+[02:55] nanti bakalan gimana. Nah, itu mau saya
+[02:58] bahas di kesempatan sore hari ini.
+[03:00] Karena yang harus kita prepare sebagai
+[03:03] seorang trader ya, Teman-teman, itu
+[03:05] adalah enggak cuman kita pengin dapetin
+[03:08] cuan-cuannya doang, tapi kita juga harus
+[03:11] tahu bahwa resiko, manage resiko itu
+[03:14] penting banget gitu ya. Oke, halo sore
+[03:17] Kak Tati dan juga teman-teman yang ada
+[03:19] di YouTube juga. Oke. Nah, per sore hari
+[03:23] ini dari closingan di IHSG, IHSG-nya
+[03:27] ditutup dengan kondisi mengalami
+[03:28] pelemahan 0 kom 05% dan saham yang
+[03:33] keluar dari MSCI. Ada yang hafal enggak
+[03:36] nih saham-saham apa aja yang keluar dari
+[03:38] MSCI? Atau barangkali teman-teman ada
+[03:40] malah yang coach aku masih punya nih
+[03:43] sahamnya yang dikeluarin dari MSCI. Ada
+[03:47] enggak yang kayak gitu? Nah, tadi pagi
+[03:49] kebetulan kita udah bahas tuh
+[03:51] saham-sahamnya gimana. Jadi, Teman-teman
+[03:54] di sini kalau pengin dapetin update-an
+[03:56] yang lebih lengkap lagi, Teman-teman
+[03:58] baiknya adalah join di MT Academy kayak
+[04:02] gitu. Nah, dari Kak Josep ada brand TPI
+[04:05] AMMN. Nah, betul banget. Itu dikeluarin
+[04:08] dari Global Standar Index. Jadi, buat
+[04:10] teman-teman aku pengin tanya deh. Ada
+[04:12] yang belum tahu enggak MSCI itu apa?
+[04:14] Atau teman-teman udah udah tahu, ah aku
+[04:16] sudah ngerti Coach. MSCI itu dia F
+[04:18] manager global. Nah, kalau yang belum
+[04:21] tahu MSCI itu fund manager global. Dia
+[04:24] mengelola jadi dia tuh invest di
+[04:27] beberapa saham
+[04:30] di berbagai negara, baik itu di negara
+[04:33] US, negara dari Eropa, negara dari
+[04:38] kawasan Asia, ataupun negara-negara
+[04:41] emerging market. Nah, Indonesia itu
+[04:43] masuk dalam emerging market kalau di
+[04:46] MSCI. Dan karena
+[04:49] kebijakan-kebijakan
+[04:51] dan kita tahu bahwa drive dari market
+[04:54] kemarin-kemarin Bapak Ibu itu adalah
+[04:56] berkaitan dengan sahamnya Papa PP di
+[04:59] mana
+[05:01] grup Mia Barito beberapa di antaranya
+[05:03] itu dia meskipun market cap-nya besar
+[05:06] tetapi terindikasi terlalu
+[05:08] terkonsentrasi pada beberapa pihak saja.
+[05:12] Sehingga kemarin pemerintah ID terutama
+[05:16] itu mengeluarkan informasi terkait
+[05:18] dengan beberapa saham yang masuk ke
+[05:20] dalam high SC, high shareholding company
+[05:25] itu ada daftarnya. Dua di antaranya itu
+[05:28] adalah dari brand dan juga DSSA yang
+[05:30] tadi teman-teman sudah mention ada brand
+[05:33] dan juga DSSA. Di sini kalau kita
+[05:35] perhatikan brand hari ini itu tadi
+[05:38] sempat di
+[05:41] buka langsung naik signifikan dan per
+[05:45] sore ini masih dengan kondisi arah. Ini
+[05:49] sedikit anomali kalau dibandingkan
+[05:52] dengan history-history sebelumnya. Jadi
+[05:54] kalau kita ngomongin dengan historical
+[05:57] dari MSCI teman-teman biasanya di akhir
+[05:59] sesi itu akan ada outflow yang cukup
+[06:02] besar ya kan. Kalau teman-teman ingat di
+[06:05] beberapa kesempatan dan momentum yang
+[06:07] pada saat sekitar 2 tahun lalu yang
+[06:10] cukup signifikan itu adalah ketika Goto
+[06:14] masuk ke dalam MSCI ataupun ketika Arto
+[06:17] dia masuk ke dalam MSCI itu harga
+[06:21] sahamnya di closing market dia akan
+[06:24] mengalami penurunan yang cukup
+[06:25] signifikan. Nah, ini sedikit berbeda
+[06:28] dengan yang ada di
+[06:32] rebalancing kali ini. Kenapa? Karena
+[06:34] brand sejak tadi pagi itu dia ditutup
+[06:37] langsung terjadi penguatan 25%.
+[06:41] Ini agak sedikit berbeda dan ini
+[06:42] anomali. Kemudian ada DSSA. DSSA juga
+[06:46] sama DSSA-nya meskipun dia tidak arah
+[06:49] tetapi naiknya cukup signifikan 13,89%
+[06:53] untuk DSSA. Jadi di SSA di sini ee kalau
+[06:56] diperhatikan di SSA sendiri di sini itu
+[06:59] dia naiknya cukup signifikan, Bapak Ibu.
+[07:02] Jadi di SSA itu kenaikannya cukup
+[07:05] signifikan. Dia naik 13%-an buat di SSA.
+[07:09] Dan ini tentunya be very careful. Kenapa
+[07:13] kok be very careful? kita sebelum
+[07:15] ngelihat jangan cuman dilihat secara oh
+[07:18] hari ini dia naik nih arah sekian
+[07:21] persen. Ternyata teman-teman enggak
+[07:23] perhatiin secara big picture-nya, secara
+[07:27] gambaran besarnya sebenarnya saham
+[07:29] tersebut itu posisinya lagi di cycle
+[07:31] berapa sih? Nah, itu yang penting ketika
+[07:34] kita ngelihat
+[07:37] ketika kita pengin trading saham kayak
+[07:39] gitu ya. Let me cek terlebih dahulu buat
+[07:42] di SSA. setahu saya DSSA itu dia tidak
+[07:45] masuk ke dalam papan yang aneh-aneh ya
+[07:48] untuk DSSA-nya. Jadi di sini kalau untuk
+[07:51] saham
+[07:54] DSSA, be very careful dia hari ini naik
+[07:57] 13,89%
+[08:00] dan sudah mengalami stock split ya untuk
+[08:03] DSA-nya. Be very careful. Kenapa? Karena
+[08:06] meskipun hari ini naik, kita tahu secara
+[08:09] tren besarnya arusnya itu adalah turun.
+[08:12] Jadi ibarat kata kita lagi pengin melaut
+[08:16] ya kan kita lagi pengin
+[08:22] mancing atau kita lagi pengin
+[08:27] cuacanya lagi di jadi gini ibarat
+[08:30] katanya kalau misalkan kita harus
+[08:32] melihat secara cuaca besarnya kita mau
+[08:35] melakukan penerbangan nih ke pulau
+[08:37] tertentu. Nah, kalau cuacanya dia lagi
+[08:41] enggak bagus, kita mau melakukan
+[08:43] penerbangan, yaitu akan susah, akan ada
+[08:47] banyak kendala. Katakanlah cuacanya lagi
+[08:50] musimnya adalah musim penghujan, ya kan?
+[08:53] Kita mau melakukan penerbangan bisa
+[08:55] enggak melakukan penerbangan? Bisa.
+[08:58] Tetapi akan jauh lebih banyak
+[09:01] safety-nya, akan jauh lebih banyak
+[09:03] pengamanannya. Kenapa? Karena yang
+[09:05] dikhawatirkan nanti adalah kalau terjadi
+[09:08] apa-apa. Jadi pengamanannya harus sangat
+[09:11] ketat. Sama dengan ketika kita trading
+[09:14] saham, posisi sahamnya itu sedang berada
+[09:17] pada cycle keempat. Nah, itu diajarin
+[09:20] lebih lengkap dengan metode support
+[09:22] trader, Bapak, Ibu. Jadi kalau misalkan
+[09:24] teman-teman Mtraders di sini ada yang
+[09:26] mungkin baru dengar metode super trader
+[09:29] itu seperti apa, nah teman-teman boleh
+[09:31] belajar lebih lanjut lagi di Mtrade.
+[09:35] Jadi nanti kalau Mtrade ada Mtrade start
+[09:38] itu boleh teman-teman belajar berkaitan
+[09:40] dengan metode super trader. Kenapa
+[09:42] metode support trader ini bisa membantu
+[09:45] kita tahu kapan terjadinya reversal,
+[09:49] kapan harus kita batasi resiko, kapan
+[09:52] kita harus exit, gitu ya. Contohnya apa?
+[09:56] Contohnya kayak yang tadi teman-teman
+[09:59] tanyain, ada yang mention Antam. Antam
+[10:02] ini adalah salah satu emiten di mana
+[10:05] emiten tersebut itu keluar dari
+[10:09] indeks MSCI, small cap index. Nah, Antam
+[10:12] di sini kalau kita lihat secara
+[10:14] pergerakan teknikalnya hari ini dia
+[10:16] koreksi dengan volume yang cukup besar.
+[10:19] Dan volume yang cukup besar ini wajar
+[10:21] karena memang ada terjadi rebalancing
+[10:23] dari fund manager Bapak Ibu. Jadi, F
+[10:26] manager itu duitnya kan lebih banyak ya
+[10:29] dibanding kita sebagai seorang retailer.
+[10:32] Nah, karena uangnya mereka itu dia cukup
+[10:35] banyak sebenarnya semenjak pengumuman
+[10:38] dari MSCI itu kan sudah sekitar pekan
+[10:40] kedua Mei, F manager itu sudah mulai
+[10:43] ngurangin barang-barangnya. Jadi
+[10:45] barangnya itu sudah mulai dikurangin
+[10:47] dari periode di sini sekitaran 8 Mei, 12
+[10:51] Mei, kemudian
+[10:54] 19 Mei, F manager itu sudah mulai
+[10:56] mengurang-ngurangi untuk porsi bobot
+[10:59] kepemilikan di saham-saham yang keluar
+[11:03] dari MSCI ataupun yang di-download. Nah,
+[11:07] yang diwate itu kan ada AMRT, dia pindah
+[11:11] kelas tuh dari
+[11:14] global standar index pindah ke small cap
+[11:17] indeks. Nah, saham-saham seperti itu
+[11:19] kemarin kita mention untuk dihindarin
+[11:21] dulu. Kenapa? Kita jangan ngelawan ombak
+[11:24] besarnya. Kita jangan melawan cuacanya.
+[11:28] Cuacanya lagi hujan terus kita kalau
+[11:30] keluar enggak sedia payung, enggak sedia
+[11:33] mantel. Yang ada kita yang sakit. kita
+[11:37] tradernya yang sakit. Jadi di sini
+[11:39] metode super trader enggak cuman
+[11:41] ngebahas soal cycle, tapi diajarin juga
+[11:43] soal money management gitu ya. Nah,
+[11:46] Antamnya gimana? Pertanyaan soal Antam,
+[11:49] Antamnya di sini posisinya kebetulan di
+[11:52] closingan di sesi kedua ini dia pas
+[11:54] dekat support 2870
+[11:56] karena resiko outflow-nya sudah selesai.
+[11:59] Kalau misalkan mau diwatch karena
+[12:01] posisinya adalah on support ini
+[12:03] sebenarnya boleh disclaimer ya. ini
+[12:05] bukan review beli ataupun jual, tetapi
+[12:08] kita melihat secara gambaran metode
+[12:11] super trader posisinya di mana. Dia
+[12:13] posisinya adalah di support. Tetapi
+[12:15] tidak hanya cuman memperhatikan support
+[12:18] resistance, support resistance. Kita
+[12:19] harus tahu big cycle-nya dia lagi
+[12:22] seperti apa. Dan kebetulan big cycle
+[12:25] dari Antam itu diawali dari turun,
+[12:29] diawali dari stage keempat. Artinya
+[12:32] probabilitas terjadi penurunan itu akan
+[12:35] jauh lebih tinggi, Bapak, Ibu. Itu
+[12:38] terkait dengan
+[12:41] Antam. Nah, kemudian di sini yang pengin
+[12:43] saya update itu adalah berkaitan dengan
+[12:46] goto. Ada yang punya goto, coba dikomen.
+[12:50] Ada yang punya goto, Bapak, Ibu? Ada
+[12:52] yang punya? Buat gotonya. Jadi goto
+[12:54] kalau misalkan teman-teman ada yang
+[12:56] punya coba komen aku punya nih coach
+[12:58] goto dari zaman IPO sampai sekarang aku
+[13:02] masih nge-hold. Be very careful
+[13:05] teman-teman kenapa gotonya sekarang itu
+[13:07] diperdagangkan di rentang
+[13:10] 50 ya buat goto. Meskipun secara kinerja
+[13:13] sudah mulai ada tanda-tanda diusahakan
+[13:16] oleh emitennya untuk terjadi pemulihan.
+[13:19] Akan tetapi di sini kita harus tetap
+[13:22] berhati-hati
+[13:23] ya. Itu penting. Kenapa harus tetap
+[13:26] berhati-hati? Karena goto itu di sini
+[13:30] Bapak Ibu MSCI itu masih mempertahankan
+[13:34] goto untuk direview periode Mei ini.
+[13:37] Tetapi ada beberapa hal yang disoroti
+[13:41] oleh MSCI. Nah, Kak Kristian nih punya
+[13:44] goto berarti ya kemungkinan ya. Be very
+[13:46] careful. Gotonya udah di 50. Gocap gocap
+[13:49] itu masih bisa turun di bawah 50.
+[13:52] Hati-hati musuhnya sekarang adalah kalau
+[13:54] misalkan emitennya dia harga sahamnya di
+[13:58] 50 dulu banget dia masih bisa tuh
+[14:00] bertahan mentoknya di harga 50 sekarang
+[14:04] harga sahamnya turunnya bisa jauh lebih
+[14:07] rendah lagi gitu ya. Jadi goto ini dapat
+[14:10] warning dari MSCI Bapak Ibu karena harga
+[14:14] sahamnya dia jatuh di 50. ketika harga
+[14:18] sahamnya di 50 dan cenderungnya dalam
+[14:21] periode Mei ini transaksinya bahkan bisa
+[14:24] dibilang tidak ada, MSCI itu menilai
+[14:27] likuiditas saham GOTO itu saat ini
+[14:30] sedang trouble, sedang ada masalah
+[14:33] karena harga sahamnya semenjak di-review
+[14:36] oleh MSCI, kalau enggak salah waktu itu
+[14:38] MSCI itu masukin goto itu pas
+[14:43] jauh-jauh hari sekitaran periodenya nya
+[14:47] di sini sekitaran di Mei itu masuk 1
+[14:50] tahun yang lalu dia masuk ke dalam MSCI.
+[14:54] Nah, harga sahamnya sekarang turun terus
+[14:56] nih ke 50. Sehingga itu yang menjadi
+[14:59] pertanyaan
+[15:01] dari MSCI. Masih layak enggak sih kamu
+[15:03] buat dimasukin ke indeksu kok harga kamu
+[15:06] di 50 mulu? Kayak gitu. Itu yang harus
+[15:10] dicermati untuk resiko ke depan. Jadi
+[15:12] kita sebagai seorang trader harus
+[15:14] forward looking juga Bapak Ibu sebagai
+[15:16] seorang investor juga. Nih dari Kak Eval
+[15:19] Evalina nanyain buat BBCA-nya gimana
+[15:23] Coach? Nah ini penting juga buat kita
+[15:26] tahu mindsetnya kalau trading kita beli
+[15:29] jual jangka pendek yang kita perhatikan
+[15:32] adalah cycle dan trennya. Tapi kalau
+[15:36] mindsetnya adalah buat investing,
+[15:38] belinya adalah ketika harga sahamnya
+[15:42] murah. Nah, BBCA Bapak Ibu, BBCA itu
+[15:46] sudah rilis untuk Forman 2026-nya.
+[15:50] Begitu juga dengan beberapa emiten di
+[15:52] sektor yang lain. Contohnya adalah
+[15:56] yang masih satu sektor BMRI itu juga
+[16:00] sudah rilis, Bank Syariah Indonesia itu
+[16:03] juga sudah rilis kinerja. Dan kalau kita
+[16:06] bandingkan
+[16:07] kinerja dari antar setiap saham dari
+[16:12] emiten di sektor banking di sini BBCA
+[16:15] itu yang secara kinerjanya itu jauh
+[16:19] lebih disiplin.
+[16:21] Kita tahu bahwa tantangan ya di market
+[16:25] saat ini itu adalah masih berkaitan
+[16:27] dengan tantangan dari dalam negeri. Nah,
+[16:31] tantangan dari dalam negeri di sini
+[16:33] karena
+[16:35] masih banyak tantangan, tantangan,
+[16:37] tantangan itu BBCA yang terbilang paling
+[16:41] disiplin Bapak, Ibu semuanya dan
+[16:44] teman-teman Mtraders. Halo, Kak Dip.
+[16:51] Oke. Dan
+[16:54] BBCA itu tergolong emiten yang cukup
+[16:58] defensif. Nah, kalau mindset buat
+[17:00] investing ini kita lebih banyak bahasnya
+[17:03] di MVES ya, Teman-teman. Jadi
+[17:06] kalau
+[17:08] strateginya adalah buat investing itu
+[17:10] dia lebih ngelihatnya adalah dari sisi
+[17:14] fundamental perusahaannya itu seperti
+[17:16] apa. Kalau ditanya
+[17:18] coach hari ini tuh BBCA tuh turun loh
+[17:21] 4,6% dan volumenya cukup gede.
+[17:24] Jawabannya adalah teman-teman
+[17:28] tadi plus 1%an Coach kok closing-nya
+[17:30] malah minus. ini karena BBCA-nya koreksi
+[17:33] 4,6% berbanding terbalik dengan
+[17:37] brand yang ternyata brandnya adalah
+[17:39] malah arah. Asumsi saya ownernya
+[17:43] ownernya dari brand itu nahan supaya
+[17:46] harga sahamnya enggak jatuh. Asumsi saya
+[17:48] ya.
+[17:50] Dan kenapa BBCA-nya mengalami koreksi?
+[17:52] Bapak, Ibu tahu MSCI itu di ke Indonesia
+[17:56] weight-nya itu kan dikurangin dari yang
+[17:59] awalnya
+[18:00] weight-nya itu adalah 0,7%.
+[18:04] Jadi, emerging market itu
+[18:08] emerging market di MSCI itu porsinya
+[18:11] udah kecil. Indonesia itu kebagian hanya
+[18:14] 0,7%
+[18:16] dari total MSCI gedenya globalnya.
+[18:20] Dengan adanya dikeluarkannya brand dan
+[18:23] juga DSSA
+[18:25] MMN yang delation dari MSCI Global
+[18:29] Standar Index. Kemudian ada Antam, ada
+[18:33] BSDE yang keluar dari small cap index.
+[18:37] Sido juga dikeluarkan dari MSIS small
+[18:39] cap index. Itu membuat
+[18:42] ada adjustment dari weight-nya yang
+[18:45] awalnya 0,7 itu berubah jadi berapa?
+[18:49] hanya menjadi 0,5.
+[18:52] Karena weight-nya saja turun dari 0,7 ke
+[18:57] 0,5 karena saham-saham yang banyak
+[19:00] dikeluarkan
+[19:02] maka big bang di sini Kak Mawar itu dia
+[19:07] setahu saya ya dari data yang kita
+[19:10] collect yang kita ketahui sejauh ini-nya
+[19:14] dari banking itu juga mengalami
+[19:16] penurunan meskipun penurunannya adalah
+[19:19] 0,001.
+[19:22] satu. Tapi karena ini adalah negara
+[19:25] emerging market Indonesia, ya bobot
+[19:28] sebesar penurunan 0,001
+[19:32] itu meters gitu ya. Jadi yang tanya
+[19:36] kenapa BBCA ya adjustment karena
+[19:39] porsinya di Indonesia itu turun dari 0,7
+[19:44] jadi 0,5.
+[19:47] Bankingnya keadjust. Pertanyaannya,
+[19:50] apakah ini akan menjadi bottoming-nya
+[19:52] market? Jawabannya adalah ada potensi.
+[19:57] Tetapi kita harus mencermati tugas kita
+[20:01] sebagai seorang investor ataupun trader
+[20:03] itu bukan masalah tebak-tebakan ini
+[20:06] beneran bottom atau masih bisa bottom
+[20:08] lagi. Tetapi kita melihat apa yang
+[20:11] terjadi di depan mata gitu loh. Jadi apa
+[20:15] yang terjadi di depan mata? Kalau
+[20:16] misalkan yang kejadian di depan mata itu
+[20:20] nanti dia sudah belok, sudah terjadi
+[20:23] perubahan. Perubahan kita kan bisa baru
+[20:26] bisa dikatakan bottom adalah kalau
+[20:28] besoknya naik. Tugas kita sebagai
+[20:31] seorang trader atau investor bukan
+[20:33] menebak besok harga saham naik apa
+[20:36] turun, tetapi action. Kita sudah ada
+[20:40] belum ada, mau beli sudah punya, belum
+[20:44] punya porsinya berapa? Itu yang paling
+[20:47] penting. Jadi di sini kalau ditanya
+[20:50] apakah ini bisa bottom atau enggak,
+[20:52] jawabannya ada potensi. Tetapi sekali
+[20:55] lagi tugas kita bukan menebak besok dia
+[20:59] naik atau turun atau seperti apa. Tugas
+[21:02] kita adalah follow read the wave. riding
+[21:06] the wave-nya seperti apa. Nah, kalau
+[21:08] misalkan di sini nanti dia terjadi
+[21:10] kenaikan kemudian mulai membentuk yang
+[21:12] namanya higher low ya dia akan menjadi
+[21:15] salah satu tanda bahwa
+[21:18] BBCA mengalami reversal dan area harga
+[21:21] hari ini bisa menjadi bottom kayak gitu.
+[21:24] Jadi kita harus ngelihat secara
+[21:27] pergerakannya dalam kurang lebih 1 pekan
+[21:29] ke depan seperti apa. Mengingat resiko
+[21:32] di market sekarang itu masih berkaitan
+[21:34] dengan nilai tukar rupiah kita terhadap
+[21:37] dolar. Ya, jadi itu yang masih
+[21:40] diisikokan oleh market Bapak Ibu. Jadi
+[21:42] ke depan ini kan sudah price in ya
+[21:45] berkaitan dengan MSCI itu dia sudah
+[21:48] price in tapi masih ada review lanjutan
+[21:52] ya. review lanjutannya itu adalah di
+[21:54] pertengahan periode Juni di mana itu
+[21:58] nanti tanggalnya sekitar tanggal 19 MSCI
+[22:01] kemudian 22 Juni itu adalah efektif dari
+[22:05] rebalancing dari foods ingat masih ada
+[22:08] satu rebalancing lagi food se tapi
+[22:10] angkanya buat foods itu tidak sebesar
+[22:12] MSCI jadi bisa dibilang itu sudah price
+[22:15] in tetapi yang belum diprice in oleh
+[22:17] market itu adalah resiko dari nilai
+[22:21] tukar rupiah kita terhadap terhadap
+[22:23] dolar yang semakin terjadi pelemahan.
+[22:26] Begitu juga dengan kebijakan-kebijakan
+[22:28] pemerintah tentunya yang terkadang dalam
+[22:31] cara pengkomunikasiannya
+[22:33] itu kadang-kadang membuat para investor
+[22:36] ataupun trader itu bingung. Nah, inilah
+[22:39] yang terkadang membuat asing itu dia
+[22:43] jadi agak berpikir lagi ketika mereka
+[22:46] ingin melakukan investasi di Indonesia
+[22:51] gitu ya. Oke. Terus ada enggak sih
+[22:54] sebenarnya saham-saham yang di kondisi
+[22:56] sekarang dia secara metode super trader
+[22:59] posisinya adalah jauh lebih bullis?
+[23:02] Jawabannya adalah ada. Di Indonesia ada
+[23:05] tetapi bisa dalam hitungan jari. Jadi
+[23:08] kalau teman-teman screening itu ada yang
+[23:11] memang posisinya adalah secara metode
+[23:12] support trader posisinya adalah stage
+[23:14] kedua tapi itu hitungan jari. Makanya di
+[23:19] MZid kita juga belajar diversifikasi.
+[23:24] Diversifikasinya ke mana? Ke saham yang
+[23:28] lain yang marketnya jauh lebih bullis
+[23:31] ya. Nah, kebetulan kita besok itu Bapak
+[23:35] Ibu akan ada webinar berkaitan dengan
+[23:41] pembelajaran soal ITF. Jadi kalau
+[23:44] misalkan di sini Bapak, Ibu udah sempat,
+[23:47] udah ataupun belum tahulah ETF itu apa,
+[23:50] nah besok bisa sempatkan untuk belajar
+[23:54] di cuantastik. Jadi pekan ini kita akan
+[23:59] ada cuantastik dan cuantastiknya itu
+[24:01] adalah ngebahas soal ETF. Ada
+[24:03] teman-teman yang di sini sudah trading
+[24:05] ETF. Mungkin kalau di Indonesia ETF itu
+[24:09] ada, tetapi likuiditasinya sangat sangat
+[24:11] sangat sangat sangat sangat sangat
+[24:13] kecil. Nah, makanya kita cari ETF yang
+[24:17] jauh lebih liquid dan kita tetap bisa
+[24:19] memanfaatkan peluang di kondisi market
+[24:22] seperti ini. Jadi, kita perlu yang
+[24:24] namanya diversifikasi aset. Itu penting
+[24:26] banget karena itu adalah pengaturan
+[24:28] money management dari awal Bapak, Ibu
+[24:30] semuanya. Jadi kalau ditanya what the
+[24:32] next-nya untuk ke depannya seperti apa,
+[24:37] masih ada resiko yang belum price in.
+[24:40] Itu adalah soal nilai tukar rupiah kita
+[24:42] terhadap dolar. Dan yang kedua adalah
+[24:45] kebijakan di Indonesia.
+[24:48] Ini belum price in. Jadi dua hal itu
+[24:51] yang tetap harus kita antisipasi. Karena
+[24:53] dua hal ini dia akan secara day to day
+[24:57] Bapak Ibu itu kan dia akan ada
+[24:59] pergerakan dan kalau melihat nilai tukar
+[25:01] rupiah kita terhadap dolar di kesempatan
+[25:05] kali ini kalau kita ngelihat USD IDR
+[25:11] USD IDR di Trading View itu udah di
+[25:14] level 17.865
+[25:16] bahkan di beberapa tempat itu ada yang
+[25:19] sudah sampai di level 18.000 Ibu kemarin
+[25:22] pas id salat Idul Adha, Pak Menteri
+[25:25] Purbaya ditanyain, "Pak, gimana nih
+[25:27] komentarnya terkait dengan nilai tukar
+[25:30] rupiah yang sekarang sudah tembus
+[25:32] Rp1.000?" Ya, gimana ya? Nah,
+[25:35] teman-teman bisa cari sendirilah
+[25:36] kontennya seperti apa tanggapan dari
+[25:38] Menteri Keuangan kita Pak Purbaya gitu
+[25:41] ya. Oke. Jadi, kalau ditanya MSCI dan
+[25:45] Foodsi apakah itu sudah price in?
+[25:47] Jawabannya sudah price in. Tetapi dua
+[25:49] hal yang tadi saya mention berkaitan
+[25:51] dengan nilai toka rupiah kita terhadap
+[25:53] dolar dan kebijakan dari pemerintah itu
+[25:56] belum price in. Sehingga itu akan
+[25:59] berisiko pada apa? Itu akan berisiko
+[26:03] pada kredit rating kita. Kalau sampai
+[26:06] kredit rating di Indonesia itu
+[26:08] diturunkan karena SNP rencananya akan
+[26:10] berkunjung di periode Juni nanti ke
+[26:14] Indonesia. Nah, kalau sampai dia
+[26:16] berkurang itu akan resiko di market.
+[26:19] Jadi, terus gimana Coach biar aman?
+[26:22] Teman-teman boleh kalau misalkan mau
+[26:24] follow Mtrade US silakan buat belajar
+[26:27] buat diversifikasi. Mau follow juga
+[26:30] boleh buat belajar diversifikasi. Nah,
+[26:33] ngomongin sedikit soal di crypto. Crypto
+[26:36] itu dia chartnya bisa dibilang sudah
+[26:39] mulai reversal, mulai ada tanda-tanda
+[26:41] kenaikan di sini. Kalau teman-teman
+[26:43] perhatikan, dia udah jauh membentuk yang
+[26:46] namanya higher low dibandingkan dengan
+[26:49] ID stock. Karena ID stock itu dia
+[26:51] posisinya adalah masih rawan bisa
+[26:53] terjadi penurunan lanjutan. Jadi
+[26:55] teman-teman be very careful buat
+[26:57] Indostock-nya. Kalau Indostoknya lagi
+[26:59] enggak ada peluang, kita bisa cari tetap
+[27:01] dengan menggunakan metode yang sama,
+[27:03] tetap menggunakan sistem yang sama yaitu
+[27:05] super trader kita bisa terapkan di
+[27:07] berbagai instrumen gitu ya. Oke, jadi
+[27:11] itu tadi insight yang bisa saya bagikan
+[27:14] buat Bapak Ibu semuanya. Karena tema
+[27:17] kita kali ini adalah gimana strateginya
+[27:19] nanti setelah MSCI. Strateginya adalah
+[27:23] marketnya di Indonesia belum pulih
+[27:25] karena ada dua hal tadi yang saya
+[27:26] mention dan ini bisa berimbas pada
+[27:28] credit rating sehingga kita wet andc
+[27:31] dulu saja. sembari kita wet andc kita
+[27:34] belajar buat bisa diversifikasi ke aset
+[27:37] yang lain. Salah satunya adalah belajar
+[27:39] lewat cuantastik besok teman-teman. Jadi
+[27:42] kalau teman-teman di sini udah ada
+[27:44] Mtraders yang bergabung di kesempatan
+[27:46] MTR Mologi kali ini, besok join jam
+[27:49] 10.00. Kalau teman-teman di sini mau
+[27:51] bergabung caranya gimana? Kalau misalkan
+[27:53] teman-teman di sini yang belum
+[27:55] membergung,
+[27:58] teman-teman boleh langsung saja
+[28:02] cari bannernya, Teman-teman. Download
+[28:04] aplikasi MT-nya. Nanti di banner
+[28:06] homepage depan itu pasti ada. Tapi kalau
+[28:09] misalkan teman-teman mau lewat web, nah
+[28:11] itu boleh lewat
+[28:16] di sini. Kalau misalkan mau join
+[28:21] langsung lewat di
+[28:24] amtrade.
+[28:26] Tastik buat daftarnya gitu ya. Oke, di
+[28:31] sini ada pertanyaan saham bumi apakah
+[28:33] ada pengaruh dengan membeli obligasi?
+[28:37] Oke, bumi. Sepertinya bumi itu dia ada
+[28:39] penerbitan beberapa obligasi dan emiten
+[28:43] dari bumi ini kan dia sudah mulai
+[28:45] berbenah. Dari yang awalnya kemarin
+[28:47] sempat dikuasai oleh salah satu emiten
+[28:50] dari China itu sudah mulai berbenah
+[28:52] dengan maksudnya Salim, Kak Jumita. Jadi
+[28:56] kalau ditanya bumi di sini apakah dia
+[28:59] menarik? Dia menarik buat trading tapi
+[29:01] di kondisi sekarang belum ada entry.
+[29:05] Jadi buminya itu kemungkinan akan setwis
+[29:08] gitu ya. Oke. Kaum penunggu diskon. Eh,
+[29:11] MTET ada diskon loh Kak Arzanet. Nanti
+[29:15] chat ke admin kita aja, DM aja nih ke MT
+[29:18] ID pasti dikasih diskon lah
+[29:22] gitu ya. Oke.
+[29:25] Atau belajar dulu besok belajar mengenai
+[29:28] ETF boleh. Caranya adalah lewat
+[29:30] mtrade.id/cuantastik
+[29:32] gitu ya. Terus BBRI dan BMRI gimana,
+[29:35] Coach? BBRI dan juga BMRI. BMRI itu dia
+[29:39] posisinya adalah
+[29:43] emiten yang dia banyak menyalurkan
+[29:45] kredit. Jadi, penyaluran kredit antara
+[29:48] BMRI dan BBCA itu jauh lebih unggul
+[29:52] BMRI. Cuman kalau BMRI itu dia ekspansi
+[29:56] kreditnya sangat besar, maka otomatis
+[29:59] resiko terjadi kredit macetnya itu juga
+[30:01] ada. Tapi kalau ditanya antara BMRI,
+[30:04] BBNI, BBRI, mana yang resiko kreditnya
+[30:08] dia jauh lebih besar? Maka jawabannya
+[30:12] adalah Bank Rakyat Indonesia. Kenapa?
+[30:15] Karena Bank Rakyat Indonesia itu dia
+[30:17] banyak banyak yang kreditnya itu adalah
+[30:22] berkaitan dengan
+[30:25] UMKM gitu ya. Itu berkaitan dengan BBRI
+[30:29] dan juga BMRI. Jadi, BBRI dan juga BMRI
+[30:31] di sini kalau teman-teman bertanya
+[30:35] masih layak buat investing fundamental
+[30:37] perusahaannya ya resikonya adalah dari
+[30:40] resiko kredit. Makanya kita lebih
+[30:43] arahkan untuk ke BBCA dulu. BBRI standar
+[30:49] deviasi minus3-nya di harga berapa?
+[30:51] Setahu saya di harga sekarang itu sudah
+[30:53] di -3, Kak Ana. Cuman kalau buat lebih
+[30:57] dicos check, lebih deta
+[31:00] adalah member
+[31:03] ID atau MFES boleh kalau misalkan mau
+[31:06] ditanyakan ke menu tayang saham. Jadi
+[31:08] MTE itu paket lengkap Bapak Ibu tanya
+[31:11] saham bareng sama kita dilayani sama tim
+[31:13] coach. Ada tentunya tim coach-tim coach
+[31:15] yang lain ya itu bisa nanti bisa tanya
+[31:17] jawab di situ. Jadi ditemenin, dibimbing
+[31:20] gitu ya. Oke. Terus BSDE hari ini kok
+[31:23] tur hari ini kok turun? BSDE itu keluar
+[31:27] ya, Kek. BSDE itu keluar dari MSCI Small
+[31:30] Cap Index. Jadi wajar kalau hari ini
+[31:33] mengalami koreksi yang cukup signifikan
+[31:36] gitu ya. Oke, betul. Ini sudah dibantu
+[31:39] sama Kak Stella BSDE itu keluar dari
+[31:41] MSCI Small Cap Index. Jadi kemarin kita
+[31:45] sudah sampaiin tuh di review-review
+[31:47] sebelumnya baik itu di morning diving
+[31:49] ataupun di MVES bahwa ya saham-saham
+[31:51] yang dia akan dikeluarkan dari MSI ya
+[31:54] stay aw dulu jangan malah masuk. Kenapa?
+[31:56] Karena nanti nangkap pisau jatuh
+[31:58] including brand dan DSSA yang hari ini
+[32:02] dia ada anomali. Kenapa? Jangan sampai
+[32:06] FOMO terjebak
+[32:09] karena arus gedenya, arus besarnya,
+[32:12] ombaknya itu dia masih dalam posisi
+[32:15] cycle keempat alias big picture-nya
+[32:18] masih bisa turun. Jadi potensinya dia
+[32:20] akan naik sementara baru kemudian bisa
+[32:24] koreksi lagi gitu ya. Oke, itu dulu
+[32:28] teman-teman semuanya. Thank you so much
+[32:30] yang sudah mau bergabung di kesempatan
+[32:32] MTMologi kali ini. Dan saya sangat
+[32:35] mengapresiasi loh teman-teman yang masih
+[32:38] belajar, masih bertahan buat join di MTM
+[32:41] karena saya tahu marketnya lagi koreksi
+[32:44] buat di ID ST tapi teman-teman di sini
+[32:47] masih mau belajar, masih mau menyimak
+[32:49] MTologi. Itu adalah salah satu bekal
+[32:52] yang luar biasa banget buat Bapak Ibu
+[32:54] semuanya. Kalau nanti ada kejadian
+[32:57] seperti ini lagi, kejadian seperti ini
+[32:59] lagi kapan, Coach? Bisa jadi setahun
+[33:01] yang akan datang, 5 tahun yang akan
+[33:03] datang. Itu bakal jadi pembelajaran.
+[33:06] Dan pembelajaran ini akan penting supaya
+[33:08] money managemennya enggak all in all in,
+[33:10] enggak waton lah istilah bahasa jawanya.
+[33:14] Enggak sembarangan buat beli, enggak
+[33:16] sembarangan buat average down. Nah, diet
+[33:19] kita enggak mengenal average down. Kita
+[33:21] sebutnya itu adalah cicil beli. Kenapa?
+[33:23] karena sudah terplan dari awal gitu ya.
+[33:26] Thank you so much semuanya. Dan yang
+[33:27] pengin belajar besok kita bakal
+[33:30] cuantastik berkaitan dengan ETF. Jadi
+[33:32] buat teman-teman yang penasaran ETF itu
+[33:34] barang apa sih? Emang ada ETF yang lebih
+[33:38] liquid? Emang ada ETF yang dia lebih
+[33:41] cuan dibandingkan dengan saham-saham
+[33:42] yang ada di Indo? Nah, Teman-teman boleh
+[33:45] bergabung caranya adalah lewat
+[33:47] mtrad.id/cuanastik
+[33:49] gitu ya. Thank you so much semuanya.
+[33:51] Thank you teman-teman yang ada di
+[33:53] YouTube. Tadi pertanyaannya sudah saya
+[33:55] jawab juga buat teman-teman yang di
+[33:56] YouTube. Thank you so much. Dadah. See
+[33:59] you di

@@ -1,0 +1,5 @@
+model,seed,n_topics,coherence_cv,topic_diversity,smallest_cluster,largest_cluster
+"BERTopic, outliers reassigned (saved keywords, scoring check)",,26,0.6994524675855813,0.6653846153846154,,
+K-means on the same embeddings,42,26,0.6187907163123157,0.5538461538461539,1137,3730
+K-means on the same embeddings,7,26,0.6225175593291541,0.5576923076923077,1117,3763
+K-means on the same embeddings,123,26,0.6149839211755928,0.5653846153846154,1136,4215

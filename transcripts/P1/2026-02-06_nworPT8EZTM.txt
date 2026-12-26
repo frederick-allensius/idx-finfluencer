@@ -1,0 +1,1378 @@
+# Emtrademology: Potensi Pergerakan IHSG Pasca Sentimen Moody's & MSCI
+# https://www.youtube.com/watch?v=nworPT8EZTM
+# channel: Ellen May | published: 2026-02-06T10:51:55Z | influencer: Ellen May
+# transcript: auto (id), retrieved 2026-10-28
+
+[00:00] Ibu semuanya dan yang baru bergabung
+[00:02] atau mungkin di sini baru ngikutologi
+[00:05] ini nanti ee nanti kita akan membahas
+[00:08] mengenai pergerakan IHSG setelah dalam
+[00:11] beberapa waktu terakhir itu ada sentimen
+[00:14] mengenai MSA dan moodis Bapak Ibu
+[00:16] semuanya ya. kita nanti akan bahas
+[00:18] singkat dan nanti juga potensi
+[00:20] pergerakan dari IHSG ini akan seperti
+[00:23] apa dan ke depan nantinya apa yang harus
+[00:26] kita lakukan kita akan bahas di
+[00:27] kesempatan kali ini dan tentu nanti ee
+[00:30] ada juga ee update mengenai crypto Bapak
+[00:33] Ibu semuanya mengenai Bitcoin juga kita
+[00:34] nanti akan berikan update di sesi live
+[00:36] kali ini ya. Oke. Nah, selanjutnya saya
+[00:40] izin share screen terlebih dahulu Bapak,
+[00:41] Ibu semuanya. Di sini kalau ingin lihat
+[00:42] chart-nya itu bisa nanti ke YouTube
+[00:44] streaming kita di Mtrade eh YouTube-nya
+[00:48] eh YouTube-nya MTE dan jadi Bapak Ibu
+[00:49] semuanya nanti bisa cek juga untuk ee
+[00:53] tampilan chart-nya itu ada di sana.
+[00:55] Nanti ee Bapak Ibu semuanya juga bisa
+[00:56] lihat di ee YouTube streaming kita ya.
+[00:59] Nah, di sini teman-teman YouTube pasti
+[01:01] sudah ee tahu. Nah, di sini ee masuk aja
+[01:04] nanti ke entad.id/youtube.
+[01:07] Nanti ada streamingnya di sana juga.
+[01:09] Jadi, di sana nanti akan terlihat
+[01:10] chartnya. Tapi kalau Bapak, Ibu semuanya
+[01:12] di IG live di sini nanti ee Bapak, Ibu
+[01:14] semuanya tidak akan tampak untuk
+[01:16] chart-nya karena chartnya nanti kita ee
+[01:18] screen-nya itu kita streaming di YouTube
+[01:21] ya agar terlihat juga ya. Selamat sore.
+[01:22] Selamat sore. Selamat sore. Sip. Oke,
+[01:26] ya. Sudah siap Bapak Ibu semuanya. Saya
+[01:28] rasa ini sudah bergabung cukup banyak.
+[01:30] Jadi di YouTube juga sudah banyak sekali
+[01:32] yang menantikan untuk pembahasan market
+[01:34] pada sore hari ini. Kita langsung sikat.
+[01:36] Tapi sebelumnya saya izin disklaimer
+[01:38] terlebih dahulu bahwasanya MTE adalah
+[01:40] layanan edukasi. Jadi setiap saham yang
+[01:42] nanti kita akan bahas ini merupakan case
+[01:43] study, bukan merupakan perintah jual
+[01:45] ataupun beli. Perlu diingat di pasar
+[01:47] saham ada sebuah risiko dan tentu ini
+[01:50] akan menjadi tanggung jawab
+[01:50] masing-masing traders dan investor. Dan
+[01:52] setiap saham yang nanti saya akan
+[01:54] sampaikan ini bukan ajakan untuk
+[01:56] melakukan pembelian saham. Jadi, Bapak,
+[01:57] Ibu semuanya perlu belajar terlebih
+[02:00] dahulu dan besok juga kita akan ada
+[02:02] Bapak Ibu semuanya acara itu adalah MT
+[02:05] start. Jadi, di sini saya juga spill
+[02:07] terlebih dahulu besok ada MT start.
+[02:09] Jadi, Bapak Ibu semuanya, besok kita
+[02:10] akan bawakan tema how super traders
+[02:13] survive when market crash. Jadi, di sini
+[02:15] besok kita akan belajar mengenai ee apa
+[02:18] aja di sini nanti adalah mengenal siklus
+[02:21] dan posisi market saat ini, yaitu ketika
+[02:24] adanya sentimen dari ee beberapa waktu
+[02:26] terakhir mengenai MSCI dan Moodies,
+[02:28] kira-kira posisi market IHSG saat ini
+[02:30] tuh berada di posisi seperti apa?
+[02:33] Kemudian bagaimana sih caranya survive
+[02:35] di segala kondisi market dengan metode
+[02:37] super trader? Jadi tidak hanya ketika
+[02:39] marketnya naik saja, tapi ketika
+[02:42] marketnya turun, marketnya cenderung
+[02:44] relatif sepi, marketnya atau ramai,
+[02:46] Bapak, Ibu semuanya bisa membaca
+[02:48] siklusnya. Bapak, Ibu semuanya bisa ee
+[02:50] di sini mempersiapkan ee bagaimana sih
+[02:52] cara menjadi seorang traders yang bisa
+[02:54] bertahan di segala kondisi market. Besok
+[02:56] kita akan bahas di webinar MT Start.
+[02:58] Jadi, Bapak, Ibu semuanya pastikan di
+[03:00] sini kalau besok ee jangan ketinggalan
+[03:02] itu daftar entret start-nya di sini di
+[03:05] ee bisa masuk nanti ke MT start itu
+[03:08] daftar ke di ee di sini tuh di
+[03:11] dmchat./yt
+[03:13] atau di sini nanti juga Bapak, Ibu
+[03:15] semuanya bisa hubungi admin kita. Kalau
+[03:16] bingung nanti di Instagram bisa DM juga
+[03:18] nanti akan dibantu diarahkan. Kemudian
+[03:20] di sini juga cara atur money
+[03:22] managementen di market. Jadi di sini
+[03:24] pasti ada perubahan ya Bapak, Ibu
+[03:26] semuanya mengenai money managementen.
+[03:28] Jadi di sini besok juga kita akan bahas
+[03:31] bagaimana pengaturan money manajemen
+[03:32] ketika marketnya sedang bergejolak
+[03:34] seperti ini ya. Apakah masih ada
+[03:37] peluang? Tentu ketika market-market
+[03:38] seperti ini ini masih ada beberapa
+[03:40] saham-saham yang potensial yang
+[03:42] ditradingkan. Tapi kita juga perlu
+[03:44] menggunakan money managementen yang
+[03:45] waras dan kita juga menggunakan
+[03:48] pengaturan-pengaturan money managementen
+[03:50] yang lebih kita sesuaikan dengan kondisi
+[03:52] market. Jadi, Bapak, Ibu semuanya bisa
+[03:53] nanti daftar di MTR start untuk
+[03:55] belajarnya terlebih dahulu. Besok itu di
+[03:58] ee jam 10.00 ya. Di jam 10 nanti bisa
+[04:01] hubungi admin kita daftar di mtrad.id/yt
+[04:04] atau nanti bisa masuk ke aplikasi ee
+[04:07] aplikasi MT. Di sini juga besok Bapak
+[04:09] Ibu semuanya bisa ee masuk. Kemudian di
+[04:12] sini ada banner-nya start. Jadi, klik
+[04:14] saja kemudian ikuti event. Kemudian di
+[04:16] sini nanti akan diarahkan ke
+[04:17] pendaftaran. Jadi, Bapak Ibu semuanya
+[04:19] bisa amankan sheet terlebih dahulu ya.
+[04:21] Kita akan bahas terlebih dahulu dari
+[04:23] IHSG. Seperti yang saya sampaikan tadi
+[04:25] seperti tema yang kita angkat hari ini
+[04:26] adalah mengenai bagaimana potensi
+[04:29] pergerakan IHSG setelah adanya sentimen
+[04:32] dari MSI dan moodis. Nah, buat Bapak Ibu
+[04:35] semuanya yang mungkin baru posisinya itu
+[04:38] ee belum mengikutin beberapa waktu
+[04:40] terakhir atau ketinggalan informasinya,
+[04:42] saya akan berikan update-nya di mana
+[04:44] untuk ee kemarin itu kan ada sentimen
+[04:46] mengenai MSCI. MSI itu kan posisinya
+[04:49] memberikan masukan untuk kita punya
+[04:53] market Bapak Ibu semuanya. Dan kemudian
+[04:55] sudah ditemukan ya kemudian sudah ada
+[04:57] meeting antara BEI dan MSCI di hari
+[05:00] Senin kemarin. Di mana ee kesimpulannya
+[05:03] atau inti dari pertemuan dari BII dan
+[05:05] MSCI ini adalah yang pertama itu
+[05:07] mengenai transparansi. Transparansinya
+[05:10] ini apa? Transparansinya adalah data
+[05:12] pemegang saham ini bakal dibuka lebih
+[05:14] detail. Bukan hanya yang kepemilikan di
+[05:17] atas 5% tapi hingga 1% nanti akan
+[05:19] muncul. Jadi kalau Bapak Ibu semuanya
+[05:21] punya satu saham X kepemilikan Bapak Ibu
+[05:23] semuanya contoh Abi ya contoh Abi ini
+[05:26] punya saham X ini porsinya itu ternyata
+[05:29] kepemil kepemilikan di saham tersebut
+[05:31] itu lebih dari 1% atau 1% maka nama saya
+[05:35] akan tercatat dan akan ditampilkan Bapak
+[05:37] Ibu semuanya. Hal ini itu untuk
+[05:39] memudahkan MSI untuk mendeteksi Bapak,
+[05:41] Ibu semuanya kira-kira apakah ada
+[05:43] afiliasi antara investor dan nanti ini
+[05:46] juga bisa memberikan memberikan gambaran
+[05:49] hingga siapa siapa saja pemilik asli
+[05:53] dari saham-saham tersebut apakah
+[05:55] terafiliasi atau tidak. Maka dari itu ee
+[05:58] ini ada transparansi dari data yang
+[06:00] hingga 1% ini akan dimunculkan ya.
+[06:03] Kemudian yang kedua, klasifikasi
+[06:05] investor di KES ya. di Kes ini diperinci
+[06:08] dari sembilan tipe dari se tipe investor
+[06:11] atau se klasifikasi ini akan dilebarkan
+[06:14] menjadi 27 subtipe.
+[06:17] Tujuannya untuk apa? Tujuannya adalah
+[06:19] untuk eh beneficial beneficial ownership
+[06:23] atau UBO di sini agar lebih jelas.
+[06:25] Penerima manfaat akhirnya ini juga lebih
+[06:27] jelas. Jadi ada beberapa ee di sini
+[06:30] klasifikasi nanti ada yang dari yayasan,
+[06:32] ada dari institusi, nanti juga ada dari
+[06:35] mungkin dari aset manajemen atau mungkin
+[06:37] dari mutual fund ini akan menjadi lebih
+[06:39] lebar. Jadi di sini nanti akan
+[06:41] digolong-golongkan sesuai dengan
+[06:42] klasifikasi tersebut. Jadi dari 9 tipe
+[06:45] sekarang menjadi 27 tipe. Sehingga di
+[06:47] sini ini nanti akan menambah ee sebuah
+[06:50] transparansi. Itu dari sisi
+[06:52] transparansi. Kemudian yang kedua adalah
+[06:54] likuiditas.
+[06:56] Liditas di sini Indonesia ini mengajukan
+[06:58] proposal kenaikan free float minimum
+[07:01] dari 7,5% menjadi 15% dan penerapan ini
+[07:05] nanti akan dilakukan secara bertahap
+[07:06] Bapak Ibu semuanya di mana saya membaca
+[07:08] itu update-nya itu nantinya ini akan
+[07:11] diterapkan secara bertahap hingga di
+[07:13] tahun 2029. Tapi untuk saham-saham yang
+[07:16] akan listing ya ketika peraturan ini
+[07:19] sudah diketok palu maka harus memenuhi
+[07:21] aturan free float 15%. Free float ini
+[07:24] artinya apa? Free Float ini adalah
+[07:26] jumlah saham yang benar-benar dapat
+[07:28] dimiliki oleh publik Bapak, Ibu
+[07:30] semuanya. Bukan dimiliki oleh entitas
+[07:32] pengendali, bukan dimiliki oleh entitas
+[07:34] tertentu, bukan atas nama PT, tapi
+[07:36] benar-benar real saham yang ada di
+[07:38] masyarakat. Maka dari itu di sini
+[07:40] free-nya dinaikkan dari 7,5 ke 15% agar
+[07:44] nantinya ini akan lebih ee liquid Bapak,
+[07:47] Ibu semuanya untuk saham-saham yang ada
+[07:49] di Indonesia itu ditradingkan atau
+[07:50] mungkin diperjual belikan ya. Sehingga
+[07:53] di sini MSI kemarin dari diskusinya
+[07:56] dengan PEI ini terbuka dan kooperatif
+[07:58] bahkan siap memberikan guidance teknis
+[08:00] mengenai metodologi penilaian mereka
+[08:03] terhadap ee pasar saham kita dan akan
+[08:05] ada pembahasan lanjutan di level teknis
+[08:07] dan OJK berkomitmen update akan
+[08:09] memberikan update ini eh update
+[08:11] progresnya secara ee publik dan akan
+[08:14] dilakukan secara rutin ya. Jadi di sini
+[08:16] tinggal ini para pemangku kebijakan
+[08:18] nanti melaksanakan atau di sini langsung
+[08:22] ee posisinya mengerja mengerjakan PR-PR
+[08:25] yang ada yang tadi sudah saya sampaikan
+[08:28] dan ini baru sedang diproses Bapak Ibu
+[08:30] semuanya itu mengenai MSI. Jadi yang
+[08:33] pertama adalah transparan kemudian yang
+[08:34] kedua adalah likuiditas yang ini sedang
+[08:36] berjalan dikerjakan oleh para pemangku
+[08:40] kebijakan dari SRO self regulatory
+[08:42] organization yang kita miliki ya.
+[08:44] Kemudian selanjutnya untuk sentimen dari
+[08:47] mudis. Sentimen dari mudis di sini
+[08:49] adalah ee mudis ini apa sih? Ya, jadi
+[08:52] ada yang bertanya-tanya atau mungkin
+[08:53] belum baca ya, Bapak, Ibu semuanya.
+[08:56] Mudis ini adalah lembaga pemeringkat
+[08:58] kredit internasional. Kalau di Indonesia
+[09:00] itu semacam kayak PEFINDO Bapak Ibu
+[09:02] semuanya pemeringkat efek Indonesia.
+[09:04] Kalau di internasional itu mood ya. Jadi
+[09:06] Mudis ini adalah lembaga pemeringkat
+[09:08] kredit internasional yang menilai
+[09:10] prospek ya prospek dari setiap surat
+[09:13] utang atau mungkin juga di sini nanti
+[09:16] itu adalah obligasi dari ee setiap
+[09:19] masing-masing negara. Jadi mereka
+[09:20] tugasnya adalah memeringkat Bapak Ibu
+[09:22] semuanya karena pemeringkat kredit. Nah,
+[09:24] apa yang terjadi mengenai sentimen atau
+[09:26] katalis dari MUDIS ini? di sini
+[09:28] memangkas Outlook creating kredit
+[09:29] Indonesia menilai prospek atau outlook
+[09:32] creating kredit Indonesia ini berubah
+[09:34] dari awalnya stabil menjadi negatif.
+[09:36] Tapi di sini masih ada catatan
+[09:38] selanjutnya Bapak, Ibu semuanya meskipun
+[09:41] tadi outlook rating kreditnya itu turun
+[09:44] dari stabil menjadi negatif, ini
+[09:46] peringkat kreditnya tetap di level B
+[09:48] double A2 Bapak Ibu semuanya. Artinya
+[09:51] adalah masih termasuk layak investasi.
+[09:54] Jadi ee tulisannya BA2. Berarti di situ
+[09:57] ini untuk ee di sini kita punya ee
+[10:00] posisinya itu nanti surat hutang atau ee
+[10:02] di sini beberapa instrumen investasi itu
+[10:04] masih posisinya itu adalah layak
+[10:06] investasi. Sehingga di sini memang kalau
+[10:09] dalam jangka pendek memang kalau kita
+[10:10] melihat ini akan menjadi tantangan buat
+[10:12] pasar keuangan Indonesia. Seperti yang
+[10:14] kita lihat hari ini IHSG-nya ini
+[10:16] mengalami penurunan. Tapi di sini ini ee
+[10:20] apa yang dilihat oleh pemeringkat dari
+[10:22] kredit internasional dari Mudis ini ini
+[10:24] adalah yang dilihat itu yang pertama
+[10:26] adalah ketidakpastian arah kebijakan dan
+[10:28] komunikasi dari pemerintah. Sebenarnya
+[10:30] yang dilihat oleh mudis itu yang pertama
+[10:32] adalah itu kenapa kok outlook-nya tadi
+[10:34] berubah dari stabil menjadi negatif.
+[10:36] Kemudian yang kedua adalah risiko
+[10:38] fiskal. Jadi mudis khawatir dengan
+[10:40] risiko fiskal di Indonesia meningkat
+[10:42] karena belanja sosial ini naik Bapak Ibu
+[10:44] semuanya. Sementara penerimaan negara
+[10:47] atau basis penerimaan negara ini
+[10:48] mengalami pelemahan sehingga di sini
+[10:50] dikhawatirkan di sini ee nantinya itu
+[10:53] untuk defisit APBN kita itu melebar.
+[10:55] Maka dari itu inilah yang membuat
+[10:58] outlook dari MoodIS ini diturunkan dari
+[11:01] ee posisinya stabil itu kemudian menjadi
+[11:03] negatif ya. Kemudian kenapa kok tadi
+[11:06] untuk meskipun diturunkan tapi kok
+[11:08] ratingnya itu tetap di B eh double A
+[11:12] itu? Karena yang pertama mood juga
+[11:14] melihat fundamental ekonomi Indonesia
+[11:16] ini masih cukup kuat. Bahkan kemarin
+[11:18] kalau kita melihat juga pertumbuhan GDP
+[11:20] kita juga cukup solid bahkan di atas 5%
+[11:22] Bapak Ibu semuanya masih cukup ee
+[11:24] relatif stabil. Kemudian juga ee
+[11:26] selanjutnya defisit fiskal ini dari
+[11:29] Kementerian Keuangan dari Pak Purbaya
+[11:30] juga menekankan di tahun 2026 akan terus
+[11:33] terus dijaga defisitnya itu di bawah 3%
+[11:37] dari GDP atau dari PDP Bapak Ibu
+[11:39] semuanya. Sehingga di sini ini juga
+[11:41] membuat mudis itu masih mempertahankan
+[11:44] ratingnya itu di BA2 Bapak, Ibu semuanya
+[11:47] untuk rating kredit yang ada di
+[11:49] Indonesia ya. Sehingga impactnya apa?
+[11:51] impact-nya memang ini membuat ee pasar
+[11:54] keuangan kita ini sedikit ada tantangan
+[11:56] karena kita masih yang pertama tadi itu
+[11:58] ada dari MSCI, kemudian yang kedua ini
+[12:01] dari MoodI ya, moodies yaitu mengenai
+[12:03] rating kredit kita sehingga di sini ini
+[12:07] juga ini membuat kita punya pasar
+[12:09] khususnya pasar saham juga masih
+[12:11] mengalami tantangan ya tapi kalau untuk
+[12:14] moodis ini sifatnya masih dalam sentimen
+[12:16] jangka pendek atau tantangan dalam
+[12:17] jangka pendek karena rating rating
+[12:20] investment grade-nya tadi masih tetap
+[12:21] bertahan. Tapi di sini ee kita masih
+[12:24] melihat masih ada potensi untuk kita
+[12:26] punya pasar keuangan juga masih cukup
+[12:27] solid Bapak, Ibu semuanya. Meskipun di
+[12:29] tengah kita juga sedang membereskan atau
+[12:32] sedang mengerjakan PR-PR dari MSI yang
+[12:34] sudah saya sampaikan di awal tadi ya.
+[12:37] Jadi meskipun ada tantangan tapi
+[12:39] fundamental ekonomi kita masih cukup
+[12:41] kuat di di terlihat dari PDB tadi PDB
+[12:45] kita masih di atas 5% masih cukup stabil
+[12:47] di tengah ketidakpastian global
+[12:49] sepanjang tahun 2025 ya. Oke. Lalu yang
+[12:53] jadi pembahasan adalah kita tadi sudah
+[12:55] masuk ke dalam sentimen dua sentimen ee
+[12:58] dua sentimen utama yang terjadi di
+[13:00] beberapa waktu terakhir. Lalu, potensi
+[13:02] pergerakan ISD-nya gimana KD? seperti
+[13:04] yang tadi sudah kita tuliskan dalam
+[13:05] judul ya untuk Mtrmologi di sini.
+[13:08] Yang pertama kalau kita melihat IHSG ini
+[13:11] kalau sebelumnya tidak terkena sentimen
+[13:13] mengenai MSI, IHSG ini dia bergerak
+[13:16] dalam tren kenaikan Bapak Ibu semuanya
+[13:18] ya. Sepanjang ee di di sini semester 2
+[13:21] tahun 2025 hingga awalwal di sini di
+[13:25] awal tahun baru di tahun 2026 kita
+[13:28] sama-sama bisa melihat ini ISD-nya
+[13:29] bergerak dalam uptrend, bullish trend,
+[13:31] tren kenaikan. Dan pada waktu itu
+[13:34] saham-saham yang bergerak aktif itu
+[13:35] lebih didominasi oleh saham-saham
+[13:37] konglomerasi yang bisa saya simpulkan
+[13:39] adalah tiga saham gruplo. Yang pertama
+[13:42] itu dari grup Barito, kemudian dari grup
+[13:44] Bakri, kemudian yang ketiga dari grup
+[13:46] Hapsoro. Tapi setelahnya ini eh beberapa
+[13:49] waktu lalu itu ada mengenai MSCI atau
+[13:52] ada sentimen mengenai MSCI di tanggal 28
+[13:55] Januari tahun 2026 ini IHSD kita
+[13:57] langsung mengalami kelemahan 7,35%
+[14:00] bahkan sempat mengalami trading h dua
+[14:01] kali di tanggal 28 dan posisinya di
+[14:04] tanggal 29 Januari tahun 2026. Lalu,
+[14:07] outlook ke depannya untuk IHD-nya
+[14:09] gimana? Kalau kita melihat ini, ini
+[14:12] kalau kita melihat memang secara big
+[14:14] picture-nya ini sedang mengalami
+[14:16] posisinya ini untuk ISG dalam jangka
+[14:19] pendek sedang mengalami pelemahan. Lalu
+[14:21] selanjutnya apakah selamanya akan
+[14:23] terus-menerus melemah? Kalau kalau kita
+[14:25] lihat ini ada satu area support di mana
+[14:27] area supportnya ini adalah di area 7.628
+[14:30] Bapak Ibu semuanya. Jadi di area kotakan
+[14:32] ini, ini merupakan area support terdekat
+[14:34] dari IHSG. Jadi kalau kita melihat di
+[14:37] beberapa waktu lalu di tanggal 29
+[14:39] Januari, kemudian di tanggal 3 Februari
+[14:42] tahun 2026 ini sempat untuk IHD-nya
+[14:45] menguji bahkan sempat breakdown dari
+[14:47] level area 7628 kemudian ada tarikan
+[14:50] naik. Demikian di tanggal 3 Februari
+[14:52] kemarin juga sempat turun kemudian
+[14:54] sempat ada pantulan lagi. Sehingga kalau
+[14:57] kita kesimpulkan dalam beberapa waktu
+[14:58] terakhir sejak tanggal 28 Januari
+[15:01] setelah terjadi penurunan masih ada
+[15:03] potensi IHSQ ini bergerak terkonsolidasi
+[15:06] atau setbase di area 7628 hingga area
+[15:09] 8.329.
+[15:11] Bahkan untuk hari ini ee ketika kita
+[15:13] terkena
+[15:15] katalis atau sentimen mengenai moodis,
+[15:17] ISG kita memang mengalami pelemahan 2%
+[15:20] dan hari ini tadi dibuka secara gap down
+[15:22] tapi dia belum breakdown dari level
+[15:23] 7628. Sehingga di sini kita masih
+[15:26] melihat untuk ISG-nya dalam jangka
+[15:28] pendek ini masih ada potensi dia akan
+[15:29] membentuk fase konsolidasi terlebih
+[15:31] dahulu di area tersebut di 7628 hingga
+[15:33] area 8.329.
+[15:37] Nah, mendorong dari IHSG beberapa waktu
+[15:39] terakhir itu ditopang dari saham-saham
+[15:41] gruplo Bapak, Ibu semuanya. Yang pertama
+[15:43] itu dari kita bahas dari Barito terlebih
+[15:46] dahulu dari brand di mana brand ini kan
+[15:48] market cap-nya juga lumayan besar Bapak,
+[15:50] Ibu semuanya. Beda-beda tipis dengan
+[15:51] BBCA sehingga untuk brand hari ini turun
+[15:54] 2,73%
+[15:56] ini membuat IHSGD kita juga mengalami ee
+[16:00] tantangan Bapak Ibu semuanya atau
+[16:01] mengalami pelemahan untuk ISG kita.
+[16:04] Kemudian BRPT.
+[16:06] BRPT ini juga mengalami penurunan. Hari
+[16:08] ini turun langsung dibuka gap down juga.
+[16:11] Di mana gap down ini maksudnya adalah
+[16:12] opening-nya itu lebih rendah
+[16:14] dibandingkan closing sebelumnya. Opening
+[16:16] di hari Jumat ini tadi ini di 2030 untuk
+[16:19] BRPT. Sedangkan closing di hari Kamis
+[16:21] kemarin ini di harga 2.100. Inilah ada
+[16:24] perbedaan harga opening dan closing. Ini
+[16:26] yang disebut gap down. Nah, untuk BRPT
+[16:28] ini juga mengalami pelemas 7,38%.
+[16:31] Kemudian untuk PTRO juga mengalami
+[16:33] pelemahan di sini e untuk PTRO-nya
+[16:36] melemah 6,53% Bapak Ibu semuanya.
+[16:39] Kemudian untuk cuan ya, cuan dan CDI
+[16:41] yang pasti menjadi pertanyaan Bapak Ibu
+[16:43] semuanya. Cuan hari ini turun 4,68%
+[16:46] kemudian CDI ini juga mengalami
+[16:49] penurunan 8% ya. Jadi kesimpulannya
+[16:52] untuk grup Barito itu semua ya kecuali
+[16:55] brand itu rata-rata semua bergerak dalam
+[16:58] tren turun seperti yang kita lihat tadi.
+[17:00] Sehingga pantulan-pantulan yang yang
+[17:02] terjadi seperti di tanggal 3 Februari ee
+[17:05] untuk CDIA itu menguat 7,5% itu masih
+[17:10] sifatnya tchnical rebond Bapak Ibu
+[17:12] semuanya atau masih pantulan sementara.
+[17:14] Maka dari itu ketika Bapak, Ibu semuanya
+[17:16] ini yang ada di YouTube streaming, ada
+[17:18] di IG live yang masih punya di
+[17:20] saham-saham grup Konglo ini ketika
+[17:22] terjadi pantulan bisa dikurangi muatan
+[17:24] secara bertahap terlebih dahulu saja.
+[17:25] Mengingat untuk trennya dari CDI ini dia
+[17:28] bergerak dalam tren turun. Kemudian PTR
+[17:30] juga bergerak dalam tren turun di sini.
+[17:33] Kemudian ada dari PRPT, PRPT juga dalam
+[17:37] pergerakan tren turunnya. Jadi di sini
+[17:39] untuk ee saham-saham lo sebaiknya bila
+[17:41] terjadi pantulan ini kurangi muatan
+[17:43] terlebih dahulu. Kemudian beberapa waktu
+[17:45] sebelumnya juga ada yang mention ketika
+[17:47] di sini itu terjadi penurunan di tanggal
+[17:50] 29 Januari itu posisinya cuan ini
+[17:53] menguat 18,59%.
+[17:56] Memang secara persentase menguat 18%
+[17:58] Bapak Ibu semuanya. Tapi perlu diingat
+[18:00] yang pertama kita lihat trennya ini
+[18:02] didahului oleh tren apa terlebih dahulu.
+[18:04] Kalau trennya turun, maka
+[18:05] pantulan-pantulan yang terjadi di sini
+[18:07] ini masih sifatnya ee pantulan
+[18:09] sementara. Jadi bisa dimanfaatkan untuk
+[18:11] kurangi posisi secara bertahap kalau
+[18:13] masih punya di harga atas. Kemudian
+[18:15] untuk grupnya Pak Aksoro, Raja Ratu di
+[18:19] sini raja dan Ratu. Raja di sini secara
+[18:22] persentase hari ini melemah 8,14%.
+[18:24] Kemudian ratu hari ini melemah 10,64%.
+[18:29] Sehingga kalau saya compare di Raja dan
+[18:31] Ratu saja ini secara chartnya ini bisa
+[18:34] menunjukkan bahwasanya untuk Raja dan
+[18:36] Ratu ini bergerak dalam tren turun Bapak
+[18:39] Ibu semuanya. Nah, di sini bisa dilihat
+[18:41] kita saksikan bersama-sama Raja dan Ratu
+[18:43] ini dia bergerak dalam downtrend untuk
+[18:45] harga sahamnya. Sehingga juga pantulan
+[18:47] yang terjadi seperti di tanggal 3
+[18:49] Februari kemarin menguat 7,8% untuk
+[18:52] Ratu. Kemudian untuk raja menguat 8,97%.
+[18:55] Ini sifatnya masih pantulan sementara.
+[18:57] Jadi sebaiknya kalau masih punya di
+[18:59] harga ke atas ini kurangi muatan secara
+[19:02] bertahap terlebih dahulu saja. Kemudian
+[19:04] selanjutnya tadi dari Barito, kemudian
+[19:06] dari grup grupnya Hapsoro, selanjutnya
+[19:09] dari grup Bakri. Di mana grup Bakri
+[19:11] mungkin Bapak Ibu semuanya ada yang
+[19:13] masih punya di harga atas juga sebaiknya
+[19:15] juga manfaatkan kurangi muatan bila ada
+[19:18] pantulan. Contoh pantulan di tanggal 3
+[19:20] Februari sempat menguat 20% tapi perlu
+[19:22] dilihat tren sebelumnya ini apa? trennya
+[19:24] adalah tren turun bahkan juga breakdown
+[19:26] dari MA20, MA50 daily. Maka sebaiknya
+[19:29] kurangi muatan bila terjadi panturan.
+[19:31] Jadi di sini untuk buminya kalau masih
+[19:33] punya harga tas kurangi posisi terlebih
+[19:35] dahulu saja. Bayangkan kalau di sini
+[19:37] coach ini kan memantul posisinya, tapi
+[19:39] kalau Bapak Ibu semuanya posisinya ARB
+[19:41] seperti di tanggal 28 Januari hingga
+[19:44] posisi di 29 Januari ini akan membuat
+[19:46] kita susah untuk exit Bapak Ibu
+[19:48] semuanya. Jadi selagi di sini ada
+[19:50] panturan maka bisa untuk kurangi posisi
+[19:52] secara bertahap. Itu untuk buminya.
+[19:54] Kemudian untuk BRMS. BRMS hari ini juga
+[19:57] dibuka gap down melemah 3,57%.
+[20:00] Kemudian dewa
+[20:02] juga sama ini juga mengalami pelemahan
+[20:05] 7,20%
+[20:06] dan ada juga energi yang mengalami
+[20:10] pelemahan juga untuk hari ini. Coba kita
+[20:12] cek untuk energinya tadi sempat melemah.
+[20:14] di sini masih secara lemah 1,76%.
+[20:17] Meskipun hari ini terjadi pantulan atau
+[20:18] kandel hijau, tapi Bapak Ibu semuanya
+[20:20] jangan manage ee jangan diekspektasikan
+[20:22] terlalu tinggi karena sebelumnya ini
+[20:23] adalah tren turun. Jadi masih ada
+[20:25] potensi di sini cek pantulan sementara
+[20:27] saja. Jadi itulah yang membuat ee
+[20:29] posisinya itu untuk IHG kita cenderung
+[20:32] masih ada potensi pergerakan setis. Lalu
+[20:35] selanjutnya untuk big banks yang mungkin
+[20:37] jadi konsern pertanyaan Bapak Ibu
+[20:39] semuanya juga big selalu seperti apa
+[20:42] coach update-nya. Oke, kita akan berikan
+[20:44] update untuk Big Banks. Di mana untuk
+[20:46] Big Banks ini beberapa waktu lalu sempat
+[20:49] terjadi penguatan ya, sempat mengalami
+[20:51] penguatan sejak tanggal 29 Januari. J
+[20:54] sini sempat menguat, menguat, menguat,
+[20:55] menguat. Tapi ada satu hal yang perlu
+[20:57] dicermati Bapak Ibu semuanya di mana
+[20:59] price and volumen-nya ini mulai
+[21:00] divergen. Harganya naik di sini tidak
+[21:03] diimbangi dengan volume yang sama malah
+[21:05] volumenya justru di sini dia mulai
+[21:06] melandai. Oke. Sehingga di sini ee untuk
+[21:11] potensinya untuk big bank seperti apa?
+[21:13] Kalau untuk BBJ sendiri dalam jangka
+[21:15] pendek ini masih ada potensi pergerakan
+[21:16] setwis atau mengalami retracement
+[21:19] terlebih dahulu dalam jangka pendek. Dan
+[21:20] tercermin juga ini ketika posisinya
+[21:23] ketika kemarin ini sempat mengalami
+[21:24] penguatan di hari Kamis ini sempat naik
+[21:27] candle-nya tapi ditutup doji bahkan
+[21:29] volumenya semakin kecil dan hari ini
+[21:31] mulai muncul candle merah. Jadi masih
+[21:33] ada potensi dalam jangka pendek ini
+[21:35] untuk BBCA-nya itu mengalami retracement
+[21:38] terlebih dahulu. Jadi kalau untuk
+[21:39] trading kita masih wed terlebih dahulu
+[21:41] ya Bapak, Ibu semuanya. Kemudian BBRI.
+[21:44] WBRI juga sama kemarin sempat mengalami
+[21:46] penguatan ya. Ini kalau kita ukur dari
+[21:49] highest-nya saja ini kalau kita hitung
+[21:53] itu sempat mengalami penguatan 1,81%
+[21:56] tapi hingga akhir sorenya di hari Kamis
+[21:58] kemarin atau di sesi kedua ini malah
+[22:01] ditutup dengan candle doji di mana
+[22:03] candle dochi ini adalah candle
+[22:05] indecision sehingga di sini ini mulai
+[22:08] tekanan dari pembeli kemarin ini mulai
+[22:10] melemah dan hari ini mulai muncul candle
+[22:12] merah sehingga untuk BBRI-nya dalam
+[22:14] jangka pendek juga masih ada potensi
+[22:15] pergerakan setwis atau terjadi jadi
+[22:17] retracement terlebih dahulu. Kemudian
+[22:19] BBNI. BBNI kemarin juga sempat mengalami
+[22:23] penguatan Bapak, Ibu semuanya. Tapi di
+[22:25] sini BBNI kita melihat price and
+[22:28] volum-ya juga mulai divergen dan mulai
+[22:30] mendekati adanya area resistance 4750
+[22:32] yang diperoleh dari high di sini itu
+[22:36] dari high 18 Februari. Jadi di sini itu
+[22:39] kemarin untuk BPNI-nya dalam jangka
+[22:41] pendek ini dia mulai ada kendal merah
+[22:43] karena dalam jangka pendek juga kemarin
+[22:45] ada aksi profit taking untuk BBNI-nya.
+[22:47] Sehingga untuk BBNI itu dalam jangka
+[22:49] pendek juga masih ada potensi dia
+[22:51] mengalami retracement Bapak Ibu semuanya
+[22:53] dan ada pergerakan setwis juga di area
+[22:55] 4310 hingga area 4750 untuk BPNI.
+[22:58] Kemudian untuk Mandiri. Mandiri ini ee
+[23:02] untuk hari ini cenderung stagnan. tadi
+[23:04] sempat dibuka gap juga untuk mandiri dan
+[23:06] perbankan tadinya sempat ee posisinya
+[23:09] itu
+[23:11] dibuka gap down dan untuk mandiri
+[23:13] sendiri ini tadi ketika terjadi gap down
+[23:15] ini kemudian ada perbaikan candle
+[23:17] sehingga di sini secara persentase ini
+[23:18] mulai nolak Ibu semuanya. Jadi untuk
+[23:20] BMRI-nya itu juga masih rawan bergerak
+[23:23] serius di area 4420 hingga area 5.175.
+[23:26] Jadi kesimpulannya itu untuk IHD-nya
+[23:29] kalau kita melihat dari beberapa
+[23:31] saham-saham penggerak dari indeks dari
+[23:34] IHSG itu
+[23:36] ternyata masih ada potensi dia mengalami
+[23:39] setwi jadi eh dalam jangka pendek Iya
+[23:41] juga wajar bila di sini itu masih ada
+[23:44] pergerakan setis di area 7628 hingga
+[23:46] area 8.329
+[23:48] ya. Nah, di sini Bapak, Ibu semuanya
+[23:50] sebelum saya melanjutkan ke Q&A, saya
+[23:53] mau Bapak, Ibu semuanya kita juga mau
+[23:54] tahu update mengenai Bitcoin. Nah, di
+[23:57] sini kira-kira kalau dari crypto ini
+[23:58] kabarnya seperti apa? Nanti juga kita
+[24:00] akan update di sini. Di sini sudah
+[24:02] tergabung dengan kita Coach ee Indra di
+[24:05] sini. Ee apakah sudah siap Coach Indra?
+[24:07] Nanti saya akan lanjutkan lagi Bapak Ibu
+[24:09] semuanya ya ee mengenai pembahasan saham
+[24:13] Indonesia. Tapi di sini kita ee masuk ke
+[24:15] kripto terlebih dahulu ya. Nah, di sini
+[24:18] ada yang bertanya, "Kuts, untuk workshop
+[24:20] super trader boleh diinfokan?" Oke,
+[24:22] untuk workshop super trader Bapak, Ibu
+[24:23] semuanya untuk tahun ini kita adakan dua
+[24:26] kali ya di yang pertama itu di bulan
+[24:28] April. Kebetulan bulan Aprilnya sudah
+[24:30] full book Bapak Ibu semuanya. Jadi kalau
+[24:32] Bapak Ibu semuanya ingin join Super
+[24:35] Trader ini nanti bisa di bulan September
+[24:38] dan posisi saat ini untuk workshop super
+[24:40] trader di bulan September ini memasuki
+[24:42] early birth 2 dan di sini ee seat-nya
+[24:46] terbatas. Jadi, Bapak, Ibu semuanya yang
+[24:48] ingin join workshop Supertrader bisa
+[24:50] nanti hubungin ee atau DM admin kita.
+[24:53] Tanyakan Supertrader Bapak Ibu semuanya
+[24:55] untuk bulan September apakah masih ada
+[24:57] seat? Karena untuk bulan April sudah
+[24:58] full book. Jadi di sini tadi ada yang
+[25:00] bertanya mengenai workshop Super Trader
+[25:02] itu ee di tahun ini kita adakan dua kali
+[25:05] dan itu di ee berikutnya di batch
+[25:07] berikutnya itu di September tahun 2026
+[25:10] ya. Nanti bisa hubungi ke admin kita
+[25:12] juga. Dan tadi eh untuk Mtrade start ya,
+[25:16] untuk Mtrade start nanti saya akan
+[25:18] tampilkan lagi. Tapi di sini kita coba
+[25:20] di sini kita cek terlebih dahulu untuk
+[25:22] pembahasan kriptonya bareng eh Coach
+[25:25] Indra. Oke, selamat sore Coach Indra.
+[25:28] Oke, di sini Coach ada Coach Indra yang
+[25:30] akan menjelaskan untuk
+[25:31] Selamat sore Coachi.
+[25:32] Oke, selamat sore. Oke.
+[25:35] Oke. Kabarnya Coach Abi bagaimana di
+[25:39] sore hari ini? Sehatkah Coach? Oke,
+[25:41] sehat Coach Indra. Tentu sehat sekali di
+[25:43] sini ya. Oke, di sini Coach Indra bisa
+[25:47] share screen untuk chat-nya agar
+[25:48] teman-teman di IG live kemudian di sini
+[25:51] juga ee di YouTube streaming bisa tahu
+[25:53] gimana sih dari pergerakan dari BTC ya.
+[25:56] Kita mau tahu update juga.
+[25:57] Oke.
+[25:59] Oke, silakan K juga.
+[26:00] Baik, sebelumnya semoga Bapak dan Ibu
+[26:03] serta interur semua pada sore hari ini
+[26:05] dalam keadaan yang sehat ya. Perkenalkan
+[26:06] saya Coach Indra yang akan menemani
+[26:09] Coach Abigail pada sore hari ini
+[26:11] mengenai terkait dengan update dari
+[26:13] market krypto. Sebelumnya saya ingin
+[26:16] disclaimer terlebih dahulu bahwa semua
+[26:18] kripto yang akan saya bahas itu bukan
+[26:21] merupakan perintah untuk membeli ataupun
+[26:23] menjual kripto ya Bapak dan Ibu semua.
+[26:26] Perlu dilakukan analisis secara teknikal
+[26:28] maupun fundamental secara mandiri. Dan
+[26:31] perlu disadari bahwa di market kripto
+[26:33] itu sendiri masih ada terkait dengan
+[26:36] risiko fluktuasi maupun resiko kerugian
+[26:39] yang mana merupakan tanggung jawab dari
+[26:41] masing-masing para pelaku pasar baik
+[26:43] seorang trader maupun seorang investor.
+[26:47] Oke, seperti itu ya Bapak dan Ibu semua.
+[26:50] Tanpa berlama-lama lagi, saya akan
+[26:52] meng-update terkait dengan perkembangan
+[26:54] kripto
+[26:56] jam terakhir ya, Bapak Ibu semua. Yang
+[26:58] mana di sini saya sudah menampilkan ee
+[27:01] secara teknikal dari grafik BTC USDT ya,
+[27:05] Bapak dan Ibu semua yang mana penurunan
+[27:07] yang terjadi dalam sepekan terakhir itu
+[27:10] menyebabkan harga dari Bitcoin-nya itu
+[27:13] sendiri sempat e menyentuh level 60.000
+[27:16] rib ya Bapak dan Ibu semua pada pagi
+[27:17] hari ini yang mana sebelumnya penurunan
+[27:20] dari Bitcoin di hari Kamis lalu atau
+[27:23] Kamis kemarin yaitu mengalami penurunan
+[27:26] sebesar min 14% yang mana dari 73.000
+[27:31] turun menjadi 62.000 ya Bapak dan Ibu
+[27:34] semua. Jadi saat ini secara teknikal eh
+[27:38] Bitcoin itu sedang berada di stage 4 ya
+[27:41] Bapak dan semua yang mana secara tren
+[27:43] dalam jangka pendek itu masih berpotensi
+[27:46] untuk ee melanjutkan pelemahan atau
+[27:48] penurunannya. Sehingga buat Bapak dan
+[27:51] Ibu serta Mtrader semua yang belum punya
+[27:54] BTC atau yang belum masuk ke crypto
+[27:56] gimana untuk saat ini lebih baik ke wet
+[27:59] andc terlebih dahulu ya Bapak dan Ibu
+[28:00] semua. Karena apa? Setelah dari stage 4,
+[28:03] maka tentunya akan masuk ke stage 1
+[28:06] terlebih dahulu yang mana yaitu
+[28:07] pergerakannya kecenderungan akan sideway
+[28:10] terlebih dahulu ya Bapak dan Ibu semua.
+[28:12] Oke, selanjutnya ee di sisi lain terkait
+[28:16] dengan penurunan BTC itu sendiri ya,
+[28:18] Bapak, Ibu semua tentunya terdapat ee
+[28:20] beberapa faktor. Ee saya ingin
+[28:23] menyampaikan terkait dengan faktor
+[28:25] penyebab penurunan Bitcoin pertama yaitu
+[28:28] disebabkan oleh Black Rock itu sendiri
+[28:30] yang mana Black Rock itu merupakan big
+[28:33] asal Amerika Serikat yang berfokus di
+[28:36] bidang aset digital tentunya
+[28:39] cryptocurrency itu sendiri dengan aset
+[28:41] utama yaitu yang dimiliki sebesar 56
+[28:44] miliar US Dar. di sini nampak sekitar 56
+[28:48] miliar US Dar atau jika kita konversi ke
+[28:51] rupiah yaitu sebesar R950.000
+[28:54] triliun ya Bapak dan Ibu semua yang mana
+[28:58] dalam 24 jam terakhir ee Black Rock itu
+[29:01] sendiri melakukan penjualan yang cukup
+[29:04] masif ya Bapak dan semua. Di sini
+[29:06] izinkan saya untuk refresh terlebih
+[29:08] dahulu yang mana selama 24 jam terakhir
+[29:12] Black Rock itu sendiri cukup melakukan
+[29:14] penjualan dari Bitcoin secara masif.
+[29:18] Nah, di sini mulai nampak yaitu sebesar
+[29:21] 200.000 Bitcoin jika dikonversi ke dalam
+[29:26] US Dollar itu setara 19,75
+[29:29] miliar 75 juta US dar ya Bapak Ibu
+[29:33] semua. Sehingga aksi penjualan secara
+[29:35] masif dari Black Rock ini sendiri itu
+[29:37] menyebabkan harga dari Bitcoin-nya itu
+[29:40] sendiri mengalami penurunan yang cukup
+[29:43] drastis pada pergerakan di hari kemarin
+[29:45] yaitu sehingga menyebabkan penurunannya
+[29:47] yaitu sebesar minus 14% ya Bapak dan Ibu
+[29:50] semua. Oke. Tentunya tidak hanya dari
+[29:53] faktor itu saja dari penurunan harga
+[29:56] Bitcoin itu sendiri yaitu terdapat
+[29:58] faktor-faktor lainnya. Faktor yang kedua
+[30:01] yaitu terkait dari suatu negara yang
+[30:04] menjual terkait dengan cadangan dari BTC
+[30:07] reserve-nya itu sendiri atau cadangan
+[30:09] kas dari Bitcoin-nya itu sendiri. Di
+[30:11] sini sudah saya share screen nampak
+[30:13] bahwa negara butan itu menjual Bitcoin
+[30:17] strategic reserve-nya atau cadangan
+[30:19] BTC-nya yang mana dalam sepekan terakhir
+[30:22] atau seminggu terakhir negara Butan ini
+[30:25] tu menjual bitcoin-nya itu senilai 22,4
+[30:29] juta US Dollar ya Bapak Ibu semua atau
+[30:32] setara dengan Rp37 miliar yang mana
+[30:36] negara butan itu menjual bitcoinnya itu
+[30:40] dalam beberapa beberapa tahap tentunya
+[30:41] yang mana jika di tootal nilainya itu
+[30:45] bahkan mendekati 50 juta US dar atau
+[30:48] kurang lebih kalau dikonversikan ke
+[30:50] rupiah itu setara dengan 800
+[31:11] miliar
+[31:13] rupiah ya Bapak dan Ibu semua semakin
+[31:16] bergejolak itu yang berkaitan dengan
+[31:18] negara butan ya Bapak Ibu semua tentunya
+[31:20] dari penurunan Bitcoin itu sendiri itu
+[31:24] di sisi lain maka tentunya kalau ada
+[31:26] yang untung maka ada yang rugi ya Bapak
+[31:28] dan semua di sini saya menampilkan
+[31:30] terkait dengan total likuidasi selama 24
+[31:35] jam terakhir di aset Bitcoin itu sendiri
+[31:38] atau BTC itu sendiri yang mana ee total
+[31:42] likuidasi dalam 24 jam terakhir itu
+[31:45] merupakan yang terbesar ya Bapak dan Ibu
+[31:47] semua dalam sepekan terakhir. di sini
+[31:49] dapat diakses melalui Coin Glass ya
+[31:52] Bapak dan Ibu semua yang mana pelemahan
+[31:54] Bitcoin itu terjadi dalam 24 jam
+[31:56] terakhir atau penurunan sebesar 14% itu
+[31:59] sendiri itu menyebabkan sekitar 1,35
+[32:05] miliar US Dollar itu lenyap dalam
+[32:07] sekejap atau hilang dijual paksa atau
+[32:10] terlikuidasi istilahnya margin call ya
+[32:13] Bapak Ibu semua itu setara dengan 24
+[32:16] triliun ya Bapak Ibu semua. Jadi
+[32:18] tentunya di dalam pasar kripto itu
+[32:21] sendiri itu ada dalam perdagangan spot
+[32:23] maupun dalam perdagangan kontrak ya
+[32:25] Bapak Ibu semua. Di sisi lain untuk
+[32:27] perdagangan kontrak atau features-nya
+[32:29] itu sendiri
+[32:31] itu di sisi lain aset Bitcoin-nya itu
+[32:33] mengalami likuidasi sebesar 1,35 miliar
+[32:37] US dolar atau setara dengan 24
+[32:41] triliun.
+[32:44] Namun tidak hanya di situ saja ya Bapak
+[32:46] Ibu semua. tentunya ternyata dari
+[32:49] pergerakan teknikal Bitcoin itu sendiri
+[32:51] itu terdapat fun fact atau fakta menarik
+[32:54] ya Bapak dan semua yang mana performa
+[32:56] Bitcoin di level terendah saat ini itu
+[33:00] semenjak Trump dilantik ya Bapak dan Ibu
+[33:02] semua harga Bitcoin hari ini itu turun
+[33:05] ke level terendah sejak Oktober 2024 ya
+[33:09] Bapak Ibu semua jadi untuk pergerakan
+[33:12] harga Bitcoin saat ini itu merupakan
+[33:14] level yang terendah sejak Oktober 24
+[33:17] yang mana Oktober 2024 itu di sini ya,
+[33:19] Bapak dan Ibu semua. Nah, sebelum Donald
+[33:22] Trump itu memenangkan pilpres dari
+[33:25] negara Amerika Serikat, Donald Trump itu
+[33:27] sendiri beberapa waktu yang lalu kalau
+[33:29] kita flashback itu sempat menyampaikan
+[33:32] dukungannya atau supportnya terhadap
+[33:34] aset kripto sehingga dari pasar kripto
+[33:38] itu sendiri memicu terkait dengan
+[33:40] optimisme atau semangat di pasar kripto
+[33:42] itu sendiri ya, Bapak dan Ibu semua.
+[33:44] Namun untuk level saat ini yaitu
+[33:47] merupakan level terendahnya dari
+[33:51] kripto itu sendiri sejak Donald Trump
+[33:53] itu dilantik pada tanggal 20 Januari
+[33:56] 2025. Jadi meskipun Donald Trump itu
+[33:58] sangat pro sekali terhadap kripto, namun
+[34:01] faktanya performa dari Bitcoin itu
+[34:04] sendiri malah justru mengalami pelemahan
+[34:06] sejak beliau itu dilantik ya Bapak Ibu
+[34:08] semua. yang mana Donald Trump itu
+[34:10] sendiri dilantik pada tanggal 20 Januari
+[34:13] di tahun 2025 ya Bapak-bapak Ibu semua.
+[34:17] Kemudian kalau kita berbicara tengah
+[34:19] berbicara dengan kapitalisasi pasar dari
+[34:22] Bitcoin itu sendiri, penurunan Bitcoin
+[34:24] yang mana terjadi dalam sepekan terakhir
+[34:26] itu tentunya menekan dari pasar cripto
+[34:30] itu sendiri ya Bapak, I semua. yang mana
+[34:31] tekanan jualnya itu tentunya nampak
+[34:34] terlihat sangat masif sekali di sini ya
+[34:36] Bapak dan Ibu semua sehingga menyebabkan
+[34:39] kapitalisasi pasar dari market kripto
+[34:43] itu sendiri itu menyusut bahkan besar
+[34:46] sekali yaitu sebesar 2 triliun US dollar
+[34:49] ya Bapak dan semua. Oke, mungkin itu
+[34:52] yang dapat saya sampaikan informasi
+[34:55] terkait dengan update pasar kripto pada
+[34:58] sore hari ini ya, Bapak dan Ibu semua.
+[35:01] Selebihnya saya akan kembalikan ke Coach
+[35:04] Abigail. Halo, Coach Abigail. Bagaimana
+[35:06] kabarnya? Oke.
+[35:08] Oke.
+[35:11] Oke, terima kasih.
+[36:09] Betul sekali, Coach Abigail. Mantap.
+[36:38] Oke, terima kasih.
+[36:40] Oke, ya. Oke, kita masuk lagi ke
+[36:43] pembahasan Indostok. Jadi, Bapak, Ibu
+[36:45] semuanya ternyata di sini di YouTube
+[36:47] streaming tadi itu belum ee belum belum
+[36:51] saya on mic ya. tadi sudah sudah
+[36:52] disampaikan juga oleh Coachindra secara
+[36:55] garis besar tadi untuk market kripto itu
+[36:57] mengalami penurunan karena yang pertama
+[36:59] itu dari perusahaan multi investasi
+[37:01] multinasional di Amerika itu yaitu dari
+[37:03] Blackbrock itu mengalami ee mereka
+[37:06] melakukan penjualan besar-besaran itu di
+[37:07] 24 jam terakhir. Kemudian ada negara
+[37:09] butan yang juga menjual cadangan Bitcoin
+[37:12] mereka. Di mana Bitcoin kan juga
+[37:14] dipandang sebagai ee aset ya itu emas ya
+[37:17] emas masa depan. sehingga mereka dari
+[37:20] negara putran ini melakukan penjualan
+[37:21] ini membuat harga Bitcoin-nya turun
+[37:24] sehingga beberapa traders itu yang
+[37:27] melakukan ee opening atau mungkin
+[37:30] melakukan transaksi dengan menggunakan
+[37:31] futures ini mengalami likuidasi Bapak
+[37:33] Ibu semuanya atau penutupan secara paksa
+[37:36] ya atau tadi seperti yang sudah
+[37:37] dijelaskan itu semacam margin call Bapak
+[37:39] Ibu semuanya sehingga di sini untuk
+[37:43] update crypto nanti kita akan sampaikan
+[37:44] juga di Instagram kita di cryptofolio
+[37:46] tentunya Bapak Ibu semuanya bisa follow
+[37:48] dan bisa bagikan ke yang lain buat untuk
+[37:50] mengetahui update-update perkembangan
+[37:52] mengenai pasar krypto. Dan untuk crypto
+[37:55] ini ee perdagangan yang cukup semakin
+[37:57] high risk. Jadi perlu juga itu ada
+[38:00] sebuah ee posisinya itu harus diatur
+[38:03] juga Bapak, Ibu semuanya ada
+[38:04] level-levelnya bagaimana untuk
+[38:06] tradingnya. Urutan trading itu ada juga
+[38:09] dibagi lagi ada yang eh itu low risk,
+[38:11] kemudian ada juga yang semi high risk,
+[38:14] kemudian baru di high risk. Dan untuk
+[38:15] kripto ini ini sudah di ee puncak paling
+[38:19] atas. Jadi, Bapak Ibu semuanya mengenai
+[38:21] money managementen dan itu bagaimana sih
+[38:24] perkembangan market ee di setiap krisis
+[38:27] yang terjadi sepanjang tahun itu besok
+[38:29] kita akan bahas di kesempatan MT Start
+[38:31] Hob Super Trader Survive Band Market
+[38:33] Crash. Jadi, Bapak Ibu semuanya bisa di
+[38:35] sini nanti ee masuk ya atau mungkin
+[38:38] ingin daftar amankan posisi, amankan
+[38:40] kursi nanti bisa ke aplikasi kita. Di
+[38:44] sini ada banner Meser. Jadi, Bapak, Ibu
+[38:45] semuanya bisa daftar dan ikuti event.
+[38:48] Pastikan besok Bapak, Ibu semuanya
+[38:49] luangkan waktu ee di jam 10.00 nanti
+[38:51] akan disampaikan oleh Miss Allen
+[38:53] mengenai ee bagaimana cara kerja super
+[38:57] trader ketika market-market itu terjadi,
+[38:59] ketika marketnya naik, marketnya turun,
+[39:01] marketnya sepi, marketnya ramai, itu
+[39:03] bagaimana sih cara ee di sini itu kita
+[39:06] bertahan ya sebagai seorang traders?
+[39:08] Karena terbukti Miss Allan ini sudah
+[39:10] sejak dari tahun 2007-2008 ini sudah
+[39:13] melewati beberapa crash dan masih ee
+[39:15] eksis sampai detik ini buat Bapak Ibu
+[39:17] semuanya. Bahkan di IG live-nya juga
+[39:19] sering kita sampaikan untuk di sini kita
+[39:21] edukasi buat Bapak Ibu semuanya ya. Oke.
+[39:24] Nah, di sini kita akan masuk lagi ke
+[39:26] pembahasannya tadi untuk untuk
+[39:28] pembahasan Indostok tadi sudah saya
+[39:30] bahas. Jadi kesimpulannya ISG dalam
+[39:32] jangka pendek masih ada potensi rawan
+[39:34] pergerak setwis dan pergerakan mix.
+[39:36] Bapak, Ibu semuanya. Jadi, kalau nanti
+[39:39] di hari Senin ee itu mungkin dibukanya
+[39:42] hijau atau mungkin dibukanya merah
+[39:43] kemudian ditutupnya hijau ini cukup
+[39:45] normal karena di sini kalau kita melihat
+[39:47] memang cukup fluktuatif sekali untuk
+[39:49] pergerakan IH ee beberapa waktu terakhir
+[39:52] mengingat adanya beberapa sentimen dari
+[39:54] MSCI, dari moodies dan juga penurunan
+[39:57] dari saham-saham yang sudah kenaikannya
+[39:59] cukup signifikan seperti contohnya tadi
+[40:01] dari grup-grup konglomerasi dari grup
+[40:03] Barito, grupnya Habsoro, kemudian dari
+[40:05] grup Bakri juga sudah mengalami kenaikan
+[40:07] cukup signifikan. Nah, selanjutnya saya
+[40:09] akan masuk ke pembahasan Q&
+[40:16] Bapak, Ibu semuanya yang sudah ditulis
+[40:17] di IG live kemudian di YouTube
+[40:20] streaming. Di sini saya sudah collect
+[40:22] Bapak Ibu semuanya ternyata banyak yang
+[40:23] menanyakan itu adalah BPI. BP ini dari
+[40:26] Kak Biji Durens ada yang tanya Coach, BP
+[40:28] mohon dibahas dong Coach untuk BP-nya.
+[40:30] Nah, di sini BPI Astrindo Nusantara
+[40:34] Infrastruktur ini harga sahamnya ini
+[40:36] saya bahas ya. Untuk harga sahamnya ini
+[40:39] secara posisi Bapak Ibu semuanya kalau
+[40:41] kita melihat kan ini mengalami penurunan
+[40:44] bahkan sebelumnya ini juga dia masuk ke
+[40:46] dalam mekanisme full call auction.
+[40:49] Mekanisme full auction ini akan
+[40:50] dipertemukan antara posisi yang ngebit
+[40:53] dan posisi untuk terbentuknya harga itu
+[40:55] di jam-jam tertentu. Nah, contoh di
+[40:57] tanggal 28 Januari, kemudian di tanggal
+[40:59] 29 tanggal 30 ini memasuki dalam
+[41:02] mekanisme full call option. Kemudian
+[41:04] setelahnya ini terjadi penurunan 14,80%
+[41:07] ketika dia sudah keluar dari mekanisme
+[41:08] FCA turun ARB. Kemudian di sini mulai
+[41:11] terjadi pantulan tapi secara persentase
+[41:14] masih melemah 4,19% bahkan ini malah
+[41:17] breakdown dari MA20 daily sehingga di
+[41:20] sini untuk BP-nya sebaiknya dihindari
+[41:23] terlebih dahulu Bapak Ibu semuanya.
+[41:25] Bahkan kemarin ini sempat mengalim
+[41:27] pantuan 3,68% kalau masih punya di harga
+[41:29] atas itu bisa digunakan untuk kurangi
+[41:31] muatan terlebih dahulu. Karena seperti
+[41:34] yang saya sampaikan, pantulan-pantulan
+[41:36] yang terjadi ini sifatnya masih
+[41:37] technical rebond di tanggal 3 Februari.
+[41:40] di tanggal 5 Februari. Kemudian hari ini
+[41:43] turun 12%. Jadi, Bapak, Ibu semuanya
+[41:45] jawabannya yang masih punya di harga
+[41:46] atas sebaiknya kurangi posisi secara
+[41:48] bertahap untuk BP-nya, ya. Selanjutnya
+[41:52] ada yang bertanya mengenai BRI dan BPTN.
+[41:55] Oke, saya akan bahas untuk BRI dan BPTN.
+[41:57] BRI di sini, nah ini adalah salah satu
+[41:59] implementasi Bapak, Ibu semuanya, metode
+[42:02] super trader. Jadi, metode super trader
+[42:04] ini tidak hanya membaca secara teknikal,
+[42:06] tapi di sini kita juga ajarkan bagaimana
+[42:09] membaca siklus. Kemudian bagaimana kita
+[42:11] melihat dari pergerakan marketnya ini
+[42:14] itu kita ee sudah di sini itu ada
+[42:18] formulanya Bapak Ibu semuanya bagaimana
+[42:20] teknik supert trader ini bisa kita
+[42:22] gunakan. Jadi seperti yang saya
+[42:23] sampaikan tadi di awal, meskipun
+[42:25] marketnya memang saat ini itu cenderung
+[42:28] beberapanya beberapa saham itu cenderung
+[42:31] posisinya itu cenderung turun atau
+[42:33] ISD-nya tentu masih ada pergerakan setwi
+[42:35] tapi masih ada beberapa saham yang masih
+[42:37] kita potensi tradingkan Bapak Ibu
+[42:39] semuanya. Contohnya adalah di saham Bris
+[42:42] di mana saham Bris ini kalau kita
+[42:43] melihat memang sebelumnya ini ada tren
+[42:44] turun. turun. Kemudian di sini ada
+[42:47] posisinya ada masa konsolidasi. Kemudian
+[42:49] di tanggal 4 Februari itu kita curi
+[42:52] start Bapak Ibu semuanya. Jadi kita curi
+[42:54] start terlebih dahulu dan kita sudah
+[42:56] sampaikan ke mraders kita bahwasanya di
+[42:58] tanggal 4 Februari kita tur terlebih
+[43:00] dahulu untuk BRI-nya karena ada beberapa
+[43:03] saham-saham dari BUMN ya mungkin yang
+[43:05] Bapak Ibu semuanya kemarin juga sudah
+[43:07] lihat di IG live Miss Allen di tanggal 4
+[43:09] Februari itu sama-sama BUMN itu ada yang
+[43:11] mulai bergerak aktif.
+[43:13] Kemudian di sini memang kita curi start
+[43:15] terlebih dahulu sebelum di sini
+[43:17] volumenya naik cukup tinggi. Jadi kita e
+[43:19] lihat pada waktu itu mulai ada
+[43:21] pergerakan aktif di real time market.
+[43:23] Jadi mtraders itu sudah dapat infonya
+[43:25] terlebih dahulu dari kita. Kita ada
+[43:27] review buy on breakout. Jadi di sini
+[43:29] kita tinggal nge-hold untuk br-nya
+[43:31] sehingga brnya di sini kalau masih eh
+[43:33] kemarin ada yang punya barang trade ini
+[43:34] masih bisa diol terlebih dahulu untuk
+[43:36] brisnya. Kemudian BBTN juga sama. BBSTN
+[43:39] ini kan segmentasi bisnisnya ini adalah
+[43:41] mengenai ee KPR, Kredit Perumahan
+[43:44] Rakyat. Di mana katalisnya? Katalisnya
+[43:47] ini kan cukup oke Bapak, Ibu semuanya
+[43:48] ya. Di mana kalau kita melihat ada
+[43:50] katalis PPN DTP. PPNDTP ini kan
+[43:53] diperpanjang hingga tahun 2027. Jadi di
+[43:56] sini karena ee ini adalah perbankan
+[43:59] kalau dari properti itu kan belum ada
+[44:01] yang dari BUMN. Sehingga di sini kemarin
+[44:03] kita mulai lirik di perbankan, tapi di
+[44:05] sini juga ada kaitannya dengan properti.
+[44:07] Nah, ini ada di BBTN jawabannya. di mana
+[44:11] untuk BBTN ini tadi seperti yang saya
+[44:13] sampaikan, segmentasi bisnisnya kan
+[44:15] lebih penyaluran kredit perumahan di
+[44:16] mana KPR ya ada KPR kredit ee perumahan
+[44:19] rakyat, kemudian PPN DTP-nya itu juga di
+[44:22] di ada subsidi ee ada dari stimulus dari
+[44:25] pemerintah. ini membuat juga nantinya
+[44:27] ketika di sini suku bunganya mulai turun
+[44:30] ya ketika nanti masyarakat berani
+[44:32] mengambil kredit, mengambil kredit
+[44:34] perbankan atau mungkin nanti mereka
+[44:36] berani untuk membeli properti maka BBTN
+[44:39] ini adalah salah satu emiten yang akan
+[44:40] diuntungkan karena nanti kan kreditnya
+[44:42] juga ee mungkin kan akan bersaing ya
+[44:45] tarif kredit perumahan itu kan akan
+[44:47] bersaing setiap bank dan salah satunya
+[44:49] kalau dari negara ini ada dari BPTN yang
+[44:51] biasanya memfasilitasi mengenai KPR.
+[44:54] Nah, ada satu hal yang cukup unik dari
+[44:56] BPTN dan BRIS ya. Dan ini salah satunya
+[44:58] adalah eh kalau kita melihat itu terjadi
+[45:01] adanya breakout dan pada waktu itu untuk
+[45:03] BPTM itu sudah direview tanggal di 4
+[45:05] Februari juga. Jadi ketika di sini itu
+[45:08] ee mulai ada pergerakan aktif di dari
+[45:11] beberapa perbankan khususnya itu dari
+[45:13] awal itu di sesi satu dari BRI terlebih
+[45:15] dahulu kita titip sendal di Bris
+[45:17] kemudian kita lihat dari BBTN barulah di
+[45:20] sini BPTN-nya di sesi kedua langsung
+[45:21] melanjutkan penguatan hingga 9,39%.
+[45:24] Jadi di sini itu BBTN-nya yang masih
+[45:27] punya e barang MTRAD. Jadi MT yang join
+[45:29] di MT Teknologi ini masih bisa dihold
+[45:31] terlebih dahulu. Dan lalu update-nya
+[45:33] gimana? Coach hari ini kan untuk BBTN
+[45:35] dan bris-nya ini mengalami penurunan.
+[45:37] Tetap tenang saja Bapak Ibu semuanya
+[45:38] meskipun hari ini turun ini BRI-nya ini
+[45:41] secara persentase pelemahannya hanya
+[45:43] minus 0,83%
+[45:45] untuk bris. Jadi Bapak Ibu semuanya
+[45:46] tidak perlu terlalu khawatir yang sudah
+[45:48] punya bris bareng itu masih bisa dihold
+[45:51] terlebih dahulu saja ya. Kemudian karena
+[45:55] kita juga punya di harga bawah, jadi
+[45:56] tetap tenang-tenang saja kita menang di
+[45:58] harga bawah. Jadi masih bisa di-hold
+[45:59] terlebih dahulu untuk BRI-nya. Kemudian
+[46:01] tadi juga untuk BRI itu
+[46:05] ee ada rilis laporan keuangan F year
+[46:08] 2025 sekalian saya update buat
+[46:10] teman-teman juga di sini di mana net
+[46:12] interest income-nya ini naik 10% menjadi
+[46:14] 19,1 triliun. laba bersihnya naik 8%
+[46:18] menjadi 7,6 triliun melebihi konsensus
+[46:21] yang di ee proyeksikan hanya sekitar di
+[46:24] sini itu ee untuk konsensusnya. Kemudian
+[46:27] untuk PPOP-nya naik 11% jadi 12,4
+[46:29] triliun dan untuk dana pihak ketiga atau
+[46:32] DPK ini tumbuh 16% secara tahunan
+[46:35] menjadi 380 triliun. Sehingga di sini
+[46:39] kalau kita melihat BRI ini untuk laporan
+[46:41] keuangannya masih cukup solid dan ini
+[46:43] juga menjadi katalis positif untuk BRI
+[46:45] untuk hari ini tetap masih bertahan dan
+[46:47] untuk BPTN juga tadi masih cukup oke
+[46:49] Bapak Ibu semuanya ya. Kemudian kalau
+[46:51] kita melihat juga itu ada ee beberapa
+[46:54] kriteria dari Danaantara ya. Dan antara
+[46:56] itu kan melihat untuk di pertemuan
+[46:59] minggu di hari Minggu kemarin, di hari
+[47:01] Minggu dan di hari Senin itu mereka akan
+[47:04] masuk ke market tapi juga mereka ee
+[47:07] posisinya itu sebagai pentrigger
+[47:09] terlebih dahulu karena kan pelaku pasar
+[47:11] tidak hanya danantara Bapak Ibu
+[47:12] semuanya. ada dari dana pensiun, ada
+[47:14] dari asuransi, ada dari aset manajemen,
+[47:16] dan ada dari retail, dan ada juga dari
+[47:19] institution bank dan pelaku pasar yang
+[47:21] lain. Maka dari itu dan antara ini mulai
+[47:24] masuk ke market, mereka juga melihat
+[47:26] adanya good liquidity, good fundamental,
+[47:28] good valuation, dan good cash flow.
+[47:30] Sehingga di sini ini juga menjadi eh
+[47:32] posisinya itu menarik Bapak, Ibu
+[47:34] semuanya kalau kita melihat untuk
+[47:35] danantara ini mulai masuk ke dalam
+[47:37] market. Ini menjadi katalis positif juga
+[47:38] untuk market kita ya. Nah, di sini ee
+[47:43] di sini itu ee ada update juga di mana
+[47:47] breaking news kita sudah sampaikan juga
+[47:49] di mana untuk eh Moodis ini turunkan
+[47:52] outlook kredit emiten besar di mana
+[47:54] mudis ini menurunkan outlook kredit dari
+[47:56] stabil ke negatif untuk sejumlah emitan
+[47:59] besar di Indonesia. Di mana untuk sektor
+[48:01] perbankan itu ada eh five big banks itu
+[48:03] ada BPCA, BMRI, BBRI, BPNI, dan BPTN.
+[48:07] Kemudian di non keuangan ya ini untuk
+[48:10] kreditnya dari emiten itu ada tujuh
+[48:11] perusahaan. Untuk non keuangan itu ada
+[48:13] Telkom, ICVP, United Treor, kemudian ada
+[48:16] Telkomsell, Pertamina, Pertamina Hulu,
+[48:18] Mine ID. Sehingga di sini yang
+[48:20] diturunkan adalah Outlook Bapak, Ibu
+[48:23] semuanya, bukan rating. Jadi kalau
+[48:24] Outlook ini adalah arah atau prospek ke
+[48:27] depan, bukan kondisi sekarang. Jadi itu
+[48:29] yang perlu di-highlight Bapak, Ibu
+[48:31] semuanya. Nah, sehingga di sini efeknya
+[48:33] gimana? Kalau look ini berarti kan bisa
+[48:36] kembali lagi ke stabil Bapak, Ibu
+[48:37] semuanya. Jadi kalau Outlook Indonesia
+[48:39] membaik di sini nanti karena fundamental
+[48:42] perusahaan juga masih cukup solid, maka
+[48:43] outlooknya dari MIS ini bisa kembali
+[48:46] lagi ke stabil enggak di negatif.
+[48:48] Kemudian di sini ee petunjuknya ini
+[48:51] adalah wait andc terlebih dahulu saja
+[48:54] ya. Untuk saat ini kita wake and se
+[48:56] terlebih dahulu saja ya. Itu mengenai
+[48:59] update dari moodis. Ee kalau tadi itu
+[49:01] kan dari ee negara, sekarang ini adalah
+[49:03] dari kredit emiten besar. Ya, sudah saya
+[49:05] sampaikan dimologi. Jadi nanti juga ee
+[49:08] Bapak, Ibu semuanya kalau ingin
+[49:10] mer-review lagi bisa lihat rekamannya
+[49:12] atau nanti jangan lupa lihat IG live
+[49:14] juga kalau ee di sini nanti ada IG live
+[49:18] misalkan di jam 8.00 malam. Selanjutnya
+[49:20] saya akan masuk ke pertanyaan
+[49:22] selanjutnya itu mengenai eh bris sudah
+[49:25] saya bahas, BPTN sudah saya bahas ya,
+[49:27] Kak Mariska Augusta dari Kak Rico
+[49:30] Estrada mengenai Elsa dari sektor oil
+[49:33] ada Elsa ini coba saya bahas untuk
+[49:34] Elsanya Elsa secara teknikal hari ini
+[49:37] cenderung stagnan sidewis-nya
+[49:40] di sini saya berikan untuk area setwis
+[49:41] untuk elsanya itu di area 610 hingga
+[49:44] area 730. Jadi kesimpulannya ini masih
+[49:47] ada potensi pergerakan servis dalam
+[49:49] jangka pendek untuk Elsanya. Kemudian
+[49:51] dari Kak Siska, dari Kak Siska ini
+[49:54] bertanya untuk Antam. Antam gimana,
+[49:55] Coach kabarnya? Saya akan update juga
+[49:57] untuk sektor metals-metalsan buat Bapak
+[49:59] Ibu semuanya di mana untuk Antam ini
+[50:02] hari ini mengalami penurunan. Tapi ada
+[50:04] salah satu hal yang menarik di mana
+[50:06] untuk Antam ini posisinya mulai on
+[50:08] retracement di area 3680. Jadi karena
+[50:10] secara teknikal ini mulai menarik di
+[50:11] Fibonacaj retresmen 0,618 tapi
+[50:14] disclaimer on Bapak Ibu semuanya ya ini
+[50:16] ee mulai mendekati area retracement dan
+[50:19] ini pergerakannya mirip dengan harga
+[50:21] emas harga emas dunia di mana ini juga
+[50:23] sedang mengalami retracement dan mulai
+[50:25] terjadi pantulan sehingga ada beberapa
+[50:26] emitan-emitan emas itu yang posisinya
+[50:29] juga mulai posisinya mendekati area
+[50:31] retracement salah satunya ada dari Antam
+[50:33] yang mendekati area 3680 yang diperoleh
+[50:35] dari Fibonacci retracement 0,618. Di
+[50:38] sini saya tidak eh mengajarkan bagaimana
+[50:41] cara menarik Fibonacci retracement.
+[50:42] Jadi, Bapak Ibu semuanya kalau ingin
+[50:44] belajar nanti bisa masuk ke MT Academy.
+[50:46] Jadi, di sini kalau saya mengajarkan
+[50:47] satu persatu nanti kita akan makan waktu
+[50:50] cukup lama ya. Jadi di sini kita akan
+[50:52] fokus pada pembahasan dari
+[50:53] pertanyaan-pertanyaan yang lain.
+[50:56] Kemudian selanjutnya Elsa sudah saya
+[50:58] bahas kemudian dari Kak ee
+[51:02] Sri Lestari mengenai emas. Emas ini
+[51:05] merupakan anak usaha dari MDKA Mereka
+[51:08] Gold Resources. Jadi ini merupakan masih
+[51:10] satu satu perusahaan dengan MDKA. Di
+[51:13] mana untuk emas ini secara teknikal ini
+[51:14] masih bergerak setis juga Bapak, Ibu
+[51:16] semuanya. Setelah sebelumnya ini terjadi
+[51:18] breakout di tanggal 20 Januari ini masih
+[51:20] ada potensi dia bergerak setus di area
+[51:22] 580 hingga area 7.350. Jadi untuk emas
+[51:25] sendiri kita masih w terlebih dahulu
+[51:27] saja. Kemudian beberapa pertanyaan
+[51:30] terakhir yang akan saya bahas yang
+[51:31] banyak ditanyakan ee di sini.
+[51:35] itu apakah IASG bisa ambruk dan semua
+[51:39] saham kembali ke nol coach dari Kak
+[51:41] Rika. Kalau kita melihat untuk IHSG dari
+[51:44] secara pergerakan harga saja ini kan ee
+[51:47] dari pemangku kebijakan dari SRO ini kan
+[51:50] juga sedang mengerjakan PR-PR yang ada
+[51:52] Bapak Ibu semuanya dari MSI sehingga
+[51:54] kalau semisal langsung anjlok ya ke
+[51:56] saham-saham kembali ke nol itu dirasa
+[51:59] peluangnya sangat kecil. Tetapi di sini
+[52:01] memang ee tantangan-tantangan yang
+[52:03] terjadi di sini ini menjadi informasi
+[52:05] tambahan tapi tidak perlu dikahawatirkan
+[52:07] secara berlebih dan ini kita nanti
+[52:09] tugasnya adalah merespon dari pergerakan
+[52:11] market dari eh day to day-nya ya. Kalau
+[52:13] semua saham kembali ke nol ini
+[52:15] peluangnya ini cukup kecil ya.
+[52:17] Potensinya cukup kecil. Oke, selanjutnya
+[52:20] mungkin satu dua pertanyaan terakhir
+[52:23] yang saya coba cek terlebih dahulu di
+[52:25] sini yang banyak ditanyakan. Sebentar
+[52:27] saya coba pinjam trading feet sebentar.
+[52:29] Satu dua pertanyaan terakhir di sini
+[52:32] tadi Elsa.
+[52:34] Oke, sebentar ya. Oke, sebentar Bapak
+[52:37] Ibu semuanya di sini. Oke, sebentar
+[52:41] sebentar Bapak Ibu semuanya saya coba
+[52:43] cek. Ee oke.
+[52:47] Oke.
+[52:51] Oke, Bapak Ibu semuanya, saya coba ee di
+[52:53] sini coba koneksikan terlebih dahulu.
+[52:56] Saya coba cek di sini tadi ada
+[52:57] pertanyaan mengenai Antam Udah dari Kak
+[53:00] Budiman mengenai Inet yang juga menjadi
+[53:02] top question juga. Inet secara tchnikal
+[53:05] ini sebelumnya juga udah breakdown dari
+[53:07] MA20 dan di sini juga mulai terjadi
+[53:09] pembentukan lower high dan lower low.
+[53:11] Jadi untuk inet-nya sebaiknya weight
+[53:13] andc terlebih dahulu saja ya. Jadi untuk
+[53:16] inetnya sebaiknya wc terlebih dahulu
+[53:17] saja karena di beberapa waktu lalu
+[53:20] sempat mengalami breakdown dari MA20 dan
+[53:22] dia sudah patah dari garis trend
+[53:23] line-nya. Jadi untuk Inet kalau masih
+[53:25] punya di harga atas sebaiknya kurang
+[53:27] muatan secara bertahap. Kemudian untuk
+[53:28] pertanyaan berikutnya dari teman-teman
+[53:31] dari IG Live di sini satu pertanyaan
+[53:33] terakhir yang banyak ditanyakan itu
+[53:35] adalah Excel dari Kak just only ya. Oke,
+[53:40] Excel ini juga sama ini sebelumnya dia
+[53:43] terjadi breakdown ya di sini juga dibuka
+[53:46] gap down juga maka dalam jangka pendek
+[53:48] untuk Excel ini masih ada potensi dia
+[53:49] akan mengalami pembentukan setel
+[53:52] terlebih dahulu. Jadi untuk SEL
+[53:53] sebaiknya WNC terlebih dahulu saja
+[53:55] karena sebelumnya ini adalah tren turun.
+[53:56] Pantulan yang terjadi bisa dikurangi
+[53:58] muatan secara bertahap terlebih dahulu
+[54:00] ya. Oke, itu saja Bapak Ibu semuanya
+[54:03] yang bisa saya sampaikan diretmologi eh
+[54:05] untuk sore kali ini. Sudah 1 jam Bapak
+[54:07] Ibu semuanya kita sudah ee belajar
+[54:10] mengenai market yaitu market dari
+[54:12] kripto, kemudian market dari Indonesia
+[54:14] juga sudah kita bahas. Dan selengkapnya
+[54:16] besok jangan lupa itu Bapak Ibu semuanya
+[54:18] kalau ee di sini mau belajar mengenai ee
+[54:21] krisis ya, krisis-krisis atau ketika
+[54:23] marketnya crash itu besok bisa join MT
+[54:26] start nanti akan disampaikan oleh Miss
+[54:28] Allen dengan temanya adalah super trader
+[54:30] survive when market crash dan pastikan
+[54:32] amankan posisi Bapak Ibu semuanya dan
+[54:35] luangkan waktu di jam 10.00 hingga nanti
+[54:37] di jam 12.00
+[54:38] siang ya. Karena ini materi cukup
+[54:40] penting buat Bapak Ibu semuanya untuk
+[54:41] lihat posisi market saat ini seperti apa
+[54:44] dan bagaimana cara survive di skala
+[54:46] kondisi market dengan metode super
+[54:48] traded. Oke, itu saja yang bisa saya
+[54:50] sampaikan untuk MTologi sore ini. Jadi,
+[54:53] Bapak Ibu semuanya jangan lupa besok
+[54:54] kita ketemu lagi dan kalau ingin join
+[54:58] workshop super trader ini bisa scan
+[55:00] barcode di sini Bapak, Ibu semuanya atau
+[55:02] dicreenshot terlebih dahulu untuk ee
+[55:04] banner yang ada di belakang saya agar
+[55:06] nanti Bapak Ibu semuanya bisa
+[55:08] tanya-tanya untuk mengenai workshop
+[55:10] super trader yang akan kita adakan di
+[55:12] bulan September ya. Jadi, Bapak, Ibu
+[55:14] semuanya juga ee bisa amankan posisi
+[55:16] kalau di sini nanti ingin join ke super
+[55:19] trader workshop super trader karena
+[55:21] banyak sekali yang menanyakan dan
+[55:22] posisinya untuk April kebetulan sudah
+[55:25] full seat. Jadi, di sini kita buka lagi
+[55:27] di September ya. Cara daftarnya mudah
+[55:29] aja nanti bisa DM admin kita. Saya
+[55:32] Kocabi mohon pamit undur diri dan salam
+[55:34] profit. Tetap semangat Bapak Ibu
+[55:35] semuanya. Kita berharap Indonesia akan
+[55:38] jauh lebih baik lagi. Dadah. Thank you.
+[55:41] Terima kasih Bapak Ibu semuanya.

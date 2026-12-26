@@ -1,0 +1,19 @@
+# Collection: pandas, pyarrow, requests, python-dotenv, youtube-transcript-api, yt-dlp
+# Analysis: the rest. NVIDIA GPU build of torch: add  --extra-index-url https://download.pytorch.org/whl/cu128
+pandas
+numpy
+pyarrow
+scipy
+scikit-learn
+requests
+python-dotenv
+youtube-transcript-api
+yt-dlp
+openpyxl
+matplotlib
+torch
+sentence-transformers
+bertopic
+umap-learn
+hdbscan
+gensim

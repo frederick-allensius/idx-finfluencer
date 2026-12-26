@@ -1,0 +1,953 @@
+# Ini Kondisi IHSG Sebenarnya (Tanpa Sensor) - Michael Yeoh
+# https://www.youtube.com/watch?v=QPCxIxBj6R8
+# channel: Official Michael Yeoh | published: 2026-02-16T10:32:55Z | influencer: Michael Yeoh
+# transcript: auto (id), retrieved 2026-10-20
+
+[00:00] Ini saya emm, pengen live singkat aja
+[00:02] karena kemarin kan saya sempat janji
+[00:04] emm, mau live tapi sedikit keterkendala
+[00:07] saya di Singapura 2 minggu habis itu
+[00:08] saya pulang sebentar ke Pontianak lalu
+[00:10] harus ke Jakarta lagi. Saya juga minta
+[00:12] maaf untuk jarang update karena ada
+[00:15] beberapa kondisi di saya yang tidak
+[00:17] memungkinkan untuk di kitkan untuk saya
+[00:18] terus update di grup kok apa Ratu kok
+[00:20] AVG 9000 semoga tetap waras. Sebenarnya
+[00:23] gini emm, buk bukan cuma Ratu ya saham
+[00:25] apapun kalau kalian bisa batasi resiko
+[00:28] maksimal itu harus enggak akan jadi
+[00:30] masalah karena saham kan company-nya
+[00:32] enggak berubah harganya yang berubah
+[00:33] gitu loh. Jadi kalian harus bisa
+[00:34] nyesuain enggak berani cut loss jadi
+[00:36] lama recovery-nya. Nah itu problemnya
+[00:38] kalau kalian mampu beli berani cut loss
+[00:40] lalu beli di bawah kan recovery-nya
+[00:42] lumayan. Happy Chinese New Year semuanya
+[00:44] INDS tanya ke Belvin dah aku enggak
+[00:46] ngerti.
+[00:47] Oke.
+[00:48] Gong xi gong xi semuanya happy Chinese
+[00:51] New Year besok kita bakal lusa sih ya
+[00:53] kita bakal merayakan
+[00:55] Chinese New Year bertepatan mirip juga
+[00:57] dengan nanti setelah itu Idul Fitri.
+[00:58] Happy holiday lah untuk semuanya oke.
+[01:01] Nah so emm, saya di Singapura kemarin
+[01:04] cukup lama 2 minggu habis itu pulang
+[01:06] Pontianak sebentar enggak lama harus ke
+[01:08] Jakarta lagi jadi saya minta maaf untuk
+[01:09] jarang update.
+[01:11] Emm
+[01:12] kondisi saya apakah baik-baik saja
+[01:14] jawabannya baik-baik saja tapi porto ya
+[01:16] mengalami drawdown yang cukup dalam.
+[01:18] Saya tidak bisa tidak sempat keluar
+[01:20] saham-saham swing trading sih ada tapi
+[01:22] saya juga kurangin porsi trading saya.
+[01:24] Kalau ditanya apakah saya perform di
+[01:26] market seperti ini jawabannya jelas
+[01:28] tidak oke. Saya rasa ini sudah bukan
+[01:30] saatnya untuk emm,
+[01:33] intinya ginilah kita bursa bullish
+[01:35] selama 1 tahun ke belakang oke 2025.
+[01:39] Nah kemudian kita koreksi dalam waktu 2
+[01:41] minggu yang cepat ini itu pasti semuanya
+[01:44] shock saya tahu. Saya juga kaget. Jujur
+[01:47] jarang sekali saya temukan kasus market
+[01:49] sampai seperti ini.
+[01:51] Emm, 2020 pernah tapi kalau 2020 kan
+[01:54] seluruh bursa kalau ini tuh hanya kita.
+[01:57] Nah, kenapa bisa seperti ini? Saya mau
+[01:59] jelasin dulu ya. Kembali lagi
+[02:02] ini bukan karena saya sering bahas MSCI.
+[02:05] Ini karena MSCI melihat
+[02:08] eee
+[02:09] Indonesia itu susunan kepemilikan
+[02:11] company-nya kurang transparan dan case
+[02:14] ini pernah terjadi di dua bursa di
+[02:16] dunia. Yang pertama adalah India di
+[02:19] tahun 2023, kemudian Hongkong.
+[02:22] Apa yang terjadi? Saat itu India
+[02:24] terkoreksi cukup dalam juga dan cukup
+[02:26] ekstrem, tapi kemudian rebound
+[02:28] cukup gila karena mereka berhasil
+[02:30] beresin strukturalnya.
+[02:32] Yang kedua, Hongkong juga pernah terjadi
+[02:34] beberapa saham dicurigai float-nya itu
+[02:36] tidak real.
+[02:38] Akhirnya
+[02:39] Hongkong, bursa Hongkong itu melakukan
+[02:42] perubahan besar-besaran
+[02:45] yang sama persis yang dilakukan
+[02:46] Indonesia saat ini. Yang pertama adalah
+[02:48] mengeluarkan daftar UBO, ultimate
+[02:50] beneficiary owner. Contoh ultimate
+[02:53] beneficiary owner itu
+[02:55] eee karena beneficiary ya, ultimate ya.
+[02:57] Jadi, itu benar-benar official yang
+[02:59] diakui oleh emiten bahwa dia itu terkait
+[03:01] dengan
+[03:03] perusahaannya. Contoh, Bumi baru
+[03:04] mengeluarkan bahwa Salim itu adalah UBO,
+[03:06] maka kepemilikan Pak Salim tidak akan
+[03:08] diakui sebagai free float. Nah, itu UBO.
+[03:11] Selanjutnya, bursa akan mengeluarkan
+[03:14] 5% jadi 1%. Jadi, selama ini kan kalau
+[03:17] saya pegang 3-4%
+[03:19] tidak muncul nama saya di KSEI KPEI,
+[03:21] KSEI KPEI sih muncul, tapi di data umum
+[03:24] tidak keluar ya. MSCI juga tidak tahu.
+[03:27] Tapi kali ini nanti kalau satu di atas
+[03:29] 1% saja sudah tahu. Efeknya gimana? Ya,
+[03:33] makanya nanti bakal tetap ada
+[03:35] penyesuaian.
+[03:37] Ada emiten-emiten yang mungkin, "Oh, ini
+[03:38] ternyata di atas 1% ini banyak dan ini
+[03:40] termasuk ke dalam concentrate
+[03:42] shareholder." Nah, concentrate
+[03:43] shareholder beda lagi tuh. Itu agak
+[03:45] rumit lagi. Itu penilaiannya subjektif,
+[03:47] di mana MSCI suka-suka dia bakalan, "Oh,
+[03:49] ini ternyata nominee owner nih. Oh, ini
+[03:51] bukan. Pokoknya agak rumit deh.
+[03:53] Makanya
+[03:54] selama proses itu kita bakal
+[03:56] gonjang-ganjing. Nah, tapi saya
+[03:58] perhatikan bahwa bursa ada arah sedikit
+[04:00] membaik. Kenapa? Karena
+[04:02] kemarin
+[04:04] saya keluar, saya juga ngobrol sama
+[04:06] banyak
+[04:08] eh fund-fund, ngobrol sama banyak wells,
+[04:11] ngobrol sama banyak regulator.
+[04:13] Saya ngobrol sama Pak Mohit, Pak Mohit
+[04:15] itu Mr. Mohit lah. Dia tuh senior
+[04:17] partner SYMC fund manager di
+[04:21] Singapur yang berinvestasi di India,
+[04:23] Hongkong
+[04:24] US dan Indonesia juga, Singapur juga.
+[04:27] Dan dia mengatakan
+[04:29] most likely impossible Indonesia tuh
+[04:31] masuk ke frontier. Jadi ini tuh dari
+[04:33] pemaparan Pak Mohit, ini tuh sedang ada
+[04:36] stress test bagi dia. Stress test yang
+[04:38] dilakukan yang terjadi di IHSG. Kalau
+[04:41] kita berhasil melewati stress test ini,
+[04:43] maka next-nya itu udah lancar. Amin kan
+[04:45] saudara. Oke. Nah, saya ngerti sekali
+[04:48] apalagi yang baru masuk pasti langsung
+[04:49] kaget ya. Tapi biasanya ya mereka yang
+[04:51] baru masuk kena begini, mampu bertahan,
+[04:54] itu yang selanjutnya jadi jadi pro
+[04:56] player tuh.
+[04:57] Nah, kita lihat rebound dari bursa
+[04:59] kemarin
+[05:00] itu masih terjadi oleh
+[05:04] lokal.
+[05:05] Karena
+[05:06] kalau teman-teman perhatiin, jangankan
+[05:08] lokal, asingnya aja rata-rata masih
+[05:10] nyangkut di atas.
+[05:11] Jadi rebound kemarin itu nih yang
+[05:13] merah-merah ini asing keluar ya. Total
+[05:15] asing keluar di IHSG itu sudah berapa
+[05:17] ya?
+[05:18] Eh, coba kita lihat eh
+[05:21] bisa enggak ya di sini?
+[05:24] Nah, bisa harusnya ya.
+[05:27] Kalau dari pre MSCI fall kemarin
+[05:30] foreign
+[05:33] enggak bisa ya?
+[05:38] Hmm.
+[05:43] Ini saya harus lihat lewat HP biasanya.
+[05:45] Coba.
+[05:50] Emm.
+[05:54] Screener mungkin?
+[05:56] Bukan. Di sini.
+[06:00] Ada yang tahu enggak?
+[06:01] Emm.
+[06:02] Ada tuh.
+[06:04] Di mana cara melihat posisi foreign? Ah,
+[06:07] ini harusnya nih.
+[06:08] Nah.
+[06:12] Ini adalah posisi foreign.
+[06:21] Emm.
+[06:30] Aduh. Sorry ya, saya enggak bisa lihat
+[06:32] dari sini.
+[06:33] Ehh, saya harus buka aplikasi handphone,
+[06:36] tapi eh perkiraan dari Bloomberg ya, eh
+[06:39] ada satu salah satu fund manager yang
+[06:40] bilang bahwa potensi terjadi outflow di
+[06:44] market ya.
+[06:46] Itu adalah kisaran kurang lebih 2.000
+[06:49] miliar US dollar, yang artinya kalau
+[06:51] dikali dengan
+[06:52] 17.000 ya 30-an T ya.
+[06:55] Kita tuh udah keluar 20-an T. Sebenarnya
+[06:56] tuh udah mau hampir habis
+[06:58] seller-nya, cuman
+[07:00] apakah ada buyer kan itu yang menjadi
+[07:01] masih jadi masalah kan. Nah, kalau kita
+[07:03] perhatiin ya, Wells contoh, kita ambil
+[07:05] contoh deh.
+[07:09] Punya 1 triliun di satu saham, bisa
+[07:10] enggak keluar kondisi begini? Enggak
+[07:11] akan bisa, volumenya kecil, jadi mereka
+[07:13] juga nyangkut. The only way to untuk
+[07:16] mereka bisa lolos adalah
+[07:18] diangkat gitu loh, tapi saat ini memang
+[07:20] eh bursa rebound itu bukan dari
+[07:24] foreign, masih dari lokal-lokal, mungkin
+[07:26] eh ada fund, kemudian Danatama juga
+[07:29] bilang dia sudah nyicil
+[07:30] udah sudah nyicil saham tapi enggak
+[07:32] announce, kemudian eh
+[07:35] dari aturan presiden itu juga mengatakan
+[07:37] bahwa BPJS, Dapen itu semua harus
+[07:39] meningkatkan porsinya ke equity, yang
+[07:41] honestly sebenarnya kalau hanya sekedar
+[07:44] corporate dan adverse yang kemarin 30-an
+[07:47] triliun itu nyerap pakai banget. Nah,
+[07:49] cuman kalau seandainya free float dari
+[07:52] 7,5% ke 15% itu kan dua kali lipat ya.
+[07:55] Nah, itu apakah bisa nyerap atau enggak
+[07:57] yang pasti perlu proses katanya sih
+[07:59] kalau soal free float itu bakal
+[08:02] bertahap tidak langsung dan itu adalah
+[08:04] kabar yang menegakkan. Terima kasih
+[08:06] untuk para regulator yang gercep.
+[08:11] Semoga nanti Januari, Februari, Maret,
+[08:13] April, Mei itu hasil dari pengumuman
+[08:15] MSCI baik-baik saja.
+[08:17] Saya juga kaget, saya juga enggak
+[08:19] nyangka kalau ternyata ada kata-kata
+[08:20] frontier dari dari MSCI tapi next-nya eh
+[08:23] ketika FTSE mengeluarkan
+[08:25] aturan yang sama dia freeze juga
+[08:27] ternyata respon market justru rebound.
+[08:28] Kenapa? Bahwa ternyata berarti yang kali
+[08:31] pertama tuh udah price in. Dan FTSE juga
+[08:33] kalimatnya bagus banget. Ini bukan soal
+[08:35] klasifikasi negara, ini hanya soal
+[08:37] sistem.
+[08:38] Pak Mohit juga bilang Pak Mohit juga
+[08:40] bilang ini enggak ada hubungannya dengan
+[08:42] ekonomi Indonesia, ini hanya urusannya
+[08:45] dengan stress test gitu loh.
+[08:46] Nah, so
+[08:48] IHSG saat ini kan sudah membentuk sebuah
+[08:51] pennant, oke.
+[08:54] Doain ya pennant ini tuh enggak break ke
+[08:56] bawah. Kalau break ke bawah berarti
+[08:57] lanjut turun.
+[08:59] Nah, tapi di view saya seharusnya
+[09:02] yang terjadi adalah nutup gap, oke.
+[09:04] Ketika IHSG berhasil nutup gap ke sini,
+[09:07] ini kan saat ini ada di angka 82 ya.
+[09:09] Balik ke 88 contoh atau at least jadi
+[09:12] ada dua skenario menurut saya. Yang
+[09:13] pertama nutup gap paling atas, yang
+[09:15] kedua nutup gap yang di bawah. Kalau di
+[09:17] bawah itu kan kurang lebih 86. 86 itu
+[09:19] kan
+[09:19] di 400 poin. 400 poin dari sekarang.
+[09:31] Berarti kurang lebih IHSG naik 5% ya.
+[09:33] Ya, kurang lebih naik 5%
+[09:36] dari sekarang.
+[09:37] Kalau IHSG naik 5% dari sekarang harus
+[09:39] harusnya sahamnya yang beli 2 3 kali
+[09:41] lipatnya lah, mungkin ada yang 20% 20%.
+[09:44] Nah, bagaimana dengan saham konglo? Kita
+[09:45] ambil contoh salah satu yang paling
+[09:47] favorable kan adalah bumi yang paling
+[09:48] ramai.
+[09:51] Nah, bumi kalau teman-teman perhatiin
+[09:53] memang asingnya tuh keluar agak cukup
+[09:55] serem ya kemarin 3,2 T, 500 M, 100-an M.
+[09:59] Apakah ini sudah selesai atau belum?
+[10:01] Jawabannya saya belum saya enggak tahu.
+[10:02] Kenapa saya ambilnya pukul rata tanggal
+[10:04] 26 karena ini kan pre MSCI
+[10:07] Nah, kalau kita take taking back ke
+[10:09] belakang di November dari 14 November
+[10:11] pas dia rally
+[10:17] bumi
+[10:25] oh sorry
+[10:28] nah
+[10:30] ini memang kebanyakan retail sih ya 1,9
+[10:32] T average 324 Nah, ini kan saat ini bumi
+[10:35] 292 jadi ya ruginya tuh kurang lebih 10%
+[10:38] ya kurang lebih ya 10%
+[10:40] SS 322 ruginya average-nya kurang lebih
+[10:43] sama dengan retail. CC ya 314 ini
+[10:46] semuanya nyangkut.
+[10:48] MG juga even masih nyangkut nih
+[10:51] NI masih nyangkut, OD masih nyangkut
+[10:53] jadi at least nih bumi kalau saya lihat
+[10:55] ini kan sudah ada
+[10:57] eh
+[10:58] chart pembalikan arah ya. Kalau kita
+[11:01] lihat potensi rebound-nya bumi kalau
+[11:03] kita tarik Fibonacci dari bawah sampai
+[11:04] atas at least dia balik ke 50.
+[11:09] Semoga saya tidak salah ada potensi
+[11:11] untuk rebound di saham-saham konglo di 1
+[11:13] 2 minggu ke depan.
+[11:15] Bukan cuma saham konglo sih semua
+[11:16] sahamlah bursa kitalah
+[11:19] kalau tidak ada hal-hal aneh lagi ya
+[11:20] Nah, kalau sampai ke 320 3400 ya
+[11:23] harusnya kan at least sudah profit tipis
+[11:25] ya atau loss-nya sudah menipis atau
+[11:27] sudah BEP enggak ada salahnya lah taking
+[11:29] profit coba ya diatur lagilah prof eh
+[11:32] inilah resikonya lah kemudian dewa kita
+[11:35] DEWA. Nah, ini DEWA juga even
+[11:37] kalau dari titik normal ya, kita anggap
+[11:39] 800, saat ini 620, koreksi 150 poin.
+[11:43] Ya, itu kan artinya
+[11:45] 15, 18% ya.
+[11:47] That's that's common lah ya.
+[11:49] Iya, enggak sih? Nah, DEWA sendiri
+[11:52] polanya sama kayak Bumi, bedanya
+[11:55] eh DEWA sudah break out duluan.
+[11:57] Nah.
+[11:59] Ini sudah ada ascending triangle, di
+[12:01] mana kalau kita lihat target dari
+[12:03] pattern ascending triangle ini
+[12:09] wih, itu ada balik ke 700, lumayan. Nah,
+[12:12] kalau kita lihat eh flow dari
+[12:16] MSCI crash kemarin ya
+[12:18] Januari tanggal 20 eh 26, 27
+[12:21] nah, sebenarnya sellernya tuh enggak
+[12:23] enggak gimana-gimana. Kalian perhatiin
+[12:24] enggak di sini? Ya, memang foreign ada
+[12:26] keluar BK, tapi cuma 60 miliar, itu
+[12:28] kecil sebenarnya kalau untuk size DEWA
+[12:29] ya. Sementara buyernya tuh
+[12:32] DEWA, bentar ini benar enggak sih?
+[12:34] Iya, benar. Buyernya tuh kakap semua.
+[12:38] NI sekuritas, SQ, IF, OD, RF.
+[12:42] Saat ini lagi cuan semua nih, 500-an
+[12:43] nih.
+[12:45] Ya, average-nya 500-an karena crash-nya
+[12:47] kan dimulai dari enggak terlalu dalam
+[12:48] lah ya kalau DEWA ya dibanding dengan
+[12:50] yang lain ya.
+[12:51] Kalau kita tarik dari November
+[12:55] dari kemarin total akum
+[12:57] average retail, XL, XC, itu di bawah
+[13:00] 600, sudah pasti cuan sekarang nih
+[13:02] sebenarnya.
+[13:04] Kecuali kalau kalian beli di pucuk ya,
+[13:05] kita enggak tahu 800, itu kan beda, tiap
+[13:07] orang beda. Tapi kalau average market
+[13:08] kita perhatiin, cuan. Nah, lalu siapa
+[13:11] yang nampung di bawah kemarin, 29
+[13:14] Januari ke bawah itu most likely adalah
+[13:16] big player.
+[13:17] NI, SQ, OD, RF, DP, AZ, YJ, MG. Average
+[13:21] mereka 520, saat ini mereka lagi cuan.
+[13:24] Nah, jadi itu pergerakan saham, Pak.
+[13:29] Salim dan Pak Bakrie. BRMS sendiri,
+[13:32] cocok sori coba lihat Dewa, ya.
+[13:34] Asingnya itu keluar dikit banget, bahkan
+[13:36] ketika koreksi kemarin asing masih
+[13:38] kumpul tipis-tipis gitu loh.
+[13:40] Nah, belakangan saja agak ada taking
+[13:41] profit.
+[13:43] Kalau Bumi beda cerita, asingnya keluar
+[13:44] banyak. Oke, karena ada centong juga,
+[13:47] ya. Jadi, agak sedikit berbeda cara
+[13:48] bacanya. Nah, kalau untuk BRMS, kalian
+[13:51] perhatikan asingnya justru akum terus.
+[13:52] Jadi, saya perhatikan saham-saham emas,
+[13:54] saham-saham mineral, saham-saham metal,
+[13:55] saham-saham komoditi kita tuh semuanya
+[13:57] oke.
+[13:58] Dan ini juga BRMS juga sudah mau
+[14:02] golden cross.
+[14:05] Nah, most likely
+[14:07] kalau ini kan polanya sama nih
+[14:09] rata-rata sudah mulai bikin base di
+[14:11] bawah, ya. Saya yang kemarin koreksi
+[14:12] dalam.
+[14:14] Nah, kalau seandainya BRMS koreksi tidak
+[14:16] lebih dalam daripada neck yang di sini
+[14:20] neck-nya itu ada di 1020 atau kita ambil
+[14:22] 1000
+[14:23] maka
+[14:25] Nah, potensi untuk BRMS rebound
+[14:30] hingga ke
+[14:32] balik gap sinilah 1200-1300.
+[14:35] Kita lihat akumulasinya, oh ini
+[14:36] sebenarnya ada akum nih.
+[14:39] Sori sori sori.
+[14:40] Eh.
+[14:43] Nah, dari crash kemarin AK beli banyak.
+[14:45] Yang yang yang panik itu justru lokal
+[14:47] sebenarnya. Ini BF kan Inti Fikasa
+[14:49] Sekuritas, aneh jarang nih. Ini pasti
+[14:51] nominee atau pokoknya something-lah
+[14:53] gitulah. Karena tiba-tiba ada sekuritas
+[14:55] yang aneh beli dalam jumlah gede gitu
+[14:57] loh. Sekuritasnya bukan aneh sih, jarang
+[14:58] gitu.
+[14:59] Jadi, ini hitungannya bagi saya ada
+[15:02] akumulasi di BRMS. Nah, saham komoditi
+[15:05] yang lain, contoh PTRO kita bahas.
+[15:09] Tadi sudah dibahas belum sih PTRO?
+[15:14] PTRO dari 28 Januari sampai sekarang itu
+[15:18] NI belinya banyak banget 350 miliar dari
+[15:21] koreksinya
+[15:23] MSCI.
+[15:24] XL juga beli banyak 7.100 pasti sudah
+[15:26] banyak cuan nih. Logikanya 7.100 saat
+[15:29] ini 7.400.
+[15:31] BB juga ikut beli. Nah, penjualnya kan
+[15:34] SS nih, CC, YU. Ya, ini memang yang jual
+[15:36] agak kakap, tapi ternyata yang beli juga
+[15:38] enggak jelek gitu loh.
+[15:40] Nah,
+[15:41] asing memang sempat keluar cukup gede di
+[15:43] 12 Februari. Kita cek 12 Februari.
+[15:50] Tuh, AK-nya keluar, BK-nya keluar
+[15:52] seratusan miliar, tapi itu diserap sama
+[15:53] satu single buyer LG. Trimegah, PD. Nah,
+[15:57] ini pertanda ada kekuatan nih untuk
+[15:59] PTRO. PTRO sendiri polanya sama kalau
+[16:02] dia berhasil lewat angka 8.000 dia bakal
+[16:04] ke 9.000.
+[16:06] Nah, kalau kita tracking back PTRO dari
+[16:08] September 29 September,
+[16:12] dari awal rally dia, HP modalnya itu
+[16:15] 9.300 karena dia dari sini ya. Sorry,
+[16:18] ah, dari sini kan.
+[16:20] Mulai mulai rally.
+[16:21] Dari sini ke atas,
+[16:23] akumulasinya tuh di BK, TP, HP, dan AK.
+[16:27] Total-total ini
+[16:29] 3 triliunan kurang lebih. Average-nya
+[16:31] berapa? 9.000 semua, Pak Bos. Yang
+[16:33] paling hebat average-nya tuh XL paling
+[16:35] rendah. Kaget enggak? Kaget saya.
+[16:39] Hebatnya ritel-ritel sekarang nih.
+[16:40] Average-nya rendah.
+[16:42] HP, TP, AK, BB semua makan atas. Ini
+[16:46] fan-fan KI, AF bahkan 12.000.
+[16:50] XL yang paling rendah. Jadi, harusnya XL
+[16:52] yang paling cuan.
+[16:56] Dan ya, most likely untuk mereka bisa
+[16:58] BEP minimal angkanya harus 9.000. Itu
+[17:00] alasan kenapa dari TA pun cukup
+[17:02] mendukung untuk PTRO bisa ke 4.000.
+[17:05] Oke, itu saham tadi kan Pak Bakrie, Pak
+[17:08] Salim. Lalu, sekarang Pak TP. Saya
+[17:11] enggak bahas yang lainnya karena porsi
+[17:12] saya di grup tuh cuma PTRO sama cuan.
+[17:14] Nah, kalau kita bahas cuan,
+[17:16] eh, honestly kalau cuan itu agak
+[17:18] berisiko menurut saya karena kan
+[17:20] threshold dia itu 15%.
+[17:23] Kalau dia bisa beresin threshold dia,
+[17:25] itu akan baik. Tapi kalau enggak bisa,
+[17:27] dia bisa keluar dari indeks. Oke? Tapi
+[17:29] ya masih ada waktu lah 1 bulan.
+[17:31] Nah, kemarin sebenarnya cuan itu eh,
+[17:35] foreign exit itu enggak terlalu gede.
+[17:38] Tuh.
+[17:39] Bahkan foreign enggak exit.
+[17:41] Biasa aja. Malahan ada akum di sini.
+[17:44] Average-nya 1.720. Saat ini kan 1.800.
+[17:46] Jadi, menurut saya bottom daripada
+[17:50] cuan itu ada di angka 1.600.
+[17:53] Nah, ini saat ini kan sudah ada cup and
+[17:54] handle nih.
+[17:56] Kalau kita bicara TA, ini cup,
+[17:58] ini adalah handle.
+[18:01] Nah, kalau dia ada koreksi-koreksi tipis
+[18:02] selama tidak menembus handle ini, maka
+[18:04] ada potensi untuk dia rebound.
+[18:07] Nah, selanjutnya saham-saham Pak Happy
+[18:08] nih, RAJA, Ratu, polanya juga sama. Ini
+[18:11] ada MACD sebenarnya kan kelihatan nih.
+[18:14] Sahamnya naik,
+[18:16] tapi MACD-nya koreksi. Oke?
+[18:19] Nah, titik koreksi terendahnya itu
+[18:21] harusnya ada di sini. Nah, dia agak
+[18:23] offset sedikit tuh kemarin. Tapi dilawan
+[18:25] terus, dilawan terus, kemudian mulai
+[18:26] pulih.
+[18:27] Nah, RAJA sudah mulai nutup gap. Oke?
+[18:30] Kita perhatikan dari crash MSCI kemarin,
+[18:33] seperti apa sih?
+[18:36] Nah, XL beli agak banyak, tapi ada HP,
+[18:38] ada OD juga. Nah, seller-nya sebenarnya
+[18:40] enggak gimana-gimana ya.
+[18:42] Nah, seller dari RAJA, Ratu itu enggak
+[18:44] gimana. Jadi, lebih ke panik-panik doang
+[18:46] sebenarnya.
+[18:47] Nah,
+[18:48] kalau kita lihat dari
+[18:50] bottom Februari,
+[18:56] XL yang beli 4.300,
+[18:58] CP 4.200, SA 4.300. Saat ini mendekati
+[19:01] 5.000. Harusnya pada cuan nih.
+[19:07] Nah, RAJA sendiri dengan pola yang sama,
+[19:10] jika dia tidak terkoreksi lebih dari
+[19:12] 4.200.
+[19:15] Saya ambil 4.200.
+[19:17] Selain dari TA.
+[19:19] Eee, dari Broxum juga.
+[19:22] Paling rendah sih HP ya, 3.800. Jadi ya
+[19:25] boleh di spare sampai 4.000 deh.
+[19:32] Nah.
+[19:34] Ada potensi untuk dia.
+[19:36] Kalau enggak koreksi di bawah 4, di
+[19:38] bawah 4.000 lagi. Ada potensi untuk dia.
+[19:42] Melewatin ini sebagai base. Kalau ini
+[19:44] sebagai base maka.
+[19:46] Target dari pulihnya raja adalah 7.000.
+[19:48] Di 7.000 harusnya sudah pada, sudah pada
+[19:50] cuan lah. Masa sih average-nya di 8.000
+[19:52] semua gitu loh, pucuk banget gitu loh.
+[19:54] Terus koreksi kemarin enggak ada stop
+[19:55] loss, stop loss-nya enggak ada
+[19:56] nambah-nambahin juga. Nah, menurut saya
+[19:58] momen-momen sekarang kalau ada koreksi,
+[19:59] retracement worth lah untuk beli. Asal
+[20:02] asal koreksinya tuh enggak yang
+[20:03] aneh-aneh lagi ya. Gitu. Nah, ratu
+[20:05] dengan pola yang sama.
+[20:09] Kalau ratu tuh.
+[20:11] Sebenarnya lebih baik ya.
+[20:13] Kita lihat akumnya tuh lebih big player.
+[20:15] Ada BB, ada SS. Modalnya 53, SS 64. Nah,
+[20:19] jadi di bawah 6.000 sampai 6.000 sampai
+[20:21] 5.500 worth tuh untuk buy ratu.
+[20:24] Targetnya ke 8.000 hingga 9.000.
+[20:27] Itu. Jadi memang banyak saham-saham yang
+[20:29] kemarin koreksi sudah mulai buat base,
+[20:31] sudah mulai ada akum tapi tidak semua.
+[20:33] Oke. Nah. Kemudian. Eee, kita harus
+[20:37] ngapain nih? Nah, buat teman-teman.
+[20:40] Harusnya ya yang loss dalam enggak
+[20:41] sempat keluar, yang bingung mau ngapain,
+[20:43] yang all in bahkan loss-nya bisa kurang
+[20:45] 1-2 minggu ke depan.
+[20:47] Buat teman-teman yang sudah terlanjur
+[20:48] stop loss, ada cash mau trading boleh.
+[20:51] Tapi kalau masih kena mental gunakanlah
+[20:53] dana yang kecil. Masih tetap harus
+[20:55] waspada.
+[20:57] Karena nanti saya coba kasih view IHSG
+[20:59] saya ya.
+[21:01] Karena kalau IHSG berhasil rebound ke
+[21:03] sini, bukan tidak mungkin dia bisa.
+[21:05] Stress test lagi kedua. Biasanya tipikal
+[21:08] IHSG adalah
+[21:10] ketika dia rebound tidak dengan volume
+[21:11] dan foreign, biasanya
+[21:14] rebound-nya itu terbatas teknikal
+[21:15] rebound. Biasanya dia ada potensi untuk
+[21:17] test support kedua kali. Baru di situ
+[21:19] menciptakan double bottom. Kemudian kita
+[21:22] percaya saja sama Pak Purbaya bakal all
+[21:25] time high kembali. Nah, ini view saya
+[21:27] soal IHSG.
+[21:28] Mengenai waktunya kapan, saya enggak
+[21:30] tahu, tapi proyeksi saya ini bisa
+[21:31] terjadi dalam
+[21:33] bottom IHSG ya, bisa terjadi dalam 2 3,
+[21:35] 1 2 bulan ke depan lah. 2 2 3 bulan lah
+[21:38] maksimal.
+[21:39] Gitu. Karena eh sa- sa- hanya hanya satu
+[21:42] yang bisa buat IHSG turun lagi.
+[21:44] Saya enggak takut lagi sama Moody's.
+[21:46] Saya enggak takut lagi sama S&P Fitch.
+[21:48] Eh Goldman Sachs yang nurunin rating
+[21:50] kita. Kita semua sepakat kalau itu eh
+[21:53] bullshit-nya mereka doang lah. Pak
+[21:54] Purbaya bilang kita bakal buat Moody's
+[21:57] offside nih.
+[21:59] Bakal makin offside dia tahun ini.
+[22:05] We are commodity country.
+[22:09] Tesis saya adalah
+[22:11] emerging market itu berjaya di dalam 2 3
+[22:14] tahun, at least 2 3 4 tahun ke depan.
+[22:17] Itu terbukti di Januari
+[22:19] emerging market naik 8,8%
+[22:22] dan itu sudah ter-include Indonesia loh.
+[22:23] Indonesia koreksi kan. Nah, cuman kita
+[22:25] kena apesnya nih
+[22:27] rally di Januari-nya kita enggak dapat,
+[22:28] Februari-nya juga kita enggak dapat.
+[22:30] Februari mungkin dapat, tapi nanti Maret
+[22:31] mungkin ada koreksi sebentar. Habis itu
+[22:34] biasanya ya, foreign itu kalau begini
+[22:36] kan dia tahan diri. Tapi kalau sudah
+[22:37] beres dia bakal masuk gila-gilaan lagi
+[22:39] tuh. Yang FOMO itu sebenarnya pergerakan
+[22:40] foreign sebenarnya.
+[22:42] Karena dana mereka gede.
+[22:44] Mereka enggak berani entry ketika turun
+[22:46] dalam begitu. Masalah struktural
+[22:48] biasanya mereka justru exit. Justru
+[22:50] foreign itu yang paling suka beli ke
+[22:51] atas. Kalau kalian perhatiin selama 1
+[22:53] tahun ke belakang, yang makan atas terus
+[22:55] most likely adalah foreign.
+[22:57] Nah, so
+[22:58] eh
+[22:59] itu sekian. Nah, lalu bagaimana
+[23:00] saham-saham yang bagus nih ke depan?
+[23:02] Nah,
+[23:03] kita salah satu contoh di grup kita
+[23:05] punya TINS. Sekalian lihat ya, ini TINS
+[23:07] bagus banget. Foreign akumnya
+[23:09] gila-gilaan. Kalau kalian lihat dari 4
+[23:12] November sampai sekarang contoh.
+[23:16] Tuh, ini PD, AK, LG, BK beli semua.
+[23:20] Average 3.300.
+[23:22] Paling rendahnya 3.300.
+[23:24] Nah, jadi kemarin ketika TINS itu
+[23:27] nyentuh 3.000,
+[23:29] mereka tuh lagi pada rugi kurang lebih
+[23:31] 10%. Berapa nilai rugi mereka?
+[23:33] Kasar-kasar mata ngelihat nilai rugi
+[23:35] mereka itu
+[23:40] ini kan total 1
+[23:42] anggaplah 1 triliun ya. Ya, rugi mereka
+[23:44] 10% dari 1 triliun 100 miliar. Makanya
+[23:47] enggak dibiarin lewat di bawah 3.000.
+[23:48] Yang keluar nih lokal semua MG, YP, CP,
+[23:51] DR, XL, AT. Jadi kalian perhatiin most
+[23:54] likely saham komoditas timah, nikel,
+[23:58] emas ketika crash kemarin justru asing
+[24:00] beli. Enggak percaya? Lihat INCO.
+[24:03] INCO posisinya saat ini berada di last
+[24:06] high. Bahkan
+[24:11] Oh, kok tangannya jauh ya. Bahkan hampir
+[24:14] last high dari tahun 2022. Nah, ini saya
+[24:16] ada buat nih INCO sudah lama.
+[24:19] Kayaknya ini live yang 3-4 bulan lalu
+[24:21] deh.
+[24:23] Koreksinya even enggak sampai ke
+[24:25] neckline-nya. Ini cup and handle potensi
+[24:27] untuk dia ke 8.000. Nah,
+[24:29] INCO kenapa bisa di sini? Kalian lihat
+[24:31] asingnya di bawah ini yang hijau-hijau
+[24:33] ini enggak jual sama sekali. Dan ini
+[24:34] bahkan malah baru mau golden cross.
+[24:36] Kemarin ketika dead cross, dia
+[24:38] koreksinya enggak dalam. Nah, ketika
+[24:40] dead cross kemarin memang asing ada
+[24:42] keluar panik sedikit, tapi nilainya
+[24:44] minor sekali. Nah, cuman kan posisi ini
+[24:47] agak mahal ya. Jadi kalau seandainya ada
+[24:49] koreksi dalam market sebenarnya
+[24:51] commodity play, nikel, eh emas,
+[24:56] timah, aluminium, copper itu bagus. Saya
+[25:00] saya lagi bullish banget di situ. Contoh
+[25:02] MBMA.
+[25:04] Tuh, ini bahkan sudah mau nembus last
+[25:06] high lagi.
+[25:07] MBMA sudah di tengah-tengah malahan.
+[25:09] Nah, lihat foreign yang kumpulin MBMA
+[25:12] dari 23 Desember.
+[25:18] Sampai sekarang BK AK ZPLJ
+[25:21] BK AK ZPLJ KZ, average-nya 700, Pak.
+[25:24] Makanya kemarin, ya,
+[25:27] begitu dia turun enggak lebih dari 600,
+[25:29] diangkat lagi tuh. Enggak dikasih tuh di
+[25:31] bawah 600. Ini juga ada MACD, ya.
+[25:37] Tuh, ini kalau kalian masuk ke horly
+[25:39] dapat nih. Daily sih memang enggak.
+[25:42] Nah, titik koreksi terendahnya harusnya
+[25:44] ada di sini, di titik terendah ini.
+[25:47] Tuh, kena tuh. Buat kalian yang masih
+[25:48] bingung MACD apa, kalian nanti boleh
+[25:50] buka Instagram saya, buka ke bagian
+[25:53] reels, kalian nonton tuh ada course MACD
+[25:56] gratis tuh, kalian boleh nonton.
+[25:58] Most likely itu bisa kalian pakai di
+[25:59] crypto, di commodity, di index.
+[26:03] Nah, MBMA average di player kan 700.
+[26:07] Jadi, kalau besok koreksi 700 sampai 680
+[26:10] ataupun 650, kalian tuh unggul tuh.
+[26:14] Itu.
+[26:16] Buat kalian yang saat ini teriak-teriak
+[26:17] loss segala macam karena beli di pucuk,
+[26:19] ya, itu gimana?
+[26:21] I mean,
+[26:23] eh saya masih banyak menemukan
+[26:25] eh retail investor kita itu cinta mati
+[26:27] sama saham. Satu saham dibilang bagus,
+[26:30] dia pegang selamanya. Ketika turun, dia
+[26:32] teriak-teriak. Padahal saya kasih
+[26:34] contoh, PTRO kan sempat ke 13.000, oke?
+[26:38] Apakah kalian tahu PTRO sebelum 13.000,
+[26:41] sebelumnya dia ada di 1.000. Dia naik ke
+[26:44] 4.000
+[26:45] 400. Kalau kalian investasi 100 juta di
+[26:48] sini,
+[26:50] di sini dia jadi 500 juta.
+[26:53] Oke, tapi dia sempat dari 500 juta kalau
+[26:57] kalian enggak taking profit, dia sempat
+[27:00] balik lagi jadi 200 juta.
+[27:10] Apa yang terjadi dengan PTRO setelah
+[27:11] itu? Boom, naiknya kencang bukan main
+[27:14] dan ini kejadian yang serupa. Saya
+[27:15] enggak bilang PTRO bakal naik ke 18.000
+[27:17] atau 12.000 ya, tapi maksud saya selama
+[27:20] proses penurunan ini ya, yang perlu
+[27:23] kalian lakukan adalah sadari. Sadari
+[27:25] kalau porsi kalian terlalu besar, sadari
+[27:28] kondisi market dan kemudian sesuaikanlah
+[27:30] kondisi dengan porto kalian. Kebanyakan
+[27:32] begini, beli sekian kemudian koreksi,
+[27:35] tapi kan katanya bagus. Boom, dia enggak
+[27:37] melihat berita soal MSCI sampai ketua
+[27:39] OJK ketua Bursa Efek mundur. Tapi kan
+[27:41] katanya bagus, tapi kan katanya bagus.
+[27:43] Saya enggak boleh jual, kenapa? Karena
+[27:45] kalau saya jual artinya saya kalah. Nah,
+[27:47] itu trauma-trauma masa lalu itu
+[27:48] disimpan, ego-egonya disimpan ke dalam
+[27:50] investasinya. Sementara uang kan enggak
+[27:52] enggak enggak enggak nilai ya emosi itu,
+[27:54] market apalagi.
+[27:56] Ah, so honestly saya sendiri porto
+[27:58] banyak tergerus.
+[28:00] Mental juga kena.
+[28:03] Dan saya pulihkan itu perlahan gitu loh.
+[28:05] Jadi, saya minta maaf juga kemarin eh
+[28:07] saya janji live tapi ketunda gitu loh.
+[28:09] Oke.
+[28:10] Eh.
+[28:12] Sama emas contoh kita lihat gold, gold
+[28:15] apa BRMS tadi sudah dibahas emas. Archi
+[28:17] contoh.
+[28:18] Archi kan gold ya. Nah, kalian lihat
+[28:20] koreksi Archi dari 2.900 ke 1.500, 2.090
+[28:24] ke 1.550,
+[28:26] 500 poin 500 poin, 30-an persen atau
+[28:28] 20-an persen.
+[28:29] Tapi asingnya enggak keluar even cuma
+[28:31] taking profit taking profit sedikit lalu
+[28:33] ketahan. Nah, kalau kita take
+[28:35] eh
+[28:36] cara cara untuk kalian dapat eh harga
+[28:39] market itu sebenarnya simpel.
+[28:40] Ini asing kan mulai gede di sini.
+[28:43] 12 Desember ya, tarik saja 12 Desember.
+[28:47] Sampai sekarang
+[28:49] BBXLCC PD average-nya 16, paling rendah
+[28:52] tuh 17. Makanya kemarin enggak jauh dari
+[28:54] 17, offset-offset sedikit diangkat lagi.
+[28:58] Nah, itu cara paling simpel. Kalau
+[29:00] kalian mau lebih strict lagi, tarik dari
+[29:03] agak panjang dari dia mulai rally di
+[29:04] sini. Di sini kan Oktober nih, ya udah
+[29:07] tarik aja kasar aja.
+[29:09] BBXLCCPD
+[29:11] average-nya 16 15. Itu alasan kenapa 15
+[29:14] ketahan Pak Bos, lalu mulai naik lagi.
+[29:16] Kayak gitu cara lihatnya simpelnya.
+[29:19] Nah, tapi setiap trader pasti beda. Ini
+[29:21] HRTA juga udah mau all time high lagi.
+[29:23] Kalau ENRG udah mau all time high lagi.
+[29:26] Jadi memang banyak saham yang rebound
+[29:28] dari bawah dan bahkan udah menyentuh ya
+[29:30] koreksinya dalam, lalu kemudian rebound
+[29:33] ada yang rebound-nya udah setengah, ada
+[29:34] yang udah all time high, ada yang udah
+[29:36] 20% yang 20% itu masih ada potensi untuk
+[29:38] naik lagi. Gitu.
+[29:40] Eh, contoh tadi udah ya INCO metal.
+[29:44] Mas.
+[29:45] Ah, emas salah satu andalan saya juga
+[29:47] saham gold.
+[29:49] Ketika crash MSCI ID
+[29:51] 29 Januari
+[29:53] di 27 deh. Sampai sekarang
+[29:57] foren memang keluar, AK-nya keluar, RF
+[29:59] keluar, BB keluar, tapi dimakan semua
+[30:01] sama satu shareholder.
+[30:03] Sorry, dimakan semua sama broker-broker
+[30:04] kakap.
+[30:06] Average-nya 65, bayangkan.
+[30:08] Tuh di sini, even koreksinya enggak
+[30:09] dalam. Nah, ini good menurut saya. Jadi
+[30:12] emas itu
+[30:13] termasuk salah satu company gold yang
+[30:15] tambangnya tuh paling menguntungkan.
+[30:17] Karena dia gali satu dapat satu. Kalau
+[30:19] kayak BRMS kalau enggak salah gali dua
+[30:20] dapat satu. Jadi cost of
+[30:25] cost dia tuh rendah gitu.
+[30:27] Kemudian saya masih ada beberapa good
+[30:29] company yang menurut saya di
+[30:30] fundamentalis strong dan most likely itu
+[30:32] dari komoditi ya. Medco juga not bad ya.
+[30:36] Kalian lihat Medco, ini ada cup and
+[30:38] handle.
+[30:43] Tuh, perhatiin ya.
+[30:46] Cup.
+[30:49] Handle.
+[30:53] Foreign.
+[30:55] Bum,
+[30:56] jadi di sini mulai dari awal Januari
+[30:58] bahkan ketika crash kemarin foreign
+[31:00] sempat TP doang tapi habis itu naik lagi
+[31:03] gitu loh. Nah, ini akarnya beli gede, BB
+[31:05] beli gede, LG, BK. Yang keluar SQ gede,
+[31:08] nah itu lokal-lokal yang panik. Tapi
+[31:09] kemudian harganya udah mau all time high
+[31:11] kembali. Menurut saya sih
+[31:12] kalau Medco break 1630 kata yang handle
+[31:15] ini mengarahkannya ke 1900 atau even
+[31:17] 2000.
+[31:21] Ya, 1900 lah.
+[31:23] Kalian perhatikan kompatriotnya Elsa itu
+[31:26] udah all time high kemana-mana.
+[31:27] Oke. Nah, overall itu saya melihat
+[31:30] komoditi stocks kita very strong. Kalian
+[31:32] perhatikan Bovespa.
+[31:38] Bovespa indeks Brazil
+[31:42] 1 tahun kemarin naik 45%.
+[31:46] Komoditi country
+[31:47] kalau enggak Brazil ya Indonesia.
+[31:49] Bayangkan, ada apa ini? Kenapa seperti
+[31:51] itu? Year to date
+[31:54] komoditi country termasuk emerging
+[31:56] market juga Brazil naik 16%. Bayangkan.
+[32:00] Kita ini komoditi country juga kalau
+[32:01] enggak karena MSCI harusnya kita udah ya
+[32:04] at least mungkin 5, 6, 7, mungkin udah
+[32:05] 9000 lah bursa kita. Nah, cuman ini
+[32:07] memang ketunda. Nah, dari ketunda ini
+[32:09] sebenarnya bagus juga. Jadi saham-saham
+[32:11] yang kemarin gagal masuk MSCI koreksi
+[32:12] dulu. Ya, ini kesempatan dong.
+[32:14] Kalian kan tahu angka-angkanya, tahu
+[32:16] ngerti cara hitungnya.
+[32:18] Nah, cuman nanti kan pasti float-nya
+[32:19] berubah. Nah, float-float yang selama
+[32:21] ini kita tahu nih ke sei contoh Bumi
+[32:22] float-nya 20-an persen contoh 30%. Nanti
+[32:26] pasti bakal berubah tuh, nanti cara
+[32:27] hitung standar masuknya juga pasti
+[32:29] berubah dan itu bakal terjadi di Q2
+[32:32] awal.
+[32:33] Nah, di situ bakal bursa bakal pulih dan
+[32:35] normal kembali, saya yakin itu.
+[32:38] Saya yakin itu.
+[32:41] Dan overall saya tahu mungkin view saya
+[32:44] yang agak sedikit over bullish itu
+[32:46] banyak buat orang sangkut, saya minta
+[32:48] maaf about it.
+[32:51] Eee saya merasakan bukannya tidak
+[32:53] merasakan sekali
+[32:55] perasaan kalian, keresahan kalian.
+[32:57] Saya tidak akan kabur, maksudnya saya
+[32:59] tidak akan hilang kemudian kabur lalu
+[33:01] nanti bakal muncul kalau bullish enggak.
+[33:02] Saya empati, saya punya empati itu. Saya
+[33:04] merasakan sekali
+[33:06] problem itu. Dan dari kemarin itu saya
+[33:08] coba ngumpulin data, saya mau taruh mau
+[33:10] tahu gimana sih arah bursa ke depan dan
+[33:12] I will make sure that we are okay.
+[33:16] Justru di momen-momen sekarang kalian
+[33:18] harus belajar nih entar.
+[33:20] Coba deh daripada kesel, keluh, keluh
+[33:22] kesah kalian coba. Contoh kalian punya
+[33:24] apa bumi.
+[33:25] Nah, kalian coba lihat kalau dari
+[33:26] kondisi begini
+[33:28] kira-kira harusnya kalian nambah di
+[33:29] berapa, kira-kira kalian harusnya cut
+[33:31] loss di berapa, kira-kira
+[33:33] eee
+[33:34] dari teknikal seperti ini ini kan dari
+[33:36] teknikal juga kelihatan nih. Ini kan ada
+[33:40] head and shoulders kan.
+[33:44] Atau namanya rounding rounding down gitu
+[33:46] rounding bottom.
+[33:49] Tuh.
+[33:50] Sini turun sampai kena. Nah,
+[33:53] berani enggak beli di bawah? Jujur saya
+[33:54] enggak berani.
+[33:55] Nah, saya beli bumi.
+[33:57] Ada di grup. Teman-teman harusnya tahu
+[33:59] di daerah sini. Ketika dia
+[34:00] ini enggak bisa turun lagi enggak bisa.
+[34:02] Ah, di sini sudah mulai serius saya
+[34:03] beli. Nah, saya enggak bisa beli di
+[34:05] sini. Karena kalau saya beli terus
+[34:06] setiap koreksi di sini saya pasti sudah
+[34:08] beli.
+[34:10] Di sini sudah beli. Di sini sudah kena
+[34:11] mental.
+[34:13] Nah, tapi dengan cara seperti ini
+[34:14] kemarin koreksi jawabannya adalah saya
+[34:16] cut loss kemudian biarkan dia koreksi
+[34:18] dulu, mulai rebound saya coba trading
+[34:20] kalau gagal buang, trading gagal buang,
+[34:22] flow-nya mulai serius barulah entry.
+[34:25] Nah, di sini menurut saya kita sudah
+[34:26] boleh mulai buat swing. Kenapa? Karena
+[34:28] eee ini contoh sudah mau golden cross
+[34:30] meskipun foreign masih buang tapi sudah
+[34:32] ada base di bawah dan kejelasan arah
+[34:34] bursa juga sudah mulai jelas. Nah,
+[34:36] itulah pentingnya saya ingatkan bahwa di
+[34:39] bursa itu kita tidak sprint. Kita
+[34:41] maraton.
+[34:42] Kita akan terus berlari.
+[34:44] Salah satu
+[34:46] kemampuan yang paling penting untuk
+[34:47] berlari itu bukan tenaga, tapi napas.
+[34:50] Nah, itu alasan kenapa kita harus punya
+[34:51] money management yang kuat, kesabaran
+[34:53] yang tinggi dan analisa yang
+[34:56] adaptif. Market berubah dengan amat
+[34:58] cepat. Sekali lagi, mohon maaf untuk
+[35:01] kondisi market seperti ini saya juga
+[35:02] tidak bisa berbuat banyak.
+[35:04] Ini sekian update yang bisa saya
+[35:05] berikan. Kalau seandainya nanti ada
+[35:07] update selanjutnya,
+[35:09] mmm, akan saya usahakan sampaikan di
+[35:12] live seperti ini.
+[35:14] Saya ngerti di momen seperti ini pasti
+[35:15] banyak yang kecewa, banyak juga yang
+[35:18] mungkin menyalahkan ini dan itu.
+[35:21] Eee,
+[35:22] ketahuilah, eee,
+[35:25] memang kondisi ini tidak mudah, tapi
+[35:26] kita akan baik-baik saja. Gitu.
+[35:29] Sebentar lagi Chinese New Year, saya
+[35:31] ucapkan Gong Xi Fa Cai, Xin Nian Kuai
+[35:33] Le, semoga di tahun kuda api ini,
+[35:37] di momen yang harusnya bakal serba cepat
+[35:39] ini, kalian bisa adaptif, kita semua
+[35:41] bisa berhasil di bursa.
+[35:43] Di bawah tangan regulator, Pak Purbaya,
+[35:45] OJK,
+[35:47] dan emiten-emiten kita, kita, saya yakin
+[35:50] kita akan berjaya kembali di tahun 2026.
+[35:53] Secara makro bisa saya jelasin nanti
+[35:54] mungkin minggu depan atau dua minggu
+[35:56] lagi saya bakal jelasin makroekonomi
+[35:58] kenapa saya bilang emerging market
+[36:00] bagus, kenapa Indonesia oke. Itu sudah
+[36:01] terbukti.
+[36:02] China sudah rebound, Bovespa sudah
+[36:04] rebound, Malaysia, Singapura semua
+[36:05] rebound. Ya, kita ketunda karena itu.
+[36:08] Selamat malam semuanya dan have a good
+[36:11] night.

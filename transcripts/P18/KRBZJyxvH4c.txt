@@ -1,0 +1,808 @@
+# Saya Coba Strategi Viral $500 to $11,000 Gold Scalping | Pake Broker Forex?
+# https://www.youtube.com/watch?v=KRBZJyxvH4c
+# influencer: andy_senjaya
+# transcript: auto (id), retrieved 2026-10-18T12:27:45.963635+00:00
+
+[00:00] saya bakal mencoba strategi trading yang
+[00:02] viral Dimana ada seorang trader yang
+[00:04] berhasil membuat modal 500 dolar menjadi
+[00:07] 11.000 USD penasaran sama Langsung aja
+[00:11] kita ke videonya let's go
+[00:15] Oke Smart trader jadi cerita sedikit aja
+[00:17] kemarin ini Ketika saya lagi browsing
+[00:20] YouTube itu ketemu di homepage ada satu
+[00:23] video di mana menarik perhatian saya dan
+[00:25] juga viewers-nya juga lumayan tinggi
+[00:27] atau besar dan judulnya adalah 500 dolar
+[00:30] menjadi 11.000 US Dollar dengan cara
+[00:33] scalping di gold kemudian trading-nya
+[00:35] itu cuman menggunakan smartphone aja di
+[00:37] MetaTrader dan yang buat saya menarik
+[00:39] dan penasaran adalah strategi yang
+[00:42] digunakan itu scalping di time frame 5
+[00:44] menit aja dan berhasil membuat uang
+[00:46] kecil 500 dolar menjadi Rp11.000 USD
+[00:49] Karena rasa penasaran saya dan saya juga
+[00:51] pengin share ke kalian semua Jadi yang
+[00:53] akan kita lakukan hari ini adalah
+[00:54] mencoba untuk menganalisis Strategi apa
+[00:57] yang dia gunakan dan bagaimana kita coba
+[00:59] untuk mengaplikasikan dan kita akan coba
+[01:02] nanti juga live streaming Apakah kita
+[01:03] bisa mendapatkan hasil profit yang sama
+[01:06] dengan strategi yang kita coba tiru dari
+[01:08] salah seorang youtuber yang trading di
+[01:12] gold atau di Forex market Jadi mungkin
+[01:13] enggak usah lama-lama kita akan coba
+[01:15] lupa untuk nonton dulu YouTubenya kalian
+[01:17] Oke materinya Jadi sebenarnya tadi kita
+[01:19] udah sempet shooting videonya udah
+[01:21] hampir 1 jam tapi unfortunity screen
+[01:24] recordingnya itu nggak ke save jadi ya
+[01:26] kita harus ngulang lagi dari awal jadi
+[01:27] nggak usah lama-lama kita akan langsung
+[01:28] aja ke YouTube video yang kemarin kita
+[01:31] tonton Oke jadi YouTube channel-nya
+[01:33] adalah Ahmad dhaniel kalau kita lihat
+[01:34] subscriber-nya juga lumayan banyak
+[01:36] 326.000 dan video-videonya di sini juga
+[01:38] cukup banyak viewers-nya di atas
+[01:40] rp50.000-an dan kemarin 2 minggu yang
+[01:43] lalu dia mengupload satu video yang saya
+[01:44] tonton dan ini cukup viral karena yang
+[01:46] nonton sampai 264.000 dan di sini
+[01:49] judulnya 500 dolar tuh 11.000 US Dollar
+[01:52] Oke jadi kita akan nonton sekilas aja
+[01:54] dan kita akan ambil poin-poin yang
+[01:56] pentingnya apa Bagaimana strategi dia
+[01:58] sehingga kita bisa adopsi dan siapa tahu
+[02:00] itu bisa menjadi bagian dari strategi
+[02:02] kita nanti ke depannya untuk bisa
+[02:04] kalping di market mungkin enggak di gold
+[02:06] atau di crypto itu juga kita bisa gunain
+[02:08] Oke jadi videonya kita sedikit cepetin
+[02:09] aja jadi 1,25 kali biar kita bisa lebih
+[02:12] cepat aja untuk mempelajari videonya
+[02:14] seperti apa
+[02:15] semua hari ini saya mau entry full
+[02:17] mancing pada ini nah cara dia entry
+[02:20] adalah full margin jadi modalnya itu 533
+[02:23] US Dollar itu akan menjadi total resiko
+[02:26] dalam satu kali trade Mungkin kalian
+[02:27] agak kaget dan syok bisa Open posisinya
+[02:29] sebanyak itu tapi memang itu udah jadi
+[02:31] plan dia dari awal
+[02:33] 333 USD Oke
+[02:37] jadi kalau kalian lihat tadi dia entry
+[02:40] sampai note enough money keluar gitu ya
+[02:42] jadi memang dia entry sebanyak mungkin
+[02:44] dan sebesar Mungkin gitu lotnya Dan
+[02:47] kalau kita lihat di sini dia ada empat
+[02:48] posisi dia melakukan buy dengan total
+[02:51] ini ada tiga Lot dan Sekarang kita mau
+[02:53] coba untuk cari tahu alasan apa yang
+[02:55] diambil untuk melakukan posisi bayi di
+[02:57] gold saat ini sekarang saya akan
+[02:59] Jelaskan apakah riset saya entryfa
+[03:01] benar-benar
+[03:02] Oke jadi sampai sini ada beberapa poin
+[03:04] yang bisa kita ambil dari strategi
+[03:06] trading-nya si Ahmad Daniel ini yang
+[03:09] pertama adalah dia trading-nya di per
+[03:11] gold atau hci USD Kemudian yang kedua
+[03:13] nanti kalau kita lihat dia itu trading
+[03:15] di time Primer 5 menit untuk analisis
+[03:17] kemudian di sini poin yang ketiga dia
+[03:20] itu menggunakan sebuah indikator kalau
+[03:22] di sini namanya ao jadi singkatannya
+[03:24] adalah awesome osilator jadi ini
+[03:26] merupakan indikator osilator di mana
+[03:28] salah satu Tujuannya adalah untuk
+[03:29] melihat yang namanya divergence
+[03:31] divergence kita udah sering bahas kalian
+[03:33] bisa lihat videonya di kelas trading SKS
+[03:35] Oke sekarang kita lanjut lagi videonya
+[03:36] Jika dilihat dari
+[03:38] yang saya beli dengan Resistance tapi
+[03:40] jadi ini seterusnya jika aplikasi
+[03:43] membuat highlight dan juga seperti biasa
+[03:46] pakai valkry ini kita Shadow paling
+[03:48] bawah seperti ini Oke jadi di sini di
+[03:49] poin yang nomor 4 kita bisa melihat
+[03:51] strategi apa yang dia gunakan yang
+[03:53] pertama dia menggunakan area supply
+[03:54] edimen di templain yang lebih besar
+[03:56] untuk mencari area reversalnya Kemudian
+[03:59] yang kedua di sini kalau kita lihat the
+[04:01] entry point for u m setup jadi q6 itu
+[04:04] apa q6 itu adalah singkatan dari kuasi
+[04:06] mode Jadi kurang lebih itu merupakan
+[04:07] sebuah pola riversal Jadi kurang lebih
+[04:10] dia hanya membentuk higher high kemudian
+[04:12] low-nya membentuk flower low dan di
+[04:13] lower low ini sebenarnya kalian bisa
+[04:15] gunakan atau kita bisa buat kotak atau
+[04:17] rectangle tool di sini sebagai area
+[04:20] demand sebenernya dan di area tersebut
+[04:22] seharusnya ada potensi untuk terjadinya
+[04:24] yang namanya reversal that's why dia
+[04:27] mengambil sebuah posisi buy dengan
+[04:29] maksud prediksi harganya bisa naik ke
+[04:31] atas dan terjadi yang namanya reversal
+[04:33] kita akan lanjut lagi
+[04:36] Oke jadi beberapa menit kemudian ketika
+[04:39] harganya udah sedikit naik dia punya
+[04:41] spare Margin yang lebih kemudian dia
+[04:44] buka lagi Buka lagi di sini kalau kita
+[04:46] lihat tambah banyak aja posisinya dan
+[04:48] kalau kita lihat ini hampir semuanya
+[04:50] udah biru jadi udah terjadi yang namanya
+[04:52] reversal kalau kita lihat balance-nya
+[04:54] itu dari 533 udah berubah menjadi
+[04:57] 1630 jadi Udah profit sekitar 1000 US
+[04:59] Dollar hanya dalam beberapa menit saja
+[05:01] balik lagi ini adalah hiris trade
+[05:03] very-very agresif dan full margin ya
+[05:06] seimbang lah ya hiris and high return
+[05:08] juga oke kemudian kita dapat poin yang
+[05:10] kelima di mana cara dientri adalah
+[05:12] layering dengan cara entry berkali-ka
+[05:15] dan kalau misalkan ada posisi yang lebih
+[05:16] bagus atau harganya sempat naik dan
+[05:19] sesuai dengan analisis dia memberanikan
+[05:21] diri untuk entry lagi di harga yang
+[05:23] lebih tinggi lagi
+[05:29] terlebih dahulu Oke jadi di sini dia
+[05:31] mencari area drop base drop Apa itu drop
+[05:34] base drop basically Itu adalah sebuah
+[05:36] supply area di mana ada potensi di area
+[05:38] tersebut terjadi yang namanya reversal
+[05:41] atau rejection dan di area tersebut
+[05:42] sebenarnya ideal sekali untuk melakukan
+[05:44] yang namanya taking profit jadi ini
+[05:45] adalah area yang dia Tandain nomor satu
+[05:47] dan dia Berencana untuk melakukan taking
+[05:49] profit beberapa posisi di level tersebut
+[05:54] Nah di sini terlihat ada dua skenario
+[05:57] yang sedang dibuat oleh Ahmad Daniel
+[05:59] pertama sih menurut kalian rumusnya di
+[06:02] atas itu oke kemudian dia mencoba untuk
+[06:04] mencari area supply berikutnya di area
+[06:07] atas atau area drop Based drop-nya lagi
+[06:09] nah kalau kalian lihat area yang dia
+[06:11] Tandain di sini di time frame 1 jam itu
+[06:13] dia cari area yang yang dia turun
+[06:15] dropnya dengan signifikan nah kemudian
+[06:17] sebelumnya atau di satu candle
+[06:19] sebelumnya di situ ada candlestick yang
+[06:21] warnanya biru nah dia menarik area kotak
+[06:23] tersebut dari Open price-nya di sini
+[06:25] kemudian ditarik ke level hyperusnya di
+[06:28] atas atau buntutnya di atas nah sama
+[06:30] seperti ini juga dimana level yang dia
+[06:32] tarik adalah ketika harganya itu
+[06:34] berhasil drop dengan signifikan jadi
+[06:36] satu candlestick sebelum drop yang cukup
+[06:38] panjang di sini itu ada candlestick
+[06:40] warna biru dan di sini dia coba untuk
+[06:41] gambarin kotaknya dan ini merupakan area
+[06:44] supply di mana dia tarik dari Open price
+[06:46] ke harga yang paling atasnya atau di
+[06:48] buntut ujungnya
+[06:53] Nah ini salah satu jam kemudian
+[06:54] profitnya dari 500 sudah langsung jadi
+[06:57] 3533 jadi kurang lebih profitnya
+[07:00] langsung 6 kali lipat dari modal
+[07:05] Nah di sini yang dilakukan adalah
+[07:07] melakukan taking profit bertahap jadi
+[07:09] memang karena profitnya udah lumayan ya
+[07:11] udah 6 kali dia taking profit beberapa
+[07:13] posisi dan ada beberapa posisi yang dia
+[07:15] biarin atau LED the profit Run karena
+[07:17] bisa jadi posisi tersebut malah sesuai
+[07:19] dengan analisisnya dia yaitu naik ke
+[07:21] atas dan mengunjungi supply area
+[07:23] berikutnya Nah sekarang langsung saya
+[07:25] skip aja ke klip yang ini dimana Setelah
+[07:27] dia taking profit ternyata harganya
+[07:28] malah turun lagi dan yang dia lakukan
+[07:30] adalah dia mulai untuk beli lagi atau
+[07:32] dia mulai untuk masuk long by lagi
+[07:34] beberapa posisi dan di sini cukup banyak
+[07:36] dan load-nya juga besar banget satu Lord
+[07:38] 1 load 1 load jadi total mungkin ada 10
+[07:40] lot lebih dan di sini semuanya lagi
+[07:42] floating loss sebelumnya yang
+[07:43] balance-nya dari 500 udah jadi
+[07:45] 2900 di sini kalau kita lihat equity-nya
+[07:48] udah balik lagi ke sekitar 700 jadi ini
+[07:50] memang benar-benar high ristrate jadi
+[07:52] kita harus tahu dulu di awal kita harus
+[07:53] siap dulu di awal dengan segala
+[07:55] resikonya dan LED seaworks dengan happen
+[07:58] Wow klakson
+[08:01] [Musik]
+[08:09] udah nyentuh angka 700 dan hampir margin
+[08:12] call akhirnya dia sesuai dengan
+[08:13] analisisnya harganya kembali naik lagi
+[08:15] ke atas dan sekarang equity-nya udah
+[08:17] berubah menjadi hampir menyentuh angka
+[08:19] 7.000 US Dollar jadi ini benar-benar
+[08:21] gila banget high Ris rate banget hanya
+[08:23] dalam hitungan jam kali ya menit atau
+[08:25] jam di sini langsung dapat profit
+[08:27] sekitar 4.000 US Dollar dan sekarang
+[08:29] kita lihat lagi apa yang dilakukan di
+[08:30] tahap ini
+[08:32] provider sedikit saja nah dia ada taking
+[08:35] profit juga beberapa posisi dan dia akan
+[08:38] sisain beberapa posisi untuk di Leading
+[08:40] the profit transfer seperti itu
+[08:42] semua Oh Setelah dia tunggu lagi
+[08:45] beberapa saat kemudian dan ternyata
+[08:47] sesuai dengan analisis harganya berhasil
+[08:49] naik lagi ke atas ke area supply
+[08:52] selanjutnya sehingga dari yang awal
+[08:54] modelnya cuma 500 Dolar saat ini udah
+[08:56] equity-nya udah mencapai 11.000 US
+[08:59] Dollar dan dia pada akhirnya take profit
+[09:01] semuanya dan ini trading bener-bener
+[09:02] gila high risk banget dan agresif banget
+[09:05] karena memang dia menggunakan full
+[09:07] margin trading dan juga semua modelnya
+[09:09] dia itu dijadikan sebagai resikonya nah
+[09:11] jadi itu kurang lebih review video dari
+[09:13] Ahmad Daniel 500 jadi 11.000 US Dollar
+[09:16] kita udah dapat 6 poin yang pertama
+[09:18] adalah trading di gold kedua trading di
+[09:20] time frame 5 menit kemudian yang ketiga
+[09:22] dia menambahkan indikator yang namanya
+[09:24] awesome osilator 4 strategi yang
+[09:26] digunakan adalah supply yang demand
+[09:28] trading dan divergence kemudian ada juga
+[09:30] teknik wasimodo kemudian nomor 5 adalah
+[09:32] cara entry-nya adalah layering dan yang
+[09:34] keenam dia melakukan take profit
+[09:36] bertahap dan lighting The profits Run
+[09:38] Jadi sekarang kita udah merumuskan enam
+[09:40] poin penting dari strategi viralnya
+[09:42] Ahmad Daniel dan saat ini saya semakin
+[09:44] penasaran untuk mencoba trading langsung
+[09:46] di gold market juga dengan cara yang
+[09:48] sama yaitu caranya scalping Siapa tahu
+[09:51] strateginya ini bisa kita adopsi ke
+[09:53] dalam strategi yang sekarang kita punya
+[09:55] atau jadi alternatif strategi untuk kita
+[09:58] bisa scalping di market jadi mau apapun
+[10:00] itu sebenarnya set-nya caranya memang
+[10:02] kurang lebih sama seperti itu dan Siapa
+[10:04] tahu kita bisa gunain itu untuk sistem
+[10:06] strategi kita Nah jadi untuk trading di
+[10:08] gold market itu kita harus pakai broker
+[10:10] Forex pada umumnya Jadi kemarin ini
+[10:12] sebenarnya saya sudah sempat research
+[10:14] dan juga saya cari di Youtube broker Apa
+[10:16] sih yang cocok untuk kita bisa uji coba
+[10:18] tes strategi viralnya Ahmad Daniel ini
+[10:21] dan saya menemukan jawabannya yaitu Okta
+[10:23] FX Jadi selain udah banyak yang review
+[10:25] juga di YouTube Salah satu alasan kenapa
+[10:27] Akhirnya saya mau mencoba untuk trading
+[10:30] di oktafx adalah dia dinobatkan sebagai
+[10:33] the most secure broker Indonesia di
+[10:36] Tahun 2022 oleh internasional bisnis
+[10:38] magazine Jadi selain brokernya itu cocok
+[10:41] untuk kita bisa scalping kita juga harus
+[10:42] lihat dari sisi keamanannya nah
+[10:44] sebenarnya kita bisa lihat di
+[10:45] website-nya internasional bisnis
+[10:47] magazine di Awards Winner 2022 Asia di
+[10:51] sini kita bisa cari Indonesia di sini
+[10:53] waktu FX itu menjadi motion broker
+[10:55] Indonesia Tahun 2022 dan di sini juga
+[10:58] waktu efek berhasil mendapatkan base
+[11:00] Global broker Asia di Tahun 2022 jadi
+[11:03] langsung aja kita ke websitenya yaitu
+[11:04] Okta FX
+[11:06] idn.me Oke jadi ini adalah homepage dari
+[11:09] Octa effects kemudian kita akan coba
+[11:10] lihat sedikit Octa effect di bawah sini
+[11:13] nah alasan selanjutnya juga di sini of
+[11:15] tfx menyediakan
+[11:16] 230 aset trading jadi ada banyak banget
+[11:19] pilihan aset kelas yang bisa kita
+[11:21] tradingkan di sini nah apa aja aset
+[11:23] kelas yang bisa kita tradingkan kita
+[11:25] coba untuk lihat ke sini kemudian ke
+[11:27] live quotes yang ada di sini kemudian
+[11:28] kita ke halaman Okta FX MP5 Nah di sini
+[11:32] dia ada Forex market di sini ada kurang
+[11:34] lebih 35 per yang bisa kita tradingkan
+[11:36] kemudian di sini juga ada saham us jadi
+[11:39] ada banyak banget saham us yang bisa
+[11:41] kita tradingkan seperti Google Amazon
+[11:43] AMD Kalau enggak salah tadi saya sempat
+[11:45] lihat itu bisa kita tradingkan semua
+[11:47] Kemudian di sini juga ada indeks saham
+[11:49] Global dari banyak negara kemudian di
+[11:52] sini juga ada komoditas pastinya yang
+[11:54] perlu kita highlight karena kita nanti
+[11:56] mau coba untuk trading di gold atau dxe
+[11:58] USD di sini juga ada silver kemudian di
+[12:02] sini yang paling menarik adalah ada
+[12:03] market crypto currency-nya juga jadi di
+[12:06] sini kalau kita lihat ada sekitar 30-an
+[12:08] cryptocurrency yang bisa kita tradingkan
+[12:10] di sini dan mostly koin-koin yang ada di
+[12:12] sini adalah koin-koin yang memang top of
+[12:14] the top nya lah ya seperti di sini ada
+[12:15] BTC ada bnb ada polkadot kemudian juga
+[12:18] ada etherium ada cardano Jadi hampir
+[12:21] komplit kita bisa trading di sini Dan
+[12:24] ini juga menjadi salah satu pertimbangan
+[12:25] saya kenapa jadi kalau kita trading di
+[12:27] Octa FX ini kita punya pilihan banyak
+[12:29] aset dan kalau misalkan kita lihat
+[12:31] market cryptonya lagi bagus ada potensi
+[12:33] kita bisa langsung trading di market
+[12:35] crypto aja tanpa harus mindahin dana
+[12:37] kita misalkan kita withdraw dulu
+[12:39] kemudian kita depositin lagi ke action
+[12:41] crypto jadi kita bisa pakai satu akun
+[12:43] ini untuk langsung trading di banyak
+[12:45] aset kelas dan salah satu kelebihannya
+[12:47] lagi seperti yang kita tahu kalau di
+[12:49] market Forex itu memang trading 2 arah
+[12:51] tapi hanya 24 jam 5 hari sedangkan di
+[12:54] market crypto yang kita tahu tidak ada
+[12:57] hari liburnya sama sekali jadi marketnya
+[12:59] itu Open 24 jam
+[13:01] matahari dan kita bisa transaksi juga
+[13:03] dua arah Jadi kalau misalkan hari Sabtu
+[13:06] dan Minggu kalau kita lihat market
+[13:07] forex-nya lagi libur kita bisa trading
+[13:09] juga di market crypto kemudian di Octa
+[13:12] FX juga ada penawaran bonus 50% di
+[13:14] setiap deposit ini juga kalian bisa
+[13:16] manfaatkan kalau misalkan Kalian mau
+[13:18] lihat infonya lebih jelas kalian bisa ke
+[13:20] sini ada bonus deposit kalian tinggal
+[13:22] pelajari di sini kalian tinggal baca dan
+[13:25] ikutin aja langkah-langkahnya Bagaimana
+[13:26] caranya mendapatkan bonus deposit 50%
+[13:29] kemudian yang enaknya lagi di sini
+[13:31] perhitungannya 1 usd-nya itu adalah flat
+[13:34] di Rp10.000 kemudian leverage-nya 1:500
+[13:37] kurang lebih sama sama broker Forex yang
+[13:39] lain dan di sini plus poinnya adalah
+[13:41] Zero swipe jadi swab ini adalah biaya
+[13:43] kalau misalkan posisi kita ini belum
+[13:45] close di hari tersebut dan menginap ke
+[13:47] hari berikutnya dan di sini enggak ada
+[13:49] biaya sama sekali Jadi kalau misalkan
+[13:51] kita biarin misalkan untuk di leting the
+[13:54] profit 2 sampai 3 hari ini enggak ada
+[13:56] Biaya apapun kemudian kalau kita lihat
+[13:57] lagi di bawah di sini ada review dari
+[14:00] trasfiled jadi teras Pi merupakan
+[14:02] website yang memang mereview
+[14:04] bisnis-bisnis atau website yang langsung
+[14:06] dari user penggunanya langsung jadi
+[14:08] kalau kita lihat di sini udah ada
+[14:10] sekitar
+[14:11] 4.213 reviews dan di sini di
+[14:14] akreditasikan excellent soda broken
+[14:17] kemudian di bawah sini yang saya cukup
+[14:19] suka adalah ini juga menyediakan
+[14:22] webinar-webbinar yang bisa kita ikutin
+[14:24] sebagai edukasi jadi kalau kita lihat di
+[14:27] sini di webinar kita bisa ikutan webinar
+[14:29] atau sesi Live reading yang memang
+[14:31] diadakan oleh para pakar Rider Gitu ya
+[14:34] trader-trader di sini juga ada sebagian
+[14:36] Saya kenal dan di sini buat pemula cocok
+[14:39] banget untuk bisa belajar untuk Ikutin
+[14:41] juga beberapa sesi webinar yang
+[14:43] disediakan oleh oktafx jadi Octa FX di
+[14:46] sini juga mendukung untuk para
+[14:47] trader-nya itu bisa menjadi Smart trader
+[14:49] dan kalau misalkan kalian ketinggalan
+[14:51] sesi-sesi webinar yang sebelumnya di
+[14:53] sini kalian bisa ulang lagi bisa
+[14:55] ditonton lagi sebelumnya dan ada
+[14:56] levelnya juga ada yang untuk pemula atau
+[14:58] ada yang untuk semua level Jadi kalian
+[15:01] bisa langsung Tonton aja kira-kira mau
+[15:03] yang mana yang kalian pelajari kemudian
+[15:04] di samping webinar di sini juga ada
+[15:06] analisis pasar dimana kalau kita lihat
+[15:08] di sini kita bisa dapat yang namanya
+[15:10] trading idea Nah di sini yang saya suka
+[15:12] ada gambaran technical analisisnya juga
+[15:14] Biar apa tujuannya biar mengkonfirmasi
+[15:16] aja dan lebih meyakinkan kita aja atas
+[15:19] analisis kita sendiri kira-kira kurang
+[15:21] lebih sama nggak di sama analisis yang
+[15:23] dibuat oleh tim technical analisnya dari
+[15:26] Okta FX dan di sini juga ada sedikit
+[15:28] Detailnya ada sedikit deskripsinya juga
+[15:31] kita bisa pelajari dan jadi salah satu
+[15:34] ideal kita juga untuk bisa ambil
+[15:36] keputusan trading di market Oke jadi
+[15:38] kurang lebih itu dan Sebenarnya tadi
+[15:40] kita udah buka akun Tapi sayangnya
+[15:42] karena kita udah record tapi enggak
+[15:45] berhasil di save recording-nya jadi
+[15:47] sayang banget klipnya enggak ada tapi
+[15:48] it's oke karena buka akunnya kurang
+[15:51] lebih sangat simpel dan seperti sign up
+[15:53] aja di aplikasi apapun itu jadi kita
+[15:55] langsung masuk aja di sini karena saya
+[15:57] sudah punya akunnya dan kalau kalian mau
+[15:58] daftar pakai Octa effect kalian bisa
+[16:00] Klik link-nya ada di deskripsi Nah
+[16:02] sekarang kita udah login dan berada di
+[16:03] personal area jadi tadi kita sempat
+[16:06] deposit kurang lebih sekitar 4 juta
+[16:08] rupiah dan kita mendapatkan 258 US
+[16:11] Dollar sebagai saldonya dan Sebenarnya
+[16:13] tadi kita udah sempat Open trade dan
+[16:15] pertimbangannya Nanti kalian bisa lihat
+[16:16] di belakang cuman plus poinnya di oktafx
+[16:19] ini kita udah bisa mulai deposit hanya
+[16:21] dengan modal 25 dolar aja atau sekitar
+[16:24] Rp400.000 aja kita udah bisa mulai
+[16:26] trading di Okta FX dan kelebihannya itu
+[16:29] Tadi depositnya cepat banget enggak
+[16:31] lebih dari 5 menit itu saldonya udah
+[16:32] langsung masuk ke dalam akunnya kita Nah
+[16:35] di sini kalian bisa lihat di sini ada
+[16:36] akunnya kita kemudian di sini juga ada
+[16:38] servernya leverage-nya dan kalau kita
+[16:41] mau mulai trading sebenarnya kita bisa
+[16:43] langsung klik aja di sini trade dan kita
+[16:45] langsung diarahkan ke halaman
+[16:47] trading-nya atau sebenarnya ini
+[16:49] merupakan m25-nya versi website-nya jadi
+[16:52] kita enggak perlu download aplikasi
+[16:53] apa-apa lagi tapi karena spesial untuk
+[16:56] kita review dan kita coba strategi
+[16:58] viralnya Ahmad Dhani yang tadi biar
+[17:01] lebih biasa aja kita akan menggunakan
+[17:02] Smartphone untuk analisis dan Open
+[17:04] posisi Oke sekarang kita masuk ke
+[17:05] smartphone Jadi kalau kalian belum
+[17:07] download Metatrader 5 kalian bisa di
+[17:09] playstore atau di App Store Kalian cari
+[17:11] MetaTrader 5 kalian download dan kalian
+[17:13] tinggal langsung Open aja Nah untuk
+[17:15] login ke oktafx account kalian tinggal
+[17:17] ke setting sebelah kanan sini kemudian
+[17:19] ke new account kemudian kalian tinggal
+[17:21] cari di sini Okta FX kemudian kalian
+[17:23] pilih yang bawah Kemudian untuk
+[17:25] server-nya itu yang opti FX real sesuai
+[17:28] dengan yang tadi Kemudian untuk loginnya
+[17:30] kalian masukin nomor akun trading kalian
+[17:31] kemudian passwordnya Jangan lupa untuk
+[17:33] dimasukin Nah sekarang kalau kita lihat
+[17:34] di sini balance-nya sudah sesuai dengan
+[17:36] jumlah dana yang kita depositin tadi 258
+[17:39] US Dollar dan sekarang kita udah siap
+[17:41] untuk coba melakukan trading dengan
+[17:43] strategi yang dilakukan oleh Ahmad
+[17:45] Daniel di video yang tadi sebelumnya nah
+[17:48] jangan lupa tadi di sini ada 6 poin Apa
+[17:50] yang dilakukan oleh Ahmad Daniel tadi
+[17:51] dan kita akan coba untuk setting dulu
+[17:54] Bagaimana cara dia mensetting akun
+[17:56] trading-nya jadi di sini kita ke coach
+[17:57] dulu kemudian di sini kita cari exeu USD
+[18:00] Nah kalau enggak ada kalian kalian bisa
+[18:01] ke enter simbol 4 Search di sini
+[18:03] kemudian kalian bisa ketik harusnya xeu
+[18:06] USD di sini ada gold kalian tinggal
+[18:07] tambahin aja setelah ditambahin kalian
+[18:09] bisa lihat di sini ada gold-nya kemudian
+[18:11] kalian tinggal buka chartnya oke
+[18:13] chartnya di sini udah kebuka tampilannya
+[18:15] kurang lebih seperti ini nah kemudian
+[18:17] dia tadi lihat tradingnya atau coba
+[18:19] untuk trading-nya di time frame yang
+[18:21] kecil karena scalping yaitu di 5 menit
+[18:22] Jadi kalian bisa lihat di pojok kiri
+[18:24] atas ada H1 kalian bisa ganti ke M5
+[18:27] kurang lebih di sebelah sini kemudian
+[18:29] tadi juga dia menggunakan yang namanya
+[18:31] indikator action osilator jadi untuk
+[18:34] mengganti atau menambahkan indikator
+[18:36] kita bisa langsung ke atas sini tapi
+[18:38] sebelumnya saya mau lihat dulu mcd-nya
+[18:40] di bawah sini kita tinggal ke tombol
+[18:42] yang ada f kurang lebih ya di sini
+[18:44] kemudian menu window kita klik kemudian
+[18:46] di sini dia menggunakan yang namanya
+[18:47] awesome osilator jadi itu ada di bawah
+[18:50] sini awesome siletter dan kita langsung
+[18:53] dan aja sesuai dengan template nah
+[18:55] kurang lebih seperti ini kalau kita
+[18:57] lihat dan langsung aja kita akan coba
+[18:59] untuk analisis Apakah saat ini juga kita
+[19:02] bisa mendapatkan entry atau enggak jadi
+[19:04] tadi dia menggunakan yang namanya
+[19:05] washimodo dimana Kalau sebelumnya di
+[19:07] sini dia membentuk high ke high tapi
+[19:09] kalau kalian perhatikan di sini tidak
+[19:12] ada terjadi yang namanya Low to low atau
+[19:14] bikin low yang lebih rendah Jadi di sini
+[19:16] Sebenarnya masih bergerak naik ke atas
+[19:17] Jadi mungkin kita akan coba untuk lihat
+[19:20] di sini trend-nya lagi naik ke atas
+[19:22] kemudian Sebenarnya dia baru aja reject
+[19:25] di area demand jadi area demand-nya itu
+[19:27] kalau kita lihat sebelum dia Breakout
+[19:29] naik ke atas ada di sekitar sini Kita
+[19:31] bisa pakai rectangle di sini nah ada di
+[19:33] sekitar sini jadi dia baru aja naik dan
+[19:35] kita akan coba untuk entry langsung ya
+[19:37] teman-teman ya sebelumnya disclaimer di
+[19:39] sini juga kita masih Coba strateginya
+[19:41] dia Jadi kita akan coba untuk entry
+[19:43] kurang lebih 0,1 Lot di sini kita coba
+[19:45] untuk buy kita save kemudian kita entry
+[19:47] Mungkin beberapa layer kali ya Nah kita
+[19:50] lihat dulu kita udah buka dua layer dan
+[19:52] tadi dipoin yang kelima Kalau enggak
+[19:54] salah dia entry-nya menggunakan beberapa
+[19:55] layer Nah jadi kita akan coba untuk di
+[19:57] sini open lagi 2 layer lagi Oke jadi di
+[20:00] sini tadi udah coba untuk mau buka satu
+[20:02] layer lagi tapi karena marginnya itu
+[20:05] terbatas ya teman-teman jadi di sini
+[20:07] free marginnya itu tinggal 59 di mana
+[20:10] kita bukan 0,1 itu marginnya itu 100
+[20:13] dolar jadi di sini udah nggak ada margin
+[20:14] lagi jadi kita coba dulu dengan dua
+[20:17] posisi Semoga kita bisa mendapatkan
+[20:18] profit dan untuk take profitnya kita
+[20:21] akan cari area supply yang kuat nah ini
+[20:23] adalah area supply yang terdekat kurang
+[20:26] lebih di atas sini karena terlalu dekat
+[20:27] dengan enter posisi kita jadi kita akan
+[20:29] coba untuk cari di time frame yang lebih
+[20:31] besar seperti yang tadi di video
+[20:33] tersebut dia contohin kita akan coba
+[20:35] untuk buka di satu jam Nah di sini kita
+[20:37] bisa lihat ada area drop Based drop
+[20:40] seperti yang dibilang oleh Ahmad Daniel
+[20:42] Jadi sebelum drop kenceng kalau kalian
+[20:44] lihat di atas sini dia sempat ada satu
+[20:46] candle warna hijau sebelumnya Nah jadi
+[20:48] di sini adalah area drop Based drop dan
+[20:50] kalau misalkan dia masih mengikuti trend
+[20:54] naiknya karena sebelumnya juga
+[20:55] candlestick-nya di sini lumayan kencang
+[20:57] gitu ya Dia bisa naik lagi ke level area
+[20:59] yang lebih tinggi jadi kalau misalkan
+[21:01] dia berhasil untuk mengejar area di atas
+[21:04] ini 1982 big profit dan Harusnya kita
+[21:08] bisa taking profit dulu bertahap kalau
+[21:10] kita balik lagi ke 5 menit kita bisa
+[21:11] taking profit nanti kalau misalkan
+[21:13] harganya itu udah masuk area supply yang
+[21:16] pertama jadi di sekitar
+[21:18] 1975.5 ya Jadi kurang lebih di sekitar
+[21:21] sini dan untuk stop loss-nya sebenarnya
+[21:23] kita akan coba pakai area yang di bawah
+[21:25] area demand ya Jadi kurang lebih di sini
+[21:27] stop loss-nya di sekitar 1963 jadi saya
+[21:30] akan coba untuk Update dulu nih stop
+[21:32] loss-nya kalian bisa tinggal klik di
+[21:34] sini kemudian stop loss-nya tinggal
+[21:36] diganti ke-1963 Oh teman-teman sorry
+[21:39] banget karena ini shooting di jam 4 dan
+[21:41] market-nya sebenarnya sudah close gitu
+[21:43] ya market gold-nya jam 4 harusnya buka
+[21:45] lagi e-der jam 5 pagi atau jam 06.00
+[21:48] pagi tapi enggak masalah nanti kita akan
+[21:49] modify aja untuk stop loss-nya untuk
+[21:52] saat ini posisinya masih kurang lebih
+[21:54] ada di harga m3-nya kita dan nanti juga
+[21:56] kita akan set untuk take profitnya di
+[21:58] sekitar area 1975 dan kalau bukan masih
+[22:01] naik lagi ke level yang lebih tinggi
+[22:03] Harusnya kita bisa thing profit di area
+[22:05] atas sini Jadi kurang lebih di
+[22:07] 1982 an Nah itu adalah strategi caranya
+[22:10] gimana kita melakukan trading
+[22:12] menggunakan strateginya Ahmad Daniel
+[22:15] yang tadi jadi kita coba untuk trading
+[22:16] di time frame 5 menit tempere yang kecil
+[22:18] kemudian kita cari area-area taking
+[22:20] profit yang ideal kalau misalkan istilah
+[22:23] dari Ahmad Daniel itu adalah area drop
+[22:25] Based drop atau sebenarnya bisa kita
+[22:27] sebut dengan supply area nah Sebenarnya
+[22:29] saya juga udah sedikit membahas tentang
+[22:30] bagaimana trading menggunakan supply and
+[22:33] demand area di video saya yang
+[22:34] sebelumnya di sebelah sini kalian yang
+[22:36] penasaran Bagaimana cara menentukan area
+[22:38] supply and area kalian bisa cek videonya
+[22:40] sebelah sini dan overall experience saya
+[22:42] ketika menggunakan Okta flash ini sangat
+[22:44] user friendly dan juga sebenarnya waktu
+[22:47] Advance ini sosial medianya sudah banyak
+[22:48] ada youtube-nya juga kalian bisa lihat
+[22:50] di situ ada banyak edukasi yang bisa
+[22:52] kalian lihat dan juga sebenarnya banyak
+[22:54] komunitasnya dan kalian bisa join
+[22:56] komunitas untuk trading forex ini kalau
+[22:58] kalian mau di diskon tinggal join aja di
+[23:01] komunitasnya investing community di situ
+[23:03] juga ada beberapa trader yang menjadi
+[23:04] mentor yang reputasinya top banget
+[23:06] kalian juga bisa lihat dan cari trading
+[23:09] idea di sebelah sana kalian bisa
+[23:11] langsung join aja for free linknya Saya
+[23:13] akan taruh di deskripsi di bawah dan
+[23:15] nanti ketika marketnya buka lagi dan
+[23:16] marketnya udah mulai bergerak saya akan
+[23:18] update Gimana hasil tradingnya Semoga
+[23:20] kita bisa mendapatkan profit karena
+[23:22] Siapa tahu kita bisa mengikuti cara
+[23:24] tradingnya Ahmad Daniel ini dengan
+[23:26] menggunakan modal yang kecil untuk bisa
+[23:28] kita flip menjadi suatu akun yang lebih
+[23:31] besar jadi kita akan langsung tunggu aja
+[23:33] update-nya
+[23:34] Oke semoga tutorial ini jadi Setelah
+[23:37] beberapa jam kemudian kalau kalian lihat
+[23:39] di sini harganya berhasil naik jadi
+[23:42] untuk belinya kita di tanda panah yang
+[23:44] ada di biru ini memang sempat turun tapi
+[23:46] belum berhasil turun di bawah area kotak
+[23:49] yang warna merah di sebelah sini dan
+[23:51] sekarang kalau kita lihat udah ada di
+[23:54] area kotak yang ada di atas yang sudah
+[23:56] kita ploting sebelumnya kurang lebih di
+[23:58] sini dan kita udah bisa lihat hasilnya
+[24:01] oke nah Ini dari 258 dolar kita udah
+[24:05] naik profit sekitar 148 US Dollar jadi
+[24:09] 400 dolar Nah di sini sesuai strategi
+[24:12] yang sebelumnya kita akan melakukan
+[24:14] taking profit dulu setengah atau satu
+[24:17] posisi kita akan close Karena dia udah
+[24:19] ada di area supply yang sebelumnya kita
+[24:21] ploting dan nanti sisanya kita akan
+[24:24] tunggu aja sampai dia berhasil naik lagi
+[24:26] ke area yang lebih tinggi lagi Which
+[24:29] cheese di sekitar
+[24:30] 1982 Oke jadi kita langsung close aja
+[24:33] satu posisi entar close yang ini Nah di
+[24:35] sini kita close aja 1 Dollar dan Balance
+[24:38] kita udah naik dari 258 jadi 331 dan Ini
+[24:42] satu lagi kita akan Biarin aja dan kita
+[24:44] tunggu untuk taking profit-nya di
+[24:47] sekitar 1982 Nah untuk stop loss-nya
+[24:50] kita akan coba modify dulu jadi stop
+[24:53] loss-nya saya akan pindahin ke stop loss
+[24:55] yang positif gitu ya atau jadi enggak
+[24:57] ada resiko lagi tradingannya jadi ini
+[24:59] kalau kita lihat di 1970 entry-nya kita
+[25:02] akan taruh stop lossnya di
+[25:04] 1970.5 jadi kita modify dulu kemudian
+[25:07] stop loss-nya kita taruh
+[25:09] 1970.5 untuk taking profitnya kita
+[25:12] biarin aja biar kalau misalkan
+[25:14] benar-benar naik dan nembus lagi area
+[25:16] supply yang berikutnya berarti artinya
+[25:18] dia bisa naik ke level yang lebih tinggi
+[25:20] lagi Which is bisa ke area level yang
+[25:23] ada di atas sini ya atau misalkan bisa
+[25:25] sampai 2.000 kita enggak tahu tapi kita
+[25:26] biarin aja Dan kalau nanti kita ada
+[25:28] update lagi kita akan update lagi
+[25:31] Oke jadi Smart trader ini adalah video
+[25:33] update trading kita yang kemarin jadi
+[25:36] masih ada satu posisi dan sekarang ini
+[25:38] masih floating profit kalau kita lihat
+[25:40] chart-nya jadi sebelumnya itu kemarin
+[25:42] ini sempat menyentuh area take profit
+[25:45] kita di supply zone selanjutnya
+[25:46] sebenarnya di kurang lebih di sekitar
+[25:48] sini Ya seperti yang udah kita ploting
+[25:50] sebelumnya dan kalau kita lihat di satu
+[25:52] jam nah ini pas banget di area supply di
+[25:55] atas harganya udah kena dan langsung
+[25:57] turun lagi dan sebenarnya kita enggak
+[25:59] sempat melakukan take profit dan kemarin
+[26:00] juga nggak disetting take profitnya
+[26:02] karena kita juga pengen bikin videonya
+[26:04] jadi kita miss the momentum untuk
+[26:06] melakukan teknik profit Harusnya sih
+[26:07] udah close ya Atau udah kena sesuai
+[26:09] dengan rencana dan sekarang harganya
+[26:12] turun lagi kita akan analisis sedikit
+[26:13] aja apa yang akan saya lakukan setelah
+[26:15] ini kita akan pindahin lagi ke 5 menit
+[26:17] nah di sini untuk area supply yang
+[26:19] pertamanya di sebelah sini kita akan
+[26:21] delete dulu karena udah dilewatin Nah
+[26:23] jadi kurang lebih sekarang kita udah
+[26:25] setting stop loss plus Ya kurang lebih
+[26:28] di sini ini kalau misalkan kena stop
+[26:30] plus-plus sebenarnya enggak masalah juga
+[26:31] tetap kita enggak ada resiko lagi karena
+[26:34] kita udah secure profitnya kita tapi
+[26:36] kita mau lihat lagi potensi kedepannya
+[26:38] di time frame 15 menit ini sebenarnya di
+[26:40] area supply zone di atas sini terlihat
+[26:42] banget ada double top satu kemudian dua
+[26:45] jadi ada potensi untuk Turun ke bawah
+[26:47] mungkin sekarang saya akan close dulu
+[26:49] aja profit 50 jadi lumayan dan kita akan
+[26:52] setting untuk potensial selanjutnya jadi
+[26:55] time frame H1 kita akan coba untuk lihat
+[26:57] lagi di mana area demand-nya atau area
+[27:01] yang bisa kita lakukan untuk melakukan
+[27:02] Open buy lagi nah kalau kalian lihat di
+[27:05] sini ada sebuah area rally base rally
+[27:08] atau di sini merupakan area demand Jadi
+[27:10] kalau misalkan harganya nanti turun dulu
+[27:12] ke bawah Karena ini dari supply di atas
+[27:14] udah reject kemungkinan besar akan turun
+[27:16] ke area kotak yang ada di bawah atau di
+[27:19] minzone di sini dan nanti kalau misalkan
+[27:20] memang turun ke sini lagi yang akan saya
+[27:23] lakukan adalah Saya akan melakukan buy
+[27:24] lagi gitu ya di daerah sini dan semoga
+[27:26] supply zone yang di atas ini bisa
+[27:28] ditembus jadi itu kurang lebih
+[27:29] strateginya untuk saat ini jadi untuk
+[27:32] potensinya dia bisa jadi ke bawah sini
+[27:34] kemudian dia kembali lagi naik ke atas
+[27:36] sini so jadi kurang lebih seperti itu
+[27:38] untuk update-nya dan di sini kalau
+[27:40] misalkan kita lihat profitnya naik lagi
+[27:41] dan kayaknya kita akan close aja karena
+[27:43] ada potensi dia akan turun dulu karena
+[27:45] di sini kita lihat ada double top
+[27:47] kemudian harganya sempat turun juga
+[27:49] walaupun di sini ada potensi untuk naik
+[27:51] lagi cuman kita akan close dulu aja
+[27:53] karena harusnya dia udah hit teknik
+[27:55] profitnya di area 1982 seperti yang udah
+[27:58] kita ploting sebelumnya jadi kita akan
+[28:00] dulu aja di sini posisinya Oke Jadi
+[28:03] sekarang balance-nya udah 400 US dollar
+[28:06] gitu ya dari awalnya 258 Udah profit 142
+[28:10] US Dollar Jadi kurang lebih 50% lebih
+[28:13] profitnya dalam sekali trading tapi
+[28:15] balik lagi ini adalah high Street dengan
+[28:17] resikonya juga sebenarnya adalah seharga
+[28:19] modalnya itu sendiri seperti yang sudah
+[28:20] kita bahas sebelumnya jadi perlu
+[28:22] hati-hati dan sekarang dari modal yang
+[28:24] kita depositkan 4 juta sekarang sudah
+[28:26] menjadi Rp6 juta ya Kalau 400 dolar itu
+[28:29] dirupiahin 1 dolarnya Rp15.000 jadi
+[28:32] untuk planning selanjutnya kita akan
+[28:34] tunggu harganya turun lagi ke area di
+[28:37] menzone di bawah sini atau di kotak sini
+[28:38] dan kalau misalkan dia turun ke sini
+[28:40] kita akan melakukan beli lagi Kemudian
+[28:42] saya lagi di atas Jadi kurang lebih
+[28:44] seperti ini videonya Sorry banget enggak
+[28:46] bisa pakai muka karena kita harus
+[28:47] recordnya cepat karena marketing gerak
+[28:49] terus So buat yang tertarik juga silakan
+[28:51] cobain strategi viral ini dan Kalian
+[28:53] juga sebenarnya bisa menggunakan broker
+[28:55] dari Okta ini karena selama saya
+[28:57] menggunakan ini dari kemarin sampai hari
+[28:59] ini cukup user friendly dan enak banget
+[29:01] untuk dipakai sekian video kali ini
+[29:03] semoga kalian suka dan sampai jumpa di
+[29:04] next video bye bye
+[29:08] [Musik]

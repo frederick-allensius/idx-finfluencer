@@ -1,0 +1,1548 @@
+# Bandarmology & Technical Screening with William Hartanto
+# https://www.youtube.com/watch?v=YNU9-ttzcGM
+# influencer: william_hartanto
+# transcript: auto (id), retrieved 2026-10-18T12:50:54.237229+00:00
+
+[00:10] Bro William, sebelum mulai izin untuk
+[00:13] membanggakan ke Bapak Ibu, mungkin ada
+[00:14] yang belum kenal nanti mungkin setelah
+[00:16] ini Bro William juga boleh kenalan tapi
+[00:18] izin sekilas kami akan membacakan. Jadi,
+[00:21] Bung atau Bro yang Hartanto ini
+[00:23] merupakan eh praktisi pasar modal yang
+[00:26] sudah mendalami pasar modal sejak duduk
+[00:29] ee dari bangku sekolah ya, Bro. Betul
+[00:32] ya, Bro?
+[00:33] Boleh sih lebih tepatnya.
+[00:34] Iya, lebih tepat. Oke. Eh, Bro William
+[00:37] Hartanto merupakan founder dari WH
+[00:39] Project Organisasi yang dalam bidang eh
+[00:41] research and trading. Willam, Bro
+[00:43] William ini juga merupakan penulis buku
+[00:46] ini. Di sini ada enam buku gitu ya, Bro.
+[00:49] dari tahun 2016.
+[00:51] Betul.
+[00:52] Betul. Mahasiswa investor, the t of
+[00:55] bandermologi mindful trader,
+[00:57] bandermologi versus technical master
+[01:00] investor. Dan yang terakhir itu stock
+[01:02] traders starter kit gitu ya. Eh, setelah
+[01:06] ini Bro William akan mulai membakan
+[01:08] satu. Tapi kalau misalnya Bro William
+[01:10] mau kenalan lagi monggo Bro silakan.
+[01:12] Siapa tahu Bapak Ibu di sini
+[01:14] ee ada yang belum kenal, ada yang belum
+[01:16] tahu. Jadi kalau Bapak Ibu ee tahu, jadi
+[01:18] Bro William ini eh dulu sempat juga di
+[01:21] Pan Sekuritas dan sampai saat ini masih
+[01:23] terus aktif. Kita kolaborasi ya, Bro.
+[01:25] Terakhir bikin podcast yang di eh
+[01:27] Tampans Channel itu
+[01:29] eh sampai sekarang viewers-nya masih
+[01:30] yang paling tinggi dengan Bro William.
+[01:33] Thank you.
+[01:35] Iya iya. Oke, Bro. Kalau begitu, Bro
+[01:37] sudah siap. kita langsung masuk aja ke
+[01:39] sesi pemaparan materi. Silakan, Bro.
+[01:42] Oke. Jadi, topik kita pada investment
+[01:45] bootcamp yang kedua ini adalah
+[01:46] bandermologi for higher accuracy. Jadi,
+[01:49] bagaimana kita menggunakan band
+[01:50] termologi sebagaimana sebuah metode atau
+[01:53] mungkin pengamatan pergerakan pasar
+[01:56] untuk meningkatkan akurasi kita. Mungkin
+[01:58] belakangan ini kalau dilihat dari
+[02:01] trennya metode trading, orang-orang
+[02:04] kayaknya lebih sering belakang ini
+[02:05] lihatnya corporate action atau langsung
+[02:07] ngincer IPO aja karena pikir ya yang IPO
+[02:10] bisa langsung auto rejection kenapa
+[02:12] enggak atau biarpun dapatnya kecil duit
+[02:13] tetaplah duit gitu kan. Tapi kalau
+[02:15] misalnya kita satu hari tren itu
+[02:17] berakhir dan kita harus ngikutin market
+[02:19] apa adanya, ya kita perlu tambahkan
+[02:21] beapa variabel lain. Dan dalam hal ini
+[02:24] yang menjadi spesialisasi ya saya dan
+[02:26] dipercaya untuk membawa investment
+[02:27] bootcamp pada malam ini adalah
+[02:29] bandarmologi for higher accuracy. Nah,
+[02:32] eh saya izin perkenalkan diri lagi
+[02:34] karena mungkin masih ada yang baru tahu
+[02:36] saya ya. Gimana juga saya seperti yang
+[02:38] dibilang sama Bro Genter tadi, saya
+[02:39] memang dulu di pan sekuritas. Saya
+[02:41] adalah analis teknikalnya selama 5
+[02:43] tahun, tapi itu ceritanya sampai dengan
+[02:45] tahun 2022 yang lalu. Ya, hubungan kami
+[02:48] masih baik makanya saya dikasih
+[02:50] kepercayaan untuk bawa ee materi pada
+[02:53] malam ini. So, terima kasih juga untuk
+[02:55] pihak P Sekoritas untuk kesempatannya
+[02:56] ya. Ee, nah jadi untuk nama saya sudah
+[03:00] tertulis mungkin di mata acaranya
+[03:02] William Hartanto. Saya founder dari WS
+[03:04] Project. Jadi setelah saya tidak dipan
+[03:08] sekuritas, saya meneruskan komunitasnya
+[03:09] saya. Jadi apa yang dilakukan ya
+[03:11] sebenarnya mungkin masih mirip dengan
+[03:12] apa yang saya lakukan sebagai analis
+[03:14] juga kita membuat proyeksi dan beberapa
+[03:17] advice atau juga beberapa tips-tips
+[03:19] market yang mungkin tidak umum diketahui
+[03:21] orang itu banyak kita sharing juga. Dan
+[03:24] pengalaman saya di market dari tahun
+[03:26] 2013 yang mana itu saya pas waktu masih
+[03:28] kuliah. Jadi sebenarnya sudah sudah 12
+[03:30] tahun ya.
+[03:32] Terus ini adalah e buku yang saya tulis.
+[03:34] Jadi sebenarnya sih saya lebih banyak
+[03:36] dikenal di luar antara ada double
+[03:38] project, penulis buku sama mantalis
+[03:40] panin. Dan ini adalah en buku yang saya
+[03:42] tulis. Mungkin masih akan ada lagi tapi
+[03:44] sekarang ini yang diketahui ada enam
+[03:47] ini. Nah, semisal Bapak Ibu mau
+[03:49] memperdalam tentang bandarmologi saya
+[03:51] akan menyarankan untuk punya yang
+[03:52] bertawarmologi dan bandarmologi versus
+[03:54] teknikal. Kalau yang sudah punya kan
+[03:56] tinggal perdalam. Kalau yang belum punya
+[03:57] mungkin boleh coba dicari tahu mungkin
+[03:59] bisa membantu pemahaman atau sesuai
+[04:01] kebutuhan atau tidak itu nanti sesuai
+[04:04] penilaian Bapak Ibu aja karena nanti
+[04:06] kita bisa langsung lanjut. Untuk topik
+[04:09] bahasan saya di sini saya bagi empat ya.
+[04:11] Jadi saya ee mengingat bandarmologi itu
+[04:14] sebenarnya trennya sempat mati ya kalau
+[04:15] kita ngomong historyya. Tahun 2021 kan
+[04:19] banyak yang berpikir bahwa karena BEI
+[04:21] menutup kode broker secara real time
+[04:23] banyak pikir termologi sudah lumpuh gitu
+[04:25] ya. Jadi saya akan mencoba hidupkan
+[04:27] kembali konsep dasarnya biar Bapak Ibu
+[04:29] masih ingat kembali atau mungkin kita
+[04:31] refreshing lagi dengan bandarmologi dan
+[04:34] juga dari situ saya lebih mudah untuk
+[04:37] menjelaskan yang lanjutnya karena kalau
+[04:39] konsepnya enggak ngerti kan sisanya
+[04:40] nanti takutnya cuma jadi hafal-hafalan
+[04:42] doang tapi kalau konsep dasar ngerti
+[04:44] yakin deh nanti pas Bapak Ibu mau
+[04:45] praktik itu jadi gampangnya bukan main
+[04:47] karena sudah ngerti konsep dasarnya dulu
+[04:49] ya. Terus bagian kedua adalah bentuk
+[04:52] dari penerapan metode ini. Jadi setelah
+[04:54] ngerti konsepnya ya penerapannya seperti
+[04:56] apa, bentuk-bentuk yang digunakan oleh
+[04:59] orang-orang untuk menerapkan termologi
+[05:00] itu apa aja untuk meningkatkan akurasi
+[05:03] trading dan contoh-contohnya termasuk
+[05:05] contoh kasus. Saya di sini ada ambil
+[05:07] beberapa contoh dan seperti yang saya
+[05:08] tadi bilang di awal nanti pada ee sesi
+[05:12] tanya jawabnya kalau ada yang Bapak Ibu
+[05:14] mau tanyain dan kita masih ada waktu
+[05:16] untuk itu saya akan analisa lagi
+[05:19] langsung kita latihannya di POS pro ya
+[05:21] dan poin penting jadi misalnya setelah
+[05:23] saya jelasin semuanya saya ada berapa
+[05:25] hal yang saya mau Bapak Ibu harus bisa
+[05:27] ingat juga karena ee jangan sampai cuma
+[05:30] untuk dapat materi dan dengerin saya
+[05:32] doang tapi nanti pas hari Senin bingung
+[05:34] gitu kali udah mau terapin Tapi mulai
+[05:36] dari mana ya gitu kan. Jadi beberapa
+[05:38] poin penting yang saya mau Bapak Ibu
+[05:39] ingat termasuk ketika ee kondisi sudah
+[05:42] gawat bagaimana kita bisa mengetahuinya
+[05:44] dari bandarmologi ini ya. Jadi menurut
+[05:48] saya sih empat ini yang paling penting
+[05:49] dan kalau misalnya Bapak Ibu sudah bisa
+[05:50] kuasain saya cukup PD untuk bilang sudah
+[05:54] siap praktik untuk hari Senin nanti.
+[05:55] Karena saya fokus pada inti-intinya aja
+[05:57] sih sebenarnya kecuali konsep dasar
+[05:58] mungkin kita agak panjang di awal karena
+[06:00] mau Bapak Ibu mindsetnya cocok sama apa
+[06:03] yang saya akan ajarin ini.
+[06:06] Oke. So, mungkin mulai dari yang paling
+[06:08] basic dulu ya, yaitu bandemologi itu
+[06:10] sendiri apa gitu. Sebenarnya tadi di
+[06:11] depan saya sudah ada ngomong jawaban
+[06:13] wagi itu adalah ee metode atau mungkin
+[06:16] pengamatan terhadap perilaku pelaku
+[06:18] pasar ya. Kita enggak cuman mau sebatas
+[06:21] ee ngelihat saham dari fundamentalnya
+[06:23] aja ataupun teknikalnya aja. Sebenarnya
+[06:25] dua itu memang sudah cukup bagus gitu
+[06:27] kan. 2 minggu yang lalu Bapak Ibu
+[06:29] dengarin ee dari Pak Rifan Kurniawan
+[06:32] bagaimana tentang analisis fundamental.
+[06:34] Sudah bagus sebenarnya, cuman kan kita
+[06:38] bicara jujur aja karena fundamental itu
+[06:40] kan lebih condong dipakai untuk jangka
+[06:42] panjang dan lebih mencerminkan kondisi
+[06:46] perusahaannya daripada pergerakan harga
+[06:47] sahamnya. Ini yang biasanya jadi keluhan
+[06:49] orang-orang. Tapi kalau kita ee
+[06:51] kondisinya seperti itu berarti kita
+[06:53] mungkin akan coba lihat jangka pendeknya
+[06:54] dengan analisis teknikal. Tapi kemudian
+[06:56] muncul masalah baru karena technical
+[06:59] kayaknya cuma narik-narik garis kayaknya
+[07:01] kadang-kadang enggak klop apalagi kalau
+[07:02] sahamnya lagi all time high enggak ada
+[07:04] resistance-nya atau all time low masa
+[07:06] kita tunggu FCA sampai J1 perak. Kasihan
+[07:08] sekali kan. Nah, terus bagaimana kita
+[07:11] bisa melihat kesinambungan tren? Apakah
+[07:13] juga menggunakan moving average doang
+[07:15] atau kita pakai indikator tarik garis
+[07:17] atau berdasarkan pembacaan candlestick
+[07:18] doang? Permasalahannya adalah
+[07:22] candlestick pun kadang-kadang sering ada
+[07:24] gap-nya juga kan. Misalnya pas pre
+[07:26] closing atau preoping kadang-kadang ada
+[07:29] aja harga yang meloncat gitu. Entah
+[07:31] loncat naik loncat turun akhirnya
+[07:34] candles sticknya jadi kalau saya sebut
+[07:37] kurang natural karena adanya masa-masa
+[07:39] preclosing yang seringkiali menghasilkan
+[07:40] loncatan mendadak. Nanti harusnya baris
+[07:44] engolfing satu bar eh satu bodinya merah
+[07:47] semua. Tapi karena pas closing ada
+[07:49] loncatan tiba-tiba jadi hammer kita
+[07:51] pikirnya secara teorinya technical
+[07:53] analisis mengajarkan bahwa kalau
+[07:55] patternnya hammer akan rebond atau-tahu
+[07:58] salah ya itu biasanya kita bisa
+[07:59] dibaliknya apakah ada distribusi atau
+[08:03] tidak gitu. Nah, Mologi itu di sini
+[08:05] bukan untuk mencari kesalahan dari dua
+[08:08] analisis yang tadi sebenarnya, tapi
+[08:09] untuk melengkapi supaya akurasi lebih
+[08:11] tinggi. Karena namanya juga manusia kan
+[08:13] kalau kita ngomong jujur, kenapa
+[08:16] banyak metode analisis yang enggak bisa
+[08:18] mencapai akurasi 100% malah kalau boleh
+[08:20] bilang sampai saat ini belum ada yang
+[08:22] mencapai 100%. Ya itu karena emosi
+[08:24] manusia kan tidak bisa diformulasikan
+[08:26] ya. Kita bisa melihat data masa lalu,
+[08:30] respon kita dengan respon orang lain
+[08:31] pasti beda semua. Dan itulah yang
+[08:33] membuat harga saham bisa bergerak gitu
+[08:35] kan. Kalau semua orang cuma mau beli di
+[08:37] support dan hanya mau menjual di
+[08:39] resistance. Ketika semua orang ngantri
+[08:42] support enggak ada yang mau jual ya
+[08:43] tidak akan gerak gitu harganya kan. Jadi
+[08:45] bandarmologi itu mengisi di bagian itu
+[08:48] semua. Nah pengertiannya sendiri
+[08:50] sebenarnya seperti ini aja. Bandarmologi
+[08:52] adalah metode untuk mengerti pola
+[08:55] perilaku dari pelaku pasar. berarti kita
+[08:57] semua, saya, Bapak, Ibu, siapapun yang
+[09:00] melakukan trading ataupun investasi
+[09:03] saham dan kecenderungan pembentukan tren
+[09:07] yang akan datang. Ee jadi kalau bicara
+[09:10] tren mungkin akan lebih gampang kalau
+[09:12] kita mulai dari analisis tchnical bahwa
+[09:14] analisis tchnical itu kan punya dua
+[09:15] fungsi, trend identification dan trend
+[09:18] following. Nah, trend identification itu
+[09:20] bisa di dicari dengan bandarmologi ini
+[09:23] sendiri. Nama itu biasanya disalah
+[09:26] artikan sebagai mencari tahu siapa sosok
+[09:28] bandarnya. Kadang-kadang orang lebih
+[09:31] sibuk cari tahu kode brokernya atau
+[09:33] orang di balik kode brokernya. Ya
+[09:35] mungkin berguna untuk ketenangan doang
+[09:37] kali ya. Kayak misal kita bilang, "Oh,
+[09:39] kalau brokernya ini si Bapak ini yang
+[09:40] beli, saya mungkin akan lebih tenang
+[09:42] ngikutinnya." Ya, untuk ketenangannya
+[09:44] sebenarnya dapat, tapi tidak efektif
+[09:47] kalau kita cuman tahu tanpa mengetahui
+[09:49] apa yang harus kita lakukan. Ya, kalau
+[09:52] saya perhatiin di luar sana banyak orang
+[09:54] menggunakan benarologi cuma sebatas
+[09:56] broker ini buy, broker itu sell. Nah,
+[09:58] habis itu tebak-tebakan proyeksi harga.
+[10:00] Tapi perilaku pelaku pasarnya tidak
+[10:02] dilihat. Makanya di sini yang paling
+[10:04] penting adalah mengerti pola perilaku
+[10:06] dari pelaku pasarnya. Percuma kode
+[10:08] brokernya muncul, percuma nama orangnya
+[10:10] kelihatan. Kalau kita enggak tahu cara
+[10:12] mengikutinya, sama aja bohong. Sama
+[10:14] kayak kita melihat laporan keuangan, oh
+[10:16] cetak laba. Tapi kalau kita enggak tahu
+[10:18] bagaimana memperilakukan eh
+[10:21] memperlakukan data tersebut untuk
+[10:22] strategi investasi kita, ya kita cuma
+[10:25] sebatas tahu datanya aja. Kayak analis
+[10:27] teknical juga kita analisis teknikal
+[10:29] kita tahu trennya naik. Kalau kita
+[10:31] enggak tahu timing buy-nya
+[10:33] ya kita sebatas mengerti gambarnya aja
+[10:35] gitu kan ya. Dan otomatis ini juga bukan
+[10:38] cuma tentang mencari ketenangan.
+[10:39] Biasanya akan ada omongan oh bandarnya
+[10:41] masih dalam sudah tenang-tenang aja.
+[10:43] Mungkin ada benarnya, tapi kalau kita
+[10:46] cuma berdasarkan data tersebut, kita tuh
+[10:49] menganggap bahwa bandarmologi
+[10:51] menghilangkan segala resiko itu salah
+[10:53] besar. Makanya saya sini menuliskan
+[10:55] bahwa bandarmologi itu bukan tentang
+[10:56] mencari tahu siapa sosok bandarnya
+[10:58] ataupun mencari ketenangannya doang.
+[11:00] Memang setelah kita mengetahui itu
+[11:01] semua, setelah mengerti bandarmologi
+[11:03] kita pasti dapat juga sih kedua ini.
+[11:05] Cuman jangan jadi fokus utama. Yang saya
+[11:07] mau Bapak Ibu ngerti adalah perilaku
+[11:09] dari pelaku pasara. itu yang paling
+[11:11] penting. Karena setelah mengerti data
+[11:13] itu semua, kita mau pakai untuk mempun
+[11:16] strategi. Ya, sebenarnya cara prinsipnya
+[11:18] sama kayak analisis yang lain-lain.
+[11:20] Setelah kita mengerti K analisis
+[11:23] teknikal gitu, kita tahu trennya
+[11:24] bagaimana, kita tahu support
+[11:25] resistance-nya, tugas kita berikutnya
+[11:27] adalah trading plan-nya kan. Nah, itu
+[11:29] sama. Jadi, fungsinya sebenarnya cuma
+[11:31] untuk mengerti pola perilaku dari pelaku
+[11:33] pasarnya aja. Nah, sebenarnya cara
+[11:35] ngitungnya jauh lebih gampang gitu. Nah,
+[11:37] kita lanjut lagi. Nah, bicara tentang
+[11:40] sosok pelaku pasar yang kita sebut
+[11:42] bandar. Kalau dengar bandar biasanya
+[11:45] image-nya perjudian ya. Kalau kita
+[11:46] pikir-pikir orang yang selalu menang dan
+[11:50] mungkin yang paling bisa manipulasi
+[11:52] pasar atau mungkin bayangin meja poker
+[11:54] dan lain-lain gitu. Tapi kalau di saham
+[11:57] sih tidak seak saya tidak sampai
+[11:59] sedetail itu ya. Dan bicara tentang
+[12:01] sosok bandar di pelaku di bandarmologi
+[12:04] itu sebenarnya tentang siapa aja yang
+[12:06] bisa ya yang mempunyai kekuatan dana
+[12:09] yang mampu mendominasi pergerakan harga
+[12:12] saham membentuk supply demand dari
+[12:14] kekuatan dananya. Jadi kalau misalnya
+[12:18] salah satu dari kita punya uang puluhan
+[12:20] atau ratusan miliar, tapi kita cuman
+[12:22] sekedar membeli saham, hajar kanan, over
+[12:25] pindah ke bidang market maker karena
+[12:28] kita mengubah sesuatu dan membentuk
+[12:31] supply demand. Jadi tentang sosok
+[12:33] bandara itu sendiri kan banyak yang
+[12:36] mengartikannya kalau enggak foreign ee
+[12:40] konglok mungkin ya kayak
+[12:41] terakhir-terakhir ini. Tapi kalau kita
+[12:43] pikir-pikir bahkan saham-saham
+[12:45] konglomerat pun enggak selalu digerakkan
+[12:46] sama konglomeratnya sendiri kan. Mereka
+[12:48] bisa aja kelihatan mereka buy pada
+[12:50] tanggal-tanggal sekian tapi habis itu
+[12:52] penguatan harga berikutnya kan bukan
+[12:54] karena mereka. Nah inilah fakta yang
+[12:56] sebenarnya. Jadi, bandar di market itu
+[12:58] sebenarnya adalah pelaku pasar yang
+[13:00] punya kekuatan dana yang mampu
+[13:02] mendominasi pergerakan harga saham. Dia
+[13:05] tugasnya nanti hasil akhirnya dia
+[13:06] membentuk supply demand dan kekuatan
+[13:08] dananya. Dan kita penonton dari atau
+[13:12] penerima data dari aksi mereka yang akan
+[13:15] mulai bermain dengan persepsi dan asumsi
+[13:17] kita untuk menyusun strategi. Wah, ada
+[13:21] bandar masuk nih. Gua mau gimana nih
+[13:23] sahamnya? Ternyata bagus. belinya di
+[13:25] berapa ya kira-kira dan ngukur-ngukurnya
+[13:27] baru mulai dikombinasikan dengan metode
+[13:30] ataupun risenya kita untuk mengetahui
+[13:31] kira-kira like diikutin atau enggak sih
+[13:33] walaupun saham ini mungkin menarik gitu
+[13:35] ya. Jadi inilah tentang sosok bandar itu
+[13:38] sendiri. C ke depannya ee kalau misal
+[13:41] Bapak Ibu ketemu orang yang ngajak bahas
+[13:43] bandarmologi gitu ya kita ingat aja
+[13:46] bahwa sosok bandar itu bisa siapa aja.
+[13:49] Jadi dalam hal ini bisa aja individu
+[13:53] satu orang mungkin bisa institusi lokal
+[13:56] bisa asing lebih bisa lagi fund manager
+[13:59] juga bisa ataupun orang dalam
+[14:00] perusahaan. Seringkiali sih orang dalam
+[14:03] dianggap di kuat ya karena asumsinya
+[14:04] kalau orang dalam beli karena mereka
+[14:07] know something gitu kan. Tapi intinya
+[14:09] sini dananya mampu mendominasi
+[14:12] pergerakan harga saham tersebut ya.
+[14:15] Terus kalau ditanya misalnya dananya
+[14:17] sekuat apa Pak? ya tergantung pada
+[14:21] jumlah dana dibandingkan dengan
+[14:23] likuiditas sahamnya. Semakin enggak
+[14:25] likuid semakin gampang gerakinnya. Orang
+[14:27] biasa yang uangnya mungkin ratusan juta
+[14:29] pun kalau saham yang lotnya tidak banyak
+[14:32] bisa dia gerakin sendiri gitu kan. Itu
+[14:34] kan bicara tentang perbandingan antara
+[14:37] dana dengan likuiditas
+[14:40] ya. Nah, terus kenapa kita mau cari tahu
+[14:43] tentang bandarmologi ini? Karena kita
+[14:44] harus ngerti dulu perannya mereka dan
+[14:46] fungsinya apa. Tadi kan bagian depan
+[14:49] saya ada mention dikit ya, kalau
+[14:50] misalnya semua orang cuma pakai analisis
+[14:52] teknikal, maunya beli di support dan
+[14:54] maunya jual di resistance. Karena kalau
+[14:56] beli support, jual resistance ya baru
+[14:57] cuan gitu kan. Kalau beli di resistance
+[14:59] tahu-tahu koreksi nyangkut gitu ya. Ee
+[15:02] kalau 100% orang pakai cara seperti itu
+[15:05] aja, apa yang mungkin terjadi? Kalau
+[15:08] bayangan saya,
+[15:10] harga saham akan selalu mengalami trend
+[15:12] side twist atau pattern atau ya charge
+[15:15] candlesticknya patternnya doji mulu kali
+[15:17] karena enggak ada yang mau beli di atas
+[15:18] selain dari support. Kita bicaranya
+[15:20] sudah sampai pada titik ekstrem di mana
+[15:22] semua orang hanya mau menggunakan satu
+[15:23] macam metode ya. Nah, di sinilah kita
+[15:26] butuh peran bandar atau market maker
+[15:29] yang bisa mendominasi tadi. Mereka bisa
+[15:31] mengawali dan mengakhiri sebuah tren ya.
+[15:35] Nanti ada yang namanya breakout. atau
+[15:38] naik volumenya spiking,
+[15:41] frekuensinya tinggi di running lewat
+[15:43] terus sahamnya. Itu kerjaan mereka
+[15:45] menciptakan likuiditas. Saham yang
+[15:47] tadinya secara teknikal di grafik ee
+[15:50] volumenya
+[15:52] Bapak, Ibu mungkin lebih kenalnya dengan
+[15:53] volume sisir kali ya. Zaman sekarang
+[15:55] sebutnya volume sisir. Enggak menarik
+[15:56] gitu. Tahu-tahu breakout lagi tinggi
+[15:59] volumenya liquid mendadak gitu ya. Dari
+[16:02] bitnya mungkin tipis-tipis mendadak
+[16:04] ramai ada puluhan ribu ya. Ini kerjaan
+[16:06] mereka semua. mempengaruhi sentimen.
+[16:09] Dalam hal ini misalnya akan lebih
+[16:11] gampang dimengerti kalau saya contohkan
+[16:13] misalnya laporan keuangan. Terkadang
+[16:15] kita berharap kalau atau berasumsi bahwa
+[16:17] kalau misalnya ada satu emiten pas Rapan
+[16:21] keuangan labanya tumbuh besar
+[16:24] image-nya apa? Oh bakal naik harga
+[16:26] sahamnya. Tapi sometimes enggak begitu
+[16:29] ya. Bahkan kalau kita mau contoh yang
+[16:31] lebih fresh lagi,
+[16:34] kemarin rilis MSCI kan brand BRMS masuk
+[16:38] di indeks ini. Itu sentimen sebenarnya
+[16:41] kan sentimen positif tapi kok M turunin
+[16:43] gitu kan BRMS-nya turun ee saya lupa
+[16:47] kalau enggak salah closingnya 955 ya.
+[16:48] Terus padahal sebelumnya kan 10.020
+[16:51] sedangkan brand sempat 10.000 berapa
+[16:53] sekarang 9.000-an kok sentimennya
+[16:56] positif malah terbalik gitu kan ya. ini
+[16:58] kegiat kekerjaan
+[17:00] orang-orang ini ya. Terus meramaikan
+[17:02] pasar tapi juga berpotensi memanipulasi
+[17:05] pasar. Jadi kadang-kadang ada yang
+[17:07] namanya fake bit, bit yang nanti cabut
+[17:09] mendadak ataupun sebaliknya over yang
+[17:12] bersih mendadak padahal enggak dibeli.
+[17:14] Nah, ini juga kerjaan dari mereka. Jadi
+[17:17] plus minusnya di situ ya. Mereka punya
+[17:19] fungsi sebenarnya tanpa ada orang yang
+[17:22] mengawali tren biasanya kita sebagai
+[17:25] investor intelnya takut-takut gitu atau
+[17:27] tidak tertarik dengan saham yang tidak
+[17:29] mengalami penguatan. Mungkin Bapak Ibu
+[17:32] sadar enggak sadar melakukan juga
+[17:34] misalnya kayak saham kalau direkomendasi
+[17:37] tapi tidak langsung naik kayaknya enggak
+[17:39] menarik tapi kalau udah naik baru mau
+[17:41] tahu gitu kan kira-kira masih boleh uber
+[17:43] atau enggak ya itu fungsinya mereka
+[17:46] bikin kita lebih tertarik dengan saham
+[17:48] tersebut.
+[17:50] Tapi kadang-kadang begitu sudah mau
+[17:51] berakhir trennya ya kena juga gitu kan
+[17:54] ya. Namanya juga trading kan. Kalau di
+[17:56] market itu memang ada namanya tren maka
+[17:59] akan ada yang namanya orang yang paling
+[18:02] beruntung beli di beli saham di harga
+[18:04] terendah sebelum naik dan sebaliknya
+[18:06] paling kurang beruntung karena beli
+[18:09] saham jargak tertinggi sebelum turun.
+[18:10] Ya, itu sudah bagian dari situ juga.
+[18:14] Nah, lanjut kita ke esensi dasar.
+[18:19] Jadi kalau misalnya
+[18:22] analisis yang lain kadang-kadang
+[18:24] rumusnya banyak ya enggak enggak
+[18:26] nyenggol sih. Cuma maksud saya
+[18:28] kadang-kadang ada memang ada metode
+[18:30] analisis yang perhitungannya agak lebih
+[18:31] banyak gitu ya. Atau ada juga yang harus
+[18:34] mempertimbangkan faktor ini dan itunya.
+[18:36] Kalau bandarmologi itu sendiri kita
+[18:38] cuman fokus pada mencari saham yang
+[18:40] mengalami akumulasi dan distribusi.
+[18:43] Akumulasi dan distribusi itu yang
+[18:44] mengawali momentum sebenarnya. Jadi kita
+[18:47] enggak pakai
+[18:49] ee indikator ataupun formulasi yang
+[18:51] terlalu banyak untuk faktor pengamannya
+[18:55] dan lain-lain. Kita jaminannya cuma
+[18:56] satu, bahwa ada akumulasi dan distribusi
+[18:58] yang menunjukkan minat pelaku pasar dan
+[19:00] tren jangka pendek yang akan terjadi.
+[19:02] Itu sudah mungkin yang paling aman ya.
+[19:04] Karena ee kalau misalnya kita pikir
+[19:07] saham dengan laporan emiten dengan
+[19:09] laporan yang laporan keuangan yang
+[19:11] mungkin ada bermasalah, berpotensi kena
+[19:13] suspen, tapi pada saat itu harganya naik
+[19:16] ya itu kan karena adanya akumulasi dan
+[19:17] distribusi ya. Selama kita proses itu
+[19:21] masih ada, kita ikuti udah kapan udah
+[19:23] make money kita jual aja sudah cuan kita
+[19:25] lepas aman gitu. Kita enggak usah
+[19:27] pikirin apa namanya jangka panjangnya
+[19:29] lagi kita bisa lupain aja sebenarnya.
+[19:32] Dasarnya seperti itu aja.
+[19:35] Dan tools-nya kita cuma pakai broker
+[19:36] summary. Kalau misalnya mau digabungkan
+[19:39] dengan tchnikal, kita bisa pakai volume
+[19:42] profile ataupun volume harian yang nanti
+[19:44] kita bisa latihan langsung ya. Itu bisa
+[19:47] dipakai juga untuk mengukur kira-kira
+[19:49] akumulasi dan distribusi terjadi di
+[19:51] harga berapa. Itu sangat membantu
+[19:53] sebenarnya. Dan dengan fokus pada hanya
+[19:56] akumulasi dan distribusi itu membuat
+[19:59] kita punya keunggulan. misalnya waktu
+[20:02] untuk analisisnya jauh lebih singkat ya,
+[20:05] pengambilan keputusannya juga jauh lebih
+[20:07] cepat dibandingkan kalau kita mengompare
+[20:10] sana sini dulu ataupun harus cari-cari
+[20:13] berita. Kalau zaman dulu kan ada yang
+[20:14] kayak gitu ya. Ya, berhubung saya 12
+[20:17] tahun di market, saya ingat sekitar 56
+[20:20] tahun yang lalu masih ramai teknik ini.
+[20:22] Jadi, habis pagi-pagi orang rajin cari
+[20:25] berita di aplikasi gitu ya. cari berita
+[20:28] ataupun cari ee rilis dari analis juga
+[20:32] pagi-pagi kan dapat gitu ya market
+[20:34] update gitu terus langsung cari
+[20:37] kombinasiin ee ke berita dari sumber
+[20:39] yang lain terus ee mulai analisis
+[20:42] grafiknya
+[20:43] baru cari yang data-data yang pokoknya
+[20:45] boleh bilang untuk keputusan buy aja
+[20:48] termasuknya panjang gitu. Nah, di bagian
+[20:50] ini dengan menambahkan pada akumulasi
+[20:52] dan distribusi kita membuat akurasi kita
+[20:53] lebih tinggi dan waktu untuk analisis
+[20:56] kita jauh lebih pendek.
+[20:58] Entar tinggal praktik aja biar enggak
+[21:00] bingung. Nah, kenapa itu jadi sesuatu
+[21:03] yang penting? Ya, tentu saja saya
+[21:05] diundang banyak sekuritas untuk membawa
+[21:07] topik ini bukan untuk iseng ya, karena
+[21:09] memang ada fungsinya dan sebenarnya
+[21:11] banyak pembuktiannya.
+[21:12] Saya sendiri punya klien ya sudah kayak
+[21:15] murid juga sih itu banyak saya ajarin
+[21:20] dengan menggunakan akumulasi distribusi
+[21:23] dari ekui R0 juta sekarang sudah
+[21:25] miliaran. Ya, itu benar-benar pakai ini
+[21:27] doang ya. Memang kadang-kadang kita mau
+[21:29] tambahin kayak ada fundamental dan
+[21:33] lain-lain terserah tapi kita mau
+[21:34] didasari ada akumulasinya supaya kita
+[21:36] tahu sahamnya akan bergerak harganya.
+[21:38] Nah, penjelasan di sini benermologi
+[21:41] menjadi missing link dari analisis
+[21:43] teknikal dan fundamental dengan
+[21:46] pengamatan terhadap daya beli atau jual
+[21:47] pelaku pasar. Missching link-nya
+[21:49] maksudnya gimana? Jadi gini, misalnya
+[21:52] kita mau beli satu saham karena
+[21:54] fundamentalnya bagus, itu sudah
+[21:57] keputusannya tepat sebenarnya kan. Cuman
+[21:59] yang jadi masalah adalah kalau kita jadi
+[22:01] satu-satunya yang tahu bagusnya
+[22:04] kebagusan saham tersebut dan kita
+[22:07] satu-satunya yang beli. Memang sih
+[22:08] enggak mungkin satu-satunya tapi sangat
+[22:10] sedikit orang yang ikutan kita untuk
+[22:12] beli sahamnya. Apa yang mungkin terjadi?
+[22:15] Harga sahamnya enggak gerak. muter-muter
+[22:19] aja di area situ. Mungkin cuman misalnya
+[22:21] harga 50 ya antara 50 51 doang. Kalau
+[22:25] kita beli 50 jual 51 ya kalau dalam hal
+[22:27] ini fraksi harga sih tetap tetap jadi
+[22:29] cuan gitu ya. Tapi kalau fraksi harga
+[22:31] yang tinggi-tinggi kan kita habis dengan
+[22:33] VI jual beli doang sebenarnya kan. Nah,
+[22:34] maksud saya kalau kita tidak menambahkan
+[22:38] pengamatan terhadap daya beli jual
+[22:40] pelaku pasar, kita enggak bisa ngelihat
+[22:41] apakah ini saham ini punya potensi
+[22:44] bergerak atau tidak yang ditandai dengan
+[22:46] apa aksi beli jual dari pelaku pasar
+[22:47] yang lain juga. Inilah kenapa saya
+[22:49] bilang ini menjadi missing link. Kita
+[22:51] mau mastiin bahwa kita bukan
+[22:52] satu-satunya yang suka atau tertarik
+[22:54] atau mau beli saham itu aja. Ya, nanti
+[22:56] ujung-ujungnya kayak kita koleksi
+[22:58] perangko
+[23:00] ya atau uang kuno. Di mata orang yang
+[23:02] enggak ngerti nilai perangko dan uang
+[23:04] kuno itu cuma kertas yang usang. Sama
+[23:06] kayak kalau orang bilang lu enggak
+[23:07] ngerti fundamentalnya sih makanya lu
+[23:09] enggak lihat sahamnya bagus. Tapi kan
+[23:10] memang faktanya harus ada yang melihat
+[23:12] saham itu bagus dengan alasan apapun
+[23:14] barulah bisa terbentuk supply and
+[23:16] demand. Inilah pagiannya bandarmologi
+[23:18] yang akan mengisi itu semua. Jadi kita
+[23:21] bisa pastiin atau meningkatkan akurasi
+[23:24] bahwa saham yang kita pilih nih enggak
+[23:26] cuman sebatas bagus di atas kertas atau
+[23:29] di atas grafik. Kita pastiin kalau saya
+[23:33] beli sahamnya akan terjadi penguatan.
+[23:36] Caranya lihat orang lain juga istilahnya
+[23:39] sukses sama-sama, gagalnya sama-sama
+[23:41] bandarmologi ini ya. Tapi di situlah
+[23:44] yang membuat ee timing semua jadi lebih
+[23:47] kebaca daripada kita cuman fokus pada
+[23:49] data doang. Soalnya ini bicara market
+[23:52] behavior ya, Bapak, Ibu ya. Sometimes
+[23:54] kita dikasih data yang bagus kalau minat
+[23:57] belinya enggak ada ya memang enggak akan
+[23:59] pernah beli juga kan. Saya dulu jadi
+[24:01] analis pun juga gitu. Kadang-kadang saya
+[24:03] kasih rekomendasi
+[24:05] nanti ada aja nasabah yang nanyain saham
+[24:08] yang tidak direkomendasikan karena
+[24:10] setelah dicek oh ternyata tertarik
+[24:12] karena memang lagi ramai sahamnya. Jadi
+[24:14] kan ada daya tarik sendiri yang memang
+[24:16] dinilai dari daya beli jual pelaku
+[24:19] pasar. Kalau memang likuiditasnya lagi
+[24:21] tinggi, harganya memang lagi naik atau
+[24:24] ada berita atau sentimen yang sangat
+[24:25] memperlihatkan atau sangat menjanjikan,
+[24:28] itu membuat orang bisa lebih tertarik ke
+[24:31] harga sahamnya. Jadi mungkin saya harus
+[24:33] bilang bahwa penilaian terakhir
+[24:34] seseorang terhadap bagus tidaknya saham
+[24:37] seringki lebih dinilai dari apa? Harga
+[24:40] sahamnya sendiri ya. Naik atau enggak?
+[24:43] Kalau lu bilang bagus dia harusnya naik.
+[24:44] Biasanya ada yang kayak begitu kan. Nah,
+[24:46] inilah bandermologi kita mau pakai untuk
+[24:49] melihat potensi tersebut ya.
+[24:53] Sekarang kita masuk ke bagian kedua.
+[24:55] Jadi dari situ kalau kita simpulkan saya
+[24:58] mau Bapak Ibu ngerti bahwa pentologi itu
+[25:00] pertama bukan cuman soal cari sosoknya
+[25:02] tapi aksinya dia. Jadi dari aksinya tadi
+[25:05] akumulasi dan distribusi itu arahnya nih
+[25:07] saham mau di bawa turun atau mau diajak
+[25:12] naik gitu. Kalau sampai ternyata
+[25:14] mengarah pada penurunan ya kita harus
+[25:17] berhati-hati. Tapi kalau mengarah pada
+[25:20] penguatan jangan dilewatkan gitu kan.
+[25:23] kita memanfaatkan orang lain untuk
+[25:25] membantu kita atau mengkonfirmasi juga
+[25:28] penilaian kita terhadap saham tersebut.
+[25:31] Kita seringki terima sentimen atau sudah
+[25:33] analisis secara mandiri dan
+[25:35] lain-lainnya. Kita mendapatkan
+[25:37] kesimpulan saham yang bagus. Penilaian
+[25:39] terakhir kita pasti mau lihat apa yang
+[25:41] terjadi di lapangan.
+[25:43] Ya, penerapannya. Cara analisis
+[25:45] bandarmologi itu sendiri bagaimana sih?
+[25:47] Well, saya mungkin harus bilang
+[25:48] badanologi itu sendiri bukan sebuah
+[25:50] analisis yang baku ya, karena terlalu
+[25:53] banyak unsur kebebasannya. Tapi
+[25:55] cara-cara ini umumnya dipakai sama
+[25:58] banyak orang. Mungkin Bapak, Ibu juga
+[26:01] pernah melakukannya.
+[26:03] Nomor satu, foreign flow yang paling
+[26:05] populer dari dulu sampai sekarang. Jadi,
+[26:07] kalau ngelihat saham bagus atau enggak,
+[26:10] yang dilihat orang luarnya dulu. Karena
+[26:12] asumsinya orang luar kan duitnya lebih
+[26:14] gede, informasinya lebih kuat gitu kan.
+[26:17] Jadi foreign flow lebih baik dipakai.
+[26:19] Terus ini yang juga metode klasik pada
+[26:22] zaman dulu top five brokers. Tapi ini
+[26:24] masih kepakai Bapak Ibu ya. Ngelihat
+[26:26] dari lima teratas untuk melihat siapa
+[26:28] yang paling kuat daya belinya dan
+[26:32] mendapatkan kesimpulan ini diakumulasi
+[26:34] atau distribusi. Ketiga, ini yang banyak
+[26:37] ditinggalkan orang-orang karena waktu
+[26:39] 2021 kode broker ditutup ya itu kode
+[26:41] brokernya sendiri. Jadi kadang-kadang
+[26:43] ada anggapan bahwa kode broker tertentu
+[26:45] ya itulah bandarnya gitu kan. Tapi kalau
+[26:47] misalnya yang lain bukan ya. Ini adalah
+[26:50] metode yang menurut saya
+[26:54] realability-nya tuh sangat rendah ya.
+[26:57] Karena tidak ada ceritanya kode broker
+[26:59] tertentu hanya berisikan retil. Ada juga
+[27:01] kode broker tertentu yang berisikan
+[27:02] bandar doang tuh enggak ada. Semua orang
+[27:04] bebas untuk punya rekening di mana aja
+[27:07] sebenarnya. Terus yang keempat ini
+[27:09] metode kesukaan saya yaitu broker
+[27:12] konsistensi. Nanti kita akan buka juga
+[27:14] contohnya ya. Jadi ngelihat dari
+[27:16] konsistensi kemunculan broker-broker
+[27:19] tertentu. Kode broker di sini sangat
+[27:22] main karena kita mau ngelihat
+[27:24] konsistensinya dia. Semakin konsisten
+[27:26] biasanya semakin bagus. Itu kayak
+[27:28] filosofinya kita membangun hubungan sama
+[27:30] orang ya. Kalau kita semakin menunjukkan
+[27:32] konsisten responnya akan semakin bagus
+[27:35] biasanya. Terakhir, news and sentimen.
+[27:37] Mungkin ini yang paling banyak dipakai
+[27:39] saat ini ya. Ngelihat ada sentimen apa
+[27:41] terus dicari tahu ini mainan bandar atau
+[27:44] enggak gitu ya. Jadi lima cara ini yang
+[27:47] umumnya paling banyak dipakai. Mungkin
+[27:49] ada lebih daripada ini kayak ada tab
+[27:51] reading dan lain-lain. Tapi itu ee saya
+[27:54] fokusin kelima ini dulu aja. Karena
+[27:56] sebenarnya t reading sendiri kan
+[27:57] harusnya dilakukan dengan alat peraga
+[28:00] video kan ngelihat overdit-nya disusun
+[28:02] di mana. Cuman itu belum disediakan.
+[28:04] Maybe next time ya. Yang penting lima
+[28:06] ini dulu aja dulu kalau sudah tahu ya.
+[28:08] Foreign flow. Jadi fokusnya hanya pada
+[28:10] aksi beli atau jual investor asing.
+[28:14] Penerapannya simpel karena yang
+[28:15] difokuskan adalah asingnya mau akumulasi
+[28:17] atau distribusi. Kan akumulasi itu kan
+[28:19] membeli, distribusi itu menjual. Jadi
+[28:21] penerapannya simpel. Kalau netby kita
+[28:23] ikut beli, kalau net kita ikut jual atau
+[28:25] malah kita hindari. Ya, mungkin sekarang
+[28:28] ada Bapak Ibu yang lagi ngumpulin
+[28:31] midday-nya ya. Kan sekarang kita bisa
+[28:33] lihat midday foreign net by sell-nya ya.
+[28:35] Mungkin ada yang masih nerapin cara ini
+[28:37] kayak tadi sesi 1 net buy-nya siapa sih
+[28:40] gitu kan. Itu dianggapnya oh aman nih
+[28:42] sesi du mungkin gua beli masih ada
+[28:44] kenaikan dikit-dikit atau ini sudah
+[28:46] boleh dibuat midterm gitu. Biasanya
+[28:49] dicarikan 10 teratas karena dianggapnya
+[28:51] semakin besar daya beli asingnya semakin
+[28:54] tinggi minatnya semakin menarik.
+[28:55] Biasanya dianggapnya gitu kan.
+[28:57] Sebaliknya kalau di netsell ikutan kabur
+[29:00] atau kalau netellnya enggak habis-habis
+[29:02] yang mana berarti konsisten juga malah
+[29:04] dihindari gitu. Foreign flow sesederhana
+[29:07] itu sebenarnya ya. Sisanya tinggal
+[29:10] dilihat dari harga sahamnya apakah atau
+[29:13] tingkatan resiko terhadap sahamnya yang
+[29:16] biasanya kita akan nilai masing-masing
+[29:17] sendiri bahwa apakah itu layak diikuti
+[29:20] atau tidak. Tapi dimulai dari sini dulu.
+[29:22] Biasanya sortiran pertamanya dari
+[29:24] foreign dulu. Ada yang pakai cara ini.
+[29:27] Nah, saya ada yang nanya kayak gini ke
+[29:29] saya, "Foreign flow sendiri kalau saya
+[29:31] mau fokus ke foreign flow doang bisa
+[29:33] enggak?" Jawaban saya sebenarnya
+[29:36] bisa. Cuman
+[29:39] jangan sebatas pada net by net sell
+[29:41] doang. Cari tahu harganya berapa. Ya,
+[29:44] jangan sampai kita lihat foreign netby
+[29:48] harga lagi naik 30 40 30% mungkin auto
+[29:52] reject kita sikat. tahu-tahu dia
+[29:54] netby-nya di bawah kan nyangkut gitu ya.
+[29:56] Jadi kalau cuma mau ber apa berfokus
+[29:59] pada satu metode ini mungkin bisa cuman
+[30:02] ditambahin dengan cek harga-harga
+[30:05] transaksinya itu kan bisa dicari semua
+[30:07] sebenarnya kan. Terus top five brokers
+[30:10] ya. Lihat dari lima broker teratas kode
+[30:14] broker di sini tidak usah dilihatin.
+[30:16] Kita lihat dari net volume-nya aja.
+[30:18] Penerapannya simpel kita aduin aja lima
+[30:21] buyer li seller. Kalau di tampilan post
+[30:24] pro itu kan langsung kiri kanan kan,
+[30:25] kiri buyer kanan seller. Yaah.
+[30:28] Sandingkan aja net volume-nya. Kalau
+[30:30] hasilnya positif itu berarti
+[30:31] diakumulasi. Kalau negatif berarti
+[30:33] didistribusi.
+[30:34] Data ini biasanya wors untuk mereka yang
+[30:36] suka scalping ya. Jadi kalau misalnya
+[30:39] sore-sore nih atau misalnya closing
+[30:41] misalnya hari ini, anggaplah besok masih
+[30:43] ada market gitu ya. Anggap Sabtu ada
+[30:44] gitu. Misalnya hari ini kita lihat oh
+[30:46] ternyata top five-nya akumulasi besok
+[30:48] bisa scouting biasanya. Karena yang
+[30:50] akumulasi kan akumulasi distribusi kan
+[30:53] proses yang berputar doang ya Bapak Ibu
+[30:54] ya. Mereka yang sudah akumulasi di harga
+[30:57] bawah akan distribusi di harga atas.
+[30:59] Nanti mereka reakumulasi lagi apabila
+[31:01] memang trennya boleh dilanjutkan. Nah,
+[31:04] jadi kalau cara ini biasanya dipakai
+[31:06] untuk scalping. Dianggapnya bahwa yang
+[31:08] sudah akumulasi akan melakukan
+[31:10] distribusi ketika harga semakin naik.
+[31:12] Ya, soal jualan di berapa bodo amat yang
+[31:14] penting ada potensi naik kita ambil.
+[31:16] Biasanya begitu cara mainnya. T broker
+[31:18] kalau misalnya bisa lihat real time
+[31:20] lebih enak lagi sebenarnya kan per sesi
+[31:22] juga atau per sesi atau per jam juga
+[31:24] kita bisa langsung simpulkan tapi ya itu
+[31:26] enggak tahu kapan mungkin datanya bisa
+[31:28] kebuka lagi juga bisa juga enggak ya
+[31:30] yang penting tahu konsepnya kalau
+[31:31] misalnya Bapak Ibu pakai cara ini juga
+[31:34] pas closing doang sangat bisa sebenarnya
+[31:37] untuk besoknya gitu mak saya bilang
+[31:39] permisalan kalau Sabtu besok ada market
+[31:42] bisa langsung kita cari saham-saham dari
+[31:44] hari ini malah ya bisa aja sih nanti
+[31:46] buat Jumat buat Senin
+[31:47] Lanjut ya. Nah, Papanya kira-kira
+[31:49] seperti ini. Ee ini saya bikin materi
+[31:53] ini pas 31 Oktober ya. Jadi saya pakai
+[31:57] datanya 1 bulan untuk latihan aja gitu.
+[31:59] Kita ambil dari lima nah atas. Hasilnya
+[32:01] kan akumulasi ya. Ini net volume-nya Rp3
+[32:04] juta. Di sini 1,8 juta. Ini R1,2 juta,
+[32:07] 1,4. Tapi di sini kan kita dari yang
+[32:09] paling atas saja sudah kelihatan sekali
+[32:11] adanya akumulasi. Sehingga akhirnya apa
+[32:13] yang terjadi? Kita lihat dari harganya
+[32:15] aja. Top F-nya ini rata-rata harga saham
+[32:18] BBCA yang terbeli itu 8.300.
+[32:21] Harga saham BBCA saat ini
+[32:25] ee saat ini harga saham BBCA-nya
+[32:27] termasuknya berapa? Coba kita iseng
+[32:30] lihat ya. Seat ini 8.600.
+[32:33] Ini berarti
+[32:36] 7 hari dari sejak data 1 bulan itu kita
+[32:39] kumpulin. Itu aja sudah bisa kasih lihat
+[32:41] kan bahwa ada akumulasi, ada potensi
+[32:43] kenaikan. Ya memang dalam hal ini kalau
+[32:45] kita ngomong BBCA dengan fraksi harganya
+[32:47] segitu mungkin enggak asik. Tapi kalau
+[32:49] kita terapkan ke saham second liner
+[32:51] ataupun third liner biasanya naiknya
+[32:53] lebih berasa.
+[32:55] Tapi kenapa saya kasih lihat BCA? Saya
+[32:57] mau Bapak Ibu ngerti juga bahwa
+[32:58] eventologi bisa dipakai atau usambi gap
+[33:00] sebenarnya cuma tinggal kita ngerti cara
+[33:03] pakai datanya atau enggak. Nah, di sini
+[33:05] data F5-nya kelihatan akumulasi.
+[33:07] Kemudian kita cek aja oh ternyata
+[33:09] terjadi kenaikan. Lalu cek average
+[33:11] price-nya kira-kira di berapa. Inilah
+[33:13] yang kita jadi strategi buy-nya gitu.
+[33:15] Jadi enggak sekedar akumulasi doang
+[33:17] terus langsung sikat berapaap pun
+[33:19] harganya beli. Itu sangat salah. Yang
+[33:21] mesti diperhatiin adalah harga berapa
+[33:23] akumulasi terbesar terjadi itu bisa
+[33:25] secara tidak langsung menjadi support
+[33:28] resistance kita juga ya. Lalu kode
+[33:31] broker ya. Ini yang saya bilang tadi
+[33:34] karena sejak perusahaan untuk kode
+[33:36] broker di tahun 2021, metode ini mungkin
+[33:38] kayaknya sudah dianggap kuno sebagian
+[33:40] besar orang ngelupain.
+[33:42] But it's oke. Saya cuma mau pakai ini
+[33:44] untuk jelasin ke Bapak Ibu bahwa pada
+[33:46] zamannya ini dipakai untuk melihat bahwa
+[33:48] kode broker tertentu dianggap sebagai
+[33:50] bandar. Lalu diasumsikan bahwa setiap
+[33:52] kali kode broker itu muncul di saham
+[33:54] apapun orang biasanya berani ngikut.
+[33:57] yang mana itu salah besar karena
+[33:58] faktanya tidak semua kode broker pasti
+[34:01] fix orangnya itu-itu aja ya di sini
+[34:04] kanin securitas kode brokernya GR itu
+[34:07] bisa berisikan kita semua ya jadi enggak
+[34:09] bisa ditembok itu pasti bandor itu pasti
+[34:11] retail enggak ya reliability pada metode
+[34:15] ini sangat rendah walaupun pada momen
+[34:17] tertentu kalau memang
+[34:20] kebetulan broker tersebut lagi ada
+[34:22] project lah kita sebutnya ya lagi memang
+[34:25] rutin untuk muncul-muncul saham-saham
+[34:26] tertentu ya mungkin aja kita bisa
+[34:29] ikutin. Tapi pada masa tertentu momentum
+[34:31] di broker tersebut habis, kita sudah
+[34:32] enggak bisa pakai metode hafalan ini
+[34:34] lagi, enggak work sama sekali. Jadi ee
+[34:37] tingkat reliabilitasnya sangat rendah
+[34:40] walaupun pada masanya ini sangat populer
+[34:43] ya. Lanjut broker consistency. Ini
+[34:46] sedikit spoiler inilah yang saya bahas
+[34:48] di buku bandarmologi technical. Jadi
+[34:50] kita mau cari tahu di balik candlestick
+[34:52] dan pattern-pattern itu semua ada aksi
+[34:55] yang konsisten atau enggak. Karena kalau
+[34:57] misalnya pattern-nya cakep tapi ternyata
+[34:59] distribusi biasanya false break balik
+[35:02] lagi ke dalam pattern-nya. Gagal dong.
+[35:04] Ya kayak gitu kan. Nah, jadi kita
+[35:07] pastiin bahwa sebelum terbentuknya satu
+[35:09] tren baru, sebelum terkonfirmasinya satu
+[35:12] pola, sebelum terkonfirmasi atau
+[35:15] tergagalkannya
+[35:16] satu sentimen, kita mulai sudah ada aksi
+[35:18] yang konsisten atau belum. Dan enggak
+[35:21] sedikit kemungkinan saham-saham yang
+[35:22] mengalami pembelian konsisten itu bisa
+[35:25] naik berkali-kali tanpa pakai sentimet,
+[35:28] enggak sedikit yang berakhir beger, ya.
+[35:30] Jadi ini sebenarnya metode yang menarik
+[35:33] dan idenya sebenarnya dari buyback. Oke,
+[35:36] sini pola ini saya tulis pola ini mudah
+[35:38] ditemukan pada saham yang sedang buyback
+[35:40] karena nanti ketemu aja saham yang ada
+[35:43] terus yang beliin dan enggak bilang 100%
+[35:46] ya, tapi kecenderungannya
+[35:49] di mana ada akumulasi konsisten situ
+[35:50] kenaikan harga. Walaupun biasanya ada
+[35:53] masalah di sini Bapak Ibu yaitu masa
+[35:54] tunggu.
+[35:56] Biasanya kan orang seperti yang saya
+[35:57] bilang tadi, menilai saham itu kan
+[36:00] parameter terakhir adalah pada
+[36:01] pergerakan harga sahamnya. Tuh kan.
+[36:03] Kalau misalnya kita bilang ini ada yang
+[36:05] akub nih, konsisten nih, tapi habis beli
+[36:07] kok enggak naik-naik. Biasanya di situ
+[36:08] kan kita mulai meragukan satu metode ya.
+[36:10] Ini memang minusnya dari metode ini ya.
+[36:12] Penjelasannya sini akumulasi yang
+[36:14] terbaik adalah yang dilakukan secara
+[36:15] rutin. Jadi kita pastiin bahwa memang
+[36:17] ada pelanggan yang bolak-balik terus ke
+[36:19] toko yang sama gitu. Itu menunjukkan
+[36:21] bahwa ada ada something good pada
+[36:23] lapaknya kan. Nah, dalam hal ini kita
+[36:25] berarti sahamnya gitu. Penerapannya
+[36:26] adalah mengikuti pembelian pada saham
+[36:28] yang diakumulasi konsisten dan
+[36:30] menghindari yang didistribusi konsisten.
+[36:32] Ya, kalau sampai terbalik ada distribusi
+[36:34] konsisten ya kita kabur. Ngapain sudah
+[36:36] tahu selesure-nya tinggi kok kita sok
+[36:38] ngelawan gitu kan. Tahu bandarmologi itu
+[36:41] adalah kekuatan dari uang. Kalau uangnya
+[36:44] kuat orang buangin terus sahamnya
+[36:46] berarti kan tekanan ke bawahnya sangat
+[36:49] besar. Kita jangan melawan kalah
+[36:51] biasanya jatuh harganya. Sebaliknya
+[36:54] kalau ada akumulasi yang konsisten
+[36:56] pembelian berkali-kali berulang-ulang
+[36:59] kecenderungan naiknya lebih tinggi ya.
+[37:02] Dan tidak lupa mengakali pola ini mudah
+[37:04] ditemukan pada saham yang sedang
+[37:05] buyback. Jadi kalau Bapak Ibu misalnya
+[37:08] mau pakai metode ini biasanya sokirnya
+[37:10] cari berita yang lagi buyback ya. Ini
+[37:12] saya ada satu contoh saham yang
+[37:13] kebetulan saya sempat ngelewatin sendiri
+[37:15] tahun ini. Ya, ini bukan jadi topik ya.
+[37:18] Saya coba bahan study case aja. Karena
+[37:20] dalam kondisi sekarang pun saya tidak
+[37:22] akan berani rekomendasi. Jujur aja saya
+[37:24] tadi sempat pelajarin kembali saham ini.
+[37:26] Cuman pada area di kotaen ini, ini
+[37:28] adalah momen bergerat saya di tahun ini.
+[37:31] Ini Februari, Maret, April. Habis itu
+[37:33] saham NICL dari 200-an sekian naiknya
+[37:37] sampai 1.000. Ya mungkin ada Bapak Ibu
+[37:39] yang ikutan juga kali ya. Tapi kalau
+[37:42] dicari broker summary-nya
+[37:45] ini saya percepat karena kalau dicek
+[37:47] satu persatu slide-nya kepanjangan hanya
+[37:49] untuk memperlihatkan bahwa ada pembelian
+[37:51] yang sama dari broker P ini doang. Ya,
+[37:53] mungkin Bapak Ibu ada yang tahu juga
+[37:55] kali beritanya karena kan masih kejadian
+[37:56] tahun ini juga. Jadi kalau pembelian
+[37:59] konsisten itu ada kecenderungan naik.
+[38:01] Memang sih enggak selalu seindah ini ya
+[38:03] kayak 2 bulan nunggu langsung beg.
+[38:05] kadang-kadang agak lebih lama. Seperti
+[38:07] yang saya bilang tadi, metode ini
+[38:09] mengandalkan sepenuhnya pada mereka yang
+[38:10] melakukan pembelian atau akumulasi
+[38:12] secara konsisten. Tergantung uangnya
+[38:14] mereka ada berapa banyak. Misalnya gini,
+[38:18] saya pernah tanya juga sih sama peserta
+[38:20] kalau saya bikin webinar tentang ini,
+[38:22] "Nunggunya berapa lama, Pak?" katanya.
+[38:24] Saya bilang, "Terantung." Kalau misalnya
+[38:25] seseorang market maker bisa beli 1 juta
+[38:28] lot, anggap dia tunggal. Dia akan
+[38:29] gerakan gerakin sendirian. Dia sanggup
+[38:31] beli R juta lot, tapi dia mau belinya
+[38:33] cuma 1000 lot per hari.
+[38:35] ya kita hitung aja R juta bagi 1000
+[38:37] berarti kita nunggu 1000 hari kuat
+[38:39] enggak gitu kan itu kan hampir 3 tahun
+[38:41] gitu kan tapi itu memang logikanya untuk
+[38:43] menjelaskan bahwa broker konsistensi
+[38:46] sekalipun ada minus di bagian masa
+[38:48] tunggu gitu kebetulan di sini ada yang
+[38:50] berhasil contohnya bagus sekali nanti
+[38:53] sih kalau mau buka dari buka langsung
+[38:56] dari POSP pro akan lebih gampang ya
+[38:57] jelasinnya ya jadi lanjut selesaiin
+[38:59] materi dulu aja intinya e saham ini di
+[39:02] bulan Februari sampai Maretnya aja tuh
+[39:04] ada akumulasi masih yang konsisten gitu.
+[39:06] Jadi ketika terjadi kenaikan seperti ini
+[39:09] sudah enggak usah bingung lagi sudah ada
+[39:11] yang akumulasi. Mungkin pada waktu itu
+[39:13] dicari berita juga belum ada kali. Nanti
+[39:15] pas naik baru keluar berita-beritanya
+[39:17] kan. Ee ya itu sudah biasa sih memang
+[39:20] kronologinya selalu kan media membahas
+[39:23] sesuatu yang sudah ada gitu. Makanya
+[39:25] jadinya fakta kan karena kalau belum ada
+[39:27] kejadiannya kemungkinan tidak akan
+[39:28] terbahas gitu. Nah, lalu eh news and
+[39:32] sentiment untuk menilai aksi bandar itu
+[39:35] dengan mengikuti berita dan perhatikan
+[39:36] loncakan volume perdagangan harian ya.
+[39:40] Volume pada volume harian dan
+[39:41] penerapannya sini swiking volume. Jadi
+[39:44] volume yang tinggi mendadak misalnya
+[39:46] biasanya volume yang sisir saya sebut
+[39:48] tadi tiba-tiba satu yang panjangnya
+[39:50] bukan main itu kemungkinan awal dari
+[39:51] tren baru. Ini ada contoh yang mungkin
+[39:54] masih bisa diperhatiin sahamnya. Beda
+[39:56] sama yang tadi, NICL saya tidak
+[39:58] sarankan. Tapi kalau ini mungkin Bapak
+[40:00] Ibu masih bisa perhatiin
+[40:02] tentang etanol dan PBR ya.
+[40:07] Banyak yang lebih fokusnya pada etanol
+[40:10] ditampurkan ke BBM takutnya ngerusak
+[40:12] mesin. Tapi kalau di mata trader yang
+[40:14] dicari pasti produsen etanolnya siapa
+[40:17] gitu kan. Salah satu produsen etanol di
+[40:21] Bursa Effect yang listing adalah saham
+[40:23] Moli. Ya, perhatiin beritanya sendiri
+[40:26] kurang lebih di 4 Oktober. Saya nyari
+[40:28] yang paling jauh sih sejauh saya temuin
+[40:30] 4 Oktober. Perhatiin di bulan Oktober
+[40:33] ya. Ini Oktober tanggal 7 apa yang
+[40:35] kemudian terjadi ya. Jadi benar-benar
+[40:39] cuman ngikutin dari sentimennya aja.
+[40:43] Apakah sebelumnya sudah terjadi
+[40:44] akumulasi konsisten? Belum tentu. Dengan
+[40:46] volume tipis-tipis segini kemungkinan
+[40:47] enggak ada. Tapi benar-benar mainin
+[40:48] sentimen doang langsung plek gitu
+[40:50] harganya. Jadi sisanya kita tinggal
+[40:52] ikutin tren aja. Kalau masih aman,
+[40:53] volume masih tinggi itu bisa. Nah, tadi
+[40:56] kalau Bapak Ibu ingat peran bandar
+[40:58] sendiri adalah membangun likuiditas kan
+[41:00] meningkatkan likuiditas, membuat daya
+[41:03] tarik pasar. Ini jawabannya volume
+[41:05] tinggi itu daya tarik terbentuk.
+[41:08] Ya, mungkin Bapak Ibu malah ada salah
+[41:09] satu yang lagi punya saham ini. Saya
+[41:11] juga enggak tahu. Tapi di sini akan
+[41:14] jelas bahwa sebelumnya volume pada saham
+[41:16] Moli ini kayak enggak ada yang mau lihat
+[41:17] sama sekali. Kayak jelek bukan main kan
+[41:20] enggak laku gitu. Bahkan cenderung
+[41:22] patternnya tiap kali naik kayak contoh
+[41:24] di 8 September ini sama tanggal
+[41:27] berikutnya ya naik langsung ekornya di
+[41:30] atasnya panjang sekali. Berarti kan naik
+[41:32] ada yang langsung scalping buang barang
+[41:33] gitu kan. Habis itu sepi lagi. Ini
+[41:36] loncat nge-gap bikin doji sepi lagi.
+[41:39] Begitu ceritanya spiking-nya luar biasa.
+[41:42] Besoknya lanjut ternyata ada hubungannya
+[41:45] dengan sentimen etanol.
+[41:47] Sebenarnya metode ini cukup susah ya
+[41:50] kalau kita harus mikirin ee hubungan
+[41:53] satu berita terhadap emiten itu apa aja.
+[41:55] Ini cuma menunjukkan sebab hubungan
+[41:57] sebab akibatnya aja. Karena kalau kita
+[41:59] mau bilang gimana caranya next time kok
+[42:01] bisa langsung tahu itu Moli ya. Kalau
+[42:02] kita ketik kode sahamnya doang Moli di
+[42:05] Google juga mungkin enggak keluar berita
+[42:06] ini. Tapi ketika kita rajin-rajin baca
+[42:09] berita dan saya yakin masih ada
+[42:10] orang-orang yang sering baca berita gitu
+[42:12] bisa aja kepikiran gitu kan
+[42:13] tengah-tengah dan terjawab gitu oleh
+[42:15] market sendiri bahwa memang ada sentimen
+[42:17] yang disambut. Nah, inilah gerakan
+[42:20] market maker atau kita sebut bandar yang
+[42:22] kemudian membentuk satu tren baru,
+[42:24] meningkatkan daya tarik, membangun
+[42:26] likuiditas, dan juga berpotensi
+[42:28] memanipulasi harga saham. Ya, jadi lima
+[42:31] metode tadi kejawab semua dengan
+[42:33] contoh-contohnya.
+[42:35] Kenapa tadi saya bilang masih saya
+[42:36] perhatiin ya? Saran saya melihat
+[42:39] beritanya juga masih 1 bulan yang lalu,
+[42:41] trennya baru mulai mungkin masih ada
+[42:43] harapan. Nanti mungkin kita bisa study
+[42:45] case aja. Saya tergantung pertanyaan
+[42:48] dari Bapak, Ibu aja sih. Nanti apa yang
+[42:49] ditanyain kita bahas sama-sama.
+[42:52] Nah, sekarang kita di bagian keempat.
+[42:55] Poin penting ya. Jadi saya tadi jelasin
+[42:58] mungkin termasuknya singkat banget. Saya
+[43:00] meringkas memang karena kalau membahas
+[43:03] terlalu jauh juga saya kira perlu enggak
+[43:05] perlu. Saya meyakini pandemiologi pernah
+[43:07] trending pada masanya kan. Jadi mungkin
+[43:09] Bapak Ibu juga ada yang masih
+[43:11] ingat-ingat gitu apa yang saya jelasin
+[43:13] ini. Tapi saya tambahinnya pada lima
+[43:15] metode tadi dengan study case untuk
+[43:18] membuat ee apa yang mungkin Bapak Ibu
+[43:22] sudah lupa cara mainnya seperti apa
+[43:24] gitu. Jadi kelihatan ya. Intinya kita
+[43:26] menggunakan broker summary untuk melihat
+[43:28] timing atau mengatur timing kita harus
+[43:31] buy atau sell. Nah
+[43:34] ee di sini food chain di pasar modal ya.
+[43:37] Saya mau Bapak Ibu ngerti bahwa di pasar
+[43:40] modal kita itu
+[43:42] kenapa bisa orang sebut zero game dan
+[43:46] lain-lain. Sebenarnya tadi saya ada
+[43:47] menyebut ee faktor yang mendekati zero
+[43:51] SAM itu sendiri yaitu adanya orang
+[43:53] terakhir yang beli di harga saham
+[43:55] terendah sebelum naik dan satu orang
+[43:56] yang beli di harga saham tertinggi
+[43:58] sebelum turun.
+[44:00] Nah,
+[44:01] setelah adanya orang terakhir yang beli
+[44:03] saham di harga tertinggi sebelum turun
+[44:05] itu, maka dia yang pasti nyangkut kan
+[44:08] posisinya. Karena habis itu harga saham
+[44:10] bisa turun ataupun tidak, kita anggaplah
+[44:12] habis itu turun ya mereka yang datang
+[44:15] untuk dalam menjadi posisi orang yang
+[44:18] nyangkut itu merekalah yang
+[44:22] membangun tren dan ikut mengakhiri tren
+[44:25] itu juga ya. Jadi sebenarnya di pasar
+[44:29] modal itu dalam perdagangan akan selalu
+[44:31] ada seperti ini. Ada yang kebeli duluan
+[44:33] dan kebeli belakangan. Bayar lama dengan
+[44:36] bayar baru.
+[44:38] Jadi kalau misalnya tanya apakah dengan
+[44:40] belajar badologi saya bisa terhindar
+[44:41] dari nyangkut? Belum tentu. Tergantung
+[44:43] Bapak Ibu seperti strateginya bagaimana.
+[44:46] Mungkin datanya semua saya sudah
+[44:47] jelasin, tapi ujung-ujungnya kan balik
+[44:50] ke bagaimana penerapan strategi
+[44:51] masing-masing. Saya misalnya seperti
+[44:53] tadi saya mundur sedikit ya, saya
+[44:55] jelasin di sini ya. By-nya sudah
+[45:00] kelihatan sebenarnya yang paling benar
+[45:02] kan setelah tahu akumulasi kita
+[45:03] mengikuti harga yang sama dengan pihak
+[45:04] yang melakukan akumulasi dengan asumsi
+[45:07] bahwa kalau dia beli di situ dia enggak
+[45:08] mungkin kasih turun di bawah harga itu
+[45:10] kan. Tapi kalau misalnya Bapak Ibu pikir
+[45:14] misalnya harga AK PBS harganya sekarang
+[45:16] 8.600 tadi ya saya cek ya. Misalnya
+[45:18] Bapak Bapak Ibu pikir masa gua tunggu
+[45:21] turun 8.300 kelamaan beli sekarang aja.
+[45:23] Nah itu kan memungkinkan untuk
+[45:24] terjadinya nyangkut gitu kan karena
+[45:26] membeli jauh ee lumayan jauh di atas
+[45:29] gitu dari harga akumulasi yang terjadi.
+[45:32] Nah itu food chain itu enggak bisa putus
+[45:34] sebenarnya. Harus memang harus ada orang
+[45:36] yang nguber ke atas supaya kita bisa
+[45:39] profit. Sebaliknya kita juga bisa jadi
+[45:41] orang yang nguber ke atas bikin orang
+[45:42] lain profit. Jadi kadang-kadang kita
+[45:44] beli saham untuk hari ini kita
+[45:46] penguatannya baru 1%. Ternyata setelah
+[45:48] buka grafiknya sebelumnya sudah naik 10
+[45:50] 12% kita baru start nol orang lain sudah
+[45:52] profit gitu. Ini enggak akan pernah bisa
+[45:55] putus dan menemologi itu bagian dari
+[45:57] dalamnya khususnya kalau dari bagian
+[45:59] empat diagram ini ya ada empat ya steal
+[46:03] pace, awareness, mania dan blow of pace.
+[46:05] Ini ini diagram sudah lama banget loh
+[46:07] tapi sangat relevan dengan kondisi
+[46:08] market. Benar mogi itu membuat kita
+[46:10] membaca area pace. Ya, saya izin jelasin
+[46:15] ini bagian yang sangat saya ingin Bapak
+[46:17] Ibu ingat ya. Jadi sini valuation itu
+[46:22] harga dan sudah jelas ke kanan adalah
+[46:26] time ya. Garis yang merah ini apa?
+[46:29] Harga. Harga instrumen investasinya
+[46:32] karena kita bicara sini ada smart money,
+[46:34] institutional investor, publik, dan
+[46:36] sisanya enggak ada ceritanya. Tapi ini
+[46:38] berarti bicara tentang investment bukan
+[46:40] tentang harga produk ya. Di fase steal P
+[46:44] saat orang lain enggak mau biasanya
+[46:45] smart money yang masuk.
+[46:48] Kalau saya izin mundur sedikit
+[46:52] ini ya contoh yang diel tadi ya pas
+[46:54] harga 200-an volumenya dikit kan tipis
+[46:56] kan diam-diam ada akumulasi yang
+[46:58] konsisten. Ini smart money-nya nih dia
+[47:00] masuk.
+[47:02] Setelah itu harga saham mulai naik,
+[47:04] dimulailah fase awareness, take off
+[47:07] harganya ya. Biasanya kalau harga saham
+[47:10] sudah mulai naik, ada yang namanya beap
+[47:12] ya. Sekali-sekali bisa ada koreksi dan
+[47:14] lain-lain. Di situ kita ukur pakai
+[47:15] tchnikal dan lain-lainnya. Bisa juga di
+[47:18] fase ini mulai banyak institusional
+[47:20] investor yang masuk karena orang mulai
+[47:21] aware. Perhatikan juga bahwa di fase
+[47:24] awareness itu sebelum ke fase mania di
+[47:26] mana harga saham naiknya gampang sekali
+[47:28] kebaca, di mana publik ramai, di situ
+[47:31] ada media attention. Ini juga yang
+[47:33] menjadi ee diagram ini juga walaupun
+[47:37] dari zaman dulu ini sangat menjelaskan
+[47:39] bagaimana media itu akan selalu datang
+[47:41] belakangan. Jadi setelah stealth itu
+[47:43] tidak ada yang tahu ya kemungkinan sih
+[47:45] enggak ada gitu tapi mungkin satu dua
+[47:47] orang bisa notice bahwa oh smart money
+[47:49] masuk kita ikutan tapi saat itu kan
+[47:51] harga saham tidak menarik ya baru mulai
+[47:53] take off awareness di situ media akan
+[47:55] mulai bahas. That's why kecenderungan
+[47:58] media adalah keterlambatan. Enggak bisa
+[48:00] saya salahin sih namanya juga tunggu ada
+[48:02] kejadian kan tinggal bagaimana kita
+[48:03] manfaatinnya kan. Tapi ketika ada fase
+[48:05] mania di situ ramainya publik. Begitu
+[48:08] sudah fase ini, semua orang pintar
+[48:11] mendadak di market. No offens, semua
+[48:13] orang bisa langsung mengerti bahwa harga
+[48:16] saham bisa terukur dengan ngelihat
+[48:17] candlestick mantul dari MA5 misalnya,
+[48:19] ngelihat dari stocknya ada stokasticknya
+[48:22] ada golden cross atau lihat dari RSI-nya
+[48:25] atau ngelihat dari volumen-ya, support
+[48:27] resistance, all time high dan lain-lain.
+[48:31] Ee di situ public yang banyak main,
+[48:33] antusiasmnya tinggi sekali, grade-nya
+[48:35] main, delusion datang. Apalagi kalau all
+[48:38] time high terus kan kita berpikir bahwa
+[48:40] paradigma baru telah terjadi. Ini pernah
+[48:42] terjadi sekitar 5 tahun yang lalu. Habis
+[48:44] itu mulailah orang ketika koreksi orang
+[48:46] masih denial berpikir bahwa ah koreksi
+[48:48] sehatlah amanlah gitu kan. Tahu-tahu
+[48:52] bullpikira oh iya nih masih naik lagi
+[48:54] dan mulai jatuh fear capitulation dan
+[48:56] lain-lain kembali ke kondisi main yang
+[48:58] nanti pada waktunya akan terputar
+[49:00] kembali pada steal P. Jadi ini bagian
+[49:03] dari food chain di pasar modal ya.
+[49:05] Setelah kenaikannya luar biasa, nanti
+[49:07] balik lagi ada fasenya reakumulasi dan
+[49:10] masa waktu ini tidak akan pernah bisa
+[49:11] terukur. Kadang-kadang bisa seminggu, 2
+[49:15] minggu mungkin ada ada juga yang tahunan
+[49:17] ya. Ko tahun ini kebetulan ada New Blue
+[49:20] chips ya, yang pernah saya bahas juga di
+[49:23] media yang lain itu ee kita bisa lihat
+[49:26] bahwa ada kejatuhan di saham-saham BCAs
+[49:29] yang lama dan muncul saham-saham BAPS
+[49:31] yang baru yang kebetulan dia konglumrat
+[49:32] banyaknya rata-rata ya. itu mereka sudah
+[49:35] mulai memasuki fase mania nih kalau kita
+[49:36] ngomong jujur. Jadi apakah sebentar lagi
+[49:38] akan blow off? Belum tahu. Kita lihat
+[49:40] aja nanti. Nah, tadi saya sudah singgung
+[49:42] 5 tahun yang lalu ini pernah terjadi
+[49:44] Bapak Ibu. Coba coba ingat baik-baik
+[49:47] gambar ini di kepala, di otak karena
+[49:49] sebentar lagi saya akan buka satu gambar
+[49:51] grafik yang mungkin Bapak Ibu akan
+[49:53] langsung bilang kok mirip yaitu
+[49:56] Arto ya. Pada masanya
+[50:00] saham ini hampir enggak ada kejelasannya
+[50:02] kan tiba-tiba naik. Kalau enggak salah
+[50:04] ingat sih, dulu ada berita siapa gitu
+[50:06] masuknya. Habis itu kan kita pandemi,
+[50:09] pandemi orang-orang berpikir era digital
+[50:11] dimulai karena waktu itu juga media
+[50:12] bahasnya teruskan era digital kan. Dan
+[50:14] banyak bank yang transformasi ke digital
+[50:16] juga. Nah, dianggap nih poppornya harga
+[50:19] sahamnya naik. Siapa yang enggak ngiri
+[50:21] ini dari berapa ratus perak gitu kan
+[50:22] sampai 19.000 persis kan ada beap-nya di
+[50:27] area harga berapa nih? kayaknya mungkin
+[50:29] 2000-an ya yang salah isi kursor ini
+[50:30] karena masih mirip-mirip sama sama
+[50:32] closing 2190 mungkin terlihat kayak
+[50:35] banyak trap kayak wah ini berakhir nih
+[50:37] trennya habis itu fase mania dimulai
+[50:39] naik terus di sini orang denial kan
+[50:42] kalau lihat dari sini kan ada fase
+[50:44] denial ada bulltraap di mana bulltrap
+[50:46] adalah jebakan yang seolah-olah
+[50:48] bullish-nya lanjut naik lagi dan blow
+[50:51] off langsung ini bisa dicek semua dengan
+[50:53] akumulasi dan distribusi sebenarnya ya
+[50:56] jadi di balik grafik itu semua kita mau
+[50:57] ngukur
+[50:58] ini masih layak diikutin atau cuman
+[51:00] grafik yang cakep di grafik di layar
+[51:02] doang
+[51:04] ya. Dengan cara gitu kita bisa lebih
+[51:05] aman dan mengikuti harga saham dan
+[51:08] kelayakannya. Karena kadang-kadang
+[51:09] memang ee sebagai trader juga sesama
+[51:13] trader saya bisa ngerti kita mungkin
+[51:15] punya kecenderungan
+[51:17] maunya tiap hari ada aktivitas jual beli
+[51:19] gitu. Nah, kita mesti ukur dari sini
+[51:21] juga supaya memastikan kita jual belinya
+[51:24] enggak sia-sia. Jangan sampai sudah
+[51:26] keluar trading fee, sudah menggebu-gebu,
+[51:29] ikutin hati, berakhirnya cut los.
+[51:32] Pulang-pulang nyesel atau akhir pekan
+[51:33] nyesal gitu kan. Ada aja kejadian kayak
+[51:36] gitu. Nah, kita mau
+[51:38] bikin resiko tersebut lebih kecil dengan
+[51:41] menggunakan bandarmologi. Tapi ini
+[51:43] benar-benar harus diingat ya.
+[51:45] Bandarmologi itu bagian di mana kita
+[51:46] bisa ketemu ST pas magi bottom-bom tu
+[51:48] dapat. tadi kan ada satu contoh kan yang
+[51:51] yang saham NL tadi masih banyak
+[51:53] sebenarnya saham-saham yang lain bisa
+[51:54] jadi contoh dan itu enggak enggak perlu
+[51:56] saya sengaja cariin itu benar-benar bisa
+[51:59] aja muncul dari pertanyaan Bapak Ibu
+[52:00] sendiri ya.
+[52:03] Nah, dari tadi kan saya ceritanya soal
+[52:05] entry terus ya.
+[52:08] Gimana kalau kita harus exit ya? Kalau
+[52:10] misalnya dalam analisis fundamental kita
+[52:12] exitnya pada saat under value jadi over
+[52:14] value. E kalau analisis teknikal ketika
+[52:18] support ditembus atau terbentuk dead
+[52:20] cross. Kalau bandermologi itu karena
+[52:23] dimulai dengan akumulasi ya diakhiri
+[52:25] dengan distribusi. Tapi distribusi itu
+[52:27] sendiri bentuknya kayak gimana aja sih?
+[52:29] Nah, saya Bapak Ibu ingat bahwa
+[52:31] distribusi itu luas sekali bentuk,
+[52:33] banyak sekali bentuknya dan juga kenapa
+[52:35] bandologi dianggap enggak bisa jadi ilmu
+[52:37] yang baku karena adanya unsur kebebasan
+[52:39] di mana kita aja bisa tukar-tukaran
+[52:42] saham dari broker A ke broker B kan ya.
+[52:44] Jadi market maker sebenarnya bisa
+[52:46] melakukan hal yang sama. Mereka bisa
+[52:48] distribusi dari broker yang lain ya.
+[52:51] Yang penting kita tahu bentuk
+[52:52] distribusinya gitu aja. Yang penting
+[52:54] kita tahu bahwa distribusi sedang
+[52:56] terjadi di saat bersamaan. Kalau memang
+[53:00] ee market maker cukup baik ya,
+[53:02] distribusinya konsisten. Bisa juga
+[53:04] dijual di pasar meo juga bisa ya.
+[53:06] Intinya kita harus mengetahui bahwa
+[53:08] distribusi sudah terjadi atau akumulasi
+[53:10] sudah terjadi baru kita pilih sikap yang
+[53:13] harus kita lakukan.
+[53:15] Terus, nah sekarang saya juga mau bicara
+[53:18] jujur-jujuran bahwa bandarmologi
+[53:19] sekalipun punya kekurangan, yaitu tadi
+[53:22] unsur kebebasan ya, distribusi bisa
+[53:24] lakukan kapan aja. Nah, seperti yang
+[53:25] saya bilang tadi, ee akumulasi konsisten
+[53:28] aja bisa bikin kita nunggu lama.
+[53:30] Distribusinya juga bisa kapan aja. Kita
+[53:32] enggak bisa mengatakan bahwa kalau sudah
+[53:35] akumulasi masa i enggak bisa enggak apa
+[53:37] ya enggak bakalan turun. Eh, masa cepat
+[53:40] turun gitu. Enggak juga bebas kapan aja
+[53:43] bisa terjadi. Jual di broker apa aja
+[53:45] juga bisa, jual di harga berapa pun juga
+[53:48] bisa. Jadi kayak biasanya saya ada
+[53:50] pertanyaan gini loh, di range harga
+[53:52] berapa atau sudah persentase kenaikan
+[53:54] berapa yang bikin bandar jualan? Saya
+[53:55] juga enggak tahu jawabannya. Saya bilang
+[53:57] ya kadang-kadang ada yang 10 pers% sudah
+[53:59] distribusi, ada yang sudah ratusan pers
+[54:01] dulu baru distribusi, ada juga yang
+[54:02] ribuan persen baru distribusi. Bebas.
+[54:05] Intinya sih kita setelah mengetahui ada
+[54:07] akumulasi kita ikuti dengan skill-nya
+[54:09] kita. Biasanya sih saya sarankan dengan
+[54:10] teknikal untuk ikutin tren. Dan ketika
+[54:14] mulai terdistribusi dan kita mengetahui
+[54:16] bahwa distribusi yang sedang terjadi mau
+[54:18] itu dengan broker apapun kita sudah
+[54:21] mesti hati-hati. Kita menunggangi mereka
+[54:24] soalnya gitu kan. Kita mengikuti
+[54:25] menggunakan mereka sebagai alasan beli,
+[54:27] kita jadikan mereka sebagai alasan jual
+[54:29] juga. Terus adanya resiko kesalahan
+[54:32] membaca data karena apa? Broker summary
+[54:35] tiap hari ada ya. Mau saham yang enggak
+[54:39] liquid pun pasti ada broker summary-nya.
+[54:42] Kadang-kadang ada broker yang sama
+[54:43] muncul terus ya. Tapi membedakan mana
+[54:47] yang konsisten aja kadang-kadang ada
+[54:49] yang salah gitu. Terus keterlambatan
+[54:52] aksi. Beberapa orang saya temukan
+[54:55] menggunakan metode bandarmologi ini
+[54:58] pengamatannya kelamaan Bapak Ibu. Jadi
+[55:00] ditungguin misalnya oh ini hari ini
+[55:02] akumulasi besok naik masih akumulasi
+[55:04] atau enggak gitu. Terus besoknya naik
+[55:07] lagi masih akumulasi atau enggak
+[55:08] besoknya lagi baru entry itu harga sudah
+[55:10] naik berapa puluh persen dia baru entry
+[55:12] terlambatnya bukan main biasanya sih
+[55:14] saya sarankan cara perbaikannya simpel
+[55:16] aja hari
+[55:18] pertama akumulasi hari kedua akumulasi
+[55:20] lagi udah entry aja kalau misalnya harus
+[55:23] nunggu data sore berarti hari ketiga
+[55:25] sudah boleh entry enggak usah nunggu
+[55:26] kelamaan kita kan cuma mengambil
+[55:28] penguatan harga aja sebenarnya kan terus
+[55:30] bergantung banget pada keberadaan bandar
+[55:33] biasanya orang yang sudah kelamaan pakai
+[55:35] metode ini menganggap bahwa setiap saham
+[55:37] yang kalau enggak ada bandara itu enggak
+[55:39] akan dianggap bagus sama sekali. Ada
+[55:40] tipikal yang kayak begitu. Sedangkan
+[55:43] market itu kadang-kadang akan
+[55:47] mengarahkan kita
+[55:50] untuk
+[55:53] apa adanya mengikuti tren. Kadang-kadang
+[55:55] kita enggak usah terlalu idealis. Kayak
+[55:57] misalnya mundur sedikit ya. Kalau
+[56:00] misalnya kita lagi masuk fase maniap
+[56:02] ini, kita enggak bisa idealis dengan
+[56:04] bilang bahwa ini over value atau
+[56:06] lain-lainnya atau akumulasinya ada di
+[56:08] bawah. Ya memang akumulasinya pasti
+[56:10] sudah lewat gitu kan. Tapi kalau saat
+[56:11] ini trennya lagi naik, pilihan kita
+[56:14] adalah kalau masih memang mau dengan
+[56:15] saham tersebut kita itu menarik, kita
+[56:17] ikuti trennya aja, following the trend
+[56:19] aja. Kadang-kadang ada masanya seperti
+[56:20] itu. Jadi kadang-kadang ada orang yang
+[56:23] akan terlalu bergantung pada keberadaan
+[56:25] dari bandara ini sendiri menganggap
+[56:27] bahwa wah sudah ketinggalan nih harga
+[56:29] akumnya jauh di bawah nih. Masa guauber
+[56:31] sekarang ya mengurangi resiko atau
+[56:34] menghindari resiko yang tidak perlu
+[56:35] diambil mungkin adalah langkah yang
+[56:36] bagus tapi
+[56:40] sometimes terlalu idealis juga bukan
+[56:42] sebuah ide yang bisa disarankan ya. Jadi
+[56:46] ini beapa hal yang mungkin perlu
+[56:47] diperhatiin, enggak mungkin lagi wajib
+[56:49] diperhatiin bahwa pada sewaktu-waktu
+[56:52] bisa terjadi pada Bapak Ibu pada saat
+[56:54] menggunakan satu metode khususnya dalam
+[56:57] hal ini ya saya bahas yau termologi
+[56:59] sendiri ya. Yang paling penting sih
+[57:01] kesalahan baca data. Memang saya pun
+[57:04] mengakui ya bahwa misalnya kita mau cari
+[57:06] data pembelian konsisten sekalipun itu
+[57:10] butuh waktu untuk belajar. Saya sendiri
+[57:12] juga butuh waktu sekitar 2 tahun waktu
+[57:13] saya bisa mengatakan bahwa pembelian
+[57:15] konsisten adalah salah satu cara untuk
+[57:16] membaca adanya akumulasi ya. Karena itu
+[57:20] tugas pribadi setelah ini kan Senin juga
+[57:24] mau latihan nanti masih ada 2 minggu
+[57:26] investment bootcamp lagi ya.
+[57:30] kuasai cara identifikasi fase akumulasi
+[57:33] dan distribusi yang mana akan kita
+[57:34] perdalam habis ini kan kita masih ada
+[57:36] waktu
+[57:37] banyak 55 menit ya dari pertanyaan Bapak
+[57:40] Ibu dan juga tinggal study case aja
+[57:43] terus latihan menyusun trading plan dari
+[57:45] data tersebut kayak tadi saya ajarin
+[57:48] dengan contoh BBCA sudah tahu ada
+[57:49] akumulasi cek harganya lalu buat trading
+[57:52] plannya masih bisa diikuti atau tidak ya
+[57:55] kalau masih memungkinkan untuk diikut
+[57:57] tugasnya adalah mulailah
+[57:59] Coba buy satu lot dulu buat latihan juga
+[58:01] enggak apa-apa. Ini bukan kalau namanya
+[58:04] fase latihan di masa-masa latihan tugas
+[58:06] kita bukan soal mengukur gua cuan berapa
+[58:08] atau los berapa, tapi sensnya dapat atau
+[58:11] enggak. Dari sini juga kita mau pastiin
+[58:15] bahwa Bapak Ibu cocok enggak pakai
+[58:16] metode ini. Kalau misalnya enggak cocok,
+[58:18] lupain belajar yang lain aja enggak
+[58:20] apa-apa gitu. Tapi kalau misalnya cocok
+[58:22] terusin secara disiplin dan rasional.
+[58:25] Rasional itu kombinasi emosi dengan
+[58:27] logika ya. Jangan terlalu mengikuti
+[58:29] emosi, terlalu menggebu-gebu, berpikir
+[58:32] bahwa ada akumulasi besar langsung hajar
+[58:34] kanan. Itu tidak disarankan. Tapi
+[58:36] kombinasikan juga dengan logika mengukur
+[58:39] kelayakan saham tersebut untuk diby atau
+[58:41] tidak. Nah, sekian dari saya.

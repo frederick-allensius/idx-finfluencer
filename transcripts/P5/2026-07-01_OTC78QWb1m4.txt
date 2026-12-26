@@ -1,0 +1,286 @@
+# KALAU PORTO KALIAN LAGI MERAH WAJIB TONTON VIDEO INI!!!
+# https://www.youtube.com/watch?v=OTC78QWb1m4
+# channel: Emir Parengkuan | published: 2026-07-01T10:14:56Z | influencer: Emir Parengkuan
+# transcript: auto (id), retrieved 2026-10-15
+
+[00:00] Selama tahun 2026, IHSG itu dicap
+[00:03] sebagai salah satu worst performing
+[00:06] index di Asia bahkan di dunia. Ketika
+[00:08] negara-negara lain lagi performnya
+[00:10] gila-gilaan, ada yang gainnya sampai 50%
+[00:14] bahkan sampai 100%. Sedangkan IHSG udah
+[00:17] drop 32,68%
+[00:20] yang artinya pada rata-rata seharusnya
+[00:23] portfolio orang-orang yang baru mulai
+[00:26] berinvestasi ataupun trading di awal
+[00:28] tahun dan angkanya itu gede sekali ya
+[00:30] yang baru masuk itu rata-rata harusnya
+[00:33] masih loss sekitar indeksnya juga atau
+[00:35] bahkan lebih parah lagi. Jadi gimana
+[00:38] caranya kita menghadapi loss yang besar?
+[00:41] Yang pertama kita harus tahu bahwa
+[00:43] semakin besar loss yang kita miliki itu
+[00:46] semakin sulit untuk achieve break even
+[00:49] point-nya atau titik di mana kita balik
+[00:52] modal. Untuk nunjukin ini, gua pengen
+[00:54] simulasiin menggunakan data yang udah
+[00:57] gua compile. Oke, di sini gua udah minta
+[00:59] cloud untuk simulasiin portfolio
+[01:01] drawdown dari 5% sampai 100% ya. Dan
+[01:05] yang pertama kali pengen gua highlight
+[01:08] adalah ketika loss kita itu 5%, gain
+[01:11] untuk ke break even point-nya atau beep
+[01:14] itu masih sama rata-rata di sekitar
+[01:17] 5,3%. Jadi perbedaannya cuma 0,3% dan
+[01:20] itu adalah angka yang sangat-sangat
+[01:21] kecil. Even sampai 10% pun itu
+[01:24] perbedaannya cuman 1,1%. Jadi masih
+[01:26] oke-oke aja. Tapi ketika kita udah mulai
+[01:29] menyentuh ranah-ranah ke 30%, sekarang
+[01:32] untuk balik ke BEP-nya membutuhkan
+[01:35] return sebesar 42,9%.
+[01:38] Dan semakin besar angka loss-nya semakin
+[01:41] besar pula gain untuk ke BEP-nya yang
+[01:44] kita butuhin. Bisa kita lihat dari 35
+[01:47] jadi 53. Lalu tiba-tiba setiap kenaikan
+[01:50] 5% ini naiknya enggak 5% juga loh. Di
+[01:53] sini naiknya ada 13%. Di sini
+[01:57] perbedaannya sekitar 15% dan sini hampir
+[02:01] 20% ketika kita sudah mencapai 50%.
+[02:05] Poinnya adalah di market itu adalah game
+[02:07] of survival. Kita enggak cuman trading
+[02:10] untuk jangka waktu 1 tahun, 2 tahun,
+[02:13] tapi kemungkinan besar kita trading
+[02:14] ataupun investasi dengan jangka waktu
+[02:17] yang jauh lebih panjang dari itu. Jadi
+[02:19] mindset kita juga harus diubah. Jangan
+[02:21] berpikir hanya 1 2 3 minggu ke depan.
+[02:25] kita harus berpikir secara longterm dan
+[02:27] gimana caranya kita memperbaiki
+[02:30] portfolio kita dan menjaga modal agar
+[02:32] kita bisa mendapatkan return yang cukup
+[02:34] memuaskan di kemudian hari. Lalu di sini
+[02:37] gua juga udah bikin e simulasi berapa
+[02:40] loss kita dan juga berapa modal awal
+[02:43] kita ya. Dengan contoh kali ini kita
+[02:45] coba loss-nya itu ada di 30% lalu dengan
+[02:49] modal awal sekitar R00 juta. Nah, ketika
+[02:51] kita udah lost Rp100 juta yang artinya
+[02:54] kita lost 30% modal kita tersisa R0
+[02:58] juta. Jadi amount yang harus kita
+[03:01] recover adalah R30 juta. Sesuai dengan
+[03:03] tabel yang tadi untuk membalikkan 30%
+[03:06] itu kita dengan gain 30% aja enggak
+[03:09] cukup. kita harus mencari gain sebesar
+[03:11] 42,9%
+[03:13] dan itu adalah angka yang sangat-sangat
+[03:15] sulit untuk dicapai sebenarnya. Tapi
+[03:18] jangan fokus ke gain 42%-nya.
+[03:22] Justru kita harus berpikir secara long
+[03:25] term lagi-lagi untuk membalikkan gain
+[03:27] sebesar 42,9%
+[03:30] bisa kita cicil-cicil dengan gain yang
+[03:32] cukup kecil bisa compounding juga. Kita
+[03:35] jangan pikirkan 42%-nya, tapi kita
+[03:38] pikirkan berapa yang bisa kita dapatkan
+[03:40] secara konsisten per bulannya ataupun
+[03:44] per tahun. Kita bisa lihat lagi di tabel
+[03:46] ini ya. Dan kita bisa lihat dan kita
+[03:48] bisa lihat lagi di tabel ini ya. Di sini
+[03:50] kita akan set gain per bulan yang
+[03:54] realistik dengan modal tersisa R0 juta
+[03:57] dan target BP-nya di Rp100 juta. Yaitu
+[03:59] modal awal. Kalau kita slide dari gain
+[04:03] per bulannya 1% ya. Awalnya kita bisa BP
+[04:06] dalam 36 bulan, yaitu sekitar 3 tahun.
+[04:10] Dan itu adalah waktu yang cukup lama
+[04:13] hanya untuk balik modal doang. Tapi
+[04:15] lucunya kalau kita naikin 0,5% aja dia
+[04:19] langsung berkurang selama setahun atau
+[04:22] 12 bulan. Sekarang kita bisa bepan,
+[04:25] kalau kita naikin 0,5% lagi sekarang
+[04:29] jadi 19 bulan. Semakin besar gain per
+[04:32] bulannya, semakin kecil waktu yang
+[04:35] dibutuhkan untuk kita balik modal. Tapi
+[04:38] lucunya semakin besar gain per bulan
+[04:41] kita, rate di mana waktunya itu
+[04:44] berkurang akan semakin menurun. Di mana
+[04:47] setiap kenaikan 0,5% sekarang udah
+[04:50] enggak menurunkan waktu untuk BP-nya
+[04:52] secara drastis lagi. Kenapa bisa? Karena
+[04:55] ini adalah yang kita panggil the power
+[04:56] of compounding. Jadi memang kalau kita
+[04:59] bisa mendapatkan return yang besar
+[05:01] setiap bulannya itu hal yang bagus. Tapi
+[05:03] kalau kita goal-nya adalah yang pertama
+[05:06] untuk membalikkan modal untuk
+[05:08] membalikkan modal dulu, jangan terlalu
+[05:10] fokus untuk mencari return yang besar.
+[05:12] Karena dengan return yang besar sudah
+[05:14] pasti kita harus mengambil resiko yang
+[05:17] jauh lebih besar juga. Dan dalam kondisi
+[05:19] IHSG yang trendnya lagi downtrend yang
+[05:22] cukup parah, mengambil resiko yang besar
+[05:25] itu bisa jadi kurang wise. Ketika
+[05:28] marketnya itu lagi menj ketika marketnya
+[05:31] sedang downtrend, strategi kita juga
+[05:34] harus berubah. Kita enggak bisa lagi
+[05:35] agresif seperti di tahun sebelumnya di
+[05:38] 2025 di mana kita beli saham apa juga
+[05:41] biasanya langsung naik-naik terus. Dan
+[05:43] itu perbedaannya sangat drastis. Kenapa
+[05:45] bisa kayak gitu? Karena marketnya
+[05:46] uptrend. Jadi solusinya kalau kita mau
+[05:50] trading khususnya ya, usahakan selalu
+[05:53] trading bersama tren. Yang pertama kita
+[05:55] lihat dulu tren dari indeks kita. Tren
+[05:58] dari IHSG kita sendiri itu udah mencapai
+[06:00] top sejak tanggal 21 Januari. Setelah
+[06:03] itu, setelah itu downtrend cukup parah
+[06:06] sampai sekarang per video ini dibuat
+[06:09] bersender di harga 5.800.
+[06:12] Apakah di market condition seperti ini
+[06:14] kita enggak bisa trading? Bisa juga,
+[06:16] tapi kita hanya bisa memanfaatkan
+[06:18] secondary trend-nya atau
+[06:20] pantulan-pantulan di mana ada beberapa
+[06:23] berita yang positif atau katalis-katalis
+[06:26] yang bisa bikin IHSG-nya sedikit rebound
+[06:28] mungkin ataupun technical rebound. Tapi
+[06:31] biasanya rebound-rebound seperti ini
+[06:33] juga enggak akan lama. Jadi cenderungnya
+[06:36] semua orang juga akan berpikir yang sama
+[06:38] dan take profit jauh lebih cepat. Jadi
+[06:41] untuk yang style-nya swing trading kayak
+[06:43] gua sendiri sangat-sangat gak disarankan
+[06:46] untuk hold barang terlalu lama dan
+[06:48] trading style-nya cenderung lebih cepat
+[06:51] tapi tanpa menebak bottom. Jadi gimana
+[06:54] caranya kita bisa nentuin entry kalau
+[06:56] misalnya enggak nebak-nebak bottom? kita
+[06:58] menggunakan time frame yang lebih kecil
+[07:01] untuk melihat ketika indeksnya sendiri
+[07:04] itu udah mulai membuat support baru dan
+[07:08] mulai kelihatan breakout dari secondary
+[07:11] trendnya. Contohnya kita bisa geser ke
+[07:13] time frame 15 menit. Ketika kita buka
+[07:16] time frame 15 menit sekarang IHSG jauh
+[07:19] lebih banyak secondary trend-nya.
+[07:21] Contohnya setelah IHSG gap down. Di sini
+[07:25] IHSG kelihatan sekali ada area of
+[07:27] value-nya di mana ada support yang
+[07:29] sangat kuat di mana IHSG-nya ketika
+[07:32] IHSG-nya menyentuh level-level tersebut
+[07:35] akan selalu mantul. Bisa kita lihat di
+[07:37] sini area of value-nya adalah di sekitar
+[07:40] 7.900
+[07:42] sampai 7.800. Ketika kita udah identify
+[07:46] bahwa IHSG-nya itu memiliki support yang
+[07:48] cukup kuat, kita tunggu konfirmasi
+[07:51] lanjutannya. Di sini IHSG membuat
+[07:53] dynamic resistance. Lalu ketika dia
+[07:56] break out yaitu di titik ini barulah
+[07:59] kita mencari opportunity di market. Kita
+[08:02] harus selalu rajin screening saham-saham
+[08:04] yang sangat-sangat menarik. Ketika
+[08:06] market sudah mengkonfirmasi bahwa ada
+[08:08] flow, ada aliran dana yang masuk, mau
+[08:11] itu dari domestik maupun itu asing,
+[08:13] barulah kita bisa trading di saham-saham
+[08:16] yang udah kita pantau. Lalu, gimana
+[08:19] caranya kita menentukan exit-nya? Kita
+[08:21] menentukan exit-nya ketika secondary
+[08:23] trendnya itu udah mulai putus. Di sini
+[08:26] dia masih konsisten membuat higher low,
+[08:29] higher low lagi, higher low lagi. Tapi
+[08:31] ketika IHSG-nya udah mulai patah dari
+[08:35] secondary trend-nya yaitu di sini, di
+[08:38] sinilah kita mulai mencari area-area
+[08:41] untuk take profit. Bahkan kalau kita
+[08:44] lihat IHASG-nya di sini udah mulai
+[08:47] membuat lower high untuk pertama
+[08:49] kalinya. Di sini kita juga udah bisa
+[08:52] mengurangi posisi dan sisanya baru kita
+[08:55] habiskan ketika secondary trend-nya
+[08:57] mulai patah. Dan hal ini bisa kita ulang
+[09:00] berkali-kali menggunakan IHSG sebagai
+[09:03] konfirmasi untuk entry dan juga exit.
+[09:07] Contohnya di sini IHSG ada membuat
+[09:10] double bottom tapi belum secara
+[09:12] struktural menarik karena belum ada
+[09:15] breakout dari previous high-nya. Jadi
+[09:18] kita skip dulu. Di sini dia masih
+[09:20] membuat lower high. Di sini dia masih
+[09:22] membuat lower low. Lalu di sini lower
+[09:24] low lagi. Ketika dia udah membuat double
+[09:27] bottom yang gede di sini ketika dia udah
+[09:30] membuat lower high untuk pertama kalinya
+[09:32] di sini sangat disarankan untuk tidak
+[09:35] menebak juga ya dan buy on support.
+[09:38] Justru yang kita butuhkan sebagai trader
+[09:40] adalah momentum. Ketika IHSG-nya
+[09:43] momentum, dia akhirnya break out setelah
+[09:46] membuat higher low, yaitu di candle ini.
+[09:49] Ini adalah momen di mana kita bisa
+[09:51] trading lagi. Namun, kelihatan besoknya
+[09:54] langsung enggak kuat lagi. Jadi, seperti
+[09:57] yang udah gua bilang, harus main dengan
+[10:00] time frame yang cukup singkat. Balik
+[10:02] lagi ke simulasi BP dan juga
+[10:05] compounding. Tadi gua sempat bilang
+[10:07] bahwa dengan gain per bulan semakin
+[10:09] besar, BP-nya, tingkat kecepatan untuk
+[10:13] BP akan semakin berkurang. Itu hal yang
+[10:15] wajar karena yang namanya compounding
+[10:18] itu butuh waktu yang cukup lama. Jadi
+[10:21] compounding akan dirasakan di kemudian
+[10:23] hari ketika sudah mencapai 1 2 3 4 5
+[10:26] tahun kemudian. Jadi kalau misalnya nih
+[10:28] kita bisa mendapatkan gain 10% per bulan
+[10:31] gitu ya, kita BP-nya dengan loss 30%
+[10:34] yang tadi kita BP dalam 4 bulan tapi
+[10:38] compounding-nya itu baru berasa banget
+[10:40] ketika tiga sekitar 3 tahun kemudian
+[10:43] gitu ya, setelah bulan ke-36 dengan
+[10:46] return 10% per bulan aja portfolio kita
+[10:49] ini udah mencapai 2 miliar dan
+[10:52] bulan-bulan seterusnya portfolio kita
+[10:54] itu bergeraknya secara eksponensial
+[10:58] dengan catatan bahwa kita bisa generate
+[11:00] 10% secara konsisten. Dalam dunia
+[11:03] trading, konsisten itu adalah hal yang
+[11:05] sangat-sangat sulit. Jadi, kalau kita
+[11:07] mau konsisten lagi-lagi tren sangat
+[11:10] penting. Ketika IHSG-nya lagi downtrend,
+[11:13] kurangi porsi atau bahkan jangan trading
+[11:15] sama sekali. Kalau IHSG-nya lagi bullish
+[11:19] seperti 2025, boleh lebih agresif, boleh
+[11:23] hold saham lebih lama lagi. Risk
+[11:25] tolerance-nya boleh digedein juga, tapi
+[11:28] dengan kondisi seperti sekarang, kita
+[11:30] harus lebih risk averse goal-nya adalah
+[11:32] capital preservation, bukan return
+[11:35] maximization. Jadi kalau portfolio
+[11:37] kalian minus di tahun ini, itu adalah
+[11:39] hal yang sangat-sangat wajar. Gua
+[11:41] sendiri pun juga masih minus, bahkan
+[11:43] lebih besar daripada minus indeksnya.
+[11:45] Tapi yang perlu dicatat adalah jangan
+[11:47] terlalu fokus terhadap minusnya. Kita
+[11:50] harus ubah berpikir kita untuk melihat
+[11:53] yang lebih penting adalah kapital kita
+[11:55] sisa berapa. Dan apakah dengan capital
+[11:58] yang tersisa kita bisa fight back, kita
+[12:00] bisa live another day untuk perang lagi
+[12:03] di market. Kita juga harus wise untuk
+[12:06] memilih hari-hari di mana kita perang,
+[12:08] di mana kita istirahat. Kalau kita
+[12:10] perang setiap harinya, tenaga kita akan
+[12:13] habis duluan. Jadi simpan tenaga kalian,
+[12:17] tunggu sampai momennya ada, momentumnya
+[12:20] ada, money flow, dan foreign flow juga
+[12:22] balik lagi ke indeks kita. Barulah kita
+[12:24] kerahkan seluruh tenaga kita untuk
+[12:27] menangkap momentum tersebut. Semoga kita
+[12:29] semua selamat di 2026 NCU ketika
+[12:33] marketnya balik ke bullish lagi.

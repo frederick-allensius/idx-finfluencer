@@ -1,0 +1,50 @@
+{
+ "n": 63813,
+ "core": 12947,
+ "core_share": 0.2028896933226772,
+ "centroid_sim_within_group": 0.7240391373634338,
+ "centroid_sim_between_group": 0.5760090351104736,
+ "cos_own_core_mean": 0.7237537503242493,
+ "cos_own_reassigned_mean": 0.6854184865951538,
+ "margin_core_mean": 0.1064821183681488,
+ "margin_reassigned_mean": 0.03913123160600662,
+ "fit_by_quintile": [
+  0.516,
+  0.604,
+  0.639,
+  0.695,
+  0.774
+ ],
+ "quintile_cos_range": [
+  [
+   0.211,
+   0.626
+  ],
+  [
+   0.626,
+   0.677
+  ],
+  [
+   0.677,
+   0.715
+  ],
+  [
+   0.715,
+   0.753
+  ],
+  [
+   0.753,
+   0.888
+  ]
+ ],
+ "spearman_cos_fit_reassigned": 0.18782632851213624,
+ "eff_inf_median": 2.5242909156581934,
+ "topics_eff_inf_below_3": 16,
+ "topics_top_share_over_half": 16,
+ "words_core_mean": 135.65142504054992,
+ "words_reassigned_mean": 137.03906342153894,
+ "words_core_median": 138.0,
+ "words_reassigned_median": 139.0,
+ "silhouette_core_cosine": 0.1150498017668724,
+ "silhouette_reassigned_cosine": 0.02530098147690296
+}

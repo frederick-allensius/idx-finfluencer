@@ -1,0 +1,1232 @@
+# KO MICHAEL YEOH BAHAS MSCI (22/06/26)
+# https://www.youtube.com/watch?v=tq_8J1hsWOw
+# channel: Zeplin Nanda Pratama | published: 2026-06-22T13:53:56Z | influencer: Michael Yeoh
+# transcript: auto (id), retrieved 2026-10-19
+
+[01:11] Halo, malam.
+[01:15] Saya freeze dulu ya.
+[01:17] [tertawa]
+[01:18] Komen-komen juga harus di freeze.
+[01:20] Karena kalau tidak entar terlalu ramai.
+[01:24] Eee, saya turn off komen dulu.
+[01:33] Wait for a second.
+[01:35] Kok enggak bisa ya?
+[01:38] Oke.
+[01:40] Ah, so eee
+[01:42] Honestly, eee gimana?
+[01:45] Nanti saya open dulu deh, gimana kabar
+[01:47] kalian?
+[01:48] Eee
+[01:50] pada going well enggak sama market?
+[01:53] Honestly, kalau saya ngelihat market
+[01:56] memang
+[01:57] eee it's not easy, agak painful.
+[02:00] Emm, tapi syukurnya porto saya justru
+[02:04] kalau total ya, mungkin hilang 20%. Do
+[02:07] 19 18 19% lah, total dari semua porto.
+[02:12] Ada satu akun yang minus 50, tapi kalau
+[02:14] dibanding total 18, enggak tahu ini
+[02:16] minus 18% lah. Tapi tahun lalu kan
+[02:18] berlipat banget.
+[02:23] Dan pelajaran yang saya dapat adalah
+[02:25] di market begini ya.
+[02:27] [mendengus]
+[02:27] Eee, kita tuh benar-benar enggak bisa
+[02:30] tahu kalau badai datang bisa tiba-tiba
+[02:33] dan kekuatannya tuh benar-benar out of
+[02:36] nowhere dan benar-benar kita enggak bisa
+[02:38] kita calculate. Pertama ya.
+[02:42] Eee.
+[02:47] Wait and see full cash 50% enggak sih,
+[02:50] saya hilang 18% lah.
+[02:53] Masih berjuang survive, saya minus 50%.
+[02:55] Menurut saya kalau minus 50% masih
+[02:57] sebenarnya itu rata-rata ya,
+[03:00] break even kurang lebih.
+[03:02] Malam malam malam semua. Kenapa enggak
+[03:05] live di grup ya, sekali-kali di umum
+[03:06] lah.
+[03:09] Apa mulai pemulihan market? Eee, yang
+[03:12] counter market kita saya meyakini itu
+[03:13] BPJS,
+[03:15] Taspen,
+[03:17] dana pensiun dan BUMN-BUMN himbara.
+[03:20] [mendengus]
+[03:22] Halo Medan.
+[03:24] Horas. Apakah benar akan ke 4.500? Kita
+[03:27] coba belajar ya, kita coba lihat ya
+[03:28] nanti ya bareng ya.
+[03:31] [mendengus]
+[03:32] Eee, saya sih jujur lebih enggak pengen
+[03:34] ngelihat angka IHSG berapa, saya lebih
+[03:38] prefer seneng untuk kita lihat outflow
+[03:40] yang mungkin terjadi itu di berapa. Nah,
+[03:43] gitu.
+[03:44] Karena kalau kita saat ini ngetracking
+[03:46] angka IHSG,
+[03:48] kita juga perlu tahu total outflow yang
+[03:50] bakal keluar berapa? Itu penting.
+[03:56] Gimana kalau bubble AI pecah di Amerika?
+[03:58] Ini yang saya tunggu, nanti akan saya
+[03:59] bahas.
+[04:02] Halo Kak Dian Medan. Iya, kurang lebih
+[04:05] menurut saya
+[04:06] average
+[04:07] investor di Indonesia loss-nya tuh
+[04:09] kurang lebih setengahnya.
+[04:11] Wajar menurut saya.
+[04:14] Nah, kenapa sampai saat ini masih
+[04:16] outflow asing?
+[04:17] Bulan Juli real longsor.
+[04:22] Eh.
+[04:27] Yes, bond 10 years naik di atas 7% itu
+[04:30] not good indikator.
+[04:32] IPO sikat semua enggak bisa, kan ada
+[04:34] yang ini juga.
+[04:36] Ada yang bentrok.
+[04:38] Halo, saya Pontianak. Sama, saya juga di
+[04:39] Pontianak.
+[04:41] Takut kejadiankah 4.500? Kejadian enggak
+[04:43] kejadian kan yang penting
+[04:46] kalian jangan biarkan porto kalian loss
+[04:48] lebih dalam lagi, itu saja.
+[04:50] Nah, terlatih patah hati di saham.
+[04:53] Siap.
+[04:55] Q3 rebound, saya cukup meyakini
+[04:58] Q3 rebound. Oke.
+[05:00] Saya turn off komen dan saya mulai. Oke,
+[05:03] first of all, eh kita track back.
+[05:06] Ini tulisan dari Almer Set, seorang CFA.
+[05:12] Eh, source-nya tuh di X saya ambil ya,
+[05:14] karena kebetulan ada yang share saya.
+[05:16] Jadi, ini back test terhadap Covid
+[05:19] dengan
+[05:21] foreign net flow.
+[05:24] Jadi, di saat IHSG plus 3
+[05:29] selama 3 bulan IHSG plus 19% di era 2008
+[05:35] foreign flow itu plus 6 T triliun.
+[05:38] Di taper tantrum 2013, ini ketika USD
+[05:41] balik ke Amerika
+[05:43] plus 7% itu IHSG masih
+[05:47] net outflow minus 6T.
+[05:49] Ketika China koreksi
+[05:55] crash di China di 2015
+[05:58] IHSG plus 11% foreign outflow minus 9
+[06:02] triliun.
+[06:03] Covid ketika 3 bulan IHSG plus 26%
+[06:07] foreign flow
+[06:08] itu outflow juga 5 triliun. Jadi kita
+[06:11] bisa lihat dari 4 crash ke belakang yang
+[06:13] hanya net foreign flow itu hanya di
+[06:15] 2008.
+[06:17] Oke, kemudian ketika dilanjutkan selama
+[06:20] 1 tahun
+[06:21] ternyata di Covid juga masih net foreign
+[06:24] outflow
+[06:25] sebesar 27 triliun. Oke.
+[06:29] Nah, ke eh jadi besok
+[06:33] akan ada pengumuman oleh MSCI
+[06:36] mengenai klasifikasi status dan ini
+[06:38] merupakan salah satu nasib Indonesia di
+[06:42] tahun ini.
+[06:44] Di sori di besok di besok mungkin
+[06:46] berarti karena dia 23 subuh berarti 23
+[06:50] subuh waktu di waktu kita ya.
+[06:52] Berarti
+[06:54] ya besok. Makanya eh berarti sori
+[06:57] Selasa. Ya berarti Rabu ya. Rabu pagi
+[06:59] kita bakal udah tahu
+[07:01] apakah Indonesia masih di emerging
+[07:03] market atau masuk ke dalam frontier.
+[07:06] Ada hal yang menarik di mana pada
+[07:08] tanggal 18 kemarin ya pada hari Jumat
+[07:11] itu kan MSCI mengeluarkan
+[07:13] eh
+[07:15] beberapa update. Salah satunya Indonesia
+[07:18] itu dikatakan sebenarnya dari semua
+[07:20] checklist semua persyaratan yang
+[07:22] diperlukan MSCI Indonesia itu sudah
+[07:24] good. Dia hanya kurang masalah bahasa
+[07:26] dan transparansi.
+[07:28] Alias informasi yang ternyata kita dapat
+[07:30] minus itu ternyata karena bahasa doang.
+[07:33] Bahkan sampai Pak Jeffry Hendrik ketua
+[07:35] Bursa Efek aja bilang ini MSCI ini
+[07:38] agak aneh. Masa hanya karena tidak ada
+[07:40] bahasa Inggris seperti itu. Semen,
+[07:43] padahal sebenarnya ada juga kalau dicari
+[07:45] lebih dalam. Tapi whatever sih itu
+[07:46] bukan, bukan poin utama. Jadi pada
+[07:49] tanggal 18 menurut saya memang ada yang
+[07:52] sedikit unik, di mana Bulgaria
+[07:56] itu merupakan negara kecil
+[07:58] yang posisinya dari front,
+[08:01] dari fronti, sorry, dari
+[08:05] stand alone market mau masuk ke frontier
+[08:07] atau frontier ke emerging market saya
+[08:08] lupa. Tapi intinya dia mau upgrade
+[08:10] kelas.
+[08:11] Karena
+[08:12] stock market-nya ekonomi, stock
+[08:14] market-nya itu lik, likuiditasnya,
+[08:16] size-nya itu sudah mulai naik, oke.
+[08:19] So,
+[08:20] ketika Bulgaria
+[08:21] naik kelas,
+[08:23] dia masuk ke dalam review
+[08:25] country-nya. Jadi sebelum suatu negara
+[08:28] naik kelas, dia bakal masuk ke dalam
+[08:30] papan kayak istilahnya watch list atau
+[08:32] papan, papan review atau ujian. Nah,
+[08:35] tahun ini yang masuk ujian itu hanya
+[08:37] Bulgaria.
+[08:38] Bahkan Korea tidak masuk.
+[08:41] Karena Korea itu berpotensi masuk ke
+[08:42] negara berkembang. Kemudian Vietnam juga
+[08:45] enggak masuk yang digadang-gadang masuk
+[08:47] ke dalam emerging market. Jadi Vietnam
+[08:49] itu kemungkinan hanya FTSE yang masuk.
+[08:51] MSCI sendiri mengatakan bahwa Vietnam
+[08:53] itu terlalu banyak free float yang
+[08:54] tipis.
+[08:57] Catat ya.
+[08:59] MSCI tidak pernah membahas bahwa GDP
+[09:02] Vietnam itu 7%, ekonominya baik,
+[09:06] eh iklim investasinya bagus,
+[09:08] currency-nya kuat.
+[09:10] Sekali lagi, hampir tidak pernah saya
+[09:12] melihat MSCI itu membahas fundamental.
+[09:16] Banyak sekali ya, saya sengaja 3 bulan
+[09:18] ini tuh diam.
+[09:21] Saya [mendengus] akan diam gitu, karena
+[09:22] saya melihat postingan, saya baca tuh di
+[09:25] X, di Threads, kemudian di
+[09:26] komunitas-komunitas.
+[09:28] Semua tuh banyak salah kaprah yang
+[09:29] mengatakan bahwa
+[09:31] eh Indonesia ini dihukum karena MPG.
+[09:33] Indonesia ini dihukum karena ini, karena
+[09:35] itu, tidak.
+[09:37] Jika ini berkaitan dengan indeks
+[09:38] terutama MSCI dan FTSE, ini hanya ini
+[09:41] purely berkaitan dengan teknis
+[09:45] yang ada dalam aturan bursa. Jadi tidak
+[09:48] ada hubungannya dengan ekonomi.
+[09:53] DM yang masuk ke saya banyak sekali yang
+[09:55] mengatakan ini katanya ada rumor yang
+[09:57] mengatakan Indonesia itu bakal masuk ke
+[09:59] stand alone market. Stand alone itu jauh
+[10:01] di bawah
+[10:03] emerging market. Dia satu step di bawah
+[10:06] frontier market. Jadi benar-benar tidak
+[10:08] ada inflow dan outflow. Ibaratnya asing
+[10:10] itu enggak akan melirik lah. Indeks
+[10:12] tidak akan melirik eh
+[10:14] stand alone market.
+[10:16] Source-nya dari mana?
+[10:18] Trust me, bro. Gitu.
+[10:20] Jadi enggak ada. Selalu enggak ada
+[10:21] source yang seperti itu.
+[10:23] Kemudian alasan MSCI mengeluarkan
+[10:25] Indonesia apa? Masuk ke stand alone.
+[10:28] Dari situ saya lihat diskusinya. Yang
+[10:31] post itu dia bilang ini karena GDP,
+[10:33] karena currency, karena size-nya
+[10:36] mengecil. Nah, ini contoh
+[10:39] misinformation.
+[10:41] Saya enggak salahin orangnya ya. Tapi
+[10:45] menurut saya ini misinformation karena
+[10:47] indeks itu tidak dipelajari lebih dalam.
+[10:49] Pertama, saya ambil contoh.
+[10:52] Turki
+[10:53] itu pernah
+[10:57] eh ketika Covid Turki itu ekonominya
+[10:59] jatuh dan tidak pulih. Indonesia pulih.
+[11:03] Turki waiting di di MSCI emerging market
+[11:07] dia pernah nyentuh 0,2%. Saat ini IHSG
+[11:10] berada di angka kurang lebih 0,5 0,4.
+[11:13] Ah, 0,5 lah kita anggap ya.
+[11:17] Ada yang bilang begini, ini karena eh
+[11:19] Indonesia itu sudah di bawah
+[11:22] 1% kayak 0,5 nanti bakal dikeluarkan
+[11:24] sama MSCI dari emerging market masuk ke
+[11:27] frontier sekalian karena terlalu kecil.
+[11:29] Salah, Pak Bos. 13 apa 12 negara ASEAN
+[11:34] eh negara emerging market itu
+[11:36] waiting-nya di bawah 0,5 atau 0,5.
+[11:39] Kita ambil contoh kayak Tunisia
+[11:42] eh
+[11:45] ya Turki
+[11:48] ada beberapa kam beberapa negara ASEAN
+[11:52] yang
+[11:53] dia berada dalam klasifikasi negara
+[11:55] emerging market
+[11:57] tapi waiting-nya hanya 0,5 0,6.
+[12:00] Kita yang biasa melihat kayak Taiwan 21%
+[12:03] India belasan persen
+[12:06] melihat gap yang jauh seperti itu kayak
+[12:08] seolah-olah MSCI itu jadi subjektif
+[12:10] tidak jawabannya tidak sama sekali.
+[12:14] Lalu alasan suatu negara
+[12:16] bisa lalu saya ambil contoh lagi Turki
+[12:19] saat itu dari 0,4 turun ke 0,2 karena
+[12:22] banyak saham yang keluar
+[12:25] kemudian naik lagi ke 0,3 Lira saat itu
+[12:28] mata uang Turki
+[12:29] plus 600% itu mirip Indonesia di tahun
+[12:32] 98. Indonesia di tahun 98
+[12:36] dolar itu 1.700 jadi 17.000 naik 1.000%
+[12:39] atau 900%an.
+[12:41] Nah Lira di Tur Turki di Lira Turki di
+[12:43] Liranya itu di Covid kurang lebih
+[12:45] seperti itu.
+[12:47] Jadi Indonesia amat-amat jauh sekali
+[12:49] dari hal seperti itu.
+[12:50] Kita rupiah melemah mungkin 11% ya
+[12:54] sekarang mungkin sudah sisa 9%.
+[12:56] Salah satu yang terlemah dibanding
+[12:58] negara ASEAN lain tapi negara ASEAN lain
+[13:01] itu juga angkanya mirip-mirip kok
+[13:02] melemah terhadap dolar ada yang 5% ada
+[13:04] yang 6% ada yang 7%
+[13:07] jadi kalau ada yang bilang kita kayak 98
+[13:09] dolar sudah mulai naik itu jauh sekali
+[13:10] memang angkanya dolarnya sama
+[13:13] sama-sama 17.000 ya tapi pelemahannya
+[13:16] itu berbeda karena kan ada inflasi
+[13:18] inflasikan.
+[13:20] So
+[13:20] buat yang mengerti soal itu lebih dalam
+[13:24] saya saya agak malas bicara itu karena
+[13:26] itu jauh konteks, jauh panggang dari api
+[13:28] lah menurut saya.
+[13:29] Nah, sementara untuk negara yang keluar
+[13:33] dari emerging market ke stand alone
+[13:35] dalam 15 tahun terakhir,
+[13:38] salah satunya adalah Argentina. Kalian
+[13:39] lihat Argentina bond yield-nya itu
+[13:42] sampai belasan persen. Kenapa? Karena
+[13:45] pemerintahnya keluarin surat utang
+[13:46] mereka enggak mau, enggak ada yang mau
+[13:47] beli.
+[13:49] Keluarin surat utang enggak ada yang mau
+[13:50] beli, ujung-ujung dibanting, dibanting,
+[13:52] dibanting, yield-nya itu sampai belasan
+[13:54] persen.
+[13:55] Nah, IHSG ini memang agak warning
+[13:58] karena bond yield one year kita tuh
+[13:59] sudah 7% lebih. Memang sih masih jauh
+[14:02] dari belasan persen.
+[14:03] Tapi pertanyaannya adalah apakah ini
+[14:05] akan terus berlanjut? Nah, itu satu.
+[14:07] Yang kedua adalah
+[14:10] kenapa Argentina bisa dikeluarkan dari
+[14:18] emerging market? Itu karena karena
+[14:20] capital control. Apa itu capital
+[14:22] control? Resources-resources yang ada di
+[14:24] Argentina, itu mau dikuasai sama
+[14:26] pemerintahnya.
+[14:28] Kemarin,
+[14:29] nah, jadi mungkin
+[14:32] biar teman-teman enggak bingung, ya.
+[14:35] Jadi, yang namanya pasar uang,
+[14:38] itu enggak cuman saham.
+[14:41] Itu ada
+[14:42] eh surat utang,
+[14:45] bonds gampangnya, dan saham.
+[14:49] Oke.
+[14:50] Saham,
+[14:52] itu tergantung dari setiap negara, tapi
+[14:53] di Indonesia mungkin bisa dikatakan
+[14:56] kurang lebih 1/10 atau 1/ 1/10 lah dari
+[15:00] bonds. Jadi, kalau bonds itu ada masuk
+[15:02] uang 60 T,
+[15:03] nah, biasa di saham itu mungkin hanya ya
+[15:06] 1 2 T. Ya, berarti 1/15 lah. Intinya,
+[15:10] size daripada bonds itu
+[15:13] jauh lebih besar daripada saham. Oke.
+[15:17] MSCI dan FTSE itu mengurus ini.
+[15:24] Bonds itu kaitannya lebih erat dengan
+[15:28] S&P.
+[15:30] Moody's
+[15:33] dan
+[15:34] Fitch.
+[15:35] Begitu juga dengan Goldman Sachs, oke.
+[15:38] Jadi, empat lembaga keuangan ini
+[15:40] seringkali digunakan
+[15:44] untuk menilai apakah moneter dan fiskal
+[15:47] dari
+[15:49] suatu negara itu aman atau tidak.
+[15:51] Nah, jadi MSCI dan FTSE itu sebenarnya
+[15:54] tidak ada apa-apanya kalau dibanding
+[15:56] dengan
+[15:57] S&P, Moody's, Fitch, dan Goldman Sachs.
+[15:59] Nah, kemarin kita dapat warning dari
+[16:01] S&P, dari Moody's, dari Fitch, dari
+[16:04] Goldman Sachs berdasarkan data yang saya
+[16:06] tahu ya, yang saya miliki.
+[16:08] Kurang lebih itu ada seri 980 triliun.
+[16:18] Kepemilikan surat asing
+[16:25] pegang, memegang bonds kita.
+[16:29] Setahu saya ya, kurang lebih.
+[16:32] Dan ini itu kurang lebih 15%.
+[16:36] Sisanya itu 85% dipegang sama lokal.
+[16:41] Seandainya S&P, Goldman, Moody's itu
+[16:45] melihat ada potensi kita seperti ini
+[16:47] nih.
+[16:49] Capital control, mereka paling enggak
+[16:50] suka sama yang namanya capital control.
+[16:53] Capital control itu negara mungkin
+[16:55] contohnya kayak negara komunis atau
+[16:56] negara yang dia nendang-nendang investor
+[16:59] asing atau enggak dia ee ngebuat
+[17:02] kebijakan yang dianggap seenak hati,
+[17:04] makanya ada namanya capital control.
+[17:06] Dan itu bisa membuat Fitch, Moody's
+[17:10] dan Goldman Sachs
+[17:12] itu menurunkan rating kita.
+[17:15] Nah, saat ini hebatnya Indonesia di masa
+[17:18] pemerintahan Jokowi itu masuk ke dalam
+[17:20] investment grade.
+[17:27] Mungkin saya ambil di sini ya.
+[17:29] Di grup saya saya pernah share.
+[17:34] Ehm.
+[17:37] Sana.
+[17:41] Nah, ini.
+[17:42] Moody's S&P.
+[17:45] Nah, Indonesia di Moody's itu B A itu.
+[17:49] S&P itu BBB minus, kalau enggak salah
+[17:51] ya. Fitch kalau enggak salah BBB. Jadi,
+[17:54] kalau kita seandainya
+[17:57] tiga lembaga ini Moody's, S&P, Fitch itu
+[18:00] menilai bahwa kita ini contoh defisit
+[18:03] GDP-nya parah, penggunaan uang APBN-nya
+[18:07] eh ngawur atau
+[18:10] eh penerimaan negaranya itu merosot.
+[18:13] Ada ancaman kursnya itu melemah terus.
+[18:17] Dia bisa mengeluarkan Indonesia dari
+[18:19] investment grade masuk ke non investment
+[18:21] grade. Jadi, ini ibaratnya di MSCI itu
+[18:23] mengeluarkan suatu negara dari emerging
+[18:26] market ke frontier. Kurang lebih seperti
+[18:28] itu.
+[18:30] Dana kelolaan menurut saya bukan dana
+[18:32] kelolaan, dana yang terserap yang
+[18:35] mengikuti MSCI dan FTSE, menurut saya
+[18:37] itu kurang lebih ada di angka 300 sampai
+[18:40] 200 sampai 3 200 sampai 300 triliunan
+[18:43] maksimal. Tapi, di bonds kita itu sampai
+[18:47] ini hampir 1.000 triliun.
+[18:49] Bayangkan kalau ini keluar.
+[18:52] Nah, itu alasan kenapa
+[18:54] kemarin Pak Purubaya
+[18:56] eh kalau Kak teman-teman
+[18:58] catat ya, Pak Purubaya itu enggak ada
+[18:59] nyerang S&P sama sekali. Dia sendiri
+[19:01] bilang S&P itu menggaransi kita bahwa
+[19:04] kita tidak akan mendapatkan penurunan
+[19:05] rating dalam minimal waktu 2 tahun.
+[19:08] Nah, tapi narasi-narasi yang muncul di
+[19:10] media
+[19:12] yang ditulis oleh S&P, analis S&P
+[19:14] sendiri memberikan peringatan. Nah, itu
+[19:17] membuat
+[19:20] ini
+[19:22] nilainya semakin lama semakin berkurang
+[19:24] jadi 15,
+[19:27] sorry jadi 14,9 contoh, lalu jadi 14,8,
+[19:32] lalu jadi 14,5
+[19:34] gitulah. Jadi asing ngebuang bonds kita,
+[19:37] surat hutang kita. Nah, itu itu alasan
+[19:40] kenapa
+[19:45] ini saya harus jelasin dulu sebelum
+[19:46] masuk ke saham. Karena kalau tiba-tiba
+[19:48] bahas saham, kalian pasti bingung ini
+[19:50] ada apa sih dengan market dengan dengan
+[19:52] dengan
+[19:53] dengan
+[19:56] stocks market kita.
+[20:13] Nah, kalau teman-teman lihat ya
+[20:17] stocks market
+[20:19] dalam waktu 5 tahun ya
+[20:23] ketika krisis di
+[20:26] ini 10 tahun, ketika krisis di Covid ya
+[20:29] bonds kita itu sempat dibuang semua.
+[20:31] Kenapa? Karena hampir semua negara Asia
+[20:33] dianggapkan bakal bangkrut.
+[20:36] Covid, siapa siapa yang mampu
+[20:37] nanggulanginnya gitu, gimana ekonominya.
+[20:40] Dan ini ngebuat bonds kita itu dibuang
+[20:42] sampai ke angka 8%.
+[20:44] Jadi surat hutang kita dibuang.
+[20:47] Mereka pegang FR, mereka pegang SDN,
+[20:49] mereka pegang ORI, mereka pegang sukuk,
+[20:52] mereka harus buang.
+[20:54] Asing-asing yang pegang-pegang, mereka
+[20:56] juga buang Malaysia, mereka juga buang
+[20:57] Singapura mungkin ya. Mereka juga buang
+[20:59] Brunei, mereka buang negara-negara
+[21:01] kecil. Daripada saya berpegang surat
+[21:03] hutang sama pemerintah Asia,
+[21:06] negara-negara berkembang,
+[21:08] belum tentu mereka mampu survive secara
+[21:10] ekonomi,
+[21:11] kurs mereka jelek pula, pasti. Maka,
+[21:14] lebih baik saya jual, saya beli bonds
+[21:16] Amerika. Makanya US 10 years itu sampai
+[21:18] 0% kan.
+[21:19] Karena itu yang dianggap paling liquid.
+[21:22] Nah, itu menyentuh angka 8%. Saat itu
+[21:24] currency kita juga gila-gilaan, dolar
+[21:26] naik pesat. Kemudian kita pulih sampai
+[21:30] ke angka 6%. Nah, saat ini menunjukkan
+[21:32] angka-angka yang memang menuju-menuju
+[21:34] resi sistem. Dan kita tuh pernah
+[21:37] eh ketika terjadi tech boom dan dan itu
+[21:40] collapse tech boom-nya, kita sempat
+[21:42] menyentuh angka 7 1/2. Karena saat ini
+[21:44] kita juga hampir menyentuh angka 1 7 1/2
+[21:47] US, eh sorry Indonesia 10 years.
+[22:02] Sementara ini ah,
+[22:07] Sementara Indonesia wow, ini one year
+[22:10] ya, 1 tahun ya. Ini sudah ini yang
+[22:13] serius.
+[22:24] Salah enggak ya?
+[22:28] Wow.
+[22:30] Oke.
+[22:33] Nah, sementara
+[22:36] jadi eh
+[22:37] sistem yang diatur oleh bonds itu
+[22:40] kebalikan dengan saham. Semakin banyak
+[22:43] suatu instrumen bonds dibeli,
+[22:45] yield-nya bakal semakin murah, persennya
+[22:47] bakal semakin murah karena mahal
+[22:48] artinya. Karena gua kayak bayar lu bunga
+[22:51] lebih sedikit deh karena harganya lagi
+[22:52] tinggi. Intinya seperti itulah.
+[22:54] Semakin tinggi persentasenya, itu
+[22:57] menandakan bahwa yang buang tuh banyak.
+[23:00] Nah, ini lucu nih.
+[23:02] Di IDE
+[23:03] IDE Indonesia 1 tahun, yield-nya itu
+[23:06] sampai 8%.
+[23:08] Level ini hanya pernah disam, pernah
+[23:10] ter, bahkan sudah melebihi angka Covid.
+[23:16] Ya, sudah melebihi angka Covid.
+[23:18] Kalau di taper tantrum itu menyentuh
+[23:20] angka 2
+[23:21] 2 14%. Nah, kita ini sudah hampir,
+[23:25] hampir all time high bahkan sejak, ang,
+[23:28] sorry out
+[23:29] sudah men, hampir menembus last high
+[23:31] daripada 2015.
+[23:34] Nah, ini memang mengkhawatirkan sekali.
+[23:36] Dari tahun 2005 sampai sekarang, dari
+[23:38] 4,7 sampai ke 7,9.
+[23:41] Artinya
+[23:43] dan ini terjadi inverted yield curve.
+[23:45] Apa itu? Orang itu kan suka beli bonds
+[23:47] yang dekat, bentar lagi jatuh tempo.
+[23:49] Oke?
+[23:50] Jadi, contoh sudah setahun, orang beli
+[23:52] deh. Karena nanti setelah setahun selain
+[23:53] dapat kupon, dapat bunga balik, gitu.
+[23:56] Ini
+[23:57] jadi, biasa yang mendekati 1 tahun,
+[23:59] biasanya yield-nya itu dekat-dekat turun
+[24:01] tuh. Jatuh tempo tuh dekat-dekat jatuh.
+[24:03] Nah, ini kebalikan. Yang pendek dibuang.
+[24:06] Orang beli yang agak panjang. Alasannya
+[24:08] jadi terjadi inverted.
+[24:11] Nah, itu pertanda biasanya
+[24:13] investor itu melihat ekonomi suatu
+[24:15] negara dalam jangka pendek itu berisiko.
+[24:20] That's so simple sebenarnya. Dan ini
+[24:23] alasan kenapa, ya.
+[24:28] Stocks market kita tidak kemana-mana.
+[24:30] Dan USD, USD
+[24:33] terlepas dari ada intervensi atau tidak,
+[24:35] ya.
+[24:37] Terlepas dari ada intervensi yang
+[24:39] dilakukan oleh Bank Indonesia.
+[24:43] Itu alasan kenapa dolar itu kemarin
+[24:45] sempat 18.300 bahkan. Dan ini
+[24:48] bersyukurlah ada intervensi dari BI.
+[24:51] Meskipun kita tidak tahu berapa cadangan
+[24:53] devisa yang digunakan
+[24:56] untuk melakukan intervensi ini. Tapi
+[24:58] pada intinya dari semua indikator yang
+[25:00] saya sampaikan tadi adalah
+[25:03] eh ekonomi fiskal fiskal yang ada di
+[25:05] Indonesia memang
+[25:07] dibilang hancur enggak, tapi dibilang
+[25:09] dalam keadaan yang kurang favorable iya.
+[25:12] Seperti itu.
+[25:13] Apakah ini mengarah ke 98? Jauh sekali.
+[25:16] Nah, jadi kalian jangan mencampuradukkan
+[25:18] antara MSCI FTSE dengan S&P, Moody's,
+[25:22] Budis, dan Fitch itu berbeda jauh
+[25:24] sekali. S&P, Moody's, dan Fitch menilai
+[25:26] sesuatu yang jauh lebih besar.
+[25:28] Yaitu ekonomi dan mata uang suatu
+[25:29] negara, kebijakan-kebijakan pemerintah
+[25:31] mereka atur. MSCI dan FTSE di saham
+[25:34] indeks itu mereka benar-benar hanya
+[25:35] mengatur yang namanya regulasi bursa.
+[25:39] Free flow, likuiditas. Jadi kalau kalian
+[25:41] bilang hanya karena 0,5 kemudian kita
+[25:44] keluar ke frontier karena MBG itu semua
+[25:47] keliru.
+[25:49] Nah, besok lusa itu penentuan apakah
+[25:53] Jadi
+[25:54] tadi saya sudah ceritakan. Jadi tahun
+[25:56] ini yang kemungkinan berpindah
+[25:57] klasifikasi itu hanya satu, yaitu
+[25:59] Bulgaria. Karena pada tanggal 18 kemarin
+[26:01] Bulgaria masuk ke dalam revisi. Eh, sori
+[26:04] pemantauan. Sementara Indonesia tidak
+[26:06] masuk, bahkan Korea tidak masuk, Vietnam
+[26:08] juga tidak masuk. Sehingga kita bisa
+[26:09] asumsikan bahwa Indonesia nanti nanti ya
+[26:13] besok lusa akan tetap di emerging
+[26:16] market, I hope so itu satu. Nah, tapi
+[26:18] yang kedua tetap di emerging market itu
+[26:20] hanya ya hanya membuat
+[26:25] outflow kita di saham yang saat ini
+[26:27] mungkin ada sekitar 100 triliun ya, 100
+[26:29] sampai 150
+[26:31] itu tidak bertambah besar sebenarnya.
+[26:35] Yang kita inginkan bukan cuma soal bukan
+[26:38] cuma kita masuk ke MSCI di emerging,
+[26:41] tidak masuk ke frontier. Yang kita
+[26:43] inginkan adalah freeze-nya dibuka.
+[26:45] Seperti itu. Karena saat ini ya, kalau
+[26:48] kalian lihat di stocks market itu ada
+[26:50] contoh yang hari ini
+[26:54] foren.
+[26:55] Kita lihat TINs.
+[26:57] Broxum dari TINs
+[27:01] AK ada beli hari ini, gede 68 miliar. BK
+[27:04] beli 17 miliar.
+[27:06] Ini AK itu kan BK itu kan JP Morgan.
+[27:09] JP Morgan yang beli ini, JP Morgan
+[27:11] sekuritas, bukan lembaga JP Morgan-nya.
+[27:14] Karena JP Morgan sekuritas beli itu
+[27:16] mereka algo, ibaratnya contoh kayak
+[27:19] Sucor sekuritas, ada Sucor fund manager,
+[27:21] ada Sucor asset management, ada Sucor
+[27:23] sekuritas.
+[27:24] Sucor asset management kalau beli saham
+[27:27] dananya pasti gede, AUM-nya contoh di
+[27:28] sini 20-an triliun. Kalau dia mutusin
+[27:30] beli saham ABCD
+[27:32] masuk ke dalam waiting portofolio mereka
+[27:34] 5%, mereka bakal akum, beli, simpan
+[27:36] lagi. Oke, naik beli lagi, volumenya
+[27:39] gede, beli, ada koreksi, kita tampung.
+[27:42] Nah, itu contoh AZ yang beli fund, tapi
+[27:45] kalau AZ yang beli
+[27:46] sekuritas, most likely
+[27:49] itu untuk jangka cepat. Maka dari itu
+[27:51] kalian sekarang lihat, kalau AK hari ini
+[27:53] beli, besok jual.
+[27:55] Banyak juga yang trading karena mereka
+[27:57] melatih algoritma mereka.
+[27:59] Mereka
+[28:01] jadi mereka juga contoh kalau fund
+[28:02] manager ya
+[28:04] itu order saham di Indonesia, dia beli
+[28:06] TINs.
+[28:08] Dia pasti execute-nya pakai
+[28:09] broker-broker asing.
+[28:11] Oke.
+[28:12] Broker asing ini juga perlu dilatih
+[28:14] kemampuannya untuk execute order. Nah,
+[28:16] inilah yang sangat ingin terjadi. Jadi
+[28:19] asing-asing yang masuk ke Indonesia itu
+[28:21] most likely bukan dari passive fund,
+[28:23] bukan dari active fund, tapi dari
+[28:27] sekuritas, algo sekuritas yang memang
+[28:30] enggak ada view
+[28:32] fundamental.
+[28:34] Nah, yang kita ingin itu adalah ketika
+[28:35] freeze Indonesia dibuka, maka
+[28:38] active-active foreign yang melihat
+[28:41] melakukan positioning saham secara
+[28:43] strategis itu bisa melihat, bisa masuk
+[28:46] Indonesia untuk long term, at least
+[28:48] medium long term period.
+[28:50] Saat ini tuh enggak ada.
+[28:51] Nah, itu alasan kenapa, ya.
+[28:55] Kalau kita lihat ini memang agak
+[28:56] menyedihkan, ya.
+[28:58] Posisi Indonesia. Foreign, kalau kita
+[29:01] lihat year to date.
+[29:05] Ini
+[29:06] itu sudah keluar 80 triliun. Saya belum
+[29:09] pernah lihat
+[29:10] indeks kita di outflow 80 triliun dalam
+[29:13] waktu setengah tahun. Belum pernah.
+[29:16] Dalam sejarah mana pun, bahkan di taper
+[29:17] tantrum pun tidak sebesar itu. Memang
+[29:20] size kita kan semakin lama semakin gede,
+[29:21] ya. Jadi
+[29:23] ini memang case yang agak ekstrem.
+[29:25] Sebenarnya, ya.
+[29:26] Saya menilai ketika free float corporate
+[29:29] itu tidak dimasukkan.
+[29:31] Kemudian open 1% itu dibuka, itu kurang
+[29:34] lebih angka sekarang. 80 triliun
+[29:36] outflow.
+[29:38] Dan saat ini tanpa kita masuk ke
+[29:39] frontier pun, kalau kita masuk ke
+[29:41] frontier itu lebih gede lagi.
+[29:44] Jadi saya bisa katakan eh sampai saat
+[29:46] ini, ya, tiap hari itu 1 triliun keluar,
+[29:48] 1 triliun keluar. Saya bingung itu dari
+[29:50] mana.
+[29:53] Nah, so, besok dan lusa itu adalah
+[29:55] penentuan sekali untuk bursa kita. Tapi
+[29:58] saya sih memproyeksikan bahwa kita tetap
+[30:01] stay di emerging market, tapi tidak
+[30:02] diopen. Dan MSCI akan memberikan
+[30:05] statement yang ambigu juga.
+[30:08] Nah, jadi sekedar informasi
+[30:10] free float yang dimiliki oleh yang di
+[30:12] dimiliki oleh MSCI itu tidak sama dengan
+[30:14] yang dimiliki oleh FSTE dan KSE.
+[30:17] Emiten punya contoh open data 1%, tapi
+[30:20] MSCI itu mengklasifikasi ulang,
+[30:22] menghitung ulang free float yang
+[30:24] menurut versi mereka sendiri. Saya
+[30:26] sendiri sudah melakukan pengecekan. Free
+[30:27] float MSCI yang yang sudah MSCI perbarui
+[30:31] itu kisaran 200 sampai 250 saham. Kita
+[30:34] punya 1.000. Jadi MSCI pun punya PR
+[30:36] cukup besar untuk menghitung ulang free
+[30:38] float.
+[30:39] Karena
+[30:40] [berdehem]
+[30:40] reformasi bursa kita itu dari 9 kategori
+[30:44] itu jadi berapa ya jadi 16 ya kalau
+[30:46] enggak salah apa 26.
+[30:48] Kemudian data 5% jadi data 1% MSCI pun
+[30:52] perlu waktu untuk hitung 1000 saham free
+[30:54] float-nya seperti apa dan itu alasan
+[30:56] menurut saya ya kenapa kita freeze-nya
+[30:59] enggak dibuka-buka.
+[31:01] Dan ketika itu terjadi terlalu lama
+[31:04] terjadilah downgrade, outflow,
+[31:06] down weight, outflow, down weight,
+[31:09] outflow. Kemudian ada saham yang keluar,
+[31:11] aman keluar, TPIA keluar.
+[31:14] Nah, ini jadi masalah enggak? Ya,
+[31:15] sekarang memang kelihatan kita sih sudah
+[31:17] cukup tough ya ritel-ritel kita. Nah,
+[31:19] itu alasan kenapa saya tuh enggak mau
+[31:20] kayak 2-3 bulan lalu tuh saya akan lawan
+[31:22] enggak bisa.
+[31:24] Better
+[31:26] egonya ditahan dulu deh.
+[31:28] Ada saatnya stock market tuh harus
+[31:30] diabaikan dulu.
+[31:31] Kita nyantai dulu.
+[31:34] Nah, yang buat kita stres itu karena
+[31:36] kita merasa kita enggak bisa
+[31:37] ngapa-ngapain. Nah, itu yang terjadi di
+[31:38] saya. Karena tahun 2019 itu kan kita
+[31:40] sukses gede ya. Saya merasa kesuksesan
+[31:42] ini tuh jadi eh bisa kita ulangi nih.
+[31:45] Ternyata
+[31:46] harus bersabar dan itu yang membuat ya
+[31:48] ekspektasi lah yang membuat gua saya
+[31:50] saya saya yang membuat kita down. Nah,
+[31:53] oke.
+[31:54] Jadi itu bursa.
+[31:56] Selain dari MSCI kita juga menghadapi
+[32:00] potensi outflow dari bonds dan dari awal
+[32:02] tahun sampai sekarang dari Januari ini
+[32:05] ya dari sini sampai sekarang itu sudah
+[32:07] 80 triliun.
+[32:09] Oke, lalu bagaimana dengan indeks saat
+[32:11] ini? Tadi ada yang bilang di bisa ke di
+[32:12] bawah 5000. Terus terang kalau saya
+[32:15] lihat ya
+[32:16] IHSG itu memang maksimal koreksinya bisa
+[32:19] sampai 4000
+[32:21] 800 atau 4750 karena 48 itu
+[32:27] itu angka
+[32:29] retracement daripada Covid. Tapi saya
+[32:32] sendiri tidak melihat itu untuk saat
+[32:33] ini. Oke, itu terlalu jauh.
+[32:36] Lebih baik kita lihat apa yang ada di
+[32:37] depan. Nah, kalau saya melihat
+[32:40] rebound indeks dari 5350,
+[32:43] kemarin kita sempat kayaknya ada deh.
+[32:49] Sebelum menyentuh 5300
+[32:56] Oh iya, kita pernah kita pernah
+[32:58] kita pernah buat proyeksi ini.
+[33:01] Juni tanggal 3
+[33:03] terjadi downgrade rating isu
+[33:05] maka indeks harus ke 5350 dulu itu
+[33:08] berdasarkan teknikal only ya Juni
+[33:09] tanggal 3. Juni tanggal 3 itu di sini.
+[33:13] Nah, di candle yang ini nih.
+[33:22] 3 pagi.
+[33:24] Nah, saya melihat indeks itu bisa ke
+[33:25] 5350. Dia di sini nih, di candle yang
+[33:28] ini.
+[33:29] Puji Tuhan rebound dari 5350. Close-nya
+[33:32] itu di 5342, selisih 8 poin doang.
+[33:35] Kenapa 5350? Karena 5350 itu adalah
+[33:39] titik ketika Covid kita bullish.
+[33:44] Di angka ini terjadi po
+[33:46] terjadi reversal indeks kita. Di sini
+[33:48] ada pattern cup and handle.
+[33:50] Ini cup.
+[33:52] Ini handle.
+[33:55] Angka ini adalah 5350. Dan kita
+[33:58] menyentuh angka itu
+[34:00] kemarin.
+[34:02] Nah, saat ini terjadi pola yang serupa.
+[34:05] Bukan cup and handle, tapi reversal yang
+[34:07] namanya inverted head and shoulders.
+[34:10] Nah, di di kemarin ketika terjadi ini,
+[34:12] ada foreign masuk enggak?
+[34:14] Kita lihat. Ternyata enggak ada juga Pak
+[34:16] Bos.
+[34:17] Jadi, ee ketika masa Covid koreksi
+[34:21] sampai
+[34:23] menuju reversal
+[34:25] enggak ada foreign yang masuk. Foreign
+[34:27] juga outflow. Ketika dia berhasil
+[34:29] menembus angka 5350,
+[34:32] barulah foreign mulai masuk. Nah, kita
+[34:34] berada di posisi yang
+[34:36] eh saya lihatnya agak-agak mirip nih.
+[34:38] Jadi, kita di persimpangan jalan.
+[34:41] Either reversal bullish, itu dengan
+[34:43] catatan melewati angka
+[34:46] 6.000
+[34:49] 6.400 lah ya.
+[34:54] Maka, bukan enggak mungkin ketika ini
+[34:56] lewat ramai, lalu foreign-nya masuk sama
+[34:58] seperti ketika Covid.
+[35:00] Tuh, di sini Covid ah foreign-nya mulai
+[35:02] masuk. Dan ini penentuan nih besok.
+[35:04] Tapi, menurut saya besok mungkin akan
+[35:06] ada
+[35:07] besok subuh bakal ada ambigu statement
+[35:09] daripada
+[35:11] MSCI. Kalaupun jelek ya, menurut saya
+[35:16] at least view
+[35:17] ini gagal ya, support dari ini gagal,
+[35:21] nih 5969 saya buat, dia balik lagi 5350
+[35:25] dan meng-create pattern double bottom.
+[35:28] Ini penting sekali untuk eh saat ini.
+[35:33] Meskipun
+[35:35] Nah, buat teman-teman yang putus harapan
+[35:37] melihat market jelek
+[35:41] kalian harus ingat
+[35:43] saat ini ya.
+[35:46] PII IHSG itu di angka 9 lah, Pak.
+[35:49] Mungkin karena sudah naik 10 ya. Salah
+[35:51] satu yang paling low bus.
+[35:53] Mungkin enggak sih IHSG rally tanpa
+[35:56] perubahan kebijakan pemerintah? Mungkin
+[35:59] sekali.
+[36:00] Ingat
+[36:02] ketika terjadi relief rally
+[36:04] tahun 2005 kemarin
+[36:07] ini MBG tetap jalan loh.
+[36:10] Menteri Keuangan Sri Mulyani diganti
+[36:11] malahan.
+[36:14] Rally
+[36:15] tanpa katalis sama sekali.
+[36:17] Dolar malah maju juga. Nah, cuman kali
+[36:19] ini di stand memang koreksinya tuh
+[36:21] beruntun. Mulai dari MSCI
+[36:25] perang Iran dan Amerika.
+[36:29] Lalu juga dengan kebijakan kebijakan
+[36:32] pemerintah yang
+[36:34] menyentil
+[36:36] lembaga rating.
+[36:38] Sehingga terjadilah outflow 80 T itu.
+[36:40] Kalian tahu kabar baiknya tuh apa? Ini
+[36:43] terjadi dalam satu waktu yang bersamaan.
+[36:45] Jadi ibaratnya kalian masuk rumah nih
+[36:48] kebakaran,
+[36:49] lalu ada maling muncul, lalu rumah
+[36:51] dijarah.
+[36:53] Barengan, ya udah hancur hancur
+[36:55] sekalian. Selamatin aja duit kalian, iya
+[36:57] kan? Kalau itu kalau itu yang terjadi,
+[36:59] kalian gimana? Rumah kalian kebakaran
+[37:01] nih.
+[37:01] Lalu ada maling, lalu mau dijarah.
+[37:03] Kalian masih mau enggak tidur di rumah
+[37:04] itu?
+[37:07] Semua keluarga kalian, semua harta
+[37:09] kalian taruh di rumah itu. Enggak kan?
+[37:11] Mungkin sebagian harta kalian ada yang
+[37:13] simpan di bank. Anak kalian kalian titip
+[37:15] di rumah mertua. Orang tua kalian titip
+[37:17] di mana?
+[37:19] Nah inilah yang sebenarnya harus
+[37:20] dilakukan 3 bulan lalu.
+[37:24] Jadi buat teman-teman yang masih kayak
+[37:26] ragu antara mau masuk enggak masuk
+[37:27] enggak masuk enggak masuk enggak, ya
+[37:29] masuk aja.
+[37:31] Tapi yang penting uangnya jangan jangan
+[37:34] jangan jangan semuanya, jangan all in.
+[37:37] Punya uang 1 miliar nih mau invest.
+[37:40] 100 juta aja dulu, 200 juta aja dulu.
+[37:43] 300 juta enggak maksimal. 700 7 700
+[37:46] jutanya gimana? Beli fixed rate oke,
+[37:49] beli emas oke, beli dolar ya jangan
+[37:52] boleh enggak boleh ngomong gini sih ya.
+[37:55] Beli beli beli
+[37:57] money market pendapatan tetap oke,
+[37:59] iya kan?
+[38:01] Rupiah melemah berapa sih? 7% indeks
+[38:03] minus 40% cuan dong itu, nunggu waktu
+[38:07] aja sampai rebound.
+[38:08] Nah apakah rebound
+[38:10] berdasarkan sejarah mah pasti, cuman
+[38:12] kapannya aja yang kita enggak tahu kan.
+[38:14] Nah saya agak agak bukan tipikal orang
+[38:16] yang suka nebak kapan. Dulu saya suka
+[38:19] tebak di angka berapa, tapi belakangan
+[38:21] saya pikir akan jauh lebih baik saya
+[38:22] melihat
+[38:24] struktur gede.
+[38:26] Karena saat ini, contoh
+[38:28] brand exclude
+[38:32] MSCI aja di hari terakhir malahan arah.
+[38:34] Iya kan.
+[38:36] Nah, jadi saya lebih senang karena saat
+[38:38] ini saya udah lihat jumlah outflow yang
+[38:40] ada di foreign.
+[38:42] Kalau kita bicara soal
+[38:44] data 1% dan freeze, kemudian klasifikasi
+[38:47] yang di-open
+[38:49] itu sudah price in.
+[38:51] Yang belum price in memang frontier
+[38:52] market. Nah, so besok subuh kalau
+[38:55] seandainya kita stay di emerging
+[38:58] next step-nya adalah kapan di-open.
+[39:00] Ketika itu sudah di-open, kalian enggak
+[39:02] akan lihat AKBK
+[39:04] itu trading lagi. AK-nya beli bakal
+[39:07] hold, BK-nya beli bakal hold. Nah, salah
+[39:09] satu eh trigger utama dari
+[39:12] [menghela napas]
+[39:13] rebound indeks itu adalah BCA yang
+[39:15] rebound. Nah, sayangnya eh rebound BCA
+[39:18] itu memang foreign-nya masih tipis.
+[39:20] Hampir eh dari 9 Juni ya sampai
+[39:22] sekarang.
+[39:24] 9 Juni sampai sekarang.
+[39:29] Itu
+[39:31] eh
+[39:34] ya foreign-nya udah beli tapi masih
+[39:37] masih soso lah. Nah, saya melihat
+[39:40] rebound BCA ini most likely BPJS, Dapen,
+[39:43] dan emitennya sendiri, pihak lokal. Nah,
+[39:46] tapi
+[39:46] kabar baiknya ya
+[39:49] memang hampir setiap krisis satu negara
+[39:53] rebound-nya itu selalu dimulai memang
+[39:55] dari buyback.
+[39:56] Kalian boleh tracking deh.
+[39:58] Kemarin di Kospi
+[40:01] ketika terjadi krisis
+[40:04] eh
+[40:05] Donald Trump
+[40:07] Kospi itu dipaksa all time high dengan
+[40:08] buyback dari pemerintah.
+[40:12] China ketika krisis eh properti
+[40:17] tahun 2000
+[40:19] 23 ya kalau enggak salah. Eh, sori 2023
+[40:21] ya 2023 2022.
+[40:24] Mereka bisa berhasil bertahan itu juga
+[40:26] karena buyback.
+[40:28] Nah, sebenarnya chart IHSG dengan big
+[40:30] banks itu
+[40:31] mirip-mirip.
+[40:33] Ya.
+[40:34] Rata-rata inverted head and shoulders.
+[40:35] Jadi, saya menilai ya koreksi-koreksi
+[40:37] sekarang masih oke selama tidak menembus
+[40:39] batas penting. Nah, kalau IHSG batas
+[40:42] pentingnya itu sedikit di bawah 6.000
+[40:44] yaitu 59
+[40:47] 66 5960 lah.
+[40:51] Enggak boleh jebol dari ini.
+[40:53] Selama IHSG enggak jebol dari ini
+[40:55] maka peluang kita untuk reversal tinggi.
+[40:58] Tapi kalau gagal, maka kita akan menguji
+[41:00] 5350 lagi.
+[41:02] Nah, sementara untuk saham-saham yang
+[41:03] diakum
+[41:05] saya lihat sih ya
+[41:07] eee so far lokalnya itu di
+[41:11] big banks.
+[41:21] Jadi, kalau kita bicara saham konglo
+[41:22] saat ini saham konglo itu tektok-tektok
+[41:24] doang. Asing masuk hari ini, besok jual.
+[41:27] Retail yang gede beli, retail yang kecil
+[41:28] beli, kemudian besok eee urut
+[41:32] bareng-barengan jual. Nah, jadi kalau
+[41:34] kalian mau beli ya contoh kalian beli
+[41:35] satu saham
+[41:36] eee saya kasih contoh deh. Eee
+[41:40] BRPT deh contoh.
+[41:42] Nah, ini kan enggak ke mana-mana
+[41:43] chart-nya kan. Kalau kalian mau beli nih
+[41:45] kalian merasa ini murah kalian harus
+[41:47] spare dia sampai ke titik paling
+[41:49] bottom-nya.
+[41:51] Karena saat ini bid dan offer itu kan
+[41:53] enggak normal ya, kecil.
+[41:55] Kalau turun contoh kalau dulu BRPT
+[41:58] sekali turun segini perlu uang 500
+[42:00] miliar, sekarang mungkin kayak 100
+[42:01] miliar aja sudah bisa turun. Itu big
+[42:03] player pasti
+[42:04] kayak gemes gitu pengen-pengen beli gitu
+[42:06] ini murah turun hanya dengan volume
+[42:08] seperti ini.
+[42:10] Nah, kita yang retail yang biasa melihat
+[42:13] 10% itu sudah ekstrem, kaget.
+[42:15] 10% beli masuk, besoknya minus 10% lagi,
+[42:18] besoknya minus 5% lagi. Nah, jadi kalau
+[42:20] kalian mau beli satu saham, usahakan
+[42:24] sabar ngantri
+[42:26] ketika dia murah-murah sekali.
+[42:28] Spare-spare saja turun dalamnya saja.
+[42:30] Nah, kayak BRPT ini, saya bakal spare
+[42:32] sampai 13, 1350. 1350 dari 16.
+[42:41] 300 250 poin, 250 poin lagi itu artinya
+[42:45] hampir 20% loh.
+[42:48] Hampir 20% lagi ARB, ARB lebih dari ARB
+[42:50] lagi. Jadi itu, kalau kalau kalian mau
+[42:52] beli 10 juta, dia turun 10% beli saja
+[42:55] dulu 2 juta. Turun lagi beli lagi 3
+[42:57] juta. Turun lagi beli lagi 5 juta. Nah,
+[43:00] habis itu jangan pastikan jangan sampai
+[43:02] loss lebih dari 5%. Saat itu, eh sistem
+[43:05] saya seperti itu. Jadi ya,
+[43:08] saat ini contoh,
+[43:11] saya punya uang,
+[43:14] kalau saya mau trading ya, contoh saya
+[43:16] punya uang 1 miliar.
+[43:18] Saya tradingnya 300 juta maksimal.
+[43:21] Oke.
+[43:24] Alias hanya 30%.
+[43:28] 30% ini pun tidak boleh loss lebih dari
+[43:35] 5%. Artinya, itu hanya berperan sekitar
+[43:39] 1 1/2% dari portofolio saya.
+[43:43] Jadi enggak usah takut IHSG mau ARB kek,
+[43:45] mau frontier kek, mau stand alone kek,
+[43:47] bodo amat.
+[43:49] Terserahlah.
+[43:52] Mau nanti media luar semua jelek-jelekin
+[43:54] Indonesia lagi, bodo amat.
+[43:56] Toh, risk saya sudah terukur, itu satu.
+[43:59] Lebih baik kalian fokus ke ini.
+[44:01] Angka-angka ini, cara-cara beli kalian,
+[44:04] cara kalian analisa saham,
+[44:07] itu yang difokuskan.
+[44:09] Dan
+[44:10] seperti apa model pidato kita,
+[44:13] seperti apa model menteri-menteri kita
+[44:15] menjawab wartawan, seperti apa
+[44:17] lembaga-lembaga keuangan nanti
+[44:20] memberikan respon terhadap kondisi
+[44:21] fiskal Indonesia, demo,
+[44:25] kondisi MBG, ngapain kalian fokus itu?
+[44:29] Fokusnya ke ini.
+[44:30] Jadi tenang.
+[44:31] Jadi kalian enggak kedis-kedistarksi,
+[44:33] baca berita pun cuma ketawa-ketawa gitu
+[44:35] loh. Baca berita pun bisa tenang dari
+[44:37] ini.
+[44:39] Kalian baru bisa
+[44:41] pasti sekarang males kan? Kalau disuruh
+[44:43] ngelakuin sesuatu kalau udah takut
+[44:44] duluan tuh pasti males.
+[44:45] Jadi kalian harus aba- eh blok itu.
+[44:50] Carilah apa yang bisa kalian kontrol.
+[44:51] Nah, saya bisa lihat ya kalau seandainya
+[44:54] contoh,
+[44:55] "Tapi kalau saya cuma masuk kecil-kecil
+[44:57] begini kok kapan kayanya?" Wow, lu mau
+[44:59] jadi kaya disaat kondisi seperti ini
+[45:00] hebat banget.
+[45:03] Orang-orang kaya aja lagi pusing.
+[45:06] Kita yang masih begini-begini mau jadi
+[45:07] kaya di kondisi begini. Survive aja
+[45:09] dulu. Satu. Terus yang kedua adalah
+[45:12] mungkin saya enggak bisa bahas stocks ya
+[45:13] karena
+[45:15] waktu ya udah mau satu jam ya.
+[45:16] Stocks-nya kita bahas besok deh ya.
+[45:18] Jadi kayak eh saya bakal coba eh lihat
+[45:20] siapa akum, siapa yang jual, kemudian
+[45:23] yang akum nih ada yang nyangkut nih di
+[45:24] atas. Nah, potensinya kemana itu besok
+[45:26] deh.
+[45:29] Eh tadi saya mau bahas sampai mana ya?
+[45:31] Eh ah sampai ini. Kemudian
+[45:34] yang kedua adalah eh mengenai indeks
+[45:37] kita
+[45:38] akan ke angka berapa? Jujur saya enggak
+[45:40] tahu, tapi kalau saya lihat ini semua
+[45:43] tergantung dari keputusan luar,
+[45:45] keputusan indeks terutama MSCI. Menurut
+[45:47] saya lebih penting MSCI daripada S&P
+[45:50] karena MSCI ini sendiri langsung
+[45:51] berhubungan dengan saham. Seandainya S&P
+[45:53] downgrade kita pun, tapi kalau
+[45:55] konglomerat kita mau ngelawan atau
+[45:57] emiten mau ngelawan ya bisa-bisa aja
+[45:59] tetap naik. Itu yang terjadi tahun lalu
+[46:01] kan.
+[46:02] Maka dari itu kuncinya untuk stock
+[46:03] market kita yang memang MSCI dan FTSE.
+[46:06] Bukan S&P, Goldman Sachs dan
+[46:11] Fitch. Tapi mereka juga ada pengaruhnya,
+[46:12] ada.
+[46:14] Nah, jadi memang bonds kita juga lagi
+[46:15] terkapar.
+[46:17] Eh, saham kita juga lagi jelek.
+[46:19] Gunakanlah waktu ini
+[46:20] sebaik-baik-baik-baiknya untuk kayak
+[46:22] ubah cara beli.
+[46:25] Lihat flow harian.
+[46:27] Lihat akumulasi yang dilakukan oleh
+[46:29] foreign. Lihat pola belanja yang
+[46:30] dilakukan oleh investor-investor. Di
+[46:32] sinilah kita belajar. Di sinilah momen
+[46:34] penting untuk kayak
+[46:35] momen terjungkal inilah yang membuat
+[46:37] kita enggak enggak enggak akan akan
+[46:39] terus bertahan.
+[46:41] Saya punya teman ya yang punya
+[46:43] dari stock market ya.
+[46:45] Awalnya dia cuma punya 100 juta jadi 50
+[46:47] miliar lalu hutang 40 miliar.
+[46:50] Jadi minus.
+[46:51] Itu karena dia over confident.
+[46:53] Karena dia berada di stock market di era
+[46:55] stock market yang terlalu bullish.
+[46:58] Peluang yang datang, opportunity yang
+[46:59] datang terlalu banyak dia ambil semua,
+[47:01] tidak sesuai dengan kapasitas dia,
+[47:03] sekali gagal boom habis.
+[47:06] Nah, kayanya cepat tuh.
+[47:08] Dari 100 juta jadi 50 miliar, bayangin.
+[47:11] Habis itu sekarang minus 40.
+[47:14] Jadi akan jauh lebih baik kalau kita
+[47:16] humble dan belajar di momen-momen
+[47:18] seperti ini.
+[47:19] Enggak perlu maksa.
+[47:21] Beli terus beli terus, saya akan lawan,
+[47:23] enggak perlu. Lawanlah diri kalian
+[47:24] sendiri.
+[47:26] Lalu untuk saham
+[47:28] kita lanjut besok. Saya melihat ya
+[47:31] posisi IHSG
+[47:33] eh, ada peluang untuk reversal.
+[47:37] Mungkin
+[47:39] di bulan depan Q3. Karena tesis saya
+[47:42] masih
+[47:43] proses keluar 60 sampai 60 triliun itu
+[47:46] enggak enggak enggak enggak simpel,
+[47:47] enggak mudah. Dan ini sudah terjadi
+[47:49] selama 5 bulan.
+[47:51] Jadi saya melihat
+[47:53] eh, semua yang dilakukan oleh Bursa Efek
+[47:55] sudah selesai, Sudah cukup. MSCI tinggal
+[47:58] meng-open klasifikasi kita eh freeze-nya
+[48:01] kita. Ketika freeze kita di-open, itu
+[48:03] semua foreign-foreign AKBK active fund
+[48:07] yang masuk ke dalam nih saya kasih
+[48:09] contoh ya.
+[48:11] Saya kasih rahasia sedikit deh.
+[48:14] Eh saya coba buka sama apa yang ada di
+[48:16] dalam MSCI kita.
+[48:18] Mmm.
+[48:20] AMRT deh coba ya, kan baru keluar
+[48:21] kemarin kan.
+[48:24] ETF.
+[48:26] Nih kalian lihat ETF yang beli yang yang
+[48:28] punya AMMN tuh.
+[48:30] ETF-nya BlackRock.
+[48:32] iShares MSCI Indonesia, Fidelity
+[48:34] Emerging Market,
+[48:36] Vanguard FTSE Emerging Market, BMO MSCI
+[48:39] Emerging Market, WisdomTree Emerging
+[48:41] Market.
+[48:45] iShares eh ini enggak.
+[48:47] Nah, nama-nama ini setiap hari saya
+[48:48] tracking dan saya jadi tahu kalau eh
+[48:52] kenapa saya bisa temukan bahwa indeks
+[48:54] itu
+[48:55] MSCI itu akan berperan penting di tahun
+[48:58] lalu di awal tahun saya bisa temukan.
+[49:00] Karena yang masuk ke Indonesia itu
+[49:02] nama-nama ini, nama-nama pengejar
+[49:03] indeks.
+[49:05] Nah, di sini dibilang ini yang beli
+[49:07] indeks MSCI itu enggak ngerti
+[49:08] fundamental, enggak ngerti itu, cuman
+[49:10] front run. Di luar ETF yang beli saham
+[49:13] hanya karena mengikuti indeks.
+[49:16] Itu nilainya sudah ratusan.
+[49:19] Dan perform mereka itu puluhan persen
+[49:21] semua.
+[49:23] Dan itu sudah diimplikasikan sudah 2 3
+[49:25] tahun ke belakang.
+[49:27] Sejak passive fund itu mera
+[49:29] volumenya merajai active fund.
+[49:31] Dan Indonesia baru mulai. Sayangnya
+[49:34] memang agak sedikit ketahan.
+[49:35] Ya.
+[49:36] Ah, ini FRDM salah satu
+[49:39] eh ETF yang paling saya suka nih saya
+[49:41] saya ngefans banget sama owner-nya FRDM.
+[49:45] Nah, nanti ini [berdehem] akan muncul
+[49:47] banyak. Bukan bukan JP Morgan Sekuritas
+[49:49] lagi.
+[49:51] Nah, menurut saya kalau seandainya ya
+[49:53] kalian punya cash
+[49:54] dis
+[49:56] karena saya ini kan saat ini saya punya
+[49:57] cash cukup banyak.
+[50:00] 70% kurang lebih 30% doang di stock itu
+[50:03] pun jual beli jual beli.
+[50:07] Nah, nanti saya bakal lihat ini lah.
+[50:09] Kemungkinan Jelly saya ikut lah.
+[50:14] Jelly itu bertabrakan dengan DACH dan
+[50:16] JCIX. Nah, kalian harus pilih antara
+[50:18] JCIX Tri Mega. DACH kalau enggak salah
+[50:20] grup Djarum ya lalu ada Jelly. Habis itu
+[50:23] kalian bisa ikut ENNI, bisa ikut PRDKL.
+[50:25] Oke, nanti akan saya bahas ini semua.
+[50:28] Kalau perlu saya undang Ko Sudarshan
+[50:30] lalu sahamnya untuk besok karena ini
+[50:33] sudah mau 1 jam.
+[50:35] Stay safe teman-teman, saya mau bilang
+[50:38] waraslah jangan terlalu bawa stress.
+[50:43] Ini bukan hal yang bisa kita kontrol.
+[50:46] Ini momen-momen bersejarah yang perlu
+[50:47] kalian pelajarin bukan untuk kalian
+[50:50] lawan.
+[50:51] Biarkan mereka yang lawan.
+[50:53] Kita akan ikut kalau seandainya
+[50:54] pemenangnya sudah kelihatan ya kan.
+[50:57] Selamat malam semuanya dan selamat
+[50:59] istirahat.

@@ -1,0 +1,1832 @@
+# In-Depth Analysis: IHSG, Rupiah, and Digital Assets with Prof. Gema Goeyardi!
+# https://www.youtube.com/watch?v=z30vTRfBpmc
+# influencer: gema_goeyardi
+# transcript: auto (id), retrieved 2026-10-24T11:37:17.908645+00:00
+
+[00:00] Sekedar informasi, Guys. Dia kalau
+[00:01] ditanya bukan McLaren lu warna apa, Bos.
+[00:03] [tertawa]
+[00:04] Pesawat lu ada berapa, Bos.
+[00:08] US sama Iran
+[00:10] itu kalau yang namanya perang beneran,
+[00:12] itu udah tembak-tembakan terus. Tapi ini
+[00:13] kan tembak-tembakannya itu cuma drama
+[00:15] Korea doang di awal gitu. Nah,
+[00:17] gambaran, Bro, prediksi, Bro, ini
+[00:20] kapan ini berakhir, Bro?
+[00:21] Perang-perangan ini?
+[00:22] Iya, perang-perangan ini. Kan
+[00:24] ini kan tarik ulur terus kan.
+[00:26] Damai enggak damai, damai enggak damai.
+[00:28] Akhirnya pasaran naik, turun, naik,
+[00:30] turun, naik, turun. Kita ngomong tanpa
+[00:31] ada bicara tentang oh Indonesia jelek,
+[00:33] Indonesia suram. Kita kita ngomong
+[00:35] tentang
+[00:36] perputaran uang. Jadi ada kemungkinan
+[00:38] nanti kan sekarang kita ini merah
+[00:39] sendirian nih, semua lagi hijau. Jadi
+[00:41] ada kemungkinan ketika market global
+[00:43] atau Asia itu merah, kita nanti hijau
+[00:45] sendiri dan itu pernah terjadi dulu.
+[00:47] Pernah terjadi.
+[00:48] Bulan lalu diajarin Andre Hakim masuk
+[00:50] saham lokal ya, Bro, ya. Gua dari kripto
+[00:52] melihat ke saham lokal itu lebih
+[00:53] gampang, Bro.
+[00:55] [tertawa]
+[00:56] Oh kayak gini. Sabtu Minggu kita masih
+[00:57] kerja, Bro.
+[00:58] Andre kan Sabtu Minggu pacaran.
+[01:00] [tertawa]
+[01:03] Tapi aku enggak punya waktu dan aku
+[01:05] enggak ada suhu yang tak tanyain.
+[01:08] Habis gini
+[01:09] kita les privat untuk kripto.
+[01:11] [tertawa]
+[01:13] Nah, kira-kira, Bro,
+[01:15] dengan pelemahan kurs ini
+[01:17] target lu sendiri
+[01:19] berapa titik terlemah kita dan apakah
+[01:21] mungkin terjadi reversal dalam waktu mid
+[01:23] term ini? Karena
+[01:26] sama-sama bank yang belakangnya I gitu.
+[01:28] BMRI sama BBRI. Enggak ada bener enggak
+[01:30] ada salah. Bokap gua beli dua-duanya,
+[01:32] Bank Mandiri sama BRI.
+[01:34] Ipar gua enggak beli.
+[01:36] Belinya Bitcoin.
+[01:37] [tertawa]
+[01:38] Sama apa yang industri sektor apa yang
+[01:40] menarik untuk dikoleksi selain big banks
+[01:42] atau Prof hanya recommend untuk big
+[01:45] banks saja? Kita lihat apakah sektor AI
+[01:47] ini sudah bubble
+[01:49] atau baru mulai seperti internet di
+[01:51] zaman 98, Bro? AI is the new
+[01:55] world order. Kripto sekarang
+[01:57] Bitcoin terutama ya,
+[01:59] bottom-nya di angka berapa, Bro? Januari
+[02:01] 2027. Yo, Guys, balik lagi kita hari ini
+[02:04] kedatangan tamu yang sangat terhormat.
+[02:06] Wah, suhu. Siapa lagi kalau bukan Prof
+[02:09] Gema. Kasih tepuk tangan dong.
+[02:12] [tepuk tangan]
+[02:12] Beliau ini sudah
+[02:14] berkecimpung di dunia market ya, sudah
+[02:17] dari tahun berapa, Bro?
+[02:18] 2006. Berarti sudah 20 tahun.
+[02:23] Gua ini sudah follow dia even sebelum
+[02:25] gua mulai ngonten, Bro. Oh, gitu. Iya,
+[02:26] gua gua ini follower setia loh loh, Bro.
+[02:28] Jadi, gua sudah follow lu waktu follower
+[02:30] gua itu masih ratusan, Bro. Masih 100
+[02:33] orang, 1000. Gua itu sudah follow lu.
+[02:35] Tapi mungkin lu enggak notice, Bro.
+[02:37] [tertawa]
+[02:38] Karena aku enggak pernah tahu kripto.
+[02:39] Iya, iya, iya, iya. Jadi, saya ini dari
+[02:42] dulu selalu nontonin konten lu, Bro.
+[02:43] Analisa-analisa lu, YouTube-YouTube lu.
+[02:45] Gua gua juga nonton. Jadi, ini sebuah
+[02:48] kehormatan kantor kita di Drive
+[02:50] kedatangan seorang Profesor Gema, Guys.
+[02:53] Ya.
+[02:54] [tertawa]
+[02:54] Thank you, thank you.
+[02:56] Nah, mungkin bagi anak-anak kripto kan
+[02:58] yang belum tahu Bro nih, Bro sedikit
+[03:01] intermezzo-lah, Bro. Sebenarnya lu ini
+[03:03] basic-nya gimana dan
+[03:06] sekarang lu ini heavy-nya di mana gitu,
+[03:08] Bro. Biar anak-anak kripto yang mungkin
+[03:10] kan belum tahu Prof Gema ini siapa bisa
+[03:11] dapat gambaran kan.
+[03:13] Sekadar informasi, Guys. Dia kalau
+[03:14] ditanya bukan McLaren lu warna apa, Bos.
+[03:17] [tertawa]
+[03:17] Pesawat lu ada berapa, Bos.
+[03:21] Tadi ngobrol katanya pesawatnya ada 10
+[03:23] soalnya.
+[03:24] Saya buat Drive Mania, saya adalah
+[03:28] praktisi pasar modal sebenarnya. Jadi,
+[03:30] lahirnya dari capital market, stocks
+[03:32] market dari 2006 akhir itu saya sudah
+[03:34] mulai belajar tapi mulai masuk ke market
+[03:36] itu di 2007.
+[03:38] Oktober-lah mulai beli saham pertama.
+[03:41] Tujuan saya masuk market karena pengin
+[03:43] mendanai hobi saya yaitu hobinya
+[03:45] penerbangan. Saya ini anak Surabaya
+[03:47] juga. Jadi, kita satu kampung yang
+[03:49] bercita-cita pengin jadi airline pilot
+[03:51] pada dasarnya itu. Cuma enggak ada duit.
+[03:53] Akhirnya
+[03:54] [tertawa]
+[03:55] akhirnya ya masuk ke pasar modal,
+[03:57] kecemplung kan. Ya keturusan sampai
+[03:59] sekarang. Terus tahun 2008 kena eh
+[04:02] awal-awal 2008 itu bulan Desember,
+[04:05] Januari kan mulai itu market mulai
+[04:06] jatuh. Itu kena subprime mortgage
+[04:08] pertama kali itu. Jadi beli saham
+[04:10] bukannya untung langsung buntung waktu
+[04:13] itu. Nah, akhirnya saya
+[04:15] menyesal, kenapa nih? Kenapa seperti
+[04:17] ini? Mulai belajar tuh. Jadi setelah
+[04:20] belajar, baca buku. Kalau dulu itu
+[04:21] enggak ada yang kayak sekarang YouTube
+[04:23] apa kan belum ada ya. Jadi kita belajar,
+[04:26] terus kemudian Tuhan baik aku dikasih
+[04:28] kesempatan untuk melihat fenomena bahwa
+[04:30] oh ternyata yang membuat aku hancur itu
+[04:32] karena timing-ku enggak pas. Either saya
+[04:35] telat atau kecepatan, sebenarnya itu.
+[04:37] Terus saya riset-riset, ternyata di
+[04:38] Amerika itu ada yang pakai tentang
+[04:40] planetary system dan lain-lain itu. Jauh
+[04:43] sebelumnya William Delbert Gann dulu.
+[04:46] analisa market. Betul.
+[04:47] Itu nyambung enggak sih, Bro?
+[04:49] Jadi memang
+[04:50] Nyambung gitu.
+[04:50] Nyambung. Jadi memang sebelum saya itu
+[04:52] dari 100 tahun sebelumnya sudah sudah
+[04:55] kepakai itu.
+[04:56] Memang teori itu sudah ada ya. Karena
+[04:57] kan yang sering di-hit komen dari
+[04:59] netizen kan enggak percaya adanya
+[05:02] Astronachi itulah, Bro. Dengan
+[05:04] planet-planet kok apa hubungannya sama
+[05:05] market?
+[05:06] Betul, betul. Jadi kan waktu itu ya saya
+[05:08] juga enggak percaya. Terus setelah saya
+[05:10] ngelihat ini kok gila-gilaan nih,
+[05:12] apalagi karya-karyanya Gann ya. Terus
+[05:14] kemudian dari situ saya dapat buku
+[05:17] bukunya itu David Bowden dari Australia.
+[05:19] Dia dia yang nerusin keilmuannya lah
+[05:21] gitu. Terus akhirnya saya pelajarin saya
+[05:23] menemukan beberapa hole eh
+[05:25] kesalahan-kesalahan,
+[05:27] ketidaksempurnaan di situ yang akhirnya
+[05:29] saya coba perbaiki. Nah, itu di 2009
+[05:31] akhirnya eh saya keluarin Astronachi
+[05:34] itu. Keilmuannya, dasarnya.
+[05:36] Nah, sejak saat itu kita fokusnya adalah
+[05:38] 4D kan.
+[05:39] Ada makroekonomi, mikronya fundamental
+[05:41] karena di saham ya. Terus kemudian
+[05:43] teknikal dan astrologinya itu untuk
+[05:46] menghitung
+[05:47] Jadi ini guys yang perlu diklarifikasi,
+[05:49] diluruskan bahwa teorinya bukan cuma
+[05:52] Astronacci doang, ada makro, mikro sama
+[05:55] teknikal digabung dengan Astronacci-nya.
+[05:57] Astronacci itu astrologi dan Fibonacci.
+[05:59] Oh.
+[06:00] Jadi astronya itu menghitung time,
+[06:02] Fibonacci itu untuk ngitung range
+[06:04] pergerakan harga. Jadi price sama time
+[06:05] itu ketemu sebenarnya itu.
+[06:06] Ah.
+[06:07] Sehingga kita bisa tahu nih kayak
+[06:09] misalnya pas Covid itu Covid itu yang
+[06:11] meledaknya itu ketika market lagi
+[06:13] ancur-ancuran. Itu saya live saya bilang
+[06:16] market itu bottom tanggal 24 Maret 2020
+[06:19] itu end of the game itu. Dan ternyata
+[06:21] benar naik terus. Terus waktu 2011 itu
+[06:24] saya dihubungi Forbes. Jadi pertama kali
+[06:26] saya masuk Forbes itu bukan di bukan di
+[06:28] frame sebagai wah success before 30
+[06:30] kalau sekarang kan ada itu itu di
+[06:31] challenge. Saya dengar di Indonesia ada
+[06:33] yang pakai gitu kan. Ya sudah kita mau
+[06:37] liput lu tapi masukin analisis 1 bulan
+[06:40] ke depan IHSG itu di harga berapa di
+[06:41] tanggal berapa. Waduh aku takut juga nih
+[06:43] kalau aku salah kan di print di majalah.
+[06:45] Ya wis lah cacing naga lah.
+[06:48] [tertawa]
+[06:49] Niru koko Andre ya. Cacing-cacing
+[06:50] naga-naga ya.
+[06:51] Aku juga bukan siapa-siapa kan. Ya sudah
+[06:53] aku akhirnya tulis di situ 4100 tanggal
+[06:56] 22 Juli 25 Juli itu aku tulis. Itu hari
+[06:59] Senin gitu kan. Dan ternyata hari
+[07:01] Jumatnya kena.
+[07:03] 4100 itu 1 bulan sebelum. Nah sejak saat
+[07:05] itu saya mulai go internasionalnya
+[07:07] karena itu. Jadi 2010 saya sudah jadi
+[07:09] analis di UOB Kay Hian waktu itu.
+[07:11] Oh, sekuritas ya berarti.
+[07:13] Sekuritas jadi analis yang khusus untuk
+[07:15] menganalisis dari segi time dan
+[07:17] seterusnya. Aku dikasih kesempatan lah
+[07:18] dikasih panggung waktu itu kan. 4 tahun
+[07:20] terus aku buka cabang sekuritas. Sudah
+[07:23] tapi pada saat itu kita sudah masuk ke
+[07:25] futures market. Jadi April 2008 itu saya
+[07:27] sudah masuk ke forex ke gold.
+[07:29] 2008 sudah di forex dan gold ya.
+[07:31] Sudah karena ada teman saya almarhum tuh
+[07:33] dia ngajarin itu juga gitu maksudnya ayo
+[07:35] kamu cobain di forex itu. Nah itu sudah
+[07:37] mulai berjalan. Jadi memang kita
+[07:39] research company dasarnya.
+[07:41] Oke. Yang kita layanin itu awalnya
+[07:43] adalah hedge fund. Terus aset manajemen,
+[07:46] terus mulai merambah ke retail. Ya
+[07:47] sampai hari ini akhirnya gitu.
+[07:50] Jadi kalau dipertanyakan beliau ini
+[07:52] sudah
+[07:53] bahasa kasarnya malang melintang ya Bro
+[07:55] ya. Malang melintang persilatan dunia
+[07:58] finansial gitu ya.
+[08:00] jadi yang memang yang yang paling
+[08:01] mengerikan tetap kalau menurut saya 2008
+[08:03] sih.
+[08:03] Oh ya itu.
+[08:04] Itu itu sadis Bro.
+[08:05] Everything.
+[08:06] Untungnya gua baru masuk market 2009.
+[08:08] Wah enak-enak nya.
+[08:09] [tertawa]
+[08:10] Aku pas 2009 habis duitku kena 2008.
+[08:13] 2008 2009 nya aku baru mulai belajar
+[08:16] Bro. Aku belajar dikit-dikit dikit-dikit
+[08:18] tapi mulai masuk besar itu di 2014.
+[08:20] 14 ya.
+[08:21] Tapi untungnya enggak waktu pas krisis
+[08:22] itu.
+[08:23] [tertawa]
+[08:24] Dan 14 pun setelah 13 krisis itu.
+[08:26] Iya iya jadi puji Tuhan untungnya
+[08:28] dapatnya yang pas momennya.
+[08:30] Siap.
+[08:32] Dan sekarang kita masuk Bro ke dalam
+[08:34] sektor makro kita Bro nah. Tentu kita
+[08:36] tahu sekarang bahwa AS dan Iran ini kan
+[08:39] sedang
+[08:40] ya kadang beritanya damai, kadang
+[08:42] menyerang, kadang lanjut, kadang damai.
+[08:45] Seperti pasar ini digoncang-goncang.
+[08:48] Nah kalau menurut Bro sendiri secara
+[08:52] gambaran Bro prediksi Bro ini
+[08:54] kapan ini berakhir Bro?
+[08:56] Perang-perangan ini?
+[08:57] Iya perang-perangan ini kan
+[08:58] ini kan tarik ulur terus kan
+[09:00] damai enggak damai, damai enggak damai
+[09:02] akhirnya pasar kan naik turun naik turun
+[09:04] naik turun. Terutama barrel kemarin kan
+[09:07] oil sempat nyentuh 120 kan titik
+[09:09] tertinggi nya.
+[09:10] Nah kalau dari pandangan lu sendiri
+[09:13] secara analisa ya Bro apa yang akan
+[09:15] dilakukan oleh pemerintahan US dan Iran
+[09:17] apakah mereka akan melakukan
+[09:19] eh tarik ulur terus atau ada prediksi
+[09:22] damainya kira-kira kapan atau gimana?
+[09:24] Jadi bulan April itu saya produksi
+[09:26] sebuah model namanya Eye of Future itu
+[09:28] teknologi kita gitu. Jadi kalau ada
+[09:30] beberapa siklus astrologi yang saya
+[09:32] masukin ke software itu nanti setelah di
+[09:34] format itu akan kelihatan kayak siklus
+[09:36] besar naik, gelombangnya gitu. Dan
+[09:38] bottom-nya itu itu kelihatan kira-kira
+[09:40] di Juni minggu kedua sampai Juli, ya.
+[09:43] Nah, artinya kalau market itu
+[09:45] benar-benar bisa berbalik seperti itu,
+[09:47] di April itu saya berpikir kemungkinan
+[09:48] besar selesainya itu di bulan Juni,
+[09:50] which is kemarin sebenarnya sudah sempat
+[09:52] gencatan senjata sudah selesai dan
+[09:53] bahkan sudah selesai kan, tiba-tiba ada
+[09:56] friction lagi.
+[09:57] Ya.
+[09:57] Cuma ending, kemungkinan ending
+[09:59] dinyatakan sudah sampai hilang beritanya
+[10:01] itu mungkin di Juli-an kira-kira. Itu
+[10:03] itu yang [berdehem] saya produksi waktu
+[10:04] di bulan April. Ya kan, itu nomor satu.
+[10:07] Nomor dua, kita mesti lihat ini perang
+[10:09] beneran atau bukan.
+[10:10] Betul.
+[10:11] Dan saya keliling di beberapa
+[10:12] podcast-nya teman-teman, saya sampaikan
+[10:14] US sama Iran
+[10:16] itu kalau yang namanya perang beneran,
+[10:18] itu sudah tembak-tembakan terus. Tapi
+[10:19] ini kan tembak-tembakannya itu cuma
+[10:21] drama Korea doang di awal gitu. Nah,
+[10:23] mohon maaf nih buat teman-teman yang
+[10:25] agak sensitif tentang agama, ini bukan
+[10:26] perang agama. Karena di awal saya bikin
+[10:28] konten tentang US-Iran, aku juga
+[10:30] diserang sama orang-orang yang pro sama
+[10:32] Khaleni dan sebagainya itu
+[10:34] lho, itu kan memang ceritanya waktu
+[10:36] awalnya itu. Ini enggak ada urusan sama
+[10:38] Khaleni karena memang kita tahu
+[10:41] Iran sendiri itu orang-orang Persia
+[10:42] sebenarnya yang disingkirkan, kan
+[10:44] ceritanya begitu. Jadi, kalau dikatakan
+[10:47] pattern-nya
+[10:48] Venezuela-lah, Greenland-lah, Iran the
+[10:51] next adalah Kuba, itu sama. Karena ini
+[10:54] sebenarnya bukan perang beneran, tapi
+[10:56] ini adalah sebuah invasi atas sumber
+[10:57] daya alam. Itu yang saya percayain dan
+[11:00] Bro Gerald pasti tahulah ini ini kan
+[11:02] cerita semua orang yang aktif di dunia
+[11:04] finance kan pasti memahami itu. Nah,
+[11:06] artinya
+[11:08] eh perang-perangan tembak-tembakan itu
+[11:10] hanya intro.
+[11:12] Betul.
+[11:12] Nah, ke depan ini perang yang menurut
+[11:14] saya serius adalah memang benar-benar
+[11:16] the real war-nya adalah urusan
+[11:19] distribusi minyak di Hormuz atau tarif
+[11:22] war dengan China.
+[11:23] Oke.
+[11:24] Nah, sehingga
+[11:25] kalau dikatakan apakah ini benar perang?
+[11:27] Menurut saya ini main sabun, obras sabun
+[11:29] kalau orang kita bilang.
+[11:30] Karena Bro, jujur ya,
+[11:32] Heeh.
+[11:32] Kalau yang punya Blumberg Terminal Bro,
+[11:34] di dalamnya itu sebelum Iran menyerang,
+[11:37] mereka itu sudah ngasih tahu dulu Bro.
+[11:38] Iya.
+[11:38] Gua bakal nyerang ini, tolong dikosongin
+[11:40] Bro.
+[11:41] Iya.
+[11:41] Jadi ada beberapa berita itu di dalam
+[11:44] Blumberg Terminal ya Bro ya, ketika Iran
+[11:46] mau menyerang sebuah pangkalan US,
+[11:48] mereka itu sudah notif dulu.
+[11:49] Heeh.
+[11:50] Nah ini yang banyak orang enggak sadar
+[11:51] Bro. Kalau ini beneran diserang,
+[11:54] harusnya kan tanpa tanpa perlu
+[11:55] notifikasi kan, langsung tembak saja.
+[11:57] Tapi faktanya sebelum mereka menyerang,
+[11:59] mereka selalu memberikan info dulu,
+[12:01] sehingga akhirnya militer ini kan
+[12:03] mengosongkan dulu personilnya, tapi ya
+[12:06] mungkin ada inventaris yang sengaja
+[12:08] ditinggalkan di sana Bro.
+[12:09] dan itulah perang masa kini.
+[12:11] Iya.
+[12:11] Itu benar banget dan nanti di Blumberg
+[12:13] Terminal search nama itu ya, itu ada
+[12:16] analisisnya yang exactly saya masukin di
+[12:17] situ tentang Trump. Nah ini informasi
+[12:19] baru ini, aku juga belum tahu kalau ada
+[12:21] kabar itu kan.
+[12:21] Iya memang memang begitu Bro infonya,
+[12:23] jadi
+[12:23] Banyak yang tidak tahu juga.
+[12:24] Banyak yang tidak tahu, bahwa sebenarnya
+[12:26] Iran itu sebelum menyerang sebuah
+[12:28] pangkalan,
+[12:29] US itu sudah ngasih tahu dulu Bro.
+[12:31] Ngash tahu dulu, tujuannya apa? Mungkin
+[12:33] mengurangi korban jiwa atau dia enggak
+[12:35] mau US terlalu tersulut atau gimana
+[12:37] gitu.
+[12:37] Iya, karena ini ya sebenarnya
+[12:39] demonstrasi yang menurutku makin ke sini
+[12:42] sudah makin jelas, itu kan awalnya
+[12:43] dugaan ya, asumsi ya.
+[12:45] Semua kan pasti pakai hipotesis. Nah
+[12:47] setelah saya ngelihat, wah ini cara
+[12:49] mainnya gini ki wes main sabun ini,
+[12:51] kalau kalau orang [tertawa] Surabaya
+[12:52] ngomong main sabun itu artinya iya ini
+[12:54] sandiwara, karena kita melihat bahwa
+[12:57] dari semua tarif war, Greenland, terus
+[13:01] Iran, itu presiden dan insider trade-nya
+[13:05] itu cuan gede-gedean.
+[13:05] Nah itu Bro.
+[13:06] Itu.
+[13:07] Kalau kita bisa jadi ring satunya
+[13:09] Nah.
+[13:10] Trump, enak banget ya.
+[13:11] [tertawa]
+[13:12] Iku.
+[13:13] Naik turun naik turun naik turun.
+[13:15] Di semua perang yang berbau tentang
+[13:18] bisnis, bukan berbau ideologi, itu pasti
+[13:21] cari untung.
+[13:22] Jadi intinya basic-nya semua dari
+[13:24] ketegangan ini adalah pure money.
+[13:27] Money.
+[13:28] dan orang kan banyak bilang "Wah, perang
+[13:29] kan biayanya mahal." Loh, dia itu butuh
+[13:32] perang untuk ngosongin gudang senjata
+[13:34] supaya bisa produksi money kan gitu. Itu
+[13:36] yang pertama, yang kedua adalah berapa
+[13:38] sih ongkos perang? Berapa triliun dolar
+[13:40] misalnya? Tapi kamu kan enggak tahu yang
+[13:42] di belakang
+[13:43] he eh
+[13:43] tiap kali Trump bilang "Oh, akan
+[13:45] begini." marketnya naik habis itu
+[13:46] anaknya sudah beli oil dulu
+[13:48] [tertawa]
+[13:50] Ah, nah lu pikir cuma dia? Lah, itu
+[13:52] orang-orang yang di Iran itu nah kita
+[13:54] kan enggak tahu
+[13:55] Iran nya gengnya apa Khamenei atau
+[13:56] gengnya si Pak Levi
+[13:59] intinya ada dua pihak yang diuntungkan
+[14:01] dengan kondisi ini karena kalau tidak
+[14:03] kalau dua-dua dirugikan pasti stop
+[14:05] iya
+[14:06] gitu aja
+[14:06] oke, oke, oke
+[14:08] banyak hal yang kita sebenarnya tidak
+[14:09] bisa tahulah ini dunia yang persilatan
+[14:12] yang tingkat dewa lah gitu
+[14:13] persilatan tingkat atas ya, jadi kalau
+[14:15] menurut Bro sendiri bakalan eh perang
+[14:17] ini berakhir sekitar Juli
+[14:19] Juli itu untuk yang Iran
+[14:21] oke
+[14:22] karena berikutnya
+[14:23] ada yang diincar lagi kemungkinan Kuba
+[14:25] oh iya
+[14:26] nah, dia punya Trump ini punya dua
+[14:28] senjata dan jenius nih orang yang
+[14:29] pertama adalah eh perang-perangan
+[14:31] masalah minyak, yang kedua adalah tarif
+[14:33] war nya dia
+[14:34] oh iya
+[14:34] yang masih di obrolin jadi dua senjata
+[14:37] ini akan bikin dia manusia paling kaya
+[14:38] di planet lah ibaratnya
+[14:40] dia akan mengejar ke situ tuh intinya
+[14:42] gitu
+[14:44] nah, kemudian dengan konflik ini brother
+[14:46] kan kita tahu bahwa sekarang likuiditas
+[14:48] di market ini lagi seret
+[14:50] termasuk di pasar US, termasuk di pasar
+[14:52] kripto
+[14:53] [mendengus]
+[14:53] dan lain sebagainya kira-kira dari
+[14:55] dampak perang ini ada kemungkinan enggak
+[14:57] untuk Fed menurunkan suku bunga apalagi
+[14:58] kan sekarang
+[15:00] orang Fed ini kan diganti kita bahasa
+[15:02] kasarnya orangnya Trump lah
+[15:03] iya
+[15:04] dari pandangan Bro apakah mungkin
+[15:05] terjadi pemotongan suku bunga yang
+[15:07] agresif dalam
+[15:08] kalau agresif kayaknya belum berani,
+[15:09] enggak berani menurut gua belum berani
+[15:11] selama inflasinya eh inflasinya ini
+[15:14] masih mau stabil atau mau naik ya
+[15:16] tanda-tandanya karena sekarang kan di
+[15:18] Amerika sendiri waktu perangnya US Iran
+[15:21] itu pas aku lagi di US.
+[15:23] Oh.
+[15:23] Nah, itu aku ngerasain banget yang
+[15:25] namanya fuel itu meledak harganya.
+[15:28] Oh.
+[15:29] Nah, ini kan akan memancing inflasi
+[15:31] naik.
+[15:32] Masih kalau harga minyak eh
+[15:33] naik, bensin naik eh bahasa awam ya
+[15:35] untuk teman-teman ya. Misal harga
+[15:38] Pertamax lah atau harga Pertalite naik
+[15:40] ya otomatis harga barang-barang ikut
+[15:41] naik.
+[15:42] Ikut naik itu otomatis itu. Nah, ini kan
+[15:44] menjadi masalah besar tuh sebenarnya.
+[15:45] Jadi ya menurutku mereka akan turunin
+[15:47] karena memang Trump maunya diturunin.
+[15:49] Iya.
+[15:49] Lalu dia maunya turunin ya setengah lah
+[15:52] paling enggak atau seperempat lah
+[15:53] misalnya.
+[15:54] 25 BPS lah paling.
+[15:55] Paling besar paling besar segitu sih.
+[15:57] Kalau aku bilang agresif sampai setiap
+[15:59] kali The Fed turunin 25 25 25 kayaknya
+[16:01] kecil.
+[16:02] Belum ya.
+[16:02] Chance nya kecil.
+[16:03] Jadi kemungkinan dalam tahun ini market
+[16:04] akan sideways ya Bro ya.
+[16:05] Kalau yang US market kan sekarang lagi
+[16:07] kencang-kencangnya tuh ya. Ya harusnya
+[16:09] sih masih kencang nanti ada koreksi lagi
+[16:11] ya. Nah, market itu punya cycle nya
+[16:13] menarik. Kalau di ini market cycle nih
+[16:16] makanya kita mesti belajar itu ini
+[16:17] teorinya Gann sebenarnya. Jadi kalau di
+[16:20] bulan Januari dia membentuk resistance
+[16:23] tinggi dia naik itu biasa akan turun
+[16:25] terus sampai bulan Juli. Nah, ini yang
+[16:27] terjadi di Indo.
+[16:28] Kalau misalnya market itu naik terus all
+[16:31] the way up sampai Juli itu drop sampai
+[16:34] akhir tahun. Biasa kayak begitu. Nah,
+[16:36] yang terjadi di US ini ini kan terus
+[16:38] naik nih sampai Juli. Nah, ini yang kita
+[16:40] mesti lihat. Jadi bisa saja nanti
+[16:41] switch.
+[16:42] Oke.
+[16:42] Kita ngomong tanpa ada bicara tentang oh
+[16:44] Indonesia jelek Indonesia suram kita
+[16:46] kita ngomong tentang eh perputaran uang.
+[16:49] Jadi ada kemungkinan nanti kan sekarang
+[16:51] kita ini merah sendirian nih semua lagi
+[16:52] hijau. Jadi ada kemungkinan ketika
+[16:54] market global atau Asia itu merah kita
+[16:57] nanti hijau sendiri dan itu pernah
+[16:58] terjadi dulu.
+[16:59] Pernah terjadi?
+[16:59] Pernah terjadi.
+[17:01] Berarti tidak menutup kemungkinan ya.
+[17:02] Iya, tidak menutup kemungkinan.
+[17:03] Secercah harapan buat para investor IHSG
+[17:06] maksud saya yang baru nyemplung bulan
+[17:08] kemarin.
+[17:09] [tertawa]
+[17:10] Jangan kita campur adukkan dengan kasus
+[17:13] MBG Kopdes apa kita pisahkan dulu. Mari
+[17:15] kita menjadi analis yang profesional,
+[17:17] kita ngelihat dari fakta
+[17:19] iya iya
+[17:19] pernah behavior finance, kita pakai
+[17:21] konsep behavior finance, itu pernah
+[17:23] terjadi di Indonesia, kita merah sendiri
+[17:25] pernah dan kita hijau sendiri itu juga
+[17:27] pernah
+[17:28] pernah
+[17:29] pernah, artinya apa? hot money ini kan
+[17:30] sebenarnya muter
+[17:31] iya iya iya
+[17:32] nah kalau nanti market US sudah di take
+[17:33] profit rame-rame, kan sekarang sudah
+[17:35] mulai di sell off, bond-nya juga mulai
+[17:36] di sell off nih, dan Indonesia lagi
+[17:38] terpuruk nih
+[17:39] he
+[17:40] US dollarnya sangat kuat terhadap
+[17:41] Indonesia, sahamnya murah, itu sudah
+[17:44] super murah banget saham kita untuk
+[17:45] dihajar mereka sebenarnya masuk gitu
+[17:48] nah kembali lagi kan IHSG ini ketat
+[17:52] ratanya dengan USG dan rupiah, Bro
+[17:55] kemarin
+[17:56] gue telepon si Andre kan
+[17:58] dia kan memang holder BMRI yang cukup
+[18:01] besar kan, dia ngomong lu hold BMRI aja
+[18:03] untuk dividennya kan dapat 11% kan BMRI,
+[18:06] iya, tapi gue berpikir kan gue heavy on
+[18:08] Bitcoin dan USDT kan, Bro, nah sekarang
+[18:11] apa artinya dividen 11%
+[18:14] kalau kurs rupiah kita melemah terhadap
+[18:16] dollar sampai 15% brother
+[18:19] sedangkan kalau kita ngomong di Bitcoin
+[18:21] dan USDT ya
+[18:23] USDT bisa di staking-in lah dapat
+[18:24] dividen juga 3% sampai 4%
+[18:27] eh Bitcoin misalnya naik 6% dikurs-in ke
+[18:30] rupiah kita dapat double cuan lagi nah
+[18:33] lalu kenapa saya harus masuk ke BMRI
+[18:35] gitu dengan dividen 11% sedangkan
+[18:38] pelemahan kurs rupiah kita sudah 15%
+[18:40] something ya tahun ini ya harusnya, nah
+[18:42] kalau menurut Bro sendiri
+[18:44] gimana Bro?
+[18:46] jadi ada tiga
+[18:47] he
+[18:47] yang pertama adalah orang yang tidak
+[18:50] memahami atau tidak merasa nyaman atau
+[18:52] tidak punya skill untuk diversifikasi
+[18:54] portofolio, ya sudah beli Bank Mandiri
+[18:57] eh
+[18:58] aku BRI, mungkin Andre Bank Mandiri,
+[19:00] gitu ya kan,
+[19:01] sama aja pokoknya big banks
+[19:02] iya big banks
+[19:03] ngambil dividen atau capital gain
+[19:06] kalau aim-nya beli saham Indonesia hanya
+[19:08] dividen, ya oke itu super defensif,
+[19:10] orang yang mungkin sudah sudah tua
+[19:13] Sudah ratusan miliar fotonya.
+[19:14] malaslah keliling. Saya mending usaha,
+[19:16] saya enggak punya waktu lagi untuk
+[19:18] putar-putar. Karena kan kalau kita
+[19:19] pindah-pindah market itu capek loh,
+[19:21] harus belajar juga kan. Itu yang
+[19:22] pertama. Yang kedua
+[19:24] adalah kalau dia memang tidak ada
+[19:26] interest sama sekali untuk beli US
+[19:28] dolar. Kita enggak ngomong Bitcoin dulu.
+[19:30] Karena karena US dolar ini orang beli
+[19:32] untuk hedge sih pada dasarnya kan. Dan
+[19:34] pada saat dia mau beli kan banyak
+[19:35] restriksi. Sekarang harus
+[19:37] Underlying-nya.
+[19:37] Underlying-lah. Terus nanti mau jual
+[19:39] juga spread-nya juga tinggi ya kan.
+[19:42] Tapi kan untuk USDT mereka bisa beli.
+[19:44] Karena yang ini yang kedua nih cuma pure
+[19:46] US dolar nih ya kan.
+[19:47] ya.
+[19:48] Fisik, banknote, atau dia taruhlah di di
+[19:50] Singapura dia beli apa bond US dolar
+[19:53] juga bisa.
+[19:55] Ada orang yang malas urusan begitu. Ya
+[19:57] sudahlah
+[19:58] nekat ajalah gua beli saham Indo, turun
+[20:00] aku beli. Dan itu banyak orang-orang
+[20:01] seperti ini. Nah, yang ketiga kalau kita
+[20:05] memang lincah di dalam diversifikasi
+[20:08] kayak Bro Gabriel yang ya enggak usah
+[20:10] tunggu di BMR RI.
+[20:10] Heeh.
+[20:11] Itu cengli-nya begitu.
+[20:13] Beli kripto bisa di staking, di jual
+[20:15] ulang ke sini, dapat translasi kurs
+[20:17] misalnya, ambil itu.
+[20:19] Jadi BMRI ini hanya untuk orang yang
+[20:22] misalnya malas analisa ya Bro ya.
+[20:24] Malas analisa enggak mau
+[20:25] damai sejahtera.
+[20:27] ya kan. Atau misalnya kalau misalnya
+[20:30] kita mau diversifikasi, tidak semuanya
+[20:33] kita taruh di kripto
+[20:35] ya boleh. Karena memang secara aturan
+[20:37] daripada risk management kan kita harus
+[20:39] split gitu ya. Beda aset, multi asetlah.
+[20:42] Tergantung model daripada portofolio
+[20:45] yang dibangun.
+[20:45] Oh.
+[20:46] Jadi kita enggak bisa bilang bahwa si A
+[20:48] cocok begini harus begini. Itu kembali
+[20:50] ke preference dan risk appetite.
+[20:52] Risk appetite masing-masing.
+[20:53] Itu yang paling ideal-lah menurut saya.
+[20:54] Kalau gua sendiri kan tadi melihatnya
+[20:56] analisa gua kan seperti itu Brother kan.
+[20:58] BMRI okelah kita bilang dividennya 11%.
+[21:01] Tapi pelemahan kursnya kan lebih dari
+[21:03] 11%. Sedangkan di USDT
+[21:06] kalaupun kita staking dapat dividen bisa
+[21:08] 3 sampai 4% belum lagi Bitcoin ambil
+[21:10] kata Bitcoin setahun naiknya average lah
+[21:12] mungkin kita bilang stabil lah 7 sampai
+[21:14] 10% dikurskan rupiah kita kena lagi plus
+[21:17] 15% kan 20% kan Bro
+[21:19] betul jadi gini
+[21:21] saya aja nih per hari ini aku kan tidak
+[21:23] lahir di kripto kan
+[21:25] justru aku ketemu kamu ini aku pengen
+[21:26] belajar
+[21:28] aku ini pengen mengoptimasi
+[21:30] duitku tak taruh di kripto iki piye
+[21:32] carane tolong kasih aku yang paling
+[21:33] gampang kalau aku harus
+[21:35] ya udah gitu aku mau ngikutin ini saya
+[21:38] ya pribadi ya terus iparku
+[21:41] itu justru dia lebih gede di kripto iya
+[21:43] iya iya itu iparku nah saya mau belajar
+[21:46] pun enggak ada waktu Pak
+[21:48] nah ini kan repot nih
+[21:50] [tertawa]
+[21:50] jadi ini cerita fakta kenapa kok kayak
+[21:52] Andre Hakim itu Bank Mandiri kenapa Gema
+[21:55] kok BRI somehow aku iki pengen tapi aku
+[21:58] enggak punya waktu
+[21:59] dan aku enggak ada suhu yang tak tanya
+[22:02] nah habis ini
+[22:04] kita live private untuk Triff
+[22:06] [tertawa]
+[22:08] gitu
+[22:09] kembali lagi kripto kalau dirupiahkan
+[22:11] Bro karena kripto kan global dalam USD
+[22:14] kan jadi akhirnya ketika naik dan
+[22:16] dirupiahkan kita ini double cuan gitu
+[22:18] kan
+[22:18] itu yang aku pengen
+[22:19] naiknya dapat dirupiahkan juga
+[22:22] dapat lagi USD rupiahnya dan itupun
+[22:24] masih bisa ada dividennya juga dari
+[22:26] staking kan iya
+[22:27] jadi
+[22:28] makanya again kenapa makanya saya itu
+[22:30] penasaran kenapa orang-orang yang hold
+[22:32] dengan BMRI ataupun Big Banks
+[22:35] dengan kondisi sekarang ya Bro ya why
+[22:37] why did you sell that ya ternyata
+[22:38] jawabannya ya pengen mencari ketenangan
+[22:40] ya kalau itu udah enggak bisa ngomong
+[22:43] enggak ada waktu dan enggak ngerti
+[22:44] caranya
+[22:44] pusing iya iya iya
+[22:46] oke
+[22:46] itu artinya salahkan siapa salahkan Bro
+[22:48] Gabriel Triff-nya kurang ini
+[22:50] [tertawa]
+[22:52] kalau terlalu pompom repot juga
+[22:54] masalahnya Bro
+[22:55] [tertawa]
+[22:55] kalau bisa udah gua pompom tapi kan ada
+[22:57] restriksi dari OJK gitu loh jadi saya
+[22:59] enggak bisa terlalu ngepompom seperti
+[23:02] gimana
+[23:03] least at least yang kita butuhkan,
+[23:05] saya juga butuh pengetahuan gitu yo opo
+[23:08] sih caranya yang gampang gitu loh karena
+[23:10] crypto iki lebih sulit dari saham untuk
+[23:12] memahami
+[23:13] Setuju bro
+[23:13] gitu loh yang
+[23:14] Gua gua kan kemarin baru bulan lalu
+[23:16] diajarin Andre Hakim masuk saham lokal
+[23:17] ya bro ya Gua dari crypto melihat ke
+[23:20] saham lokal itu lebih gampang bro
+[23:21] Oh cuma gini toh [tertawa]
+[23:23] Oh kayak gini jam 5 udah libur brother
+[23:25] Iya iya iya
+[23:26] Sabtu Minggu off
+[23:26] Nah itu dia crypto enggak ada off-nya
+[23:28] masalahnya
+[23:28] Masalahnya gua sampai sekarang Sabtu
+[23:29] Minggu gua masih kerja bro termasuk si
+[23:31] Goldwin CEO crypto wave kita itu Sabtu
+[23:33] Minggu kita masih kerja bro
+[23:35] [tertawa]
+[23:36] Andre kan Sabtu Minggu pacaran
+[23:41] Nah kembali lagi ke masalah USD dan
+[23:44] rupiah brother
+[23:45] Nah yang jadi masalah adalah kalau
+[23:47] misalnya kayak tadi bro eh iya
+[23:50] dividennya 11% tapi pelemahan kursnya
+[23:52] bisa sampai 15% lah Bahkan kemarin kan
+[23:55] BI sudah menaikkan suku bunga 50 BPS ya
+[23:58] kan dan ternyata enggak ada impact-nya
+[24:00] brother
+[24:01] Tetap per hari ini ya kita podcast itu
+[24:04] sudah nembus 18.200 18.200 yang
+[24:07] merupakan titik terlemahnya sepanjang
+[24:10] sejarah brother
+[24:13] Nah kira-kira bro
+[24:15] dengan pelemahan kurs ini
+[24:17] target lu sendiri
+[24:19] berapa titik terlemah kita dan apakah
+[24:21] mungkin terjadi reversal dalam waktu mid
+[24:23] term ini karena ini kan kalau rupiah
+[24:26] kita tidak menguat otomatis IHSG kita
+[24:28] juga enggak bakal menguat ini sudah
+[24:30] fun real fact yang
+[24:32] sudah harus ditelan mentah-mentah gitu
+[24:34] loh bro
+[24:34] Ada dua hal yang pertama sejak Juni 2024
+[24:38] He em he em
+[24:38] 2024 itu masih jauh tuh
+[24:40] Iya iya iya
+[24:41] Saya gambar rupiah itu 17.200 itu ada di
+[24:44] YouTube-nya Astronacci
+[24:45] waktu itu masih 16.650 tapi gambar
+[24:48] 17.200 Itu pun saya yakin kena enggak ya
+[24:51] salah enggak ya eh kena 17.200 kan terus
+[24:53] saya update tuh di Mei 2025 kalau enggak
+[24:55] salah eh saya gambarin ke 17.500
+[24:59] atau 600 waktu itu.
+[25:01] Dan yang terakhir ini, eh 17.800 saya
+[25:03] bikin.
+[25:04] Terus kemudian 18.220 hari ini mungkin
+[25:07] sudah mau kena nih. Dan 3 hari yang lalu
+[25:09] saya bikin lagi nih, 18.775.
+[25:12] Saya bukan orang yang, saya sebenarnya
+[25:13] tahu ending-nya ke mana.
+[25:15] Cuma saya enggak mau di publik itu saya
+[25:17] langsung bongkar, "Oh, ke 25.000. Oh, ke
+[25:19] berapa."
+[25:20] Itu membuat para spekulan makin menjual
+[25:22] rupiah. Dan juga membuat orang yang
+[25:24] ketakutan makin stres.
+[25:26] Instead of saya menjadi berkat, aku
+[25:28] akhirnya jadi kutukan buat mereka.
+[25:31] Jadi batu sandungan. Dan kemudian ya,
+[25:33] saya tanya motivasi. "Lu tuh mau cari
+[25:35] popularitas atau kamu mau nolongin orang
+[25:38] gitu loh." Nah, tapi kan kalau kita
+[25:40] sekarang ditanya akan ke mana, menurut
+[25:42] keyakinan saya
+[25:44] 18.775 itu reasonable.
+[25:46] Itu kurs tengah ya BI ya. Berarti kalau
+[25:49] dijual di pasar mungkin sudah 19 kali ya
+[25:50] kalau, kalau sudah segitu ya. Dan ini
+[25:53] bukan hal yang saya banggakan. Saya
+[25:56] selalu doakan kalau IHSG aku selalu
+[25:57] minta doa, doain aku benar.
+[25:59] [tertawa]
+[25:59] Kalau ini doano aku salah.
+[26:01] Walaupun aku ada bisnis di Amerika loh.
+[26:03] Aku punya sekolah pilot, aku punya
+[26:05] corporate jet, ya antar-anterin pesawat
+[26:08] orang. Aku dibayar dolar, Pak. Jadi kan
+[26:10] harusnya aku kalau bisa dolar 40.000,
+[26:13] tapi kan bukan begitu. Dan
+[26:14] dan memang secara ekosistem kita sangat
+[26:16] tidak sehat kalau ini terus, kurs tengah
+[26:18] terus dibiarin naik. Apakah akan ada
+[26:21] reverse? Yes, secara makro di bulan Juli
+[26:24] itu akan banyak event yang membuat
+[26:26] rupiah ini akan menguat. Menguat karena
+[26:29] dolar sudah tidak terlalu dibutuhkan.
+[26:31] Contohnya apa, Bro? Haji kan itu butuh
+[26:33] dolar. Terus kemudian jatuh tempo untuk
+[26:36] bayar dividen asing dan lain-lain kan
+[26:38] sudah selesai.
+[26:39] Jadi artinya kebutuhan masyarakat untuk
+[26:42] membayar pakai dolar atau jatuh tempo
+[26:44] utang segala macam itu sudah selesai.
+[26:45] Jadi itu secara nalar
+[26:47] fakta yang bisa diasumsikan itu Juli itu
+[26:50] sudah mulai reda. Nah, secara cycle-nya
+[26:52] Astronacci, kita ngelihat bahwa IHSG itu
+[26:55] mulai perbaikan itu di Juli itu kan
+[26:57] mulai selesai. Nah, kalau tadi pakai
+[26:59] intermarket relation istilahnya itu.
+[27:01] Intermarket relation bahwa oh rupiah ini
+[27:03] korelasinya negatif sama IHSG misalnya
+[27:05] ya. Berarti kalau misalnya rupiahnya
+[27:07] akan menguat berarti US dolar-nya kan
+[27:09] melemah tuh terhadap rupiah ya. Maka
+[27:11] IHSG-nya naik. Nah, kalau kita pakai
+[27:13] intermarket relationship ketemu tuh
+[27:15] antara dua cerita makro dan ini tadi
+[27:17] gitu ya. Nah, ini yang kita harapkan
+[27:19] akan terjadi. Jadi lantas kalau
+[27:21] turun misalnya sudah mulai mereda ini
+[27:24] chart-nya itu turun ke mana menguat ke
+[27:25] mana? Menurut saya gate pertama adalah
+[27:28] 16.950.
+[27:30] 17.000 berarti.
+[27:31] 17.000.
+[27:31] Apakah possible Bro dengan
+[27:32] Bisa. Karena kenapa itu kan jauh Pak?
+[27:35] Iya jauh loh Bro.
+[27:36] Volatility kita lagi tinggi. Jadi kalau
+[27:38] dulu misalnya satu candle itu mungkin
+[27:40] cuma 1% 2% sekarang bisa 5%.
+[27:43] Kayak IHSG sekarang satu hari turun 4%
+[27:46] sampai 5%.
+[27:47] Iya kemarin 4% something kan.
+[27:49] Hari ini naiknya juga 5% yang pas kita
+[27:51] podcast ini kan saya bilang bahwa ada
+[27:52] kemungkinan tanggal 9 Juni ya kan. Naik
+[27:55] 5% kok kesannya besar 5% itu biasa saja
+[27:58] karena kita mesti lihat ini volatility
+[28:00] ada naik enggak?
+[28:01] Kalau terjadi kenaikan volatility which
+[28:03] is itu waktu Covid juga sempat naik.
+[28:06] Ya itu biasa 5% 6% artinya kalau rupiah
+[28:08] nanti dalam waktu satu minggu itu
+[28:10] tiba-tiba menguat 10% ya juga bisa.
+[28:13] Oke. Berarti target Prof sekarang adalah
+[28:16] titik tertinggi USD dolar.
+[28:18] Sementara 18.775.
+[28:20] 19.000 lah kita bilang dan titik
+[28:21] terendahnya adalah 17.000 kalau menguat.
+[28:24] 17.000 untuk 6 bulan ke depan.
+[28:25] Mid term ya.
+[28:27] Jangan di-clip sembarangan ya Guys ini
+[28:28] mid term jangan podcast-nya hari ini
+[28:30] di-clip-nya tahun depan Bro.
+[28:32] Gua pernah kayak gitu soalnya.
+[28:34] Gua gua clip
+[28:35] podcast tahun 2024
+[28:38] apa 25 di-clip sekarang Bro.
+[28:40] [tertawa]
+[28:40] Ya enggak relevan lah.
+[28:41] Sekarang tanggal berapa sekarang?
+[28:42] 9. 9 Juni 2026.
+[28:45] Jun Juni ya jadi 9 Juni 2026 mid term 6
+[28:49] bulan ke depan, ya. Oke, oke.
+[28:51] Jadi, kalau kita bicara dari historical,
+[28:53] recovery period daripada rupiah itu
+[28:56] paling cepat selalu 12 bulan untuk
+[28:58] kembali ke nilai wajar.
+[28:59] Nilai wajar, oke.
+[28:59] Nah, nilai wajar kita itu di mana?
+[29:02] Enggak usah dari saya deh, Pak Presiden
+[29:03] kan sudah bilang.
+[29:04] Iya, iya.
+[29:04] Mau dibikin di 16.850.
+[29:06] Betul.
+[29:07] Iya, kan? Ya sudah, ikutin saja apa kata
+[29:08] Presiden itu kita ikuti.
+[29:09] 17.000.
+[29:10] Tapi waktunya berapa lama? Ya, secara
+[29:13] historis dari 2008,
+[29:15] Iya.
+[29:15] ya, 2013 juga, itu butuh waktu sekitar
+[29:17] 12 bulan paling tidak. Nah, ini yang
+[29:20] harus kita ee lakukan. Nah, kalau
+[29:22] misalnya ditanya,
+[29:24] sweet spot rupiah itu di berapa? Itu
+[29:26] 15.000 sampai 15.500. Itu sweet
+[29:28] Sangat tidak mungkin, Bro, untuk
+[29:29] menyentuh kembali ke 5.000. Menurut
+[29:31] saya, menurut keyakinan saya, enggak
+[29:33] mungkin.
+[29:34] 1 bulan. Itu yang diinfokan kepada
+[29:36] masyarakat, kan? 1 bulan kita akan
+[29:38] berusaha menekan ke 15.000. 1%
+[29:40] chance-nya. Ini kedaulatan Tuhan, apa
+[29:42] Tuhan?
+[29:43] [tertawa]
+[29:44] Kan kita enggak boleh 100%, Bro.
+[29:46] 99 menurut saya masih butuh waktu yang
+[29:48] lebih panjang.
+[29:49] Oke, oke.
+[29:50] Tapi sweet spot kalau mau ditanya,
+[29:52] Indonesia bisa nyaman equal antara
+[29:55] ekspor dan utang luar negeri dan
+[29:57] lain-lain itu di 15.000-an.
+[29:58] Oke.
+[29:59] Di atas 15.000-an itu kita tetap tekor.
+[30:01] Iya.
+[30:02] Gitu.
+[30:03] Tapi menurut keyakinan kita akan sangat
+[30:04] tidak mungkin itu, Brother. Kembali ya,
+[30:06] susah, Brother.
+[30:08] Ada [mendengus] banyak hal yang kita
+[30:09] enggak bisa ngomong ke publik. Menurut
+[30:10] kita itu 15.000 sangat sangat susah
+[30:13] sekali terjadi. Jadi, kita bilang bottom
+[30:15] yang paling masuk akal adalah 17.000,
+[30:17] ya. Untuk follower-follower kita, 17.000
+[30:19] is the the most logical
+[30:21] Iya, reasonable kalau kita bicara itu.
+[30:25] Nah, Bro,
+[30:26] kita sekarang masuk ke dalam sektor ee
+[30:29] masih dalam sektor rupiah, Bro.
+[30:31] Nah, kita bukan mau menjelekkan
+[30:33] pemerintah kita, Bro. Kita ngomong
+[30:35] sewajarnya saja.
+[30:37] Setiap pemerintahan kan pasti ada plus
+[30:39] minusnya otomatis. Nah, apa yang harus
+[30:41] sekarang pemerintah lakukan supaya kurs
+[30:44] 18.200 yang sekarang kita hadapi dan Bro
+[30:47] prediksi 19.000 ini
+[30:49] semoga salah dan tidak terjadi, Bro.
+[30:51] Apa yang harus pemerintah lakukan untuk
+[30:54] eee secara singkat ya mungkin satu dua
+[30:57] poin aja supaya kurs ini kembali lagi
+[30:59] normal, stabil gitu loh, Bro. Jadi
+[31:01] enggak terlalu kan pengusaha seperti
+[31:03] kita ini kan carinya kestabilan, Bro. Ok
+[31:05] lah kalau 17.000 ya 17.000, 17.100,
+[31:08] 17.200, 17.000 bukan yang langsung
+[31:10] tiba-tiba naik-naik terus gini. Nah, apa
+[31:13] yang harus dilakukan pemerintah kita
+[31:14] untuk saat ini, Bro?
+[31:15] Ada tiga hal yang penting harus kita
+[31:17] ketahui. Yang pertama adalah internal
+[31:19] problem, yang kedua eksternal problem
+[31:20] which is itu war, yang ketiga adalah
+[31:22] konspirasi yang terjadi di dalam
+[31:24] kejahatan elit global memainkan semua
+[31:27] negara yang kaya dengan sumber daya
+[31:28] alam. Ini tidak bisa dipungkiri dan itu
+[31:30] ada di video Untold Story 1 dan 2.
+[31:32] Internal semua orang tahu lah.
+[31:35] Orang selalu bilang MBG, Kopdes, apa
+[31:36] segala macam. Saya berani taruhan
+[31:39] hari ini internal tak bersihin
+[31:41] Iya.
+[31:41] belum tentu rupiah menguat.
+[31:43] Ok.
+[31:44] Saya bersihin ini, tutup itu Kopdes,
+[31:46] tutup itu MBG
+[31:47] belum tentu juga rupiah menguat.
+[31:49] Belum tentu.
+[31:49] Ok.
+[31:49] Kenapa? Karena ada konspirasi yang elit
+[31:52] global mainkan yang saya yakini menurut
+[31:54] keyakinan saya kalau salah ya enggak
+[31:56] apa-apa ya, keyakinan saya kok.
+[31:58] Bahwa ini merupakan punitive action
+[32:00] Heeh.
+[32:01] kepada Pak Presiden kita karena Presiden
+[32:03] kita mencoba membela kedaulatan negara
+[32:05] dengan pasang dua kaki.
+[32:07] Ok.
+[32:08] Belanja dari Rusia, belanja dari Prancis
+[32:10] supaya apa? Tidak terlalu dikekang gitu
+[32:11] loh.
+[32:12] Iya, iya, iya, iya.
+[32:12] Karena dia di dia terhadap Eropa itu
+[32:15] sudah mengeluarkan
+[32:16] uang
+[32:17] Iya.
+[32:18] benar-benar belanja alutsista, ya kan?
+[32:20] Terus kemudian ada kontra oil dan
+[32:22] seterusnya. Dan setiap kali Presiden ke
+[32:25] Prancis, saya sudah buktiin chart-nya,
+[32:27] turun market kita, rupiah melemah.
+[32:29] Jadi ada intervensi asing.
+[32:31] Itu yang saya percayakan. Jadi
+[32:33] internal lah ini hanya dicari-cari
+[32:36] alasan supaya membenarkan menutup cover
+[32:38] itu.
+[32:39] Iya.
+[32:39] Yang kedua adalah ee asing war, ya.
+[32:43] Jadi, ada trade war, ada US-Iran, nanti
+[32:45] sama Kuba. Ini juga menjadi tekanan.
+[32:48] Yang ketiga konspirasi. Nah, sekarang
+[32:49] apa yang harus dilakukan? Oke.
+[32:51] Benerin tata kelola negara yang tidak
+[32:54] holistik itu nomor satu. Di mana-mana
+[32:55] saya sudah ngomong. Jadi, yang hati-hati
+[32:57] kalau ngomong saya adalah tukang cebokin
+[32:58] pemerintah.
+[33:00] [tertawa]
+[33:00] Hati-hati. Saya memang
+[33:03] pernah sebagai penasihat senior kepala
+[33:05] staf presiden. Yes, tapi bukan berarti
+[33:08] yang salah saya tutupin.
+[33:09] Heeh, heeh.
+[33:10] Tapi kan saya memberikan masukan ini
+[33:11] kritik gitu ya.
+[33:13] Internal benerin deh. Apa yang sudah
+[33:15] trust issue lah, apa semua itu sudah
+[33:16] banyak. Benerin itu. Nah, setelah ini
+[33:18] benar, yang harus segera kita lakukan
+[33:20] itu adalah
+[33:21] mencegah sell off rupiah besar-besaran.
+[33:24] Oke.
+[33:24] Karena rupiah kita melemah itu bukan
+[33:26] karena US dolar yang menguat.
+[33:28] Karena sell off-nya betul.
+[33:29] Sell off, setuju.
+[33:30] Karena DXY indeksnya
+[33:31] DXY-nya enggak melemah. Ya, itu yang
+[33:33] selalu saya bikinkan narasinya. Dan itu
+[33:35] bukti itu.
+[33:36] Tapi, duitnya berarti ada lari ke mana?
+[33:39] Ke Singapura.
+[33:40] Oh.
+[33:41] Nah, ini yang saya percaya bahwa
+[33:43] Singapura itu menjadi cangkang atau
+[33:45] mother vessel-nya negara elit global.
+[33:47] Ini sama kayak dia markirin pesawat
+[33:49] perang gede minta Indonesia melalui
+[33:51] Singapura.
+[33:51] Oke.
+[33:52] Dengan sistem peperangan moneter.
+[33:53] Iya.
+[33:54] Nah, artinya bagaimana supaya kita tidak
+[33:56] sell off, harus memberikan daya tawar
+[33:59] yang indah supaya orang berani masuk
+[34:01] sini.
+[34:02] Daya tawar indah ini kepada investor
+[34:04] asing.
+[34:04] supaya harus ada FDI.
+[34:06] Oke, internal itu harus diberesin dulu
+[34:07] kan.
+[34:08] Nah, cuma kita juga mesti ngunci dari
+[34:10] DHEI itu. Karena salah satu yang make
+[34:12] sense menurut saya adalah DHEI itu harus
+[34:14] segera di di ee tarik balik.
+[34:18] Iya, betul.
+[34:18] Under invoicing, transfer pricing itu
+[34:20] harus dikelola karena itu duitnya memang
+[34:22] lari keluar kan. Enggak bisa dipungkiri.
+[34:24] Dan yang kedua adalah ini tarik balik
+[34:25] investor masuk ke Indonesia sebagai
+[34:27] contoh
+[34:28] capital gain di kripto, di berjangka itu
+[34:32] pakai PPh final.
+[34:33] Betul, kalau itu kan sudah final.
+[34:35] Iya.
+[34:35] Berjangka belum ya?
+[34:36] Berjangka belum.
+[34:36] Iya, berjangka masih progresif kan.
+[34:38] Terus dividen 0% dong.
+[34:40] Setuju.
+[34:40] Dividen.
+[34:41] Dividen IHSG ya.
+[34:43] Iya, supaya orang asing itu berani taruh
+[34:44] duit di sini.
+[34:45] Betul, betul.
+[34:46] Nah, mempermudah juga orang-orang yang
+[34:48] mau invest ke sini. Birokrasi otomatis
+[34:50] itu tentang masalah internal kan. Nah,
+[34:51] kalau kita sudah bicarakan tentang
+[34:53] benefit orang taruh uang di Indonesia.
+[34:55] Harusnya akan aman.
+[34:57] Oke.
+[34:57] Memberikan insentif kepada investor.
+[35:00] Yes.
+[35:00] Jadi, insentif.
+[35:01] Pajak dividen di nolkan, kemudian pajak
+[35:03] kayak tadi berjangka otomatis ya, forex,
+[35:07] kemudian gold itu di 0% kan kan.
+[35:09] Betul, dan saya tambahkan ya.
+[35:10] Di finalkan sori, 0,1 lah paling ya.
+[35:13] Jadi, FDI ini penting. Dan ini
+[35:16] pemerintah itu harus fokus di FDI-nya.
+[35:19] Karena tanpa adanya foreign direct
+[35:21] investment dan placing duit di sini, itu
+[35:23] berat.
+[35:24] Nah, ini yang orang-orang harus aware.
+[35:26] Kita ini masih butuh investor asing,
+[35:28] brother.
+[35:29] Betul ya?
+[35:29] Betul.
+[35:30] Karena orang-orang ini seakan-akan kalau
+[35:31] mendengar, "Ah, iya antek-antek asing
+[35:33] kau." Padahal ketika akhirnya terbukti
+[35:36] asing cabut dari IHSG kita, rontoknya
+[35:39] habis iya.
+[35:40] Sebuah negara yang ditinggalkan oleh
+[35:43] elit global, oleh western. Itu artinya
+[35:45] negara yang sudah tidak bisa
+[35:46] dieksploitasi. Nah, Indonesia ini masih
+[35:48] bisa dieksploitasi. Sehingga sebanyak
+[35:50] mungkin undang investor asing, tetapi
+[35:52] dikelola dengan benar.
+[35:53] Nah, di tengah kita podcast ternyata ada
+[35:55] breaking news.
+[35:56] BI menaikkan suku bunga menjadi 5 1/2%.
+[35:59] Naik 25 bps.
+[36:00] Menjawab kita tadi ya.
+[36:02] [tertawa]
+[36:02] Apa yang harus dilakukan?
+[36:03] Apa yang harus dilakukan? Ternyata
+[36:04] langsung keluar.
+[36:06] The power of Jibril Ray.
+[36:08] Dan the power of Prof. Gema dong.
+[36:10] Aduh, mantap.
+[36:11] pertanyaan ya Bro, kan otomatis suku
+[36:13] bunga ini dinaikkan karena rupiah sudah
+[36:15] tembus 18.200.
+[36:17] Kira-kira Bro, dalam mid term ini ya,
+[36:20] what happen to IHSG? Dan bottom-nya
+[36:22] kira-kira prediksi lu di angka berapa?
+[36:24] Oke, jadi
+[36:26] kita urut dulu dari waktu di atas.
+[36:28] Iya.
+[36:28] Desember 2025, saya gambarkan IHSG akan
+[36:31] ke 9150.
+[36:33] Betul.
+[36:33] Kena.
+[36:34] Iya.
+[36:34] Lalu saya tulis di bawah, itu ada resiko
+[36:36] di 6000.
+[36:37] He em.
+[36:38] Saya update, ya 5000 6 5 6000 dan 5900
+[36:41] tuh zone, ya. Terus saya update ke 54.
+[36:45] He em.
+[36:45] Which is itu ada lubang gap di situ.
+[36:47] Nah, 54 udah kena nih, ya.
+[36:49] Iya.
+[36:50] Dia mulai naik, ya.
+[36:51] Iya.
+[36:51] Nah, kalau kita bicara resiko terbawah
+[36:53] berapa, Pak?
+[36:54] He em.
+[36:54] Ada yang bilang 4500, ada yang bilang
+[36:57] 3000. Bisa, semua itu bisa kena ke 1000
+[36:59] juga bisa.
+[37:00] Masa sampai 1000?
+[37:01] Iya, namanya orang [tertawa] punya
+[37:03] asumsi.
+[37:03] Oh, punya asumsi.
+[37:04] Cuma yang mana yang probability-nya
+[37:06] paling gede?
+[37:07] He em.
+[37:08] Level terendah, yang paling rendah
+[37:11] terbawah, dengan durasi kapan nih?
+[37:13] Sampai mid term, ya. Mid term berarti
+[37:15] kurang kurang lebih bulan Juli, ya.
+[37:16] Iya.
+[37:17] Kalau kita ngomongnya cuma sampai akhir
+[37:18] Juli, maka yang paling reasonable,
+[37:20] paling besar resikonya adalah 5030.
+[37:24] Oh, which is masih sekitar 10% lagi.
+[37:27] Iya, itu kan kayak kita bicara 20% ya,
+[37:29] sorry ya, 20% ya. Probability-nya yang
+[37:31] paling reasonable ke sana. Nah, cuma
+[37:33] menurut saya dengan adanya yang analisis
+[37:36] gua bilang tanggal 9 atau 15 Juni,
+[37:38] potential turning point tanggalnya.
+[37:41] Dan modal IO future itu, ya saya kirimin
+[37:44] nih chart-nya ini, itu kan kelihatan tuh
+[37:46] di bulan Juli, ya.
+[37:47] He em.
+[37:48] Major bottom-nya. Jadi kalau misalnya
+[37:49] kita sudah gambarin major bottom-nya di
+[37:51] Juli dan naik, mau dia turun ke 5030,
+[37:54] mau dia turun ke 5400,
+[37:56] 5200, itu enggak peduli lagi udah.
+[37:58] Yang penting secara time-nya, dia punya
+[38:00] waktu untuk ngabisin jatah merah lu
+[38:03] sampai
+[38:05] Juni minggu kedua dan Juli itu.
+[38:07] Oke.
+[38:08] Setelah itu,
+[38:09] berapa targetnya? Ada 6700, 7500, 8800,
+[38:14] itu harus dibayar semua.
+[38:15] Jadi menurut Prof, it's a good time to
+[38:18] buy now.
+[38:19] Saya akan buy dengan dollar averaging eh
+[38:22] dollar cost averaging.
+[38:23] Iya, dollar cost averaging. DCA ke
+[38:24] bawah, ya.
+[38:24] DCA ke bawah dan juga Bitcoin gue beliin
+[38:26] juga.
+[38:26] Oh, oke.
+[38:27] Gitu. Jadi,
+[38:29] saya dari 2008, 2007 mengamati, hampir
+[38:33] 20 tahun ini.
+[38:33] He eh.
+[38:34] Penyesalan terbesar saya adalah ketika
+[38:36] saya meragukan suara pertama di hati
+[38:39] saya, logik bahwa sebuah perusahaan
+[38:42] besar seperti BCA, BRI, Mandiri, Astra,
+[38:46] Telkom, whatever itu yang gede-gede.
+[38:48] Kalau dia sudah sampai empat kali
+[38:50] standar deviasi
+[38:51] He eh.
+[38:52] valuasinya dia atau minus tiga, itu
+[38:54] enggak ada lain, enggak usah pakai ilmu
+[38:56] apa-apa.
+[38:57] Beli.
+[38:57] Beli.
+[38:58] [tertawa]
+[38:59] Enggak usah ngomong ilmu, deh.
+[39:00] Iya, iya, iya, iya.
+[39:00] Karena ini pasar saham Indo, ya, bukan
+[39:03] pasar saham di negara yang saya enggak
+[39:05] kenal. Yang saya lihat selama 20 tahun
+[39:07] adalah setiap crash, mau apapun
+[39:10] alasannya ini, loh, mau apapun, mau
+[39:11] presidennya enggak kompeten, mau perang,
+[39:13] mau nuklir, apapun, apapun.
+[39:15] Merah itu pasti ada counternya, siklus
+[39:18] itu pasti berbalik.
+[39:19] Betul.
+[39:19] Dan pada saat berbalik,
+[39:20] He eh.
+[39:21] hanya orang-orang yang bisa mengikuti
+[39:24] konsepnya Warren Buffet Buffett.
+[39:26] Ketika orang ketakutan, greed.
+[39:28] Buy when there are bloods on the
+[39:30] streets.
+[39:30] Itu tidak pernah salah. Tapi bloodnya
+[39:33] jangan all in ketika belum selesai. Nah,
+[39:36] ilmu itu dipakai di situ.
+[39:37] Bro, orang-orang ini termasuk, eh,
+[39:40] follower saya waktu kemarin saya post
+[39:42] loss saya di IHSG,
+[39:43] buy the dip, ngedip lagi, buy the dip
+[39:46] ngedip lagi sampai duitnya sudah habis.
+[39:48] Iya, oke.
+[39:49] Ketika ini sudah terjadi, duit pelurunya
+[39:51] sudah enggak ada lagi, kan, terpaksa
+[39:52] cuma bisa nonton, gitu, nah.
+[39:54] Yes.
+[39:55] What they should do right now, Bro?
+[39:56] Untuk menenangkan mereka atau apa, apa
+[39:59] yang harus dilakukan? Kan, istilahnya
+[40:00] mereka sudah DCA terus sampai akhirnya
+[40:02] pelurunya habis, tapi masih ngedip lagi,
+[40:04] Bro.
+[40:05] Nah, jadi begini,
+[40:06] dua hal.
+[40:07] Iya.
+[40:07] Yang pertama adalah
+[40:09] saya juga pernah mengalami itu.
+[40:10] He eh.
+[40:11] Saya pernah kehabisan peluru ketika
+[40:14] harga masih turun.
+[40:15] He eh.
+[40:16] Tapi at the end saya cuan.
+[40:17] Oh.
+[40:17] Cuma cuannya tidak besar, tidak sebesar
+[40:20] kalau saya bisa dapat relatif bottom.
+[40:23] Kalau gitu gimana? Terima sebagai
+[40:25] pembelajaran, nanti kalau ada crash lagi
+[40:28] belajar dari crash yang lalu. Nah, saya
+[40:30] bisa tenang karena saya sudah belajar
+[40:32] alumni 2008, gitu loh. Saya alumni 2013,
+[40:35] saya alumni Covid, iya kan? Nah, yang
+[40:37] baru muncul sekarang ini kan alumni
+[40:39] Covid.
+[40:40] 2025 kemarin ada crash kan? Berarti
+[40:42] sudah dapat dua dua penghargaanlah.
+[40:44] Survive ketika Covid dan survive ketika
+[40:47] tarif war.
+[40:49] Yang kedua adalah kita fokus di harga
+[40:53] average.
+[40:54] Makanya kenapa namanya DCA.
+[40:56] Di average cost-nya itu masuknya 10 kali
+[40:59] kalau market-nya crash.
+[41:01] Makin bawah makin gede, jangan makin
+[41:04] jangan entry pertama gede makin bawah
+[41:05] makin kecil kebalik.
+[41:07] Jadi, ini yang harus dipelajari. Terus
+[41:09] berapa jauh, Pak, ke bawahnya?
+[41:11] Berapa jauh, betul.
+[41:12] Jadi, minimum kalau Anda enggak ngerti
+[41:13] teknikal
+[41:15] kasih gerbang 10%.
+[41:17] Maksudnya?
+[41:18] Jadi, dari atas masuk turun 10% baru
+[41:20] masuk lagi.
+[41:21] Oke.
+[41:22] Size-nya lebih gede.
+[41:23] Oke.
+[41:23] Kasih lagi 10% masuk lagi.
+[41:25] Oke.
+[41:25] Gitu caranya. Dan biasanya saham-saham
+[41:28] yang bagus, yang fundamentalnya bagus,
+[41:30] bagi dividen, kuncinya dibagi dividen
+[41:32] nih.
+[41:33] Biasanya turunnya itu enggak nyampe
+[41:35] sampai 60%.
+[41:37] Oke.
+[41:38] Biasanya ya mentok di 60 atau maksimum
+[41:41] 70 itu sudah sudah sial bangetlah.
+[41:44] 70% turun itu cuma ditoel, Pak, 2 hari
+[41:46] boom terbang auto reject langsung. Nah,
+[41:48] kalau kita asumsikan 6 kali, berarti
+[41:50] berapa kali Anda entry?
+[41:53] Kalau 10%.
+[41:54] 6 kali berarti.
+[41:54] 6 kali.
+[41:56] Itu saja caranya.
+[41:57] Jadi, dari kira-kira oh resistance-nya
+[41:59] di sini yang jebol nih ada support yang
+[42:00] gede. Hitung 60%
+[42:02] tiring 6 kali
+[42:04] yang terbawah yang ter-tergede.
+[42:06] Berarti itu cara DCA yang benar ya.
+[42:08] Nah,
+[42:09] sekarang pertanyaan yang common, Bro.
+[42:12] Kan selalu orang berdebat BBCA, BBRI,
+[42:15] BRI, Mandiri. Nah sekarang gua tanya
+[42:18] kenapa lu pilih BRI daripada Mandiri
+[42:20] bro?
+[42:20] Saya tanya ya, izin saya tanya. Kenapa
+[42:22] lu enggak beli Ferrari gua tanya.
+[42:24] Kenapa gua enggak beli Ferrari?
+[42:25] Kenapa lu mainnya McLaren kan?
+[42:27] Eh gua punya semua bro.
+[42:29] Oke, yang paling lu dambakan yang paling
+[42:30] lu showing mana? Yang hijau itu kan?
+[42:32] Yang gua yang paling
+[42:35] mahal itu yang Ferrari bro malah.
+[42:36] Oh malah Ferrari? Tapi orang enggak tahu
+[42:38] kalau lu punya Ferrari.
+[42:40] Karena jarang dikeluarin, limited
+[42:41] edition.
+[42:44] Kenapa yang lu keluarin yang hijau?
+[42:46] Paling murah bro.
+[42:47] [tertawa]
+[42:48] That's your preference.
+[42:49] Iya iya iya.
+[42:50] Demikian juga ketika orang pilih BRI
+[42:52] atau Mandiri.
+[42:53] Sama.
+[42:53] Tapi secara fundamental ini sama.
+[42:55] Gini.
+[42:56] Fundamental itu plus minus. Tapi kalau
+[42:58] konteksnya, konteksnya adalah ketika
+[43:00] crash
+[43:02] waktu recover semua itu lomba naik,
+[43:03] lomba lari dah gitu aja. Tinggal
+[43:05] sekarang lu jejerin aja Ferrari,
+[43:06] McLaren, Lamborghini siapa yang nyampe
+[43:08] duluan.
+[43:09] Jadi intinya dari semua big banks ini
+[43:11] enggak ada yang jelek ya, tergantung
+[43:12] preferensi masing-masing aja ya. Oke.
+[43:14] Ya ini lu susah sih ngomong sama dia,
+[43:17] punya semua gimana?
+[43:18] [tertawa]
+[43:18] Tapi kan ada orang yang lu temuin dia
+[43:21] Lambo, misalnya Bang Hotman deh.
+[43:23] Iya iya iya iya iya.
+[43:24] Enggak ada Ferrari kan?
+[43:24] Iya iya enggak punya Ferrari.
+[43:25] Dia Lambo kan?
+[43:26] Iya iya iya.
+[43:26] Kalau tanya sama dia kenapa pasti ada
+[43:28] preference.
+[43:28] Iya.
+[43:29] Sama.
+[43:29] Lebih suka desainnya Lambo.
+[43:31] Andri Hakim sama Gema
+[43:32] sama-sama bank yang belakangnya I gitu,
+[43:34] BMRI sama BBRI. Enggak ada benar enggak
+[43:36] ada salah. Bokap gua beli dua-duanya
+[43:39] bank Mandiri sama BRI.
+[43:41] Ipar gua enggak beli.
+[43:43] Belinya Bitcoin.
+[43:43] [tertawa]
+[43:45] Tapi pertanyaannya semua barang yang
+[43:47] barusan kita sebut giliran recovery dari
+[43:49] crash lomba lari semua.
+[43:52] Nah itu aja yang kita lihat gitu.
+[43:54] Berarti itu cuma masalah preferensi.
+[43:55] Preferensi cuma tentunya kita lihat kan
+[43:57] semuanya bagi dividen.
+[43:58] Berarti ada similarity. Berarti kalau
+[44:00] misalnya mau Ferrari, mau McLaren
+[44:02] semuanya adalah supercar to hypercar
+[44:04] gitu.
+[44:05] Kita harus bicara apple to apple, same
+[44:07] tier gitu. Itu aja.
+[44:09] Oke, nah sekarang dalam posisi pasar
+[44:12] seperti ini, Prof.
+[44:14] Apa yang disarankan pembagian alokasi
+[44:16] portofolio untuk follower-follower
+[44:18] kereta? Kayak berapa persen di saham,
+[44:20] berapa persen obligasi, mungkin ada yang
+[44:22] merasa nyaman, ada mungkin yang worth
+[44:24] banget ya taruh deposito lah enggak mau
+[44:26] pusing atau surat utang negara lah atau
+[44:30] kripto lah. Nah,
+[44:31] menurut Prof sendiri alokasi portofolio
+[44:33] yang benar berapa persen di saham,
+[44:35] berapa persen di surat utang, berapa
+[44:38] persen di mata uang asing?
+[44:40] banget. Ini tentang
+[44:42] aset allocation, ya. Jadi kalau kita
+[44:45] ngomong alat aset allocation itu
+[44:46] tergantung daripada model portofolionya
+[44:49] apakah defensive ataukah agresif atau
+[44:51] moderat.
+[44:51] Nah, karena follower saya rata-rata
+[44:53] muda, Prof, berarti otomatis agresif.
+[44:56] Nah, sekitar dua sekarang jadi mayoritas
+[44:59] follower saya adalah usianya dari antara
+[45:01] umur 22 sampai 35.
+[45:04] Nah, dengan range usia segini tentu
+[45:06] mereka bukan mencari yang defensive
+[45:07] seperti yang sudah umur 40 atau 50,
+[45:09] Prof. Nah, mungkin untuk follower kita
+[45:12] dengan usia segitu dan mereka mau
+[45:13] agresif, kira-kira
+[45:15] apa yang disarankan, Prof?
+[45:16] Kalau memang mereka mau agresif,
+[45:18] bagi saya adalah deposito itu mungkin
+[45:21] 20%. Deposito sama SBN, ya.
+[45:24] Ya.
+[45:25] Obligasi itu 20%.
+[45:27] Selebihnya adalah kalau kita mau
+[45:29] 80%-nya, ini sekitar 40% itu either dia
+[45:34] masuk ke capital market atau ke kripto.
+[45:37] Oke.
+[45:37] Kan ada orang yang enggak suka saham,
+[45:39] dia sukanya kripto. Ada yang suka
+[45:41] misalnya, itu boleh karena kan ada
+[45:43] spot-nya.
+[45:43] Betul.
+[45:44] Ya. Jadi 40% di situ,
+[45:46] di saham boleh, 40%-nya tadi berarti
+[45:49] sudah 60, ya? Betul, ya? Terus 20%-nya
+[45:52] lagi misalnya ini pilih. Jadi 40 sama
+[45:55] 20, either 40-nya kripto 20-nya saham
+[45:57] atau 40-nya saham 20-nya kripto,
+[46:00] dibaliklah gitu ya gitu. Ya,
+[46:02] Sisanya?
+[46:03] 20-nya lagi leverage market
+[46:05] futures.
+[46:06] Futures.
+[46:06] Oke.
+[46:07] Di dalam BPS ya, mau di
+[46:09] Mau di gold, Nasdaq, boleh.
+[46:11] Karena prinsipnya adalah pakai uang
+[46:12] kecil
+[46:13] Heeh.
+[46:13] bisa di-leverage-kan, bisa jadi gede.
+[46:15] Heeh.
+[46:16] Terus dimasukin ke investment yang awal.
+[46:18] Betul.
+[46:19] Gitu metodenya.
+[46:20] Itu, Guys, portofolio allocation untuk
+[46:23] yang agresif.
+[46:24] Betul.
+[46:26] Nah, dalam masa yang buy the dip ini,
+[46:28] Prof, eh
+[46:30] saham apa yang industri sektor apa yang
+[46:32] menarik untuk dikoleksi selain big banks
+[46:34] atau Prof hanya recommend untuk big bank
+[46:36] saja?
+[46:37] Kita lihat oil naik, berarti
+[46:39] substitutenya adalah barang-barang
+[46:41] pengganti oil atau energi.
+[46:42] Heeh.
+[46:43] Atau bahkan ya yang berhubungan dengan
+[46:45] eh oil.
+[46:46] Migas
+[46:47] Migas ya. Jadi, di Indonesia sekarang
+[46:48] ada empat.
+[46:49] Heeh.
+[46:49] Yang pertama adalah banking.
+[46:51] Heeh.
+[46:51] Karena memang NIM-nya paling gede.
+[46:53] Ancamannya adalah NPL.
+[46:54] Ya, betul.
+[46:55] Oke, ini harus nih dibeli.
+[46:56] Ya.
+[46:57] Dividennya juga gede.
+[46:58] Yang kedua adalah energi
+[47:00] Heeh.
+[47:00] dan minings. Karena memang ini adalah
+[47:03] hot sektor yang ada di Indonesia,
+[47:04] komoditas ya.
+[47:06] Ketika komoditas itu main, memang
+[47:08] cycle-nya tidak sepanjang banking dan
+[47:09] yang lainnya. Tapi ini harus di dipecah
+[47:12] dulu nih. Yang pertama adalah kita
+[47:14] bicara tentang eh mining yang non
+[47:17] precious
+[47:18] metal.
+[47:19] Berarti kayak tins, eh nickel, kayak
+[47:22] gitu ya. Terus kemudian energi, oil, dan
+[47:25] lain-lain.
+[47:25] Berikutnya adalah gold.
+[47:26] Heeh.
+[47:27] Segala sesuatu yang ada hubungan sama
+[47:29] gold, itu biasanya kalau gold yang naik
+[47:31] kencang, emiten-emiten gold juga
+[47:33] gila-gilaan. Yang berikutnya adalah
+[47:34] konglomerasi. Ini adalah penguasa market
+[47:37] kita sekarang.
+[47:38] Oke.
+[47:39] Konglomerasi ini tetap. Ada memang
+[47:41] trader yang sukanya konglomerasi.
+[47:42] Barang-barang konglo, ya.
+[47:43] Ya, sudah empat ini. Tergantung, pilih
+[47:45] saja gitu.
+[47:47] Disclaimer on, not financial advice.
+[47:49] Yes.
+[47:50] [tertawa]
+[47:50] Harus kasih disclaimer dulu sekarang.
+[47:52] Peraturan OJK, Bro.
+[47:55] [tertawa]
+[47:57] Oke. Nah, kemudian kita masuk ke dalam
+[47:59] sektor eh kripto dan AI sekarang.
+[48:03] Kan kita tahu sendiri Bro, AI ini
+[48:05] benar-benar menyedot likuiditas besar
+[48:07] Bro. Bahkan kita lihat kalau data dari
+[48:09] Bloomberg Terminal itu capex-nya raksasa
+[48:12] teknologi untuk sektor AI ini
+[48:14] benar-benar luar biasa besarnya. Bahkan
+[48:17] untuk beli backbone-nya, chip-nya,
+[48:19] infranya.
+[48:20] Dan akhirnya investasi-investasi yang
+[48:22] dilakukan oleh sektor AI kan akhirnya
+[48:24] menyedot semua likuiditas ke sektor AI
+[48:26] ini Bro.
+[48:26] Ya.
+[48:27] Menurut Bro sebagai seorang pengamat
+[48:28] pasar, apakah sektor AI ini sudah bubble
+[48:32] atau baru mulai seperti internet di
+[48:34] zaman 98 Bro?
+[48:35] AI ini baru mulai.
+[48:37] Ya.
+[48:37] Makanya Astro
+[48:38] Walaupun dengan jumlah yang sebegitu dan
+[48:41] bahkan kalau kita bilang PE-nya ini
+[48:43] sudah enggak logis sekali Bro.
+[48:44] Ini ini baru mulai industrinya.
+[48:46] AI is the new
+[48:48] world order.
+[48:49] Oke.
+[48:50] Ya, jadi
+[48:52] AI itu sebenarnya sudah didengungkan
+[48:54] sejak Terminator. Nah,
+[48:56] 1982, 1990-an.
+[48:58] Yang saya percaya
+[49:00] He em.
+[49:01] bahwa AI teknologi itu merupakan
+[49:04] transfer knowledge daripada non-human
+[49:06] intelligence.
+[49:07] Oh, oke.
+[49:08] That's what I believe.
+[49:10] Di mana Deloitte
+[49:12] Deloitte itu mengeluarkan
+[49:14] hal yang besar sekali
+[49:16] tentang black swan.
+[49:18] Cari report-nya, ini bukan saya yang
+[49:19] ngomong ini Deloitte.
+[49:21] Deloitte mengeluarkan dua mi tiga eh
+[49:23] mitigasi tentang black swan yang akan
+[49:25] terjadi di bumi ini tentang dua hal.
+[49:28] Yang pertama adalah AI.
+[49:30] Yang kedua adalah non-human
+[49:31] intelligence, UAP. Gila enggak?
+[49:33] Kalau orang nganggap gua gila percaya
+[49:35] sama yang namanya alien dan seterusnya.
+[49:37] Which is itu sudah dibuka sama
+[49:38] Department of War. Deloitte bukan orang
+[49:40] gila, kenapa bisa gila? Deloitte itu
+[49:42] siapa? Itu bukan bukan obat cuci baju ya
+[49:45] Deloitte ya gitu ya.
+[49:46] Deloitte bukan Dettol gitu loh.
+[49:47] Iya iya iya iya.
+[49:48] Deloitte adalah lembaga pemberi
+[49:51] accounting publik ya Seperti PWC.
+[49:53] Iya.
+[49:54] Kalau dia sudah mengeluarkan mitigasi
+[49:56] tentang UAP, non-human intelligent, dan
+[49:59] AI, artinya dua ini merupakan sebuah
+[50:02] gerakan yang gede.
+[50:04] Bukan seperti metaverse.
+[50:06] Hmm.
+[50:06] Metaverse gagal, ya.
+[50:07] Gagal, ya.
+[50:08] Itu metaverse gagal dan tidak ada yang
+[50:10] peduli juga. Tapi kalau Deloitte sudah
+[50:12] melihat ada faktor risiko yang harus
+[50:14] dimitigasi, kita ngomong AI, kita
+[50:15] kesampingkan yang non-human intelligent,
+[50:17] maka AI ini bisa berpeluang mengancam
+[50:20] Hmm.
+[50:20] eh manusia dalam hal misalnya eh tenaga
+[50:24] kerja.
+[50:25] Betul.
+[50:25] Terus kemudian AI ini akan dipakai dalam
+[50:27] segala industri yang juga merupakan
+[50:29] challenge buat kita, anak-anak muda atau
+[50:31] generasi milenial ini, yang tidak segera
+[50:34] adapt di dalam AI.
+[50:36] Hmm.
+[50:37] Jadi menurut saya ini baru awal mula
+[50:39] seperti
+[50:40] online trading yang baru mungkin dibuka
+[50:42] tahun 2004 mulai di-develop, 2005 mulai
+[50:46] diumumkan,
+[50:47] terus 2007 mulai semua orang pakai gitu.
+[50:49] Iya.
+[50:50] Nah, ini yang gua takutin. Jadi kalau
+[50:51] gua enggak update juga, itu berbahaya
+[50:53] gitu.
+[50:54] Oke.
+[50:54] Berarti walaupun dengan PE yang
+[50:55] gila-gilaan, kemudian juga valuasi yang
+[50:58] luar biasa yang secara logis revenue
+[51:01] dengan valuasinya kan enggak masuk akal,
+[51:03] ini just getting started, ya, Bro, ya.
+[51:05] adjust. Karena kan valuasi itu kan dari
+[51:07] price to earning misalnya, ya. Jadi
+[51:08] price-nya sudah duluan nih karena hype.
+[51:10] Nah, earning-nya ini kan nanti akan
+[51:11] pelan-pelan ngejar. Nah, sebelum dia
+[51:13] kalau gap-nya terlalu jauh, deviasinya,
+[51:15] dia kan crash lagi nih. Nanti ngejar.
+[51:17] Tapi secara mega trend-nya kan
+[51:19] Masih belum ada
+[51:21] Enggak bisa dipungkiri karena AI itu
+[51:22] enggak mungkin bisa di-deny sudah gitu.
+[51:24] Jadi bukan bubble, ya.
+[51:25] Bukan. Menurut saya bubble, iya, ada
+[51:27] bubble. Tapi kan bubble cuma kalau kita
+[51:30] tarik 20 tahun
+[51:31] growing enggak gitu. Kayak 2008 deh.
+[51:34] Iya, iya, iya.
+[51:34] Sekarang Dozo Dozo 50.000 kan melalui
+[51:37] bubble-bubble juga, kan.
+[51:38] Oke. Jadi ini bukan trend sesaat, ya,
+[51:40] Bro, ya.
+[51:41] Bukan. Kalau menurutku bukan.
+[51:42] Valuasinya, ya. Kita ngomong valuasi,
+[51:43] ya, bukan itu.
+[51:44] Iya.
+[51:44] Nah, kembali lagi kan ini kemarin sempat
+[51:47] dikaitkan Bro, eh kenapa likuiditas di
+[51:51] crypto juga menurun salah satunya kan
+[51:52] kesedot ke dalam sektor AI ya. Apalagi
+[51:55] sebentar lagi ada IPO SpaceX yang kita
+[51:58] tahu SpaceX juga bakal ada di drift.
+[52:00] Eh, di saham Amerika kita itu kan luar
+[52:03] biasa valuasi dan ambi.
+[52:06] Sorry minat masyarakat terhadap eh
+[52:08] SpaceX ini Bro.
+[52:09] Iya.
+[52:10] Nah, dengan likuiditas yang terserap
+[52:12] semua ke dalam. AI, SpaceX bahkan tahun
+[52:16] ini kan ada rencana IPO dari Anthropic
+[52:18] dan juga dari Open AI kan.
+[52:20] Iya.
+[52:22] Apa yang Prof lihat dalam pasar crypto
+[52:24] sekarang? Kan sekarang Bitcoin masih ya
+[52:26] istilahnya kita bilang naik ya enggak
+[52:27] naik, turun juga ya enggak turun
+[52:29] istilahnya sideways doang begini. Nah,
+[52:31] Prof melihat crypto sekarang.
+[52:33] Bitcoin terutama ya, eh bottom-nya di
+[52:36] angka berapa Prof?
+[52:37] Januari 2027.
+[52:38] He em.
+[52:39] Sampai Januari Februari 2027.
+[52:41] Masih sekitar 7 bulan lagi ya berarti.
+[52:43] Di angka bottom berapa? Menurut
+[52:45] [mendengus] Prof.
+[52:46] Saya bisa lihat. 45.000 itu make sense.
+[52:50] 45.000.
+[52:51] 45.000 secara teori ya.
+[52:52] Iya iya iya.
+[52:52] Kan kita harus kasih mitigasi ke bawah
+[52:54] gitu.
+[52:54] Karena secara price kan sangat enggak
+[52:56] mungkin di bawah ini menurut analisa tim
+[52:59] kita ya correct me if I'm wrong ya. Eh,
+[53:01] di bawah 59.000 itu sudah temboknya
+[53:04] sudah sangat tebal.
+[53:05] Saya sudah belanja juga kemarin.
+[53:06] 59.000 iya kita kita juga sudah nyerok
+[53:08] di 59.000 tapi kan. Pertanyaannya eh.
+[53:12] Kenapa Bro percaya 45.000 itu adalah
+[53:15] angka bottom-nya Bro?
+[53:16] Price action basis saja.
+[53:18] Oh, oke.
+[53:18] Kita ngelihat price action-nya dan itu
+[53:19] ya bisa salah gitu. Kalau kita tanya oke
+[53:21] Pak Gema berapa persen deh
+[53:22] probability-nya? 60.
+[53:24] 60%? Yang paling.
+[53:26] Tinggi probabilitasnya bottom berapa
+[53:28] Bro?
+[53:29] Sekarang sekarang kan di
+[53:32] 63-an ya. Kalau kita ngomong probability
+[53:35] paling tinggi 52 sampai 55.
+[53:37] 55 is the strongest support ya.
+[53:38] Iya, 55 552 sudah habis itu up gitu
+[53:41] misalnya.
+[53:41] Dan kita akan recover
+[53:43] sekitar di Januari 2027.
+[53:45] 2027.
+[53:45] Nah, ketika recover, what is the target
+[53:47] price dari seorang Prof. Gema?
+[53:49] 125.000.
+[53:50] Kembali ke ATH berarti?
+[53:51] Lebih, karena target jauh saya 159 ya.
+[53:55] Untuk the next bull cycle ya?
+[53:56] Yes.
+[53:57] Oke.
+[53:57] 159.000.
+[53:58] Jadi bottom strongest menurut Prof. Gema
+[54:01] adalah 55.000.
+[54:03] Dan the
+[54:04] 52 sampai 55.
+[54:05] 52 sampai 55 ya, yang paling tinggi
+[54:07] ATH-nya adalah 159.000.
+[54:09] 159.000.
+[54:09] Sekitar tahun 2027 ya.
+[54:11] Mungkin butuh 2 tahun kan.
+[54:12] 2 tahun ya.
+[54:12] Kita enggak tahu berapa nya, cuma kan
+[54:14] bull cycle-nya kan udah jelas tuh
+[54:15] Januari, Februari itu.
+[54:17] Oke, oke.
+[54:18] Jadi Bitcoin itu cycle-nya 4, 8, 12.
+[54:21] Itu yang harus kita ketahui.
+[54:22] Oke.
+[54:23] Jadi 12 ini yang kita pakai buat
+[54:24] sakit-sakitan 48 bulannya.
+[54:27] Bull-nya.
+[54:27] Oke.
+[54:28] Gitu.
+[54:29] Oke.
+[54:30] Ini sekarang kita masuk ke penutupan
+[54:32] Prof.
+[54:32] Yes.
+[54:33] Nah.
+[54:33] Jadi itu guys, hari ini podcast bersama
+[54:36] seorang Profesor Gema, semoga bermanfaat
+[54:38] baik itu untuk saham, baik itu untuk
+[54:40] crypto, baik itu untuk emas dan lain
+[54:43] sebagainya. Semoga podcast ini
+[54:45] bermanfaat buat kalian semua, kita
+[54:46] berikan secara gratis ya Prof. ya.
+[54:49] Luar biasa ini, ini bobotnya saya enggak
+[54:50] nyangka sih.
+[54:51] [tertawa]
+[54:52] Karena yang nanya orang market Bro.
+[54:53] Iya, luar biasa.
+[54:55] Bungkus.
+[54:56] Thank you.

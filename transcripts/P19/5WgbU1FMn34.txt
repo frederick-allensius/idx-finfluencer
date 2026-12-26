@@ -1,0 +1,1643 @@
+# Fibonacci Retracement
+# https://www.youtube.com/watch?v=5WgbU1FMn34
+# influencer: satrio_utomo
+# transcript: auto (id), retrieved 2026-10-24T11:32:15.682128+00:00
+
+[00:00] Hi Ho
+[01:00] Hi Ho
+[02:00] Hi Ho
+[03:00] Hi Ho
+[04:00] Hi Ho
+[05:00] Hi Ho
+[06:00] Hi Ho
+[07:00] Hi Ho
+[08:00] Hi Ho
+[09:00] hai hai
+[09:16] Hai Muhammad dulillah yang nonton sudah
+[09:20] orang 25 ini belum belum ya
+[09:22] alhamdulillah ternyata peminatnya lebih
+[09:24] banyak Eh tapi ini saya mau testing dulu
+[09:27] Selamat malam semuanya Selamat rahim
+[09:30] Assalamualaikum warahmatullahi
+[09:32] wabarakatuh casting ya suaranya suara
+[09:36] saya pas Apakah sudah terlihat eh apa
+[09:38] udah terdengar jelas monggosilahkan
+[09:42] respon
+[09:45] Hi hat kita sudah jam jadi ini
+[09:48] sebenarnya akan malam ganjil ya malam
+[09:52] kemungkinan juga bisa menjadi malam
+[09:54] Lailatul Qadar Bagi anda yang mau
+[09:57] beribadah ya Monggo silakan untuk
+[09:59] beribadah gitu kan ibadah saya adalah
+[10:02] melalui belajar ini ditemukan melalui
+[10:08] sharing ini gitu kan Saya berusaha
+[10:11] memperoleh eh sharing mengenai Bagaimana
+[10:15] cara berdagang yang baik di Bursa Efek
+[10:17] Indonesia gitu kan jadi walhamdulillah
+[10:21] sudah banyak ini Yang Yang Tuli ininya
+[10:23] suaranya jelas ya alhamdulillah Jadi
+[10:26] mohon supaya bisa like subscribe and
+[10:29] comment gitu kan Ya komennya comment
+[10:32] yang langsung sekarang nggak akan saya
+[10:34] tanggapi langsung tapi kalau yang nanti
+[10:37] ya setelah acara ini selesai ya
+[10:40] Insyaallah saya akan respon itu kan
+[10:44] segera menggenggammu
+[10:45] lo notifikasinya kelihatan Sorry jadi
+[10:50] ini adalah bagian ke-5 ya bagian kelima
+[10:56] dari sharing eh kita dalam Ramadan
+[11:01] Project 2014 gitu kan hehehe 2021 ini
+[11:07] gitu kan Romadhon Project Jadi ceritanya
+[11:11] adalah Ya seperti biasa sekali Dulu
+[11:15] ketika sejaman saya masih update website
+[11:17] rencanatrading ceritanya kan kalo malem
+[11:22] itu kan apa Kalau bulan Romadhon kan
+[11:25] saya Sumpah selalu berusaha supaya ada
+[11:28] tulisan-tulisan yang berkualitas ya Tapi
+[11:31] kali ini karena memang apa namanya Saya
+[11:36] lagi males nulis
+[11:37] Ya udah males nulis dan sebenarnya
+[11:41] memang enak YouTube Pan gitu kan jadi
+[11:45] ada siapa tuh yang Habib Siapa itu yang
+[11:47] sudah nulis itu kan lucu deh males
+[11:50] banget enak youtube-an seperti ini
+[11:53] terhadap itu gampang dan sederhana dan
+[11:57] responnya juga jelas gitu kan jadi
+[12:00] setidaknya sepertinya memang impact nya
+[12:04] terhadap pengetahuan itu berasal memang
+[12:07] lebih berasa kalau kita pakai YouTube
+[12:10] ini anyway Mari kita memasuki materinya
+[12:14] jadi eh terima kasih semuanya yang sudah
+[12:18] bergabung sekali lagi Saya ucapkan
+[12:22] Assalamualaikum warahmatullahi
+[12:24] wabarakatuh Bismillahirrohmanirrohim
+[12:27] mari kita mulai eh pembelajaran kita di
+[12:31] malam hari ini
+[12:33] Hai itu kan jadi eh deret Fibonacci itu
+[12:41] sebenarnya adalah sebuah deret yang eh
+[12:46] ditemukan kembali oleh Leonardo Da
+[12:49] vinci's tidak bisa gitu kan seorang ahli
+[12:51] matematika pada abad ke-13 jadi deret
+[12:56] ini adalah suatu deret dimana bilangan
+[13:01] ketiga ini adalah penjumlahan dari dua
+[13:04] bilangan sebelumnya jadi kalau ada 0 dan
+[13:07] 1 itu satu dan Noni dijumlahkan = 11 dan
+[13:14] 13 jumlahkan seekh menjadi dua 1 dan 2
+[13:18] dijumlahkan menjadi 33 dan lima
+[13:21] dijumlahkan menjadi delapan dan dan
+[13:23] seterusnya
+[13:24] Hai sampai enggak tahu kemarin itu kalau
+[13:26] nggak salah sempet ada bilangan
+[13:28] Fibonacci terbesar yang ditemukan itu ke
+[13:31] kalo nggak salah sekitar empat lima
+[13:33] tahun yang lalu deh Tapi apa saya baca
+[13:37] beritanya tapi saya belum pernah belum
+[13:39] mengikuti lagi berita itu seperti apa
+[13:42] seperti apa tapi untuk lebih jelasnya
+[13:45] Kalau anda sudah membaca buku saya
+[13:48] hubungan antar variabel apa antar
+[13:52] bilangan pada Fibonacci itu kurang lebih
+[13:54] seperti ini jadi kalau tiga kelima ini
+[13:59] kan dikali dengan 1,6 ini namanya
+[14:02] pertumbuhan ya kalau dia tumbuh itu
+[14:06] bilangan Fibonacci yang berikutnya itu
+[14:08] kira-kira adalah sekitar 1,6 dari
+[14:11] bilangan Fibonacci yang sebelumnya 116
+[14:14] 1,8 tepatnya Jadi kalau bilangan
+[14:20] Fibonacci dan dibawa dan bilangan yang
+[14:23] sebelumya
+[14:24] ini adalah sama dengan di bilangan itu
+[14:28] dikali dengan 0,6 18 jadi kalau ke sana
+[14:33] semakin besar ini namanya grup atau
+[14:36] tumbuh hingga tidak terhingga kalau
+[14:40] mengecil itu namanya dige itu dia eh
+[14:44] menyusut gitu kan selama hingga tidak
+[14:48] terhingga juga gitu kan Nah Ibu nasi
+[14:52] rasio ini kan eh seringkali membentuk
+[14:55] Apa yang disebut sebagai Golden ratio
+[14:58] juga dimana Golden ratio ini kan adalah
+[15:01] menunjukkan bahwa harga saham itu
+[15:04] mengikuti loooove nicer Jadi ceritanya
+[15:08] semua yang indah-indah itu mengikuti
+[15:11] kaidah lo Overture eh apa namanya eh apa
+[15:20] namanya aduh lupa saya apa namanya
+[15:24] ke rasionya rasionya itu mengikuti hukum
+[15:30] alam jadi pokoknya Apakah itu manusia
+[15:34] bentuk dari manusia atau bentuk dari
+[15:38] tangan manusia ataupun lukisan-lukisan
+[15:40] yang indah dari Fibonacci Lex eh
+[15:47] Bollywood Kalau nggak salah ya
+[15:50] OK Google lukisan-lukisan yang indah
+[15:53] dari Leonardo Da Vinci Sorry eh eh
+[16:01] Hai Leon apa-apa lukisan-lukisan kesan
+[16:05] yang indah dari Davinci itu biasanya eh
+[16:10] mengikuti juga kaidah dari tipu nasi er
+[16:14] apa Golden ratio ini Jadi ceritanya
+[16:19] punya yang indah-indah itu adalah yang
+[16:23] indah-indah itu semua mengikuti kaidah
+[16:27] Fibonacci rasio dan karena harga adalah
+[16:32] hasil dari perilaku manusia gitu kan
+[16:34] karena harga saham adalah merupakan
+[16:37] hasil dari perilaku manusia maka
+[16:40] pergerakan harga saham itu biasanya juga
+[16:42] bisa diukur dengan menggunakan tipu
+[16:46] nashir Asy
+[16:48] tak bisa diukur titik beloknya biasanya
+[16:51] atau support atau resisten nya biasanya
+[16:54] itu yang diukur dengan menggunakan
+[16:56] Fibonacci rasio
+[16:59] Hai nah
+[17:00] Hai yang kita lakukan disini adalah apa
+[17:04] yang disebut sebagai retracement jadikan
+[17:08] Fibonacci yang kita pelajari disini itu
+[17:11] adalah apa yang kita sebut sebagai
+[17:14] Fibonacci retracement solid
+[17:19] the Fibonacci retracement
+[17:25] Hai kok ada suara ada semua orang
+[17:31] bilangnya sudah jelas kok
+[17:33] ndak masalah apa yang disebut sebagai
+[17:36] Fibonacci retracement itu adalah
+[17:39] penelusuran kembali Jadi kalau di sini
+[17:41] ya kalau di sini kita sebut ada tren ini
+[17:45] kan kalau ada garis tren naik disini
+[17:47] jadi kalau ada ini ada tren naik di sana
+[17:50] maka disini adalah retracement nya
+[17:54] Oh gitu kan jadi kalau ada pergerakan
+[17:57] harga berupa tren naik di sini maka ini
+[18:01] adalah retracement nya dan kalau ada
+[18:03] pergerakan harga berupa tren turun
+[18:05] disini maka yang ke atas ini adalah
+[18:09] retracement nya jadi saya ulangi lagi ya
+[18:13] Jadi kalau ada tren naik seperti ini
+[18:17] gitu kan Ini adalah Fibonacci
+[18:20] retracement ya gitu kan Kalau ada tren
+[18:24] turun disini ini adalah Fibonacci
+[18:27] retracement nya ke sana kemunculan
+[18:29] Hai nah sekarang yang namanya karena ini
+[18:34] adalah retracement maka yang namanya
+[18:36] bilangan yang merupakan Fibonacci
+[18:39] retracement ini ini yang eh dekat dengan
+[18:44] awal dari ready yang dekat dengan akhir
+[18:48] trend atau yang dekat dengan awal
+[18:52] retracement ini ini yang bilangannya
+[18:54] lebih kecil jadi tolong jangan kebalik
+[18:57] ya eh apa namanya ada salah salah satu
+[19:02] video yang paling beken di YouTube saat
+[19:05] ini gitu Kan itu ada orang si KSA gitu
+[19:11] ya certificate stok enelis gitu tapi dia
+[19:16] menggunakan Fibonacci nyata terbalik dan
+[19:18] itu merupakan video paling populer saat
+[19:21] ini jadi serem banget itu yang
+[19:24] disesatkan Kalau enggak salah Sudah
+[19:26] Hai puluhan ribu itu jadi kalau kita
+[19:30] lihat yang namanya retracement gitu kan
+[19:33] itu eh apa namanya eh eh
+[19:38] a rich man itu dia Angka yang dekat
+[19:41] dengan Apa yg
+[19:45] di awal dari retracement itu yang paling
+[19:47] kecil jadi kalau ini ada tren naik ini
+[19:51] kan Ceritanya adalah O ini baru balik 23
+[19:54] persen ini baru balik 38,2 persen ini
+[20:00] adalah sudah balik 50% ini adalah sudah
+[20:04] balik 61.com A8 persen gitu kan Nah ini
+[20:09] jadi yang namanya Fibonacci retracement
+[20:12] itu seperti itu dan ini sudah balik 100%
+[20:17] Oh gitu kan sama dengan yang ketika kita
+[20:20] dilihat di tren turun ikan ini ada tren
+[20:22] turun tren turun seri ini ada tren turun
+[20:26] seperti ini itu kan ada tren turun
+[20:30] seperti ini ini repaired responnya
+[20:32] kesini ini adalah eh titik yang dekat
+[20:37] dengan awal dari retracement itu dia
+[20:40] memang titik yang paling kecil ini kan
+[20:42] yang 23,6 persen Eh ini ada yang 38,1
+[20:48] Saint ini 50% ini 60 1,8 persen Nah ini
+[20:53] adalah retracement nya itu yang ke sana
+[20:56] Jadi ini di sini ada lift adalah
+[20:59] refreshment 38 persen itu disini 50% itu
+[21:03] disini dan 61.com A8 persen itu di sana
+[21:09] lebih lanjut gitu ya Jadi inget yang
+[21:12] namanya retracement itu yang Pak yang
+[21:16] mulainya dari yang paling kecil gitu kan
+[21:19] dan disini adalah retracement yang mulai
+[21:22] nyabak apa paling kecil di sini tuh nah
+[21:28] Hai Nah jadi kalau yang namanya kita
+[21:32] menggunakan software itu tolong anda
+[21:35] hati-hati gitu kan karena Eh kalau cara
+[21:40] nariknya itu salah rightrez menanyai to
+[21:44] Anda bisa salah
+[21:47] Ayo kita akan jadi kalau anda
+[21:49] menggunakan dua software yang di kanan
+[21:52] ini yaitu the menggunakan metastock
+[21:55] serta Ami broker ini kan rightrez
+[21:58] menyatu nanti akan menyesuaikan sendiri
+[22:00] rich men yaitu nanti akan berubah secara
+[22:04] otomatis jadi saya kasih ilustrasinya ya
+[22:09] ini saya menggunakan amibroker kami
+[22:14] broker nih sebenarnya eh ada yang bayar
+[22:18] ada yang gratis tapi kalau pun anda bisa
+[22:20] dapat akses datanya dari sekuritas gitu
+[22:24] kan sebenarnya Anda juga menggunakan
+[22:26] yang gratis saja sudah bisa gitu loh
+[22:29] tapi ini saya menggunakan yang versi
+[22:31] berbayar karena disponsori oleh eh apa
+[22:36] namanya dikasih Ya dikasih oleh Sole
+[22:39] agent daripada amibroker ini yaitu Bung
+[22:44] dendo ini kan
+[22:46] wujud Nanda kalau mau cari nanti anda
+[22:50] bisa kontak saya nah
+[22:55] Hai amibroker ini kalau kita menggunakan
+[22:58] rightrez mendiami broker ini eh
+[23:03] retracement levelnya itu akan berubah
+[23:05] secara otomatis jadi kalau kita narik
+[23:09] Fibonacci retracement dari sini ke sini
+[23:11] ya Ini kesini kan nah retracement yang
+[23:15] dekat dengan titik akhir dari tren yang
+[23:17] disini kan ini kan titik-titik akhir
+[23:20] dari trend itu kan adalah titik awal
+[23:23] dari respon Ya jadi yang namanya
+[23:26] retracement yang ada di sini itu
+[23:28] levelnya itu yang lebih kecil seperti
+[23:31] ini 38 itu disini 50 itu disini dan
+[23:37] 61.com A8 itu di sini di level 2325 ini
+[23:42] tadi Nah tapi kalau yang namanya Nah
+[23:46] sekarang ini ini kita sudah melihat
+[23:48] turunnya keberapa Nah sekarang kita mau
+[23:51] ngelihat kalau mau bergerak naik itu nak
+[23:54] naik
+[23:55] dari trismon berapa gitu kan Kalau kita
+[23:58] menggunakan Ami broker kita cukup
+[24:01] memindah retracement nya seperti ini
+[24:03] kemudian
+[24:04] Hai Na
+[24:07] the right respon levelnya akan
+[24:09] menyesuaikan sendiri level 38 persen itu
+[24:13] disini level 50% terjadi yang yang dekat
+[24:17] dengan akhir trend atau yang dekat
+[24:20] dengan awal refreshment itu adalah yang
+[24:23] retracement persentasenya itu yang
+[24:26] paling kecil
+[24:28] Hai itu kan nanti kalau kita lihat ke
+[24:31] atasnya gitu kan Ini adalah ada
+[24:33] retracement 161 persen 26 1,8 persen dan
+[24:38] 423 koma delapan persen itu semuanya ada
+[24:42] di atas gitu kan jadi arahnya
+[24:45] retracement levelnya itu urutannya
+[24:48] seperti ini
+[24:51] Hai nah tapi belum kita adalah enak
+[24:54] kalau kita menggunakan metastock ini
+[24:56] software berbayar juga kurang lebih juga
+[24:59] sama eh kalau kita menggunakan metastock
+[25:05] ini juga software yang berbayar juga
+[25:09] the Fibonacci retracement itu juga sama
+[25:13] Jadi dia otomatis berbalik sendiri kalau
+[25:16] kita sudah sebentar sahamnya tentu kita
+[25:19] samakan dengan Bruce ya kita samakan
+[25:20] dengan saham yang tadi Kalau kita
+[25:24] menggunakan Fibonacci retracement Disini
+[25:28] Hai ini kita gunakan disini jadi kita
+[25:31] lihat 23 nya di atas ya Inikan akhir
+[25:34] dari tren ini awal dari Tipe Fibonacci
+[25:38] awal dari trend itu Fibonacci
+[25:41] retracement nya ini yang kecil di sini
+[25:43] 23,6 38,2 harga terus memantul dan
+[25:49] kemudian bergerak memantul ke atas kalau
+[25:52] kita pindahkan yang namanya Fibonacci
+[25:55] retracement nya itu kemari kesini ya
+[26:01] Hai retracement levelnya juga otomatis
+[26:03] berbalik 23 nya dibawah 38 di atasnya 50
+[26:09] di atasnya dan 6108 di atasnya seperti
+[26:14] ini Jadi dia otomatis berbalik
+[26:18] yang tadinya yang kecil di atas yang
+[26:20] besar dibawah sekarang kalau kita pindah
+[26:24] kesini yang kecil di bawah yang gede di
+[26:27] atas oke nah hal berbeda kalau kita
+[26:32] menggunakan teknik alanalisis software
+[26:37] yang apa eh aplikasi technical analysis
+[26:40] yang basisnya adalah dari tradingview
+[26:46] jadi gini tradingview ini adalah saya
+[26:51] melihatnya di investing.com ya wedding
+[26:54] video ini adalah grafik dari technical
+[26:57] analysis yang darahnya lumayan bagus
+[27:00] gratis dan bisa diakses dari mana-mana
+[27:04] gitu kan Nah eh problemnya adalah kalau
+[27:09] kita menggunakan ini
+[27:12] Hai itu Fibonacci retracement nya itu
+[27:18] tidak secara otomatis berbalik jadi ya
+[27:24] Misalnya ini kita menggunakan Fibonacci
+[27:28] retracement Disini
+[27:31] Hai Ohh ini ke sini
+[27:33] Hai itu kan saya bikin supaya dia bisa
+[27:38] narik ke atas ya Eh kita bisa naik ke
+[27:43] kanan sehingga bisa kelihatan Oh ini
+[27:46] ternyata dia support di blok D6 1,8 ini
+[27:50] itu kan 6 1,8 nya di bawah ada level
+[27:55] ekstra ini 7806 juga merupakan apa-apa
+[28:00] 0,78 6 ini merupakan Fibonacci
+[28:03] retracement juga cuman memang tidak pada
+[28:06] semua software ini ad-da'iyah jadi yang
+[28:10] kecil ini memang di atas ini kan yang
+[28:13] kecil di atas semakin kebawah semakin
+[28:15] besar gitu kan akan tetapi kalau titik
+[28:21] ini kemudian kita geser ke sana
+[28:25] Indonesia
+[28:28] a99vip Unas ini tresmen tetep Anda lihat
+[28:32] kan 0,78 nya tetap di bawah 0,6 18 nya
+[28:38] titip di atasnya 0 50 persennya ini ada
+[28:42] di atasnya lagi jadi yang namanya
+[28:44] Fibonacci retracement ini itu kebalik
+[28:48] Jadi kalau di aplikasi investing ini
+[28:54] kalau kita narik Fibonacci nya itu salah
+[28:58] itu kan tekniknya itu salah caranya itu
+[29:03] salah gitu kan maka Fibonacci
+[29:05] retracement nya itu akan terbalik
+[29:09] Hai itu kan kalau sudah Vivi punya
+[29:13] Terbalik ya semuanya salah orang yang
+[29:16] namanya support situnya kebalik Gimana
+[29:18] caranya gitu kan dan ini yang
+[29:21] melakukannya itu salah satu orang dengan
+[29:25] eh it eh YouTube yang paling besar yang
+[29:31] membahas mengenai Fibonacci retracement
+[29:33] saya sampai ketawa Adoh itu kan eh kok
+[29:37] bisa gitu kan kebalik cuman ya udah gitu
+[29:40] kan saya melihat ada beberapa senior
+[29:42] yang lain ternyata juga pakai eh Jadi
+[29:46] maunya itu enggak keluar modal maunya
+[29:49] itu gratisan maunya itu gratisan
+[29:52] sehingga mereka pakai investing.com
+[29:55] itukan atau pakai yang lain yang
+[29:58] berbasis dengan cat Nexus apa
+[30:02] tradingview gitu loh tapi karena mereka
+[30:05] enggak baca buku teorinya secara benar
+[30:09] maka di bonusnya kebalik Dia pikir kalau
+[30:14] menggunakan ini itu sama dengan ketika
+[30:17] dia menggunakan metastock atau sama
+[30:20] dengan kalau dia menggunakan amibroker
+[30:23] Ada hal ini kalau yang namanya kita
+[30:27] modal sedikit aja itu ilmunya itu jauh
+[30:31] berbeda gitu kan seperti ini kan Oh ini
+[30:34] 6 satunya di bawah lima satunya gini
+[30:37] kalau dipakai kesini dia berbalik ini
+[30:40] jadi Anda juga bisa lihat kan richmont
+[30:43] level 16 satunya itu kan tadinya dibawah
+[30:46] ini ini kan Di Bawah e dibawah
+[30:50] Hai masih
+[30:54] Hai nah ini tadi Ini misalnya kalau kita
+[30:59] eh misalnya kita nariknya dari sini ya
+[31:03] bukan dari situ nah ini 16 satunya di
+[31:06] bawah kalau kita balik ke kanan itu 16
+[31:09] satunya langsung pindah ke atas gitu kan
+[31:12] Nah kalau dicat enek sushi napa kalo di
+[31:17] investing ini gitu kan Ini enggak ini
+[31:21] refreshment 16 satunya kalau kita tarik
+[31:24] dari sini kan ini 16 satunya di bawah
+[31:27] kalau kita pindah ke sana 16 satunya
+[31:30] tetap di bawah jadi ini softwarenya
+[31:33] Memang Salah kaprah
+[31:36] Oh gitu kan Yang bener Ya tentu saja apa
+[31:39] yang bisa kita lihat di amibroker maupun
+[31:43] capek susu itu tadi
+[31:45] Oh gitu kan jadi kalau anda menggunakan
+[31:48] Kalau Anda memilih software gitu kan
+[31:53] Kalau Anda memilih software Pilihlah
+[31:56] software yang benar atau minimal kalau
+[31:59] andainya bisanya mengakses hanya
+[32:02] investing ini teknik penarikan Fibonacci
+[32:05] at cecak cara penarikan Fibonacci nya
+[32:08] itu harus dilakukan dengan benar jadi
+[32:12] kalau dengan menggunakan cat eh dengan
+[32:15] menggunakan ntar Nexus atau kita
+[32:18] menggunakan investing atau tradingview
+[32:22] ini tadi atau di beberapa ini kan Karena
+[32:25] aplikasi ini murah sebenarnya banyak
+[32:28] sekuritas yang kemudian juga menggunakan
+[32:30] aplikasi dari tradingview ini tadi
+[32:33] hitungan
+[32:35] Hai Nah sekarang karena banyak yang
+[32:38] menggunakan aplikasi dari tradingview
+[32:41] ini tadi gitu kan eh banyak orang yang
+[32:45] kemudian cat cara nariknya tidak tepat
+[32:47] sehingga Fibonacci nya keliru gitu kan
+[32:50] jadi anda jangan tersesat dulu semenjak
+[32:53] awal itu Anda harus memastikan Kalau
+[32:57] Anda nariknya garis pada cat yang dibuat
+[33:01] dari tradingview gitu kan pada Pak apa
+[33:03] yang dibuat oleh the trading view
+[33:08] termasuk didalamnya adalah investing ini
+[33:10] tadi gitu kan Anda harus menariknya
+[33:12] Fibonacci retracement itu dengan cara
+[33:15] yang benar cara yang benar kalau disini
+[33:17] itu adalah menariknya dari awal trend
+[33:22] hingga akhir trend jadi caranya untuk
+[33:26] narik Fibonacci yang benar kalau disini
+[33:28] ini dari awal trend hingga akhir trend
+[33:32] dan ketika tren ini berakhir Nah ini kan
+[33:35] ribet
+[33:35] Emangnya akan di sini nih harga
+[33:37] berhentinya di retracement 100 koma 618
+[33:42] sebenarnya
+[33:43] Oh gitu kan jadi ini sudah merupakan
+[33:46] retracement level yang benar jadi kalau
+[33:50] kita mau ngelihat Oh ini mau eritrea
+[33:54] tsnya ke ke atas ini ke level berapa
+[33:58] gitu kan berarti kita nariknya harus
+[34:02] dari awal trend
+[34:05] Hai ini kan awal trennya Disini
+[34:08] Indonesia hingga akhir tren seperti ini
+[34:14] jadi kalau sudah gini nitip nasi
+[34:16] rightrez menyanyi bener 0,26 nya disini
+[34:19] 0,6 18 nya apa 0,38 2-nya disini 0,5 nya
+[34:26] disini 0,6 18 nya disini dan 0,78 6 nya
+[34:31] disini 100% nya disini dan Oh ya Anda
+[34:37] jangan bingung ya saya soalnya
+[34:39] kadang-kadang pakai persen kadang-kadang
+[34:41] pakai nol koma Jadi kalau pakai persen
+[34:45] ngomongnya itu sama aja dengan angka ini
+[34:49] kita kalikan 100 jadi ini dua 3,6 persen
+[34:53] 382 persen 50% 6 1,8 persen 0,78 enam
+[34:59] persen gitu Papa 786 persen ini 100% dan
+[35:05] ini 16 1,8 persen
+[35:08] Anda kalikan 100 aja karena kalau kita
+[35:11] menggunakan metastock itu angkanya juga
+[35:15] dalam persentase seperti ini karena dia
+[35:19] kan juga menjelaskan Oh ini baliknya kan
+[35:22] yang namanya Rey ad-art menemukan
+[35:25] kembalinya ya kembalinya disini 38
+[35:28] persen ini 50 ini 61 kok pema8 dan
+[35:32] seterusnya
+[35:34] film gitu amibroker juga Sama ini juga
+[35:39] dia juga Pak pakai persen gitu kan jadi
+[35:43] barang yang kita omongin sama gitu kan
+[35:46] cuman memang semua itu tergantung dari
+[35:49] aplikasinya Seperti apa dan kita juga
+[35:52] harus bisa lebih berhati-hati dalam
+[35:55] menggunakan aplikasi karena kalau kita
+[35:59] menggunakan aplikasi yang beberapa
+[36:02] aplikasi tertentu gitu kan memang
+[36:05] caranya narik Fibonacci itu berbeda Jadi
+[36:09] kalau yang di sini kita bisa sembarangan
+[36:11] di metastock kita bisa sembarangan di
+[36:14] amibroker kita bisa sembarangan gitu kan
+[36:17] Tapi kalau jadi mau kemana kemana
+[36:21] nariknya itu Rizieq eritrasma tidak akan
+[36:26] kebalik itu kecuali memang kita sengaja
+[36:28] keliru ya jadi woi Nuri kita nariknya
+[36:32] rightrez meyakini Pak di
+[36:34] di mana ada orang ini Kamu udah dasarnya
+[36:38] narik aja juga nggak bener gitu kan tapi
+[36:41] memang nariknya Memang Yang bener tuh
+[36:43] gini nih
+[36:45] Hai itu kan itu kalau kita menggunakan
+[36:48] metastock atau amibroker nariknya ngawur
+[36:51] pun tidak papa Risman nya pasti akan
+[36:55] menyesuaikan sedangkan kalau kita
+[36:58] menggunakan cat yang basisnya adalah
+[37:00] tradingview gitu kan
+[37:02] Hai ini kan eh tulisannya kan Power by
+[37:06] trading view ini kan jadi ini cat
+[37:08] bikinnya tradingview datanya yang di
+[37:13] dapat dari investing sendiri
+[37:16] Hai Jadi kalau sudah seperti ini gitu
+[37:19] kan Ini adalah apa namanya eh apa
+[37:25] namanya cara nariknya garis itu adalah
+[37:27] seperti itu jadi jangan kebalik inget ya
+[37:30] jangan kebalik perhatikan softwarenya
+[37:34] Seperti apa perhatikan softwarenya oke
+[37:39] nah sekarang bagian yang kedua adalah
+[37:43] jadi kalau kita sudah berhati-hati dalam
+[37:46] memilih software gitu kan vitres
+[37:48] menerima Risman levelnya jangan sampai
+[37:51] terbalik gitu kan jadi kalau anda
+[37:54] menggunakan investing jangan sampai
+[37:56] terbalik kalau metastock dan amibroker
+[38:00] itu kita bisa sembarangan Jadi kalau
+[38:03] menggunakan retracement yang benar itu
+[38:05] seperti ini gitu kan Tapi kalau kita
+[38:09] caranya itu kebalik itu ya hasilnya read
+[38:12] responnya adalah kebalik
+[38:14] ok
+[38:16] Hai Nah sekarang kegunaan dari Fibonacci
+[38:20] retracement Fibonacci retracement ini
+[38:23] gunanya adalah sebagai support atau
+[38:26] Resistance Jadi mungkin anda tadi di
+[38:29] materi kita sebelumnya di apa namanya eh
+[38:33] kandersteg ya di materi kita sebelumnya
+[38:37] yaitu yang mengenai candlestick eh apa
+[38:41] namanya uh saya lupa
+[38:44] Hai tadi materi yang mengenai
+[38:46] candlestick itu kita sudah apa namanya
+[38:49] eh eh
+[38:52] porno bugil eh sudah melihat bahwa
+[38:55] support dan resisten itu seperti apa
+[38:58] bahwa yang namanya support atau resisten
+[39:01] itu adalah suatu level itu kan suatu
+[39:05] level harga yang eh suatu level harga
+[39:11] yang memiliki kemungkinan dimana harga
+[39:14] itu akan berbalik arah ketika eh
+[39:19] mencapai level-level tersebut itukan
+[39:22] jadi dia ini merupakan support atau
+[39:25] Resistance gitu kan support atau
+[39:28] resisten itu level yang digunakan jadi
+[39:31] saya termasuk orang yang agak kolot ya
+[39:34] gitu kan jadi saya hanya menggunakan
+[39:36] retracement levels ini 23,6 382 karena
+[39:42] ini adalah default number yang ada di
+[39:44] metastock jadi saya menggunakan
+[39:46] metastock itu sudah mulai tahun
+[39:49] [Musik]
+[39:51] Hai nah Anda kelahiran tahun berapa ayo
+[39:55] soalnya eh investor milenial ikan
+[40:00] kebanyakan juga seumuran anak saya
+[40:02] kelahiran tahun 2000-an gitu kan
+[40:05] sehingga kalau lihat Uh Pak Tomi pakai
+[40:09] metastock itu mulai pertahun 998 gituan
+[40:13] Wow itu sebelum saya lahir Pak gitu kan
+[40:16] itu hal yang biasa gitu kan jadi gimana
+[40:19] Hai saya pakai metastock itu mulai tak
+[40:22] tahun 98 ketika itu masih versi 3 gitu
+[40:25] kan dari situ itu eh apa namanya Risman
+[40:31] levelnya itu yang ada disitu Itu adalah
+[40:34] dua 3,6 38,2 56 108 dan 108th pijika
+[40:41] trend masih berlanjut setelah harga
+[40:44] mencari full retrace atau melewati
+[40:47] retracement eh selesai eritrasma 100%
+[40:51] gitu kan maka target pergerakan harga
+[40:54] berikutnya adalah retracement 16126 1,8
+[40:59] dan 4236 nanti kita lihat nanti kita
+[41:03] lihat jadi kalau Anda lihat bahwa Bandar
+[41:06] itu adalah manusia gitu kan itu Mbok
+[41:09] saham Bandar yang sekacau kacaunya itu
+[41:12] dia akan sering mengikuti hukum
+[41:14] Fibonacci thisme nanti kita lihat tapi
+[41:18] yang penting itu caranya narik
+[41:19] dokter caranya narik harus bener tuh
+[41:22] yang pertama yang memang softwarenya
+[41:24] tadi harus Ya kita harus mengenai teknik
+[41:29] menarik Fibonacci retracement dari
+[41:31] software tersebut Kalau nggak bisa ya
+[41:34] nggak karu-karuan gitu kan tapi ya apa
+[41:38] namanya kalau kalau apa kalau kita salah
+[41:42] mengaplikasikan ya enggak karu-karuan
+[41:44] gitu kan Tapi kalau kita sudah bener
+[41:47] gitu kan sebenarnya Fibonacci
+[41:49] retracement ini Mbok saham Bandar pun
+[41:51] itu saham pom-pom yang gak karu-karuan
+[41:53] pun itu-itu dia-dia
+[41:56] Hai akan mengikuti eh kaidah pergerakan
+[42:00] harganya itu akan mengikuti kaidah dari
+[42:02] Fibonacci retracement ini karena Bandar
+[42:06] itu Meskipun mereka itu badjingan mereka
+[42:08] teman usia juga
+[42:10] Oh gitu kan pom juga gitu kan jadi kalau
+[42:15] ada pom-pom yang bilang bahwa dirinya
+[42:17] itu nabi yang enggak pernah keliru itu
+[42:20] salah juga pasti ngaco gitu kan jadi ya
+[42:24] seperti itu Nah sekarang level tersebut
+[42:28] seringkali disebut sebagai target harga
+[42:31] dari suatu pergerakan harga nah disitu
+[42:34] kemudian nanti akan ada yang namanya
+[42:38] hukum pergerakan harga mengikuti
+[42:41] Fibonacci retracement nah ini tidak
+[42:44] semua orang itu setuju dengan hal ini
+[42:50] jadi gini ada orang yang hanya belajar
+[42:54] Fibonacci retracement itu karena
+[42:57] Hai bisa make aja jadi dia hanya
+[43:01] menggunakan Fibonacci retracement itu
+[43:04] hanya dalam kerangka Fibonacci
+[43:06] retracement itu sendiri gitu kan tapi
+[43:10] karena saya itu biasanya kan ini
+[43:13] Fibonacci retracement ini nanti kelas
+[43:15] lanjutannya itu ada ada yang namanya
+[43:18] tiada Fibonacci expansion ada yang
+[43:21] namanya fitur nasib reprojection ada
+[43:24] juga nanti ada yang namanya elit wife
+[43:27] gitu kan kalau kita sudah menggunakan
+[43:30] Elliott wave itu semua target harga itu
+[43:34] pakai Fibonacci retracement
+[43:37] Hai jadi yang namanya Ada yang orang
+[43:41] cuman Oh ini pakai support resisten gitu
+[43:43] Kanada ini kenapa karena biasanya mereka
+[43:46] enggak ngerti elitis
+[43:49] Oh gitu kan Tapi kalau orang sudah tahu
+[43:52] cara menggunakan Elliott wave tahu
+[43:55] menggunakan Fibonacci dalam kerangka
+[43:57] elit gue biasanya mereka menggunakan ibu
+[44:00] nasi retracement itu sebagai target
+[44:03] harga jadi untuk prediksi pergerakan
+[44:06] harga itu kita bisa menggunakan hippun
+[44:10] Asy the treatment of
+[44:13] hai gitu kan Nah sekarang kalau jadikan
+[44:17] kita tadi sudah ngelihat konsep
+[44:19] Fibonacci retracement itu apa gitu kan
+[44:21] maka kita ngelihat yang namanya
+[44:23] Fibonacci retracement itu sebenarnya
+[44:25] Enggak cuman berhenti di 100% tok gitu
+[44:29] kan ada yang namanya Fibonacci
+[44:32] retracement itu setelah 100% itu di
+[44:35] atasnya itu masih menjadi support atau
+[44:38] Resistance jadi ketika disini dia
+[44:41] menjadi resisten ketika disini dia
+[44:43] menjadi support ini kan sempat menjadi
+[44:45] support sebentar kemudian harga mentok
+[44:48] di sini gitu kan ketika harga mentok di
+[44:52] sini itu dia mencapai retracement 423
+[44:55] koma enam persen Jadi kalau sudah 4 2,36
+[44:59] persen itu biasanya memang lebih
+[45:02] menguntungkan kalau kita sudah belinya
+[45:05] di sini ya ketika harga itu mencapai
+[45:08] 4236 persen ini memang lebih
+[45:10] menguntungkan untuk dijual daripada
+[45:13] tetap melakukan hold posisi contohnya
+[45:18] kemarin adalah ketika eh saham apa
+[45:23] kemarin yang terakhir kemarin adalah
+[45:26] ketika di saham-saham
+[45:29] Hai ah opo jenenge
+[45:36] Qweena feira
+[45:41] hai tapi kalau sudah saham-saham Ipo
+[45:45] seperti ini gitu kan yang namanya
+[45:47] retracement 42390 ini gambarnya nggak
+[45:51] jelas mendingan pakai metastock Ira itu
+[45:55] kan ini kan pergerakan awal harganya
+[46:00] disini pergerakan awal harganya disini
+[46:04] ketika kita ngelihat coinis linknya di
+[46:07] sini Itu kan maka ketika harga sudah
+[46:11] melewati rightrez menempati 236 ini gitu
+[46:15] kan jadi ketika harga sudah lewat jauh
+[46:18] seperti ini kebablasan seperti keketik
+[46:20] harga diatas 2.500 itu yang waras yang
+[46:24] jualan sebenarnya yang goblok yang tetap
+[46:27] beli sehingga mereka nyangkut di atas
+[46:30] gedung
+[46:31] Hai Jadi kalau sudah Fibonacci nyatu
+[46:34] sudah mencapai lewat dari empat 2306 itu
+[46:38] ya orang lebih pinter untuk jualan jika
+[46:40] dibandingkan dengan mereka yang malah
+[46:43] semangat apa namanya pakai roket 4-5
+[46:47] kali itu Banua ini Ayo kita beli supaya
+[46:50] bisa merakit itu kan jangan-jangan gitu
+[46:55] kan Kalau sudah 4 3,42 3,6 itu Mbok
+[47:00] saham gorengan nya seperti apa gitu
+[47:02] secanggih apapun gorengnya gitu kan itu
+[47:06] mendingan dijual aja
+[47:09] Oh gitu kan seperti ini kan kemarin Ini
+[47:12] jangan-jangan ini ya saya tuh nggak tahu
+[47:14] deh saya itu pokoknya kalau ada orang
+[47:17] bilang oh ini saya nggak bisa diprediksi
+[47:19] gitu kan saya malah cenderung lu itu
+[47:23] bisa gitu kan cuman dia itu bilang
+[47:27] supaya ini kan ini cuman 26 1,8 terus
+[47:31] kelar gorengannya gitu loh yang namanya
+[47:36] eh Anda Bandar itu bilang bahwa Oh ini
+[47:41] tidak bisa diprediksi hanya saya yang
+[47:44] bisa memprediksi Kenapa supaya Anda
+[47:47] bayar duit ke saya untuk membership
+[47:50] untuk ikut dan lain-lain nitip duit
+[47:54] kepada saya gitu kan seperti itu
+[47:58] Hai jadi ini tidak bisa diprediksi pakai
+[48:00] apapun juga nggak bisa yang namanya
+[48:02] dilihat support Dante dan resistornya Eh
+[48:07] lo ternyata pakai retracement bisa loh
+[48:09] gitu loh
+[48:12] Hai jadi yang namanya toilet pool kalau
+[48:15] yang namanya Affan namanya eh kalau yang
+[48:21] namanya Anda ngelihat saham gorengan
+[48:25] seantero apapun itu kan maaf saya orang
+[48:29] Surabaya sehingga istilah Saya mungkin
+[48:32] akhas ya gitu kan Anda ngelihat saham
+[48:37] sekacau apapun gitu kan itu sebenarnya
+[48:41] kalau kita bisa menggunakan Fibonacci
+[48:44] retracement secara benar gitu kan itu
+[48:47] juga bisa menjadi Guides yang bener bagi
+[48:50] kita untuk melakukan posisi trading gitu
+[48:54] kan jadi yang namanya jangan bilang
+[48:59] point saham gak ada yang bisa diprediksi
+[49:03] begitu sudah lewat yuhai jadi gini eh
+[49:08] orang yang menggunakan Fibonacci
+[49:11] retracement
+[49:12] Hai ini cintanya ini adalah saham.bca
+[49:14] sebenarnya jadi Fibonacci retracement
+[49:19] 161 persen itu baru digunakan ini kan
+[49:24] ketika itu Oyah jadi kita nyarinya masuk
+[49:28] dari itunya BCA saya lupa kapan jadi
+[49:32] kita lihat dari eh awalnya
+[49:37] Hai nah ip-nya BCA itu kan di tahun 2004
+[49:42] hanya krismon ya Nah ini kanha harga
+[49:47] sudah melewati titik nah ketika ketika
+[49:51] ha harga melewati titik tertinggi gitu
+[49:55] kan jadi ceritanya ilmu untuk eh bahwa
+[50:02] diatas thibbuna 100 itu ada Fibonacci
+[50:05] 161 itu sebenarnya dulu itu baru saya
+[50:09] yang pakai karena itu ada pukul di
+[50:13] bukunya contents Brown itu kalau nggak
+[50:17] salah saya baca di sekitar tahun
+[50:20] 2000-2002 ini Jadi ada buku namanya eh
+[50:26] sebentar ada buku namanya technical
+[50:31] Analysis of four krebing profesi
+[50:37] Ronald contents Brown ini bukunya itu
+[50:44] bentuknya seperti ini
+[50:47] Hai saya dulu juga beli di air di Amazon
+[50:50] nah bentuknya seperti eh bukan beli di
+[50:53] Amazon hahaha sorry-sorry ngembat
+[50:56] bukunya booming dikasih entah dikasih
+[50:59] apa dipinjemin cuman yang jelas saya
+[51:02] tidak kembalikan sampai kemarin eh apa
+[51:06] namanya eh tenggelam waktu banjir 2001
+[51:11] kemarin sore Humming punya tenggelam eh
+[51:15] jadi eh ceritanya adalah saya baca buku
+[51:21] ini dan di dalam buku ini itu dijelaskan
+[51:25] bahwa kalau yang namanya Fibonacci itu
+[51:28] sudah melewati 100% itu berarti target
+[51:32] price nya itu bisa di 16126 1/4 238 itu
+[51:39] Mbok yang namanya technical analyst
+[51:41] kelas canggih-canggih yang nomor satu
+[51:43] yang sekarang Jadi Bosnya ati itu
+[51:48] ngomong-ngomong gak itu presidennya
+[51:50] bluskey blus kain ndasmu soalnya yang
+[51:54] namanya eh karena di atas di atas
+[52:00] resisten itu dianggapnya tidak ada
+[52:02] resisten apa kalau harga sudah mencetak
+[52:05] rekor itu dianggapnya sudah tidak ada
+[52:08] resistornya yang lebih tinggi lagi
+[52:10] padahal yang namanya dibekali dia mau
+[52:13] baca buku aja gitu kan itu di banyak
+[52:17] buku itu juga banyak yang bilang bahwa
+[52:20] seperti sekarang ini kan
+[52:23] Hai kalau dia mencetak rekor baru
+[52:25] seperti kemarin ini gitu kan Ya ini
+[52:29] memang kemarin memang balik-balik lagi
+[52:31] sih Tapi kalau memang ini misalnya
+[52:34] tiba-tiba nanti BCA kemudian mencetak
+[52:38] rekor baru lagi gitu kan Nanti ya
+[52:42] targetnya BCA atau responnya BCA itu ada
+[52:47] di 44.000 ini gitu kan atau mungkin
+[52:51] kalau dia menggunakan kalau kita
+[52:54] menggunakan swing yang ini itu ada di
+[52:56] presiden yang pertama itu ada di eh 40
+[53:02] 1575 ini baru setelah itu di atasnya
+[53:05] adalah 44.000 ini seperti tadi ini
+[53:10] Hai jadi kalau kita lihat di apa namanya
+[53:13] eh ketika harga sudah mencetak rekor itu
+[53:18] kan itu rightrez menyaya menggunakan
+[53:23] yang gede-gede ini 4616 1,2 koma 6826
+[53:30] 1,8 atau 4236 nah resisten untuk rekor
+[53:37] baru seperti ini itu sering bisa kita
+[53:40] gunakan kalau eh sorry ikan saya kok
+[53:45] kayaknya
+[53:48] enggak jadi kalau yang namanya eritrea
+[53:53] semen 16126 satu dan 4236 itu kan Eh itu
+[54:00] eh hanya dilakukan ketika mencetak rekor
+[54:03] harga baru dan kalau di saham-saham yang
+[54:06] baru Ipo gitu kan itu kalau yang
+[54:10] mencetak rekor harga ya berarti atau
+[54:13] sedang digoreng habis-habisan gitu kan
+[54:15] yaitu Biasanya kita bisa menggunakan
+[54:17] level-level itu sebagai presidennya atau
+[54:21] juga sebagai support nya itu loh
+[54:24] terakhir kemarin memang saya gunakan
+[54:25] ketika saya melihat yang namanya ira ini
+[54:29] tadi sampai sekarang yang lagi digoreng
+[54:32] apa sih Coba anda tulis di ini deh di
+[54:35] komentar deh nanti kita lihat yang
+[54:37] namanya support sama resistornya kalau
+[54:40] the menggunakan Fibonacci retracement
+[54:43] ini seperti apa gitu kan seperti itu
+[54:46] Hai nah jadian namanya Fibonacci
+[54:49] retracement itu caranya untuk narik
+[54:53] garis itu sebenarnya sederhana Kita
+[54:56] cuman ngelihat Haq Hai lo nya dimana itu
+[55:00] kan jadinya namanya cara menarik
+[55:03] Fibonacci Osing coba sing Makasih Mas
+[55:08] Yusuf ini kan sing inikan singoh ini
+[55:15] seringnya sudah turun dari sini pak
+[55:17] sehingga dia bukan termasuk rekor baru
+[55:20] ini tapi kalau kita lihat titik
+[55:23] tertinggi yang disini misalnya gitu kan
+[55:25] itu kan dia juga kita bisa melihat Oh
+[55:28] ini 16 satunya ini lho Pak gitu loh kan
+[55:31] bagus kan gitu kan lu mau goreng seperti
+[55:35] apa juga sebenarnya kalau kita bisa
+[55:37] lihat videonya Enggak ada masalah juga
+[55:40] Oh ini
+[55:42] Hai presidennya di 16 1,8 Terus yang
+[55:47] namanya disini sebenarnya nih lihat ini
+[55:50] sudah 4236 dari swing yang ada di sini
+[55:54] ada Sun yang yang kecil ikan ini sudah
+[55:58] 4236 nya kan saya kan tadi kan bilang
+[56:03] kalau harga sudah sampai di 4236 itu
+[56:07] lebih menguntungkan untuk melakukan
+[56:09] posisi jual jika dibandingkan dengan
+[56:11] posisi beli tapi juga bisa saja ini juga
+[56:14] bukan artinya apa kalau kita beli disini
+[56:18] sudah merupakan resikonya sudah tinggi
+[56:21] gitu lho tapi kalau kita menggunakan
+[56:24] retracement yang ini belum Soalnya ini
+[56:27] kan baru dia di atas 26 1,8 sedangkan
+[56:33] 4236 nya dia masih di
+[56:37] Oh gitu kan jadi kalau yang namanya
+[56:40] narik Fibonacci dari HiLo itu gitu kan
+[56:43] sahamku andar kacaunya mau seperti apa
+[56:47] itu bisa gitu loh jadi jangan terus Oh
+[56:52] ini saham gak bisa diprediksi bayar aja
+[56:55] membership kepada Saya melindas mohon
+[56:57] gitu kan itu itu itu eh jangan-jangan
+[57:02] apa namanya
+[57:04] hai eh hasil tadi Wah kan yang namanya
+[57:09] sakit pa itu ya jadi eh kan tadi Ketika
+[57:14] kita melihat yang namanya titik beli
+[57:16] sama titik jual untuk beli ketika mau
+[57:19] naik dan jual ketika mau turun gitu kan
+[57:21] itu kan ada yang namanya titik beli jual
+[57:24] untuk yang tukang tipu tadi kan gitu kan
+[57:26] jadi pokoknya ya mereka itu kan cuman
+[57:29] melakukan apa yang bisa mengaku mereka
+[57:32] lakukan supaya Anda mau bayar member
+[57:35] shootnya kepada mereka gitu kan Anda mau
+[57:38] titipkan duitnya kepada mereka anda mau
+[57:41] ikuti semua perkataan mereka gitu kan
+[57:45] ada kalau kita mau tarik support
+[57:47] systemnya pakai Fibonacci juga mereka
+[57:51] cuman Mereka cuma manusia itu loh
+[57:54] Hai mereka cuman manusia tidak ada yang
+[57:57] ajaib dari situ gitu lho nah
+[58:00] Hai saya aja yang males atau mungkin
+[58:02] tidak bisa ngeliatin ya males ngeliatin
+[58:05] gitu kan Saya kan orang yang cenderung
+[58:07] pakai kacamata kuda sehingga kalau saya
+[58:10] nggak lihat ya saya enggak enggak main
+[58:12] gitu kan dan ketika saya nggak tertarik
+[58:15] sama Bunda mentalnya ya saya enggak
+[58:17] enggak main aja itu kan kalau yang
+[58:20] namanya Oh saya merasa Wow misalnya
+[58:22] Judin capek ada dia gitu kan begitu saya
+[58:26] sudah melihatnya gitu Saya sedang enggak
+[58:29] nuthatch gitu kan Kalau sudah no tags
+[58:31] itu kan kan Tuhan itu kan memberikan
+[58:34] rezeki itu kan semuanya ada jalannya
+[58:36] gitu kan nggak harus dari saham aatau
+[58:41] saham b atau sampai gitu kan Ya memang
+[58:46] eh datang Allah
+[58:48] Indonesia Um kalau kita nggak makan
+[58:51] bipang kita gak mati lo itu kan tapi
+[58:54] banget yang barusan itu hidangan khas
+[59:00] hari raya gitu kan itu kan kita
+[59:05] menggunakan gipang kasihan apa namanya
+[59:10] eh apa namanya eh jadi kita enggak pakai
+[59:20] enggak makan itu juga tidak mati gitu
+[59:23] Jadi ngapain Kita harus memaksakan diri
+[59:26] makan itu itu kan kecuali memang
+[59:30] orang-orang iseng yang tidak enggak
+[59:32] karonty.com
+[59:34] Hai Oke jadi yang namanya Fibonacci
+[59:37] retracement itu sebenarnya teknik
+[59:39] awalnya sebenarnya hanya menghubungkan
+[59:43] antara lo dengan Hai kita hanya eh
+[59:48] adopsi itu harusnya saya tulis juga ya
+[59:51] tapi saya memang tidak pernah tulis jadi
+[59:53] teknik awal dari sebuah Fibonacci
+[59:56] retracement itu sebenarnya hanya
+[59:58] menghubungkan antara satu lo dengan satu
+[60:01] Hai dari satu swing Jadi kalau tren naik
+[60:05] ya kita itu sedang mencari swingnya ini
+[60:07] yang benar tuh yang mana Kalau hak kalau
+[60:10] harga sedang turun ngawur seperti ini
+[60:13] gitu kan itu juga kita juga ngelihatnya
+[60:15] juga dari swingnya ini dari mana
+[60:19] Hai itu kan jadi kalau anda sudah sudah
+[60:23] Melihat harga saham turunnya tidak
+[60:26] berdasar gitu kan biasanya itu karena
+[60:29] Fibonacci retracement 16 1,8 yaitu sudah
+[60:32] dibawah harga
+[60:35] Hai itu mananya Mau ngomongin apa sih oh
+[60:37] fire ya Ah fire inikan saham yang paling
+[60:42] kacau ini kan paling ya kadang digoreng
+[60:45] naik kadang digoreng purun gitu kan ada
+[60:48] lagi nggak ngelihat Oh ini topnya d618
+[60:52] lo itu kan
+[60:54] Hai ini turun lagi tapi nih yang ini
+[60:57] memang sudah turunnya kebablasan gitu
+[60:59] kan Ini masih belum jelas dia maunya
+[61:02] kemana itu kan Tapi biasanya sebenarnya
+[61:07] Kano ini masih tidak tidak ada masalah
+[61:10] ini kan Oh ini naiknya gini ini kan
+[61:14] turunnya juga 161 koma ini gitu kan
+[61:18] kemudian ketika dia itu ribbon gitu kan
+[61:21] ternyata topnya ombak ini ternyata
+[61:23] topnya dibawahnya richmond 50% gitu kan
+[61:28] Tapi karena ini sempat ditarik Kalau
+[61:31] Anda menggunakan Rich 50% yang ringan
+[61:34] juga bisa
+[61:36] Hai harga bergerak turun sampai ke bawah
+[61:39] gitu kan tapi anda lihat on naiknya
+[61:42] cuman kenari treatment enam satu koma
+[61:45] delapan terus turut lagi itu kan seperti
+[61:50] itu jadi ya namanya Fibonacci
+[61:53] retracement itu awalnya gitu kan memang
+[61:57] hanya menghubungkan antara Hai dengan lo
+[62:02] loh mana tadi saya punya materi
+[62:05] presentasi ok
+[62:11] Hai jadi awalnya cara penarikan
+[62:15] Fibonacci retracement ini hanya
+[62:17] menghubungkan satu Hai dan satu lo jadi
+[62:20] kalau anda bisa menemukan swing yang
+[62:22] benar maka anda bisa mendapatkan target
+[62:25] harga yang benar Nah akan tetapi itu
+[62:29] karena ini akan tetapi nya disini akan
+[62:32] tetapi nya di sini ada yang namanya
+[62:34] teknik menggambar Fibonacci atau cara
+[62:38] menggambar Fibonacci retracement itu
+[62:41] yang pakai cecara Saya bukan saya pinter
+[62:45] ya gitu kan tapi memang karena saya
+[62:49] sudah makan asam garam yang gak
+[62:51] karu-karuan di Bursa kita gitu kan itu
+[62:54] sebenarnya saya kan juga banyak
+[62:57] melakukan kalau dibukunya klik konfron
+[63:00] itu tadi Eh kalau menggunakan bukunya
+[63:05] confronting itu Eh kita memang harus
+[63:10] yang namanya
+[63:11] menemukan teknik Fibonacci retracement
+[63:15] yang sesuai dengan kita sendiri
+[63:18] sebenarnya nah saya Tujuan saya
+[63:25] sebenarnya adalah saya itu kan harus
+[63:28] bisa menemukan cara penarikan Fibonacci
+[63:33] retracement yang bisa memberikan target
+[63:38] harga yang jelas jadi gini nanti tut
+[63:42] tujuan akhirnya adalah saya itu Eh ini
+[63:49] Hai saya itu percaya akan yang namanya
+[63:53] hukum pergerakan harga dalam Fibonacci
+[63:56] retracement Jadi kalau yang namanya ada
+[64:00] sebuah tren yang berakhir itu kan itu
+[64:04] target eritrea semen 50%
+[64:08] Hai itu adalah target yang memiliki
+[64:11] probabilitas yang sangat tinggi bahkan
+[64:15] lebih dari 70%
+[64:18] Hai atau kalau istilahnya kita itu
+[64:22] adalah Kalau Anda ngawur pun gitu kan
+[64:27] kita ngawur pun itu kalau kita bisa
+[64:30] menemukan swingnya swing yang bener gitu
+[64:35] kan itu targetnya itu adalah Fibonacci
+[64:39] retracement 50%
+[64:41] Hai Jadi kalau yang namanya contohnya
+[64:45] misalnya kita lihat ada saham bank ini
+[64:47] ada yang lagi-lagi senang Sampang ini
+[64:51] kan nah
+[64:53] Hai Kalau sudah seperti ini gini kan dia
+[64:56] sudah mulai distribusi ikan
+[65:00] Hai Kan awalnya dari sini ini dia belum
+[65:04] pernah turun Tapi nanti kalau pun turun
+[65:07] gitu kan ini biasanya Oh kalau dia kan
+[65:10] ini sudah pernah the trennya sudah masih
+[65:13] mencoba untuk berakhir gitu kan Tapi
+[65:15] kalau untuk turun nanti dia ketemu
+[65:18] support itu akan berada di level bentar
+[65:21] Fibonacci retracement yang 50% nya
+[65:23] dimana ini senep
+[65:25] Hai ibu nasi retracement yang 50% Waduh
+[65:28] kok enggak kelihatan ini 6 1,8 disini
+[65:31] berarti ini 50% yang ini berarti nanti
+[65:34] kalau pun turun serem gitu kan Ini dia
+[65:37] cuman bisa sampai kelevel
+[65:41] akhir-akhir jadi kalaupun turun serem
+[65:43] itu paling cepat belinya Bang ini tadi
+[65:46] kan itu di level Rp2.000
+[65:49] Hai jadi kalau kita disuruh prediksi
+[65:51] ngawur gituan baca gituan eh baca nih
+[65:55] baca masih naik ya baja masih naik
+[65:58] berarti kan kita pakai Fibonacci 161
+[66:01] gitu kan ini seperti ini
+[66:04] Hai hidupkan saya di mana Enggak tahu
+[66:07] apakah di 470 Apakah di 600 itu kan Tapi
+[66:14] biasanya kalau sudah di atas 625
+[66:16] mendingan kita jualan artinya kalau anda
+[66:20] tiba-tiba ngeliat ada orang yang
+[66:22] prediksi baja pakai gambar roket 3485
+[66:27] itu kan dengan menggunakan target harga
+[66:32] t-shirt ngawur pol tabk ngawur itu kan
+[66:37] ngarang nya ngawur jadi nanti kelihatan
+[66:40] kok nanti di atasnya 600 itu dia sudah
+[66:43] mulai distribusi jadi dia bilang seribu
+[66:46] itu hanya untuk ngangkutin Anda supaya
+[66:49] mau beli di atas 600 pada ketika harga
+[66:53] sudah di atas nama ratus dia akan mulai
+[66:55] uploading dia punya foto folio
+[67:00] Oh gitu Gan yg
+[67:02] Hai unvr ini kalau ini juga sama
+[67:06] sebenarnya kan kita tinggal Apa jadi eh
+[67:11] kan yang saya bilang tadi kan yang saya
+[67:14] bahas tadi adalah mengenai Tresno 50%
+[67:17] sebagai target price are right respon
+[67:20] 50% sebagai target price itu kan
+[67:23] biasanya kita harus tahu Eh titik HiLo
+[67:27] yang kita
+[67:29] Wulan kejar itu yang mana
+[67:31] Hai kalau ini biasanya nanti kalau
+[67:33] disuruh Pak saya mau Cak mau Misalnya
+[67:39] ini Batam gitu kan Pak nanti target
+[67:42] pricenya berapa Pak gitu karena saya
+[67:44] biasanya narik dari sini ke sini Oh ini
+[67:47] berarti kalau ini bacem target price nya
+[67:50] cuman 575 and ini lima 95an enggak
+[67:55] sampai Rp6.000 atau kalaupun naik itu
+[67:58] nanti juga ketemunya juga rekan-rekan
+[68:01] kuat di
+[68:04] Halo itukan jadi target pricenya berapa
+[68:07] 5975 Pak laptopnya Lex Rp6.000 Jadi
+[68:11] kalau anda nyangkut gitu kan biasanya
+[68:14] saya selalu sarankan Oh dibikin efeknya
+[68:17] di bawah Rp6.000 Pak kalau efeknya di
+[68:20] bawah 6000 itu nanti anda bisa keluar
+[68:22] kalau er harga rata-rata anda di atas
+[68:26] Rp6.000 itu biasanya anda mungkin
+[68:29] nyangkutnya akan agak lama
+[68:33] Oh ya jangan sampai bangsa cepet Ibex
+[68:37] lah itu kan sudah apa namanya ini kan
+[68:40] ada orang ngeliatin Bang gitu kan tapi
+[68:45] yang namanya Kak Cuman kalau Anda sedang
+[68:48] mencari Oh target pricenya berapa Pak
+[68:51] Ini kan udah gini aja pasang gini aja
+[68:54] udah ini dihapus dulu Tapi oh ini Hai
+[68:58] hanya ini lonya ini Oh berarti nanti
+[69:01] target awalnya Kau 100 gitu kan Kalau
+[69:06] Anda misalnya sempet dulu
+[69:07] nyangkut-nyangkut disini gitu kan
+[69:10] berarti Anda harus bikin harga rata-rata
+[69:13] HH Anda dibawah 100 karena ini Kak kalau
+[69:17] memang bener-bener naik ya ini lihat ini
+[69:19] PRnya sudah Pak panjang Ini kalau tv-nya
+[69:22] panjang ini kadang-kadang ini berarti
+[69:25] dia sering nipu nipu kalau sering nipu
+[69:28] Nipu itu biasanya adalah dia dibikin
+[69:30] turun dulu turun dulu ke
+[69:33] nah ke-85 dulu loh kan Anda bisa lihat
+[69:36] kan saya selalu pakai Fibonacci
+[69:39] retracement sebagai figurasi treatment
+[69:42] 50% sebagai target saya Kenapa karena
+[69:45] saya melihat bahwa dari pengalaman saya
+[69:48] retracement 50% itu itu adalah level
+[69:51] yang target price nya itu pak apa yang
+[69:54] probabilitas tercapainya itu paling
+[69:56] tinggi
+[69:57] gini gitu kan sehingga ya Pokoknya saya
+[70:02] selalu ini Kalau turun itu targetnya 85
+[70:06] Pak Tapi kalau dia itu naik targetnya
+[70:09] ke-100 lebih ini 102 101 episode 700 pas
+[70:15] koma 275 lewat Instagram ini ini ini ini
+[70:19] ini ini masih di status pas
+[70:28] Hai Biasanya kalau sudah di atas 423 ini
+[70:31] saya sudah enggak enggak berani apa
+[70:34] namanya tidak tidak berani rekomendasi
+[70:37] apa-apa tidak berani rekomendasi beli
+[70:39] ini berarti memang sudah inikan 4236
+[70:43] gini kan kalau sudah begini sudah kalau
+[70:47] anda keliru publik itu karena anda sudah
+[70:50] bakalan yang kalau gini biasanya saya
+[70:53] sudah nggak nggak nggak nggak ini
+[70:55] Hai Soalnya kalau begitu Anda nantinya
+[70:57] angkut disitu Itu kan Anda lihat Oh ini
+[71:01] Kalau turun
+[71:03] Hai Anda lihat Oh ini 38 terus naik
+[71:06] kalau 38 terus naik nanti ada hop ada
+[71:09] hukum Fibonacci yang lain yaitu yang
+[71:12] namanya Eh ini jadi kalau 38 terus naik
+[71:19] gini kan maka target next targetnya
+[71:22] adalah 6 1,8 dengan tidak berhenti di
+[71:26] trisme 50% jadian namanya aturan
+[71:31] pergerakan harga adalah Fibonacci
+[71:33] retracement ini itu itu Eh kalau saya
+[71:38] sih saya pakai seperti ini ada empat
+[71:41] pendekan jadi yang ketiga adalah kalau
+[71:45] dia langsung ke-61 Kalau ribbon ini
+[71:48] selalu ke-38 atau yang terakhir adalah
+[71:51] kalau dia lewat 100% maka di treatment
+[71:55] 16 1,8 26 1,8 dan 42 3,6 ada akan
+[72:03] di resisten nah hukum pergerakan harga
+[72:06] dalam Fibonacci ini hanya bisa berjalan
+[72:09] Kalau Anda bisa eh menemukan titik mana
+[72:16] yang kita gunakan sebagai penarikan
+[72:20] Fibonacci retracement kan rendem itu
+[72:23] sebenarnya kan kan nggak jelas ini lho
+[72:26] Pak Tomi Kenapa narik dari ini kenapa
+[72:30] nggak narik dari sini Kenapa nggak narik
+[72:33] dari sini Nah itu kan semua pertanyaan
+[72:35] Semua sebenarnya gitu kan Oke apa
+[72:40] namanya kan seperti itu Jadi yang
+[72:44] namanya untuk menentukan titik yang apa
+[72:48] namanya titik mana yang titik yang titik
+[72:52] mana yang penting untuk penarikan
+[72:54] Fibonacci retracement saya pakai Samyang
+[72:57] lucu deh
+[72:59] Hai ndak pakai yang atau kalo gitu Nanti
+[73:03] anda malah jadi kepancing beli Samyang
+[73:06] kacaukan saya nggak jadi nggak ini lho
+[73:11] jadi yang namanya untuk penggunaan
+[73:15] Fibonacci retracement disini gitu Kan
+[73:17] itu ada hukum pergerakannya nah supaya
+[73:23] hukum pergerakan itu bisa jalan
+[73:26] begitukan kita harus tahu halo nya Nah
+[73:30] Hello nya itu bisa kita ketahui kalau
+[73:33] kita bisa menarik garis tren jadi inget
+[73:37] ya kita harus bisa menarik garis lainnya
+[73:41] sebentar eh jadi ceritanya gini nah
+[73:47] Hai jadi ceritanya gini jadi kalau kita
+[73:50] menggunakan akan kita kan tadi sudah
+[73:53] belajar bahwa yang namanya retracement
+[73:57] itu kan seperti ini jadi kalau ada tren
+[74:01] naik ini ada retracement nya kalau ada
+[74:05] tren turun maka kesana adalah responnya
+[74:08] gitu kan Nah karena kita sudah tahu
+[74:11] mengenai apa-apa dan eh bahwa
+[74:16] retracement itu hanya ada jika ada
+[74:20] trennya maka yang paling penting dalam
+[74:24] menggambar Fibonacci retracement ini
+[74:26] adalah kita harus bisa menemukan garis
+[74:30] trend nya dulu
+[74:32] Hai jadi kalau kita mau bikin Fibonacci
+[74:35] retracement enggak sekretaris sekretaris
+[74:37] stretch tadi itu enggak Tapi kita harus
+[74:40] menemukan garis trend nya dulu itu yang
+[74:43] mana
+[74:45] rezeki gitu kan Pak saya mau cari Pak
+[74:50] kalau yang namanya unvr kalau mau ribbon
+[74:55] ini targetnya berapa Pak Nah itu kan
+[74:58] pertanyaan yang paling ini kan
+[75:01] ke-4 ini saya sudah nyangkut di unvr
+[75:04] lama Pak karena saya gunakan sebagai
+[75:06] maskawin itu hop pertanyaan tadi siang
+[75:10] kira-kira eh kalau dia narik naik itu
+[75:15] Fibonacci retracement nya yang mana ya
+[75:17] gitu kan Nah kalau sudah begitu itu kita
+[75:20] biasanya kita dalam menarik garis trend
+[75:24] itu sebenarnya gitu kita selalu cari
+[75:27] garis tren yang paling eh top pokoknya
+[75:31] jadi dari titik puncak atau dari titik
+[75:34] ekstrim sebenarnya ekstrim itu kan
+[75:36] berarti Puncak atas dan Puncak bawah
+[75:40] Hai jadi kalau kita lihat kita nyari
+[75:43] yang namanya Puncak atasnya unvr ni di
+[75:46] mana sih
+[75:47] Indonesia Nyi dengan puncak atasnya Uun
+[75:51] Ferry dimana Oh disini karena Puncak
+[75:54] atasnya unvr itu di situ maka kita juga
+[75:58] narik garis trend nya juga dari situ
+[76:01] hai oh ya jadi jangan jangan keliru ya
+[76:04] bapak-bapak dan ibu-ibu jadi gini kalau
+[76:08] anda belajar dengan saya itu saya itu
+[76:12] skala saya itu selalu menggunakan skala
+[76:17] logaritmik atau kalau di metastock ini
+[76:21] istilahnya skala semi lock ini
+[76:25] hai tapi kalau anda menggunakan skala
+[76:28] logaritmik Disini
+[76:31] di mana nih
+[76:34] Hai Kalau Anda menggunakan skala
+[76:37] logaritmik di investing hati-hati ya
+[76:43] Anda bisa tersesat juga jadi kalau anda
+[76:47] narik Fibonacci lihat orang gaya-gaya
+[76:51] narik ibu nasi di investing kemudian
+[76:55] narik Fibonacci nya itu adalah
+[76:58] menggunakan skala logaritmik jadi skala
+[77:04] logaritmik itu skala yang angkanya yang
+[77:08] di atas ini lebih lebih lengket dengan
+[77:10] dibandingkan yang di bawah Jadi kalau
+[77:12] yang seperti ini berarti segalanya
+[77:14] linier Kenapa bahwa sama atas ini
+[77:17] jaraknya bilangannya sama tapi kalau dia
+[77:20] menggunakan skala logaritmik
+[77:22] Hai melindungi eh mana sini Nggak nggak
+[77:29] pengen nonton nggak kelihatan
+[77:32] Hai nih
+[77:36] Hai mata tua box maaf
+[77:40] Hai nih namanya lockscreen kalau lo
+[77:42] skill itu biasanya angka yang di atas
+[77:46] ini biasanya lebih dekat dibandingkan
+[77:47] dengan angka yang di bawah cuman kalau
+[77:50] di investing ini dia angkanya adjusting
+[77:54] sendiri sehingga ketika dilock skill itu
+[77:56] itu eh jarak antar bilangannya ini yang
+[78:01] terus dia bikin berbeda eh malah yang
+[78:04] dibawah kok jadi semakin kecil ya
+[78:07] semuanya nih saya nggak pede kalau
+[78:09] menggunakan investing in tadi kita
+[78:12] menggunakan metastock saja nah skala
+[78:16] saya Nilo kini itu ya atasnya lebih
+[78:20] rendah dengan ini Nah narik garis trend
+[78:23] itu juga ada sendiri toolsnya kalau kita
+[78:27] menggunakan metastock jadi kita tidak
+[78:29] menggunakan trendline biasa tapi
+[78:32] menggunakan trend Line yang semilog
+[78:35] kenapa menggunakan semilog ini lebih
+[78:38] karena sering
+[78:40] Hai Kalau saya itu sering lawan saya itu
+[78:43] adalah fund Manager fund Manager itu
+[78:45] mereka Ameh saya itu lebih cenderung
+[78:48] transaksinya di saham blue chip saham
+[78:51] blue chip itu lawan saya adalah fund
+[78:53] Manager fund Manager itu adalah
+[78:56] orang-orang yang berpikirnya itu dalam
+[78:59] kerangka persentase saya beli ini
+[79:03] naiknya nanti saya hanya akan lepas jika
+[79:07] kenaikannya sekian persen itu kan itu
+[79:11] yang namanya pokoknya mereka itu
+[79:13] berpikirnya tuh present present present
+[79:15] present present terus butuhkan sehingga
+[79:18] skala logaritmik ini karena perubahannya
+[79:21] itu dalam persen maka ini bisa menebak
+[79:25] yang namanya Fun Manager itu lebih bagus
+[79:28] Hai Nah karena ini menggunakan skala
+[79:32] logaritmik jadi ya seperti ini narik
+[79:37] garis trend nya itu seperti ini Nah
+[79:39] titik-titik terpentingnya itu biasanya
+[79:41] adalah titik-titik terpenting yang kita
+[79:44] tarik dengan menggunakan garis tren ini
+[79:46] aduh hujan
+[79:48] Hai Semoga nggak mati lampu Kita ya
+[79:50] cuman kalau nanti ternyata memang mati
+[79:53] lampu ya sorry cuman Kita lihat nanti
+[79:55] harusnya enggak harusnya enggak Nah jadi
+[80:00] yang namanya garis trend nya itu seperti
+[80:02] ini
+[80:05] Hai ada satu garis tren dua garis tren
+[80:08] ini namanya akselerasi trend atau
+[80:12] percepatan trend itu kan Nah AS masih
+[80:16] trem ini yang membuat nanti target
+[80:19] harganya itu akan memiliki probabilitas
+[80:22] yang lebih tinggi
+[80:26] Hai seperti ini kan
+[80:28] Hai jadi kalau kita misalnya nyangkut di
+[80:31] unvr target price nya itu nanti pakai
+[80:35] yang ini
+[80:37] 6150 Oh yaudah
+[80:40] Oh berarti yang namanya kalau kita
+[80:43] Everest down apa gimana gitu Kalau
+[80:45] misalnya ini Batam ya Jadi ini kalau
+[80:50] misalnya ini bottom maka targetnya
+[80:53] adalah retracement 50% yang di sini
+[80:55] sebentar ini ini ini tapi kan kita masih
+[80:58] belum belum tentu Batam ya sori
+[81:00] sori-sori sore ini kan belum tentu batem
+[81:02] jadi kita juga masih belum tahu
+[81:05] sebenarnya apakah ini nanti bisa kita
+[81:08] gunakan sebagai best Jadi kapan tren
+[81:11] turun dari UU npr ini berakhir ya kita
+[81:14] tunggu sampai nanti ada ender stick
+[81:17] signal positif dari candlestick
+[81:18] kontemporer Jadi ceritanya kalau ada
+[81:22] signal positif dari candlestick
+[81:26] Hai wow itu baru kita bisa menarik ini
+[81:32] Jadi ini malam ganjil ya hujannya
+[81:35] seperti ini kalau Anda berharap lailatul
+[81:38] qadar ya Semoga nanti setelah ini
+[81:42] hujannya berhenti gitu kan
+[81:44] Hai langitnya mesti bagus banget
+[81:47] Ayo kita lihat aja nanti oke
+[81:50] Hai nah am
+[81:54] hai apa namanya eh kita akan Maaf kita
+[81:59] akan masih belum tahu apakah ini
+[82:01] merupakan titik titik titik titik
+[82:05] terendahnya sebenarnya gitu kan Tapi
+[82:08] kalau kita misalnya menggunakan saham
+[82:10] seperti Bridge gitu di mana Oh ini titik
+[82:14] terendahnya kira-kira di sini gitu kan
+[82:16] atau ini juga mencapai lo yang baru gitu
+[82:19] kan itu kalau dia bergerak naik most
+[82:24] likely targetnya adalah di retracement
+[82:27] 50% nya man ini dia retroisme 50% nya
+[82:31] juga dia tadi bawahnya ini
+[82:34] Hai disekitar 3100 tapi ini dia cuman
+[82:38] 3000 sudah berhenti Adoh Bandar dek
+[82:40] capek banget
+[82:43] Hai tapi begini kalau ini sebenarnya
+[82:48] jadi untuk mencari yang target harganya
+[82:52] itu probabilitasnya tinggi itu kan kita
+[82:55] harus bisa narik garis lainnya dulu
+[83:01] Hai itu kan dan biasanya targetnya itu
+[83:04] adalah rightrez menerima puluh persen
+[83:06] dari tren yang tembus Andaikan Oh ini
+[83:09] ternyata tembus gitu kan karena tren
+[83:11] yang tembus yang di sini kita nariknya
+[83:14] dari sini sehingga dia memang kena diri
+[83:16] Tresno 50% baru kemudian dia bergerak
+[83:19] turun
+[83:21] Hai Jadi anda jangan keliru lo ya kalau
+[83:24] anda nariknya Fibonacci retracement nya
+[83:27] dari sini Rich 50% nggak nggak kena
+[83:31] Oh gitu kan karena nggak kena kan Anda
+[83:34] bilangnya Oh ini berarti enggak jalan
+[83:37] ini pak ini tidak berlaku gitu kan
+[83:39] padahal kalau kita menarik garis trend
+[83:42] nya itu bener gitu kan Anda lihat 50%
+[83:45] itu kena
+[83:47] Oh gitu kalian setelah 50% ini kena
+[83:49] harga kemudian bergerak turun karena
+[83:53] turun gitu kan itu dia juga kena Risma
+[83:56] 50% itu enggak di sini baru dia bisa
+[83:59] bergerak naik lagi
+[84:02] Hai seperti itu jadi ya namanya kalau
+[84:05] dia nanti bergerak naik ini anda lihat
+[84:08] ini yang tembus adalah tren yang disini
+[84:10] karena ini yang ditempuh adalah ten yang
+[84:13] disini maka target Price dari eh Bridge
+[84:19] Hai kan maunya yang baru kan di sini kan
+[84:21] target Price dari brush ini adalah di
+[84:24] level 3100 sudahan
+[84:30] Hai tapi mboh Yo ini kan kemarin kan
+[84:31] sempet signal positif saya juga kemarin
+[84:34] juga pagi juga tertarik untuk masuk
+[84:39] cuman saya kebetulan kemarin bisa dua
+[84:42] poin saya lihat ada yang keliru saya
+[84:44] buang lagi jadi saya kemarin hari eh
+[84:50] cuma dia kemarin sempet masuk tapi
+[84:52] begitu rugi2 point saya lepas lagi
+[84:56] kenapa karena ini memang kalau kita
+[84:58] lihat dari candlestick kontemporernya
+[85:00] ini sudah ama dia memberikan volt signal
+[85:04] Jadi kalau ini Polsek no lagi ini ada
+[85:07] sudah satu kali Polsek no dua kali for
+[85:10] signal Jadi kalau sudah tiga kali itu
+[85:13] biasanya kita bisa dapet piring eh belum
+[85:16] tiga kali belum dapat kirim ya lima kali
+[85:20] dapat piring nanti tujuh kali dapat
+[85:22] payung 10 kali dapat sandal cantik aduh
+[85:26] salah lagi
+[85:29] Oh gitu kan jadi ya namanya Fibonacci
+[85:32] retracement itu tehniknya seperti itu
+[85:35] bahwa kita harus bisa gitu kan kita
+[85:39] harus bisa narik garis trend nya dulu
+[85:42] Hai gituan jangan anda hanya sekedar Oh
+[85:45] ini Halo gitukan Kemudian Anda tarik
+[85:49] Fibonacci retracement nya jangan itu
+[85:52] banyak itu banyak penulis buku yang
+[85:55] kemudian Menag menyarankan hal itu
+[85:58] penulis buku Indonesia ya yang
+[86:01] menyarankan hal itu padahal kalau kita
+[86:04] mencari Fibonacci retracement yang
+[86:06] target price nya itu tinggi terutama di
+[86:08] target price di Fibonacci retracement
+[86:11] 50% nya kita harus bisa narik garis tren
+[86:15] yang benar dulu
+[86:17] Oh gitu ya ingat tarik garis tren yang
+[86:20] benar dulu baru Anda bisa mencari target
+[86:25] price yang benar dari Fibonacci
+[86:28] retracement
+[86:30] Hai iPhone asri-tempat 50% terutama
+[86:33] Hai jadi kalau kita lihat mana ini anda
+[86:36] lihat ada hmsp.jk
+[86:44] Ayo kita harus lihat dulu
+[86:46] hai oh ini trennya ini
+[86:50] hai oh ini trennya adalah yang ini Ini
+[86:53] masih trenphone lagi nih pak
+[86:55] Hai tadinya memang sempet mau naik ya
+[86:58] tapi ini ternyata adalah volt signal
+[87:01] cuman kan dia belum ada nyulo ini kan
+[87:03] jadi dia belum ada nyuruh karena dia
+[87:07] belum ada nyulo gitu kan Maka kalau kita
+[87:10] bikin target price itu caranya seperti
+[87:12] ini oh berarti ini targetnya cuman 1410
+[87:18] ini
+[87:19] Hai tapi dia masih belum ini belum sorry
+[87:23] sorry sorry sorry Mama Mama Mama ini
+[87:25] Polls follback no ya Jadi sebenarnya
+[87:28] karena dia belum menunjukkan reversal
+[87:31] signal maka kita belum bisa menarik
+[87:34] Fibonacci retracement Nah itu lo itu
+[87:36] juga penting itu jadi jangan tarik
+[87:40] Fibonacci retracement Kalau tidak ada
+[87:43] reversal
+[87:45] Hai itu pentingnya Anda juga mempelajari
+[87:48] candlestick kontemporer yang materi tadi
+[87:50] siang itu
+[87:52] Hai jadi tipu nasi retracement itu hanya
+[87:56] bisa ditarik kalau ada reversal minimal
+[88:00] pakai reversal candle stick kontemporer
+[88:03] Hai itu kan jadi kalau anda beber tanya
+[88:08] Pak Tomi gunanya Bapak tadi pasang Eh
+[88:15] ini apa sih Gunanya Pak Tomi tadi pasang
+[88:19] screener ini Kanada screen ternyata
+[88:22] industri kontemporer ya Pak sebenarnya
+[88:24] akan lebih kontemporer nih buat apa sih
+[88:26] Pak gitu kan Kalau saya sudah pasang
+[88:29] screen er ini biasanya adalah saham yang
+[88:32] masuk disk cleaner ini biasanya itu saya
+[88:38] selalu kejar target price nya itu diri
+[88:40] Tresno 50% Jadi kalau misalnya ada Mika
+[88:44] ini kan
+[88:46] Hai nikah ini
+[88:48] Hai nikah ini saya kemudian tarik garis
+[88:51] nya ke sini Hai
+[88:53] Hai kemudian saya tarik garisnya ke sini
+[88:56] Oh ini memang sudah tren turun ini Oke
+[88:59] berarti kalau seperti ini berarti saya
+[89:02] menggunakan Fibonacci retracement nya
+[89:05] dari sini
+[89:07] Hai Nah kita lihat Oh ini Fibonacci
+[89:10] retracement nya sudah sempat 38 terus
+[89:12] turun lagi nah kalau Anda tanya untuk
+[89:16] hukum yang berikutnya Ini kan ada yang
+[89:19] pertanyaan dari ini pak Dari Mbak Diah
+[89:22] ini karena di kan Pak boleh nggak
+[89:24] diberikan contoh untuk aturan yang nomor
+[89:27] 2 dan nomor tiga gitu karena ini adalah
+[89:30] seperti ini jadi kalau harga itu sudah
+[89:33] eh ini Kanada reversal ya ada reversal
+[89:38] tapi harga hanya mencapai retracement
+[89:41] 38,2 persen harga kemudian turun lagi ke
+[89:45] sini nah kalau sudah seperti ini Kalau
+[89:48] dia sampai naik lagi menembus 27 10 ini
+[89:51] ini tadikan maka target harganya most
+[89:55] likely adalah di retracement 618 Jadi
+[89:59] bukan 276 apa bukan 2770 lagi targetnya
+[90:04] gitu kan
+[90:06] Hai tapi sudah 2825 disini
+[90:11] Hai ini contoh dari yang 38 Terus eh dia
+[90:16] apa namanya 38 Terus kalau nanti break
+[90:21] lagi targetnya adalah 16 1,8
+[90:25] Oh gitu kan tspc seperti apa ini
+[90:29] yo yo gak ini kalau gini biasanya sudah
+[90:33] signal positif yang terakhir tuh disini
+[90:36] karena signal positif yang terakhir itu
+[90:38] di situ dan kalau kita lihat garis trend
+[90:41] nya itu kan bisa gini Bisa yang dari
+[90:44] sini aja gitu kan jadi kalau seperti ini
+[90:46] tuh Fibonacci retracement Saya hanya
+[90:50] yang ini jadi memang dia target price
+[90:53] nya Hanya yang kecil ini aja
+[90:57] Hai Risma 50% tapi yang
+[91:00] Hai tapi anda lihat kan karena kecilnya
+[91:03] ini kemudian dia karena sempet naik dan
+[91:09] turun enggak kaki ini maem masih belum
+[91:12] ya jadi memang targetnya di 1560 gitu
+[91:16] kan Tapi kalau dia bisa sampai bisa
+[91:19] menembus 1650 disini gitu kan Kalau bisa
+[91:23] tembus ya itu kan baru kita bisa pakai
+[91:28] Sorry baru kita bisa pakai target dari
+[91:32] retracement 50% yang
+[91:35] hai abshar
+[91:38] Hai ini JAdi misal gini kalau harga naik
+[91:41] menembus 1650 maka potensi kenaikannya
+[91:45] sampai 18452
+[91:49] Hai seperti ini kita coba lagi ini saya
+[91:52] boot itu kan Boots Oh ini kalau sudah
+[91:56] kecil gini ya berarti memang PT Wisma
+[91:58] 50% nya ada yang kecil ini tadi jadi dia
+[92:02] memang rensia masih yang begini jadikan
+[92:04] lihat ini kan 618 ini kan kalau 618 kena
+[92:08] itu kan berarti biasanya targetnya
+[92:11] minimal adalah tiga 8,2 seperti ini
+[92:16] Hai HP ini memang terlalu sempit gitu
+[92:18] Kan Biasanya kita harus mencari yang
+[92:21] lebih lebih pola Thailand seperti itu
+[92:26] Hai terus kita lihat apa Ini ada akses
+[92:29] wood Mikha
+[92:32] e-link aja deh link-nya juga pangya
+[92:35] hai oh ini belum
+[92:38] Hai hehe
+[92:42] Hai nah ini ada sebuah komentar menarik
+[92:44] dari Mas Ricky subagja lunas ibu itu
+[92:48] berdasarkan Widya Pak ya Jadian namanya
+[92:51] target harga kena itu cukup hanya pakai
+[92:54] heel Onya saja pakai ekornya saja sudah
+[92:58] cukup nggak perlu pakai hard nggak perlu
+[93:01] pakai harga close itu kan enggak perlu
+[93:04] pakai harga close Jadi kalau yang
+[93:07] namanya memang sebaiknya kalau yang
+[93:10] namanya Anda ngelihat ada harga rebound
+[93:13] Fibonacci retracement 50% itu anda sudah
+[93:16] jualan jangan terus malah ditahan tak
+[93:20] tahan terlalu lama
+[93:23] Hai saya nggak mau ngasih tahu ya Sorry
+[93:25] mas Anggrek no Sinaga Hm Alhamdulillah
+[93:31] Ini ada komentar yang menarik ini kita
+[93:33] menunggu malam Lailatul Qadar sambil
+[93:36] menyimak ilmu alami semoga ilmunya
+[93:38] Barokah Mas Didik Nah ini kan ada harum
+[93:42] saya Saya sedang punya harum juga Pak
+[93:44] jangan kuatir
+[93:47] Hai ini kan Nah kalau sudah turun
+[93:50] terlalu banyak seperti ini gitu kan Anda
+[93:53] lihat ini kan Oh ini kita nariknya
+[93:56] Fibonacci Dari sini anda lihat ini 38
+[94:00] nya aja nggak kena ini sebenarnya 2hat
+[94:02] Emang kemarin memang saya sempet Ayo wes
+[94:05] semoga 5775 gitu kan ternyata nggak laku
+[94:08] saya sih memang sempat jual di550 cuman
+[94:12] disini saya Katlea Peter masakan
+[94:15] sebenarnya
+[94:16] ia terpaksa lepas karena memang ketika
+[94:19] itu Everett Saya memang terlalu tinggi
+[94:21] tapi kalau sudah di sini seperti ini
+[94:24] gitu kan Ini berarti kan ini trennya
+[94:27] turun seperti ini kalau Ternyata turun
+[94:30] ini yang ditembus gitu kan memang
+[94:33] Fibonacci retracement kita yang pertama
+[94:35] tayang di sini jadi memang ini harga
+[94:38] memang dia kena 61 sehingga dia turun ke
+[94:42] 38
+[94:44] Hai disinikan sorry sub-nya saya
+[94:47] perjelas jadi karena dia kena 61
+[94:50] langsung gitu kan maka dia turunnya
+[94:52] sampai ke 68 tapi kalau dilihat kalau
+[94:56] nanti Misalnya my semi misalnya 5500
+[95:01] ditembus saya sudah menggunakan
+[95:03] Fibonacci retracement yang ini dimana
+[95:05] kita menggunakan level 6186 ini sebagai
+[95:10] target kita sedangkan
+[95:13] Hai Nah ada pertanyaan dari ibu liviani
+[95:17] theonardo kandersteg reversal itu
+[95:20] minimalnya Berapa hari pak untuk
+[95:21] menemukan Polsek nol Coba anda cari di
+[95:25] video saya tadi siang ya Bu ya Ibu
+[95:28] liviani cari di video saya tadi siang
+[95:31] mengenai candlestick kontemporer jadi
+[95:35] untuk cara mencari River soalnya itu
+[95:38] memang kita menggunakan candlestick
+[95:40] kontemporer gitu kan kenapa saya bilang
+[95:44] ini reversal karena ini merupakan
+[95:46] candlestick kontemporer Kenapa saya
+[95:48] bilang ini stop loss ini adalah karena
+[95:51] candlestick kontemporer Kenapa ini
+[95:53] adalah signal beli lagi karena kondisi
+[95:55] kontemporer jadi memang bandarnya lagi
+[95:58] jahat Initial Emang lagi menyesatkan
+[96:00] orang kalau habis signal positif
+[96:02] biasanya orang pada jualan malahan
+[96:06] Hai sedangkan kalau ya memang maksudnya
+[96:09] gini gitu loh marketnya memang sedang
+[96:11] tidak ada pemain jadi memang tidak ada
+[96:14] ini
+[96:19] hai eh ada pertanyaan kok komentar
+[96:22] terakhir ini dari Mas Ricky subagja ya
+[96:25] Pak itu diami broker ada Vivo level 26
+[96:29] 1,2
+[96:30] hai eh
+[96:34] Hai 261 inin 2265 mana Mas ini ya 26
+[96:41] koma ini kalau yang di sini
+[96:45] G2 3,6 ini itu kan memang tidak dipakai
+[96:49] Nah itu loh
+[96:50] hai hai
+[96:52] Hai sebenarnya standarnya itu cuman ini
+[96:56] aja jadi eh standarnya dari rightrez
+[97:00] menit lain itu yang dua 3,6 ini memang
+[97:04] juga bukan standar juga kalau kita di
+[97:07] saham karena saham ini memang leverage
+[97:11] itu kan kecil kalau karena saham itu
+[97:15] leafletnya kecil sehingga retracement
+[97:18] itu sebaiknya memang hanya menggunakan
+[97:22] level-level yang ini aja 38 56-1 dan 100
+[97:27] Hai kalau level itu sudah ini
+[97:33] hai apa namanya eh kita berdoa dulu ya
+[97:36] Semoga hujan ini itu menjadi hujan yang
+[97:39] baik gitu kan hujan yang memberikan
+[97:42] kebaikan pada kita semua bukan menjadi
+[97:45] musibah soalnya di sini daerah banjir Ya
+[97:48] saya juga Kalau hujannya terlalu serem
+[97:51] juga serem juga tapi anyway Jadi kalau
+[97:56] yang namanya di sini memang sebaiknya
+[98:01] yang 2 3,6 itu saya buang juga Karena
+[98:05] yang paling penting memang di 38 50,60
+[98:08] 1,8
+[98:11] Hai ini kan jadi seperti itu Jadi yang
+[98:16] 23 koma enam ini pun sebenarnya juga
+[98:18] tidak terlalu penting Sebenarnya saya
+[98:20] juga tidak pernah pakai
+[98:22] Hai Jadi kalau di amibroker kemudian
+[98:25] level itu dihilangkan ya enggak masalah
+[98:28] gitu kan karena memang level itu juga
+[98:32] tidak terlalu kepakai sebenarnya
+[98:35] Hai nah oke itu aja mungkin ini sudah
+[98:40] terlalu panjang dari kan kita targetnya
+[98:43] cuman satu jam ya saya malah takut nanti
+[98:47] kalau ini video terlalu panjang nanti
+[98:49] malah nggak ada yang nonton satu
+[98:52] setengah jam ini mungkin orang sudah
+[98:54] males nontonnya Nanti Mungkin saya akan
+[98:57] bikin video versi lain yang lebih pendek
+[98:59] gitu kan Tapi yang jelas eh pokoknya
+[99:03] semoga ilmu ini menjadi ilmu yang
+[99:07] bermanfaat hitungan dan karena ini malam
+[99:12] ganjil malam 27 ya ya semoga kita harus
+[99:19] perbanyak ibadah kita malam hari ini
+[99:22] semoga anda semua bisa mendapatkan
+[99:24] lailatul qadar karena juga pas hujan ini
+[99:28] ya bagus sebenarnya jadi eh semoga kita
+[99:33] mendapatkan semua apa
+[99:35] kita harapkan Itu kan untuk yang ke
+[99:39] depan baik yang ke depan maupun yang eh
+[99:43] untuk kehidupan kita yang ini gitu kan
+[99:45] dan semoga ilmu yang saya share di malam
+[99:49] hari ini ini malam Lailatul Qadar ini
+[99:52] kan belum malam 27 ini kan sebenarnya
+[99:54] juga apa ya awalnya Bapak saya
+[99:58] sebenarnya ayah saya akan meninggal itu
+[100:01] tahun 95 bokap
+[100:05] Hai di malam 27 juga sebenarnya
+[100:08] Hai jadi apa namanya eh Harapan Kita
+[100:14] pokoknya semua doa kita dikabulkan ilmu
+[100:18] ini menjadi ilmu yang bermanfaat itu kan
+[100:22] apa namanya eh dan
+[100:27] Hai pokoknya bisa membawa keuntungan dan
+[100:30] membawa berkah juga bagi kita semua
+[100:33] Hai Oke saya kira itu aja Dari saya itu
+[100:38] kan karena ya mungkin saya terpaksa
+[100:40] akhiri karena ini juga sudah terlalu
+[100:43] panjang juga gitu kan Semoga bisa
+[100:45] menjadi ilmu yang bermanfaat bagi kita
+[100:48] semua salamualaikum warahmatullahi
+[100:51] wabarakatuh Terima kasih semuanya

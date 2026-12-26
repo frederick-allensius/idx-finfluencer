@@ -1,0 +1,10 @@
+# secrets
+.env
+*.env
+!.env.example
+# python
+__pycache__/
+*.pyc
+.venv/
+# large and rebuildable
+data/intermediate/segment_embeddings*.npy

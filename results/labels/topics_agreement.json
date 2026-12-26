@@ -1,0 +1,11 @@
+{
+  "task": "topics",
+  "n": 26,
+  "observed_agreement": 0.9230769230769231,
+  "cohen_kappa": 0.9123102866779089,
+  "n_disagreements": 2,
+  "segment_weighted_agreement": 0.8794446272703055,
+  "kappa_market_vs_excluded": 0.865979381443299,
+  "keyword_dictionary_agreement_on_agreed_topics": 0.5833333333333334,
+  "keyword_dictionary_topics_compared": 24
+}

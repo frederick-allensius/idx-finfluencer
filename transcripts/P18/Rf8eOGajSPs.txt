@@ -1,0 +1,216 @@
+# Cara Menentukan Support Resistance Part 2 | Penjelasan Lengkap!! | Kelas Trading SKS Hari Ke-9
+# https://www.youtube.com/watch?v=Rf8eOGajSPs
+# influencer: andy_senjaya
+# transcript: manual (id), retrieved 2026-10-18T12:28:39.566897+00:00
+
+[00:00] Support Resistance Part ke-2. Kita akan sama-sama belajar dan berlatih bagaimana cara menentukan Support dan Resistance langsung pada grafik saham.
+[00:09] Tonton sampai habis karena buat kamu yang pemula, saya jamin besok kamu udah bisa langsung trading. Let’s go!
+[00:19] Halo Smart Traders, apa kabar? Balik lagi sama gua Andy Senjaya. Selamat datang di Kelas Trading Si Koko Saham Hari ke-9.
+[00:26] Di kelas trading hari sebelumnya, kita sudah belajar 5 cara menentukan Support dan Resistance,
+[00:32] Mulai dari Classic Support Resistance, kemudian Dynamic Support Resistance, Fibonacci, Angka Psikologis dan juga Gap.
+[00:40] Hari ini kita akan lanjutkan pembahasan tentang Support dan Resistance part yang ke-2.
+[00:44] Kalau kamu belum hadir di Kelas Trading Si Koko Saham hari sebelumnya, atau Support Resistance yang part pertama,
+[00:50] kalian wajib hadir terlebih dahulu agar mengerti pembahasan kita hari ini.
+[00:54] Sebagai informasi saya anjurkan kamu untuk ikut kelas trading dari awal, agar kalian bisa mendapatkan edukasi secara lengkap.
+[01:03] Karena kita akan terus membahas secara bertahap hingga kelas yang terakhir, dan saya yakin trading kamu akan jauh lebih baik lagi kedepannya.
+[01:10] Tapi sebelum mulai kelasnya, seperti biasa saya ingin ajak teman-teman untuk subscribe dulu di channel ini buat yang belum subscribe.
+[01:16] Bantu saya untuk mengembangkan channel ini agar dapat bermanfaat untuk masyarakat Indonesia.
+[01:20] Dengan kalian berlangganan di channel ini, saya akan membantu kalian untuk menjadi Smart Trader dan pastinya langganan ini GRATIS!
+[01:28] Jangan lupa juga untuk nyalakan loncengnya agar kamu gak lupa dan ketinggalan kelas-kelas trading selanjutnya dari saya.
+[01:34] Thank you buat support dari kalian, dan langsung aja kita mulai kelas hari ini!
+[01:38] Oke hari ini adalah Kelas Trading Support Resistance yang part ke-2,
+[01:43] dan hari ini kita akan sama-sama belajar dan berlatih menentukan Support Resistance langsung pada grafik di layar monitor di depan saya.
+[01:50] Nah sebelumnya, saya perlu disclaimer terlebih dahulu bahwa seluruh contoh dan latihan pada kelas hari ini
+[01:56] adalah murni berdasarkan cara yang selama ini saya lakukan dalam menentukan Support dan Resistance.
+[02:02] Nah, sebelum kita pindah ke chart yang ada di depan saya, saya mau bercerita sebuah analogi terlebih dahulu untuk membantu kita memahami pembahasan di kelas trading hari ini.
+[02:13] Semoga analogi tersebut dapat membantu kita lebih mudah memahami tentang konsep Support dan Resistance.
+[02:19] Oke kita mulai! Coba bayangkan saat ini kamu sedang melakukan sebuah perjalanan ke sebuah tempat yang sebelumnya kamu belum pernah kunjungi.
+[02:28] Kita ibaratkan tempat tersebut adalah sebuah istana.
+[02:31] Kemudian di tengah perjalanan, kamu berhenti dan kebingungan karena ada tiga jalur yang berbeda di depan kamu.
+[02:37] Untuk mencapai di istana tersebut, kamu perlu melewati salah satu jalur yang benar dan mengarahkan kamu ke sebuah istana tersebut.
+[02:46] Seperti kata pepatah, “Malu bertanya sesat di jalan”, akhirnya kamu pun memutuskan untuk bertanya ke beberapa orang yang melewati jalan tersebut.
+[02:55] Pertama, ada seorang anak kecil dan ketika kamu bertanya ke mana arah menuju istana, anak kecil tersebut menjawab,
+[03:02] “Hmmm, kalau aku gak salah lihat sih istananya ada di jalur A deh”.
+[03:08] Kemudian kamu dapat clue “Oh kalau begitu saya harus melewati jalur A”. Tapi tunggu dulu, kamu belum sepenuhnya yakin dengan jawaban anak tersebut.
+[03:18] Kamu memutuskan untuk bertanya ke orang yang kedua, yaitu seorang kakek-kakek dan dia menjawab,
+[03:24] “Hmmm, sepertinya aku pernah ke istana itu deh. Kamu harus lewat jalur C”, dia bilang seperti itu.
+[03:30] Lalu kamu semakin bingung. Apakah jalan yang A atau jalan yang C ya?
+[03:34] Karena kamu tidak ingin salah mengambil keputusan, kamu menunggu orang selanjutnya untuk lewat dan kebetulan ada seorang polisi.
+[03:42] Kemudian kamu bertanya untuk ketiga kalinya, “Pak kalau misalkan mau ke istana itu lewat jalan yang mana ya pak?”.
+[03:48] Pak Polisi ini dengan yakin dia menjawab, “Oh kalau kamu ingin ke istana kamu harus lewat jalur A. Sekitar 30 km dari sini, kamu sudah bisa lihat istananya”.
+[03:58] Dari hasil kamu bertanya, dua jawaban mengarah ke jalur A dan satu jawaban mengarah ke jalur yang C.
+[04:04] Akhirnya kamu memutuskan untuk melanjutkan perjalanan ke jalur A, dan akhirnya sampailah kamu di istana tersebut.
+[04:11] Nah analogi itu menggambarkan konsep dari Support dan Resistance.
+[04:15] Di Kelas Trading sebelumnya, kita sudah belajar ada 5 cara untuk menentukan Support dan Resistance.
+[04:20] 5 cara tersebut kita analogikan sebagai orang-orang yang tadi kita tanya.
+[04:25] Lalu dari 5 cara tersebut, kita akan coba mencari area Support Resistance yang paling banyak terbentuk oleh mereka.
+[04:33] Dan area tersebut berpotensi untuk menjadi area yang kuat. Untuk bobotnya sendiri berbeda-beda.
+[04:38] Jadi apabila di analogikan, Classic Support Resistance itu seperti Pak Polisi tadi yang dengan yakin memberikan informasi.
+[04:46] Sedangkan Angka Psikologis itu ya seperti anak kecil tadi yang masih ragu dalam memberikan informasi.
+[04:52] Tapi bukan berarti anak kecil yang tadi itu jawabannya salah.
+[04:56] Tidak. Tapi belum tentu akan menjadi Support Resistance yang kuat. Nanti akan kita coba lihat dan pelajari.
+[05:02] Semoga analogi sederhana tadi dapat membuat kita mengerti untuk masuk ke pembahasan Support Resistance langsung di chart di depan layar monitor berikut ini.
+[05:12] Oke guys, sekarang di depan kalian sudah ada sebuah chart saham BMRI atau Bank Mandiri.
+[05:17] Nah buat kalian yang masih nanya, karena banyak sekali pertanyaan yang masuk ini kita mencoba analisis menggunakan website dari “tradingview.com”.
+[05:25] Kalian bisa menggunakan website ini untuk mengerjakan PR PR kalian dan melatih analisis kalian juga seperti itu ya.
+[05:31] Nah sekarang kita akan coba langsung menganalisis saham BMRI, menentukan Support dan Resistance nya seperti apa.
+[05:37] Sebelumnya saya mau share terlebih dahulu.
+[05:39] Jadi waktu itu saya pernah share ke teman-teman yang udah join Channel Telegram saya di #YukTradingSahamBarengAndy di tanggal 26 Juli 2020.
+[05:49] Ini saya share Trading Plan tentang BMRI.
+[05:51] Saya membuat sebuah video singkat, rekaman singkat aja untuk share trading plan saya tentang saham BMRI ini, menggunakan teknik Support dan Resistance.
+[06:01] Tapi di video ini ada lebih advance nya lagi, saya membahas tentang cara entry nya berapa dan bagaimana cara membeli saham tersebut seperti itu.
+[06:09] Nah kalian nanti bisa lihat, kalian bisa cek videonya di situ langsung.
+[06:13] Nah sekarang kita akan coba membahas karena waktu itu alasannya kenapa saya melakukan pembelian di saham BMRI itu, karena Support dan Resistance juga.
+[06:21] Jadi sekarang kita langsung aja potong chartnya ke tanggal 26 Juli ya. Oke di sini 27 Juli, saya potong chartnya seperti ini.
+[06:30] Jadi waktu saya analisa itu chartnya masih seperti ini gitu ya.
+[06:33] Oke sekarang saya akan pandu pelan-pelan dari awal, dan seharusnya setelah ini kalian harus bisa mencoba dan berlatih sendiri atau masing-masing ya.
+[06:42] Pertama yang kita bisa coba adalah kita tahu di bawah sini merupakan sebuah area Support ya. Jadi kita tarik aja dari sini ke kanan.
+[06:50] Nah biasanya saya suka menariknya itu dari Closing Price nya di sini dan tarik ke harga paling bawahnya atau ke low paling bawahnya ya.
+[06:58] Kalau kalian bingung, di sini ada yang warna merah ada warna hijau, ini closing nya di mana gitu ya.
+[07:02] Kalian bisa ganti terlebih dahulu chartnya menjadi Chart Line gitu.
+[07:07] Nah kelihatan nanti closingnya dimana. Nah disini kalau kalian lihat, merupakan closing nya ya. Nah jadi gambar saya seperti ini.
+[07:13] Kenapa di closingnya? Karena menurut saya Closing Price itu punya bobot yang lebih besar daripada area range bawahnya.
+[07:19] Tapi kita tetap menganggap itu sebagai area Support atau Resistance.
+[07:23] Nah disini kita juga bisa menggambar sebuah area Resistance diatas ketika harganya ini rejection gitu ya di area tersebut.
+[07:30] Kita akan coba tarik dari sini. Nah closingnya seharusnya di sini ya, di hijau, di candle hijau yang di sini.
+[07:36] Kita udah belajar di video tentang Candlestick, kalian bisa tonton kalau yang masih bingung atau lupa gitu ya.
+[07:41] Kalau gak kalian bisa make sure double-check pakai Chart Line yang ada di sini seperti itu.
+[07:46] Nah ini kan closing nya di sini, paling atas nya di situ, nah ini area di sini.
+[07:50] Oke sekarang kita punya dua area Support dan Resistance, dan kalau kalian lihat setelah dia naik dari angka Support ke Resistance,
+[07:56] dia akan kembali turun ke lantai bawahnya gitu atau ke lantai dasarnya.
+[08:01] Dan kita lihat kalau di sini dia mencoba untuk memecahkan lantai bawahnya, tapi gak berhasil gitu ya.
+[08:06] Nah ketika dia naik ke atas lagi, atau terjadi Rejection, sebenarnya kita bisa punya peluang untuk beli gitu di sini.
+[08:12] Karena ada peluang dia akan lanjut lagi ke Resistance nya.
+[08:15] Dan kalau kita lihat setelah mantul di lantai, dia naik menuju atapnya diatas. Sebenarnya kalau kita lihat di sini ada Resistance-Resistance yang minor gitu ya.
+[08:24] Kalau kita lihat di sini ada sebuah atap ya. Ketika dia naik ke atas ini Rejection di area tersebut kita bisa tarik garis dari sini, atau menjadi acuan ini sebagai Resistance gitu.
+[08:34] Kita coba tarik ini. Oke nah kalau kalian perhatikan, kalian tarik ke kiri, ini sebenarnya merupakan area Support Resistance juga.
+[08:41] Kenapa? Karena kalau kita lihat ke kiri, dia beberapa kali sempat Rejection dari sini.
+[08:46] Dia sempat reject dari angka daerah sekitar Rp. 4,500 di sini ya, kemudian naik lagi ternyata pas ke bawah dia mantulnya di area tersebut.
+[08:55] Nah kalau kalian lihat, ini secara gak sadar gitu ya, ini kan atap yang berhasil dijebol ke atas. Di sini dia berpeluang menjadi sebuah Support.
+[09:03] Kalau kalian perhatikan lagi, kita sudah belajar salah satu cara menentukan Support Resistance itu menggunakan Gap.
+[09:09] Nah ini kalau kalian lihat di sini ada sebuah Gap. Oke nah ini juga berarti ada sebuah Support yang cukup kuat di sini.
+[09:16] Nah hasilnya ketika harganya tembus atap yang ada di sini, dia naik ke atas ke area Resistance,
+[09:22] kemudian ketika masuk ke area tersebut terjadinya pantulan dari atap kembali di hempaskan ke bawah, ke area lantai.
+[09:28] Nah lantainya di sini. Kenapa? Tadi ada beberapa kali harganya itu mantul di sini.
+[09:33] Nah selain Classic Support Resistance, kemudian Gap, nah kalian bisa gunakan tools Fibonacci.
+[09:39] Kalian tarik dari sini ke sini, nah ini ada area 50 dan ada area 61,8 juga gitu ya.
+[09:46] Biasanya kita menggunakan area 38,2 di sini 50 dan 61,8 yang cukup signifikan. Tapi biasanya yang bobotnya paling besar itu yang 61,8 seperti itu ya.
+[09:57] Jadi ini ada beberapa area Support yang cukup kuat.
+[10:00] Nah ini adalah analoginya yang tadi kita belajar kalau kita menggunakan beberapa tools,
+[10:06] dan kebanyakan mengarah ke sebuah area tertentu di sini, artinya ini menjadi peluang untuk menjadi Support yang kuat selanjutnya.
+[10:13] Nah setelah dia mantul di Support atau di lantai bawah ini, harganya kembali naik keatas. Nah dan harganya itu berusaha untuk menjebol atapnya atau Resistance nya.
+[10:23] Nah saya lebih suka ini karena udah terbentuk atap yang baru. Saya akan rubah gambarnya menjadi seperti ini.
+[10:29] Ini adalah sebuah Resistance yang baru di sini ya. Nah di sini Fibonacci nya saya delete saja biar gak terlalu banyak gitu ya.
+[10:36] Nah teman-teman kalau kalian perhatiin ketika harganya naik ke atas, akhirnya dia berhasil menembus area Resistance yang ada di atas sini.
+[10:44] Oke jadi kalau kalian lihat ini area Resistance di sini, harganya atau candlenya berhasil closing di atas.
+[10:50] Dan kalau kalian lihat ke kanan juga, di sini ada High di sini, dan harganya pun closing di atas sini, di candle warna hijau di sini.
+[10:58] Artinya atap nya ini berhasil di jebol, dan atapnya tersebut berpotensi menjadi lantai atau penahannya di bawah.
+[11:05] Nah sekarang alasan saya waktu itu untuk share Trading Plan ke teman-teman adalah karena dia berhasil break atapnya itu,
+[11:12] dan harusnya selanjutnya dia akan mengejar atap yang diatasnya gitu.
+[11:16] Jadi harganya itu harus naik tingkat ya, seperti analogi yang sebelumnya dia akan mencari atapnya selanjutnya dimana.
+[11:22] Nah ini akan menjadi sebuah peluang kenaikan saham BMRI untuk bisa kita beli seperti itu.
+[11:28] Nah sekarang sebenarnya selain Classic Support Resistance yang ada disini, kalian bisa menggambarkan Trendline juga sebagai acuan Support nya.
+[11:36] Jadi ini titik terluar kalian bisa tarik ke titik yang ada di sini, dan kalian tarik panjang diagonal ke atas seperti ini. Ini saya delete aja biar lebih gak penuh gitu ya layarnya.
+[11:47] Kemudian yang di bawah sini saya delete garisnya, saya jadikan area ke kanan aja panjang saya gambar seperti ini. Yang bawah saya tarik ke kanan.
+[11:55] Oke nah sekarang kalau udah kayak gini kita udah tahu ini lantainya, ini juga lantainya sekarang ini menjadi lantainya gitu ya.
+[12:02] Nah sekarang tugas kita adalah mencari kira-kira atapnya yang mana sih sekarang? Atapnya itu ada di mana?
+[12:08] Nah caranya gimana? Caranya kita harus melihat historynya atau kita bisa lihat ke kiri seperti apa.
+[12:13] Jadi kalau saya tarik ke sini, sekarang sudah lebih jelas ya ternyata sebelumnya mengalami penurunan cukup signifikan.
+[12:20] Kemudian nah kalau kalian perhatiin di sini itu salah satu tekniknya kita mencari Gap ya kan.
+[12:25] Nah kalau kalian lihat ini Gap nya banyak banget. Ada di sini, ini merupakan Gap begitu ya.
+[12:30] Kita tarik dulu, kemudian di sini juga ada Gap kita tarik ke kanan, kemudian di sini juga ada Gap ya kan.
+[12:36] Kita tarik lagi ke kanan, nah ini adalah potensi-potensi Resistance selanjutnya gitu.
+[12:41] Tapi kita harus konfirmasi mungkin dengan tools dari Support Resistance yang lainnya gitu. Nah disini, kalau kalian perhatikan, disini juga ada sebuah Gap gitu ya.
+[12:49] Nah di sini kalau kita lihat kenapa di sini ada sebuah Gap, padahal gak terlihat kosong di sini.
+[12:55] Jadi kemarin sempat kita bahas juga bahwa Closing Price nya kan yang hijau di atas itu, dan Opening Price selanjutnya itu di bawah. Artinya ada sebuah Gap. Nah seperti ini ya.
+[13:04] Nah kemudian di bawah sini gak ada Gap, artinya kemungkinan Resistance selanjutnya atau atap selanjutnya di sini gitu ya. Di sekitar Rp. 6,200 sampai Rp. 6,350.
+[13:13] Selanjutnya kita bisa menggunakan tools dari Fibonacci juga gitu ya.
+[13:18] Di sini kita kan ada Swing atas, kemudian di sini juga ada Swing bawah, atau tarik disini, kalian bisa sesuaikan, kalian bisa nariknya ke sini atau ke sini.
+[13:26] Oke nah kalau kalian perhatikan ini ternyata level 61,8 atau Golden Ratio nya ini berdekatan atau berhimpitan dengan area Gap nya.
+[13:36] Artinya ada 2 indikator yang menunjukkan area Resistance yang sama gitu. Artinya peluang dia menjadi Resistance kuat ada di sini gitu ya.
+[13:45] Nah kemudian kalau kalian coba untuk melihat ke kiri gitu ya, area di sini kita akan coba tarik sendiri ya chartnya. Saya tarik ke kiri, oke di sini ada harganya nih ya yang mantul.
+[13:56] Kemudian kita akan coba tarik ke kiri, kita tarik lagi ke kiri, oke di sini juga ada mantul gitu ya. Kita akan coba lagi tarik ke kiri.
+[14:03] Nah di sini juga ada mantul gitu sebelumnya di sini ternyata harga ini itu pernah jadi atap gitu ya.
+[14:09] Nah kalau kalian mau lebih jelas, kalian coba ganti Timeframe nya ke Weekly.
+[14:12] Nah kalau kalian lihat, sebelumnya ini pernah jadi atap kemudian ketika dipecahkan atapnya, dia menjadi Support yang kuat di bawah sini.
+[14:21] Artinya apa? Ketika Supportnya ini di break lagi ke bawah di sini, Supprt ini atau lantai ini sekarang berpeluang menjadi Resistance atau atap yang baru gitu ya.
+[14:31] Jadi lantai di sini berpeluang menjadi atap yang baru. Nah ini berarti kita punya 3 konfirmasi.
+[14:36] Pertama dari Classic Support Resistance, kedua dari Gap tadi dan ketiga dari Fibonacci.
+[14:40] Nah sekarang kita kembalikan lagi ke Daily Timeframe. Nah sekarang kita punya ekspektasi atau peluang bahwa harganya ini ada peluang untuk naik ke atas sampai ke sini.
+[14:51] Ini lumayan kalau misalkan kita lihat secara persentase dari bawah sini bisa dapat 12% nan gitu ya. Atau kalau di atas sini sekitar 15% lah kurang lebih atau 14%.
+[15:02] Nah artinya di sini waktu itu saya punya sebuah Trading Plan untuk beli saham BMRI ini.
+[15:07] Oh ya dari tadi kita lupa untuk menambahkan Dynamic Support Resistance menggunakan Moving Avarage yang pernah kita bahas sebelumnya.
+[15:14] Jadi kalian bisa tambahkan juga di analisis kalian menggunakan Moving Avarage gitu ya.
+[15:18] Ini saya sudah siapkan dan saya tampilkan. Jadi kalau kalian lihat, ini harganya ini saat ini bergerak diatas lantai-lantai yang cukup kuat gitu ya.
+[15:27] Pertama ada yang dari Moving Average di sini, Moving Average nya ada di bawah sini.
+[15:32] Kemudian di sini ada Dynamic Support dari Trend lain juga. Lalu di sini ada Classic Support juga yang menopang di bawahnya.
+[15:39] Artinya peluang dia melanjutkan kenaikan cukup tinggi gitu. Nah oke sekarang kita akan sama-sama melihat apa yang terjadi pada pergerakan besok nya ya.
+[15:46] Kita akan coba next. Oke hari selanjutnya harganya naik, kemudian naik lagi, kemudian oke di sini sempat turun.
+[15:53] Ini panahnya saya sampingkan dulu kemudian kita next lagi.
+[15:57] Oke nah di sini turun, ketika turun kalau kita lihat ini masih aman penurunannya. Kenapa? Karena harganya yang masih di atas dari lantainya gitu ya.
+[16:06] Lantai dari Moving Average, Trendline, kemudian ada lantai dari sini, ini kan Resistance dia bisa menjadi Support gitu selanjutnya.
+[16:12] Jadi di sini masih aman sebenarnya kita coba lanjutkan lagi.
+[16:16] Oke dia mantul di lantainya kemudian dia setelah mantul dia mencoba naik ke atas. Nah di atas sini bisa menjadi area Resistance gitu ya.
+[16:24] Nah sekarang kita akan coba melihat lagi apakah harganya mampu untuk menembus Resistance yang ada di sini. Kita akan coba lihat ya kedepan.
+[16:32] Oke nah ini mencoba untuk naik, kemudian akhirnya nembus, dan sekarang dia sudah nyampe di Resistance yang kita tentukan di awal gitu ya, yang cukup kuat di sini.
+[16:41] Nah ini ketika di tembus, dia berpotensi menjadi Support sekali lagi. Nah dia harganya masih ada di atas lantai-lantai nya gitu ya. Lantai yang ini, Moving Average dan Trendline.
+[16:51] Kemudian di sini juga ada Classic Support, kita akan coba next lagi nih kita lihat.
+[16:55] Oke dia reject di strong Resistance di atas sini, kemudian di sini dia masuk ke lantai, kemudian dia bergerak di antara lantai dan atapnya ya.
+[17:04] Oke di sini sempat naik dan mencoba untuk naik ke atas apakah berhasil naik ke atas kita lihat.
+[17:09] Oke jadi Trading Plan di awal yang kita panahin merah tadi, itu sebenarnya sudah sukses dan kita seharusnya sudah taking profit di atas atau di Resistance di atas gitu ya.
+[17:18] Jadi area Resistance itu idealnya kita menjual sahamnya di sana gitu. Nah sekarang kalau kita lihat, harganya ternyata mantul di strong Resistance di atas dan sekarang ada di lantainya.
+[17:28] Kita lihat apakah lantainya mampu menahan harga untuk turun ke bawah atau malah harganya itu bisa memecahkan lantai di bawah atau Support yang di bawah.
+[17:36] Kita akan coba lihat lagi, nah ini masih mantul ya di Support atau di lantai dan kita lihat.
+[17:41] Nah oke akhirnya harganya itu berhasil turun ke bawah, ini kan sebelumnya atap, kemudian lantai, kemudian di tembus ke bawah. Dia berfungsi sebagai Resistance sekarang.
+[17:51] Dan kalau kalian lihat Moving Average nya juga sudah ditembus ke bawah dan sekarang Moving Average nya bisa berpotensi
+[17:56] menjadi Resistance atau atapnya dan kalau kalian lihat satu lagi, ini Trendline nya ini sudah di breakdown ke bawah
+[18:04] karena penutupan Closing Candle nya di bawah sini. Artinya potensi penurunan ini cukup signifikan gitu ya.
+[18:10] Nah kalau kita udah tahu seperti ini, seharusnya kita wait and see dulu jangan buru-buru beli gitu ketika penurunan. Nah kita coba lihat next.
+[18:17] Nah kalau kalian lihat harganya langsung turun ke bawah dan langsung mengenai area lantai yang di bawah atau Support yang di bawah.
+[18:24] Oke ini ada rejection nya di bawah sini, dan harganya naik lagi ke atas. Sekarang ini sebuah area Support.
+[18:29] Kita lihat lagi, jadi ketika lantainya itu berhasil tertahan, dia akan mencari atapnya lagi, jadi dia akan ke atas lagi dan kalau kalian lihat di sebelah sini itu ada sebuah Gap gitu ya.
+[18:40] Ini ada Gap yang cukup besar, dia berpotensi sebagai Resistance seperti itu.
+[18:44] Nah oke sekarang kalau kita lihat ini ada peluang juga menjadi lantai, karena dia harganya mantul dari titik ini ya.
+[18:50] Kita tarik ke kanan sini, dan kalau kalian perhatikan ini harganya di sekitar harga Rp5,000. Jadi ini ada Support dari Angka Psikologis nya juga.
+[18:58] Nah sekarang kita coba lanjtuin dulu pergerakan harga saham BMRI ini. Oke ini harganya dia terus bergerak ke bawah.
+[19:05] Kenapa? Karena lantai-lantai ini berhasil dijebol gitu ya.
+[19:08] Nah kalau kita perhatikan sekarang kita tentukan di mana sih Support yang ideal yang mampu menahan pergerakan harga BMRI ini atau lantai selanjutnya itu di mana?
+[19:18] Nah ini bisa menjadi lantai selanjutnya nih ya, harga di sini kemudian di bawah sini seperti itu. Sekarang kita coba next lagi. Oke nah saat ini, harganya seperti ini.
+[19:28] Oke nah kalau kalian cukup bingung melihat gambar seperti ini, saya coba gambar ulang, saya coba remove terlebih dahulu.
+[19:35] Oke sekarang lebih bersih, dan hanya ada Dynamic Support Resistance gitu ya dari Moving Average.
+[19:40] Jadi sekarang kita tau ini atapnya ada disini ya. Sekarang di Dynamic Resistance nya kita menggunakan Moving Avarage disini.
+[19:46] Nah kemudian kalau kita coba gambarkan, di sini kan tadi area Resistance ya.
+[19:51] Kita gambarkan lagi di sini area Resistance, kemudian kalian bisa menggunakan Trendline juga nih.
+[19:57] Kalian bisa menghubungkan titik-titik terluar di sini. Dan ini berfungsi sebagai atapnya.
+[20:02] Oke kemudian kalian bisa menentukan Support Resistance nya juga. Kalau kalian lihat di sini kan ada pantulan atau Swing. Artinya disini merupakan sebuah Rejection.
+[20:11] Jadi kalian bisa coba tarik ke kiri, dan kalau kalian lihat di sini itu ada Gap kecil sebenarnya, jadi dia bisa berfungsi sebagai Support juga ya walaupun kecil seperti ini.
+[20:21] Jadi ini ada supportnya di sini, nah kemudian lantai selanjutnya lagi dia ada di daerah sini ya yang sebelumnya kita coba tandain.
+[20:28] Kemudian kalian juga bisa menggunakan Fibonacci gitu, untuk menentukan area Support yang kuat di mana
+[20:34] kalian bisa tarik gitu ya dari Swing paling bawah ke Swing paling atas di sini. Dan kalau kalian lihat di daerah ini ada Golden Ratio 61,8 gitu ya.
+[20:44] Jadi kemungkinan ini juga bisa menjadi indikasi atau area yang kuat untuk menahan BMRI lebih turun ke bawah lagi.
+[20:50] Jadi untuk outlook kedepannya ini sebenarnya BMRI ini masih pergerakannya cenderung turun ke bawah. Kenapa?
+[20:56] Karena beberapa kali dia membentuk Lower High, Lower Low, Lower High, Lower Low. Begitu ya.
+[21:01] Nah kita akan menunggu apakah BMRI ini mampu menembus Resistance-Resistance yang ada di atas sini.
+[21:07] Ada dari Trendline, ada dari Moving Average dan juga ada dari Gap yang ada di sini ya dan ada Swing di sini. Nah ini juga bisa berguna sebagai Resistance gitu.
+[21:15] Kita akan melihat apakah Supportnya juga kuat gitu untuk menahan penurunan dari harga saham BMRI.
+[21:22] Jadi dengan kita memahami Support Resistance, kita tau nih level - level atau area-area yang cukup krusial untuk saham BMRI ini di mana dan seperti apa.
+[21:30] Nah semoga penjelasan tentang Support Resistance di video atau di kelas hari ini bisa mudah dipahami,
+[21:37] dan kalian bisa mulai belajar sekarang untuk coba menentukan Support Resistance yang ideal di mana, dan semoga bermanfaat untuk semuanya.
+[21:46] Nah itu dia Kelas Trading Si Koko Saham hari ke-9.
+[21:49] Nah PR dari saya untuk kalian semua adalah pilih 10 saham dari LQ45, kemudian cari area Support Resistance kuat yang berpotensi untuk menahan harga.
+[21:59] Lalu kalian screenshot gambar hasil dari analisis kalian dan simpan gambar tersebut. Lalu setelah satu sampai tiga bulan kemudian, buka kembali dan lihatlah hasil dari analisa kalian.
+[22:12] Jangan lupa dikerjakan PR nya, karena ini akan membuat analisa kalian lebih hebat lagi kedepannya.
+[22:18] Kalau kalian masih bingung, jangan malu untuk bertanya di kolom komentar di bawah dan saya akan berusaha untuk menjawab setiap pertanyaan dari kalian semua.
+[22:26] Setelah kita belajar Support Resistance, kita akan belajar tentang Chart Pattern, dan senjata kamu akan lebih lengkap lagi.
+[22:33] Kita akan jumpa lagi di Kelas Trading Si Koko Saham hari ke-10.
+[22:36] Oh iya, buat kamu yang belum follow Instagram saya, silahkan kamu follow di @andysenjaya, karena setiap harinya saya rutin memposting edukasi dan informasi seputar saham.
+[22:45] Dan kalau kalian penasaran dengan Trading Plan saya, silahkan join di Channel Telegram linknya ada di deskripsi di bawah ini.
+[22:52] Kalau kalian suka dengan Kelas Trading Si Koko Saham hari ini, saya ajak kalian untuk klik tombol like, subscribe dan bagikan ke teman-teman kalian,
+[22:59] agar mereka semua bisa sama-sama belajar dengan kita di kelas trading ini.
+[23:04] Saya sangat mengapresiasi sekali support dari kalian semua sampai saat ini, agar channel ini bisa terus berkembang dan bermanfaat untuk masyarakat Indonesia.
+[23:12] Dan jangan lupa kalau kalian belum sempat nonton Kelas Trading Si Koko Saham hari ke-8, silahkan curi ilmunya dan videonya ada di sebelah sini ya.
+[23:20] Akhir kata terima kasih untuk kalian semua yang sudah menonton video ini dan semoga bermanfaat.
+[23:25] Nama saya Andy Senjaya!
+[23:26] Be A Smart Trader!
+[23:27] Salam Cuan!
+[23:28] Ciao!

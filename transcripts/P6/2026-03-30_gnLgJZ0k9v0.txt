@@ -1,0 +1,456 @@
+# TIMOTHY RONALD BAHAS 3 BANK RAKSASA "BCA BRI MANDIRI"
+# https://www.youtube.com/watch?v=gnLgJZ0k9v0
+# channel: Zeplin Nanda Pratama | published: 2026-03-30T23:00:28Z | influencer: Timothy Ronald
+# transcript: auto (id), retrieved 2026-11-13
+
+[00:00] kita di sini kita akan analisa ya. Di
+[00:01] sini kita lihat BCA, BBCA
+[00:04] kita akan lihat BMRI
+[00:07] dan BBRI
+[00:10] untuk melihat mana yang punya economic
+[00:12] mode. Satu angka yang gua paling suka di
+[00:14] sini adalah kasa. Kasa ini economic mode
+[00:15] yang paling kuat ya. Karena makin murah
+[00:17] bank dapat sebuah dana dia akan bisa
+[00:20] makin besar spread-nya untuk net
+[00:22] interest ent marginnya. Jadi kasa ini
+[00:24] apa? Kasa ini adalah uang yang di luar
+[00:26] dari misalnya dia time deposit tadi itu
+[00:29] uang yang ngendap di rekening-rekening
+[00:30] kalian ketika kalian dapat gaji nih
+[00:32] curent account dan saving account. Nah,
+[00:33] itu rekening uang yang mengendap yang
+[00:35] bisa dipakai sama banknya. Jadi BCA itu
+[00:37] di berapa? BCA itu di 82%.
+[00:40] Ya kan? Nah, ini Mandiri baru naik nih
+[00:43] ya belakangannya baru naik. Tapi secara
+[00:44] historis sebenarnya biasanya 65 70 75
+[00:48] sekarang ini lagi bagus banget ya 79%.
+[00:51] Berry ini 65%.
+[00:54] Artinya apa? Di sini yang menang clearly
+[00:56] BCA dananya paling murah. Nah, BRI ini
+[00:59] kenapa divaluasi murah sama market?
+[01:01] Orang banyak bilang, "Oh, tapi BRI under
+[01:03] value, dia murah, dia pairnya lebih
+[01:05] kecil." Itu orang-orang yang enggak
+[01:06] mengerti analisa. Kenapa BC di value
+[01:09] lebih mahal dibanding bank-bank lain?
+[01:10] Karena ini dia punya kasa yang 82% dan
+[01:13] 82% nanti nanti gua akan tunjukin di
+[01:15] model gua. Kita akan forecast dia ini
+[01:18] akan naik gitu. Dia enggak, enggak akan
+[01:19] turun tapi dia akan naik. Kenapa? Karena
+[01:21] BC punya internet banking, semua orang
+[01:22] pakai gitu. Di sini ada switching cost
+[01:25] gitu untuk orang susah gantinya. Mandiri
+[01:28] ini naik karena dia internet bankingnya
+[01:29] juga lagi gencar ya, Livein ya. Kalau
+[01:32] kalian tanya ke orang-orang pakainya
+[01:33] paling banyak mana? Misalnya my BCA ya
+[01:36] kan. Klik BCA pakai Livin atau pakai
+[01:39] BRMO ya. Kalian sudah tahu jawabannya
+[01:40] yang paling banyak dipakai yang mana
+[01:41] gitu. Nah, BRI ini 65% artinya apa? 35%
+[01:46] dari BRI itu dananya bukan dana murah
+[01:49] ya. Dana, dana murah itu dana yang di
+[01:52] rekening kalian. Sedangkan kalau dananya
+[01:54] mahal ibaratnya itu dana yang dia
+[01:55] pakainya namanya time deposit. Deposito
+[01:57] dia bayar, dia harus bayar ke orang 35%
+[01:59] di sini.
+[02:01] Ah,
+[02:03] ya ini simpel ya. Gua bikin coba kayak
+[02:04] anak SD dengan bahasa yang paling
+[02:07] sederhana. Jadi kalau kita lihat sekilas
+[02:10] seperti ini ya, ini mungkin kelihatan
+[02:12] kecil ya. Tapi kalau kita ngomongin
+[02:13] kayak 130 sampai 150
+[02:16] basis point bps ketika bank itu punya
+[02:19] aset misalnya 15500 triliun ini
+[02:22] perbedaannya itu net profit bisa beda.
+[02:25] Kalian tahu enggak si berapa? Belasan
+[02:26] triliun
+[02:27] belasan T. Jadi bedanya 130 sampai 150
+[02:31] basis wise di aset R.00 triliun itu
+[02:33] belasan T keuntungan. Ini yang bikin
+[02:36] memang waktu itu BC itu bukannya net
+[02:38] profitnya paling besar ya. semua tahu
+[02:39] waktu itu BRI S Mandiri tapi ke depannya
+[02:42] BC akan paling besar. Kenapa? Karena dia
+[02:44] bisa punya dana yang paling murah ya.
+[02:45] Kuncinya bank ini di kasa. Makanya kalau
+[02:47] kalian lihat ya pengusaha paling hebat
+[02:49] di Indonesia yaitu Antoni Salim beliau
+[02:51] itu masih punya 1% ya dari basia dari
+[02:53] zaman dulu ketika dia T cover sama Jarum
+[02:55] Grup dia masih punya 1%. Kenapa? Karena
+[02:57] dia tahu economic mode ini. Lalu kita
+[02:59] akan lihat ketika lu punya perusahaan
+[03:02] gimana sih caranya perusahaan bertumbuh?
+[03:03] Perusahaan itu bertumbuh dengan memiliki
+[03:05] yang namanya laba ditahan ya kan. Jadi
+[03:07] kalau perusahaan itu menghasilkan net
+[03:09] profit, misalnya perusahaan itu profit
+[03:10] ya kan
+[03:12] itu bisa dipakai buat apa aja sih kalau
+[03:14] perusahaan level TBK ya satu itu lu bisa
+[03:16] pakai buat laba ditahan. Laba ditahan.
+[03:21] Lalu dua lu bisa pakai untuk apa? Lu
+[03:22] bisa pakai untuk share buyback buyback.
+[03:26] Tiga ya bagi dividen. Oke. Nah ini
+[03:28] banyak orang yang apa enggak ngerti gitu
+[03:31] konsep dari dividen ini sebenarnya apa.
+[03:33] Dividen itu kan pembagian dari prof ya.
+[03:35] ketika lu udah enggak tahu ngapain lu
+[03:36] baru bagi dividen gitu. Sedangkan
+[03:38] misalnya contoh lu punya perusahaan ya,
+[03:39] lu punya perusahaan R miliar dia
+[03:41] ngasilin duit misalnya R juta, itu kan
+[03:44] opsi lu dari keuntungan R juta itu untuk
+[03:46] lu tarik ke pribadi lu sendiri terus lu
+[03:47] foya-foya atau R juta tadi lu pakai
+[03:49] untuk invest di bisnis lagi supaya
+[03:51] bisnisnya bisa jadi 2 miliar ya itu
+[03:54] pilihan gitu. Nah, orang tapi banyak
+[03:57] yang suka untuk ngikin dividen seperti
+[04:00] ini ya. Kalau mandiri dan berry gua
+[04:03] ngerti karena itu memang ada kebutuhan,
+[04:04] ada mandat dari negara untuk melakukan
+[04:06] seperti itu. Cuman kita lihat nih kenapa
+[04:09] dari ibaratnya laba ditahan ini BCA juga
+[04:12] bisa menang. BCA itu kalau di harga
+[04:14] sekarang ya gede juga tapi 5% gitu lebih
+[04:16] kecil. Cuman yang menarik di sini laba
+[04:19] ditahan ya berapa persen. Kita lihat di
+[04:21] sini ya dari laba ditahan dari BRI BRI
+[04:24] bagi berapa tadi dividen? Yieldnya
+[04:25] adalah 10% ya. Jadi ketika lu berinvesti
+[04:27] R juta lu dibalikin R juta Bry cuman itu
+[04:30] berapa gitu.
+[04:32] dari earnings yang dietain itu 80 5%
+[04:35] dari profitnya dipakai. Mandiri itu 78%.
+[04:40] BCA itu cuma 65% ya. Jadi
+[04:45] dari 5% nil BCA dia cuman pakai 65% dari
+[04:49] laba bersihnya dia. Sisanya dipakai di
+[04:51] mana? Diinvestasikan balik ke bisnisnya.
+[04:53] Nah, ini akan terefleksikan di mana?
+[04:55] Kita akan terefleksikan di kita lihat di
+[04:56] return on equity. Nah, ini yang paling
+[04:58] penting dari bank sebenarnya. Buffet
+[05:00] biasanya selalu bilang kalau lu mau
+[05:02] lihat bank ya simpel ya lu lihat bank
+[05:04] itu enggak macam-macam dilakukan di
+[05:05] balance sheet-nya terus kita bisa lihat
+[05:07] return equity yang bagus return
+[05:09] equity-nya berapa kalau base itu
+[05:10] historically bisa 22 sampai 24% ini
+[05:13] historis ya gua bilang ya bukan angka
+[05:15] pasti tapi historis mandiri mandiri itu
+[05:17] sekarang masih bagus ya itu kita bisa
+[05:19] lihat 18 sampai 20 dan ini sebenarnya
+[05:21] juga 18 sampai 20 ini bank luar biasa
+[05:23] kenapa karena net interest margin di
+[05:25] Indonesia itu memang tinggi ya kita kan
+[05:27] bisa lihat dari segmen load-nya ke mana.
+[05:29] Nah, Berry itu kebanyakan ke micro
+[05:31] retail. Kalau kita lihat Mandiri itu
+[05:32] kenapa lebih risky? Karena dia lebih
+[05:33] banyak di corporat. Sedangkan BCA itu
+[05:36] upper middle ya, retail upper middle dia
+[05:37] corporate juga punya lebih balance
+[05:39] piramida loan-nya itu balance ya. Ibarat
+[05:41] BRI dia akan fokus banget di mikro BCA
+[05:45] itu dia lebih upper middle kalau kita
+[05:46] lihat retail-nya. Dan return on equity
+[05:49] yang tinggi ini artinya apa? Ketika lu
+[05:51] punya bisnis ROE 24% gua taruh R juta
+[05:55] artinya dia bisa menghasilkan 24 juta di
+[05:57] dalam bisnisnya ya. Jadi ini mesin uang
+[06:01] bisnis yang punya RO ini 22 sampai 24%
+[06:04] ini mesin uang gitu. Cuman ini akan flow
+[06:07] gitu dari dia punya dananya murah ya kan
+[06:09] dia bisa landing dengan rate yang lebih
+[06:11] bagus dia bisa simpan earningsnya dia
+[06:13] enggak punya mandat dari negara untuk
+[06:14] bagikan dividen. Dia bisa meng-capture
+[06:16] return equity yang lebih tinggi ya. Jadi
+[06:18] kalau kita lihat di sini, Consumer Bank
+[06:21] itu selalu jadi winner ya di semua
+[06:24] negara. Consumer bank itu selalu jadi
+[06:26] winner dengan bisnis yang laba bersihnya
+[06:28] paling tinggi. Kita kan analisa saham,
+[06:30] kita lihat bisnis gitu loh. Kita bukan
+[06:32] cuman lihat grafik chart kayak anak
+[06:33] kecil itu anak SD gua bisa pakai krayon
+[06:35] gitu d tulis bisa begitu.
+[06:38] Yang sulit adalah gimana menganalisa
+[06:40] bisnis apa adanya ya dengan data dan
+[06:43] fakta yang kita punya. Indonesia itu
+[06:45] negara dengan penduduk ke berapa?
+[06:46] Keempat terbesar di dunia. Dan nanti gua
+[06:48] dan di sini gua akan kasih tunjuk ke
+[06:50] kalian kenapa ini akan jadi faktor yang
+[06:52] dominan. Ya ini mungkin banyak yang
+[06:54] enggak percaya tapi kita akan kita akan
+[06:55] lihat skenario di
+[06:57] 2045 ya. Karena gua bilang tadi gua beli
+[07:01] suatu bisnis itu bukan cuma buat
+[07:03] setahun, buat 2 tahun. Gua enggak peduli
+[07:04] harga saat ini berapa, harga tahun depan
+[07:06] berapa. Gua enggak peduli. Ya gua maunya
+[07:08] compounding dia sambilnya bagi dividen
+[07:09] kecil ke gua enggak apa-apa. Dia punya
+[07:11] laba ditahan besar, return equity besar.
+[07:13] Karena lu kalau tawarin gua bisnis
+[07:15] return on equity 24% pasti gua masuk
+[07:17] gitu ya. 2045 kita akan lihat ya
+[07:22] negara nanti yang punya populasi
+[07:23] terbesar di dunia kan kita sudah tahu
+[07:24] siapa aja ya. Jadi winner dari GDP-nya
+[07:26] kita sudah tahu satu tuh siapa ya.
+[07:28] Kemungkinan yang jadi one of the biggest
+[07:31] winner ya kita pasti tahu ekonomi China
+[07:33] yang menang. Dua itu kemungkinan India
+[07:38] tiga itu US dan empat itu Indonesia.
+[07:43] Nah, kalau sekarang kita ngomong
+[07:44] sekarang nomor 5 kan kalau kita penduduk
+[07:46] Pakistan, tapi Pakistan kayaknya
+[07:48] ekonominya enggak sebagus mereka. Nah,
+[07:50] dari sini kita bisa lihat gitu loh.
+[07:52] Selain dari US, pemenang di setiap
+[07:54] negara itu bisnis apa? Cina kita lihat
+[07:57] ya. Nomor satu tuh ICBC ya. Ini bank.
+[08:01] Kita juga lihat eh Construction Bank of
+[08:03] China,
+[08:06] Bank
+[08:07] of China. Kita lihat ada apa lagi di
+[08:11] Cina. China China Agricultural Bank ini
+[08:15] bank ya. Jadi perusahaan dengan laba
+[08:19] bersih tertinggi ini sekarang ya. Ini
+[08:21] bank, bank dan bank ya. Kalau India kita
+[08:25] pasti tahu di sini ada Reliance kan.
+[08:27] Reliance punyanya Ambani. Kedua, ada
+[08:30] yang tahu State Bank of India ya.
+[08:34] Bank of India. Ini bank ini HDFC besok
+[08:37] ketiga
+[08:40] ya. Jadi bank bank bank bank bank. Oke.
+[08:46] US. Nah, kalau US exception kalau kalian
+[08:47] tanya sekarang itu paling tinggi apa
+[08:48] laba bersihnya? Jawabannya satu Google.
+[08:51] Dua itu kalau US Microsoft MSFT ya.
+[08:56] Ketiga baru Nvidia.
+[08:58] Nah, Indonesia kalian sudah tahu ya
+[09:00] kalau Indonesia gampang.
+[09:02] Sekarang Mandiri, BRI, BCA ya yang kita
+[09:07] sudah bahas tadi. Oke, kita hitung
+[09:09] banknya berapa. 1 2 3
+[09:13] 4 5
+[09:15] 6 7 8. Jadi dari empat negara dengan
+[09:18] populasi terbesar di dunia, populasi
+[09:21] besar
+[09:24] itu ini banknya sebanyak ini. Jadi
+[09:26] bisnis yang menang tuh ya kalian bisa
+[09:29] lihat sendiri kecuali US ya. karena dia
+[09:30] kan ada AI, ada Teknologi, ada Google,
+[09:32] Microsoft sama Nvidia. Cuman di luar
+[09:34] tiga ini ya basically practically the
+[09:36] winner is bank. Jadi kalau kalian mau
+[09:38] ibaratnya proxy of Indonesian economy
+[09:40] ketika 2045 kita GDP GDP keempat,
+[09:45] lu harus belinya bank gitu. Even kalau
+[09:47] lu lihat Pakistan sekarang nomor satu
+[09:49] kalau gua enggak salah oil and gas yang
+[09:51] kedua itu United Bank bank juga itu
+[09:53] Pakistan. Nah sekarang kita udah lihat
+[09:55] ya kita tadi udah lihat apa namanya
+[09:57] ibaratnya competitive advantage kan gua
+[09:59] udah jelasin tadi ya.
+[10:01] competitive advantage di sini ini adalah
+[10:03] economic mode-nya. Jadi enggak perlu
+[10:05] banyak-banyak gitu angkanya. Cuman
+[10:06] enggak sesimpel lu ngomong kayak price
+[10:08] to book satu juga itu ngawur juga gitu
+[10:10] loh. Karena enggak begitu ada di Jadi
+[10:12] kenapa bank itu ada yang price to
+[10:14] booknya lebih murah lebih tinggi? Karena
+[10:15] tiga ini yang divalue sama analis
+[10:18] beneran gitu loh. Bukan kayak PB1 terus
+[10:21] lu beli bank itu salah. Kadang ada yang
+[10:23] emang murah karena dia emang lebih jelek
+[10:25] kualitasnya. Paham? Ketika kita lihat di
+[10:27] sini ya, kita akan masuk ke metode
+[10:30] valuasi. Nah, gimana sih caranya valuasi
+[10:33] lu? Kalau diajarin mungkin di CFE dan
+[10:34] lain-lain bank itu banyak macam ya. Ada
+[10:36] dividen discount model, ada garden
+[10:38] growth model. Kalau kalian yang masih
+[10:39] baru-baru kan belajarnya discounted cash
+[10:41] flow itu. Tapi anak kecil, kita akan
+[10:43] pakai yang paling simpel banget ya. Jadi
+[10:45] cara gua analisa bank selama belasan
+[10:47] tahun itu selalu pakai namanya relative
+[10:48] valuation. Kita lihat ya konsensus dari
+[10:51] analis luar itu rata-rata dari 34 analis
+[10:53] ya 9.800 gitu. Ini ini konsensus ya.
+[10:59] Oke, menurut gua ini simpel banget. Lu
+[11:01] tinggal lihat book value per share-nya
+[11:04] dari BCA berapa ya. Lu tinggal lihat
+[11:06] book value per share BVPS. Nah, ini
+[11:08] tanya-canya berapa? Misalnya 2.300 ya.
+[11:11] Ini lu tinggal kaliin pakai relatif dia
+[11:13] punya PI ya. Jadi kalau misalnya ada
+[11:16] sebuah standar deviasi rata-rata BCAnya
+[11:18] misalnya di 4 sampai 5 kali PB sekarang
+[11:22] dia 2 sampai 3 kali.
+[11:26] Lu tinggal kaliin ya book value per
+[11:27] share-nya dengan price multiple yang
+[11:30] standar misal kali 4 gitu. Itu lu
+[11:33] langsung dapat kira-kira gambaran
+[11:35] valuasi kasar gitu kan. Dengan ini aja
+[11:37] kita hitung-hitung beg.000
+[11:39] gitu.
+[11:42] Dan apakah itu harga yang jauh dengan
+[11:44] harga sekarang? Nah, kita akan masuk ke
+[11:46] konsep yang namanya margin of safety
+[11:48] atau mos kita sebut sini ya. Ini gua
+[11:51] akan coba gambar 5 tahun ya. 5 tahun.
+[11:55] Saham B ini dari otak gua nih gua benar
+[11:57] ya cuman kira-kira kayak gini kan
+[12:00] 5 tahun dia turun lah ya kira-kira
+[12:02] biasanya seperti ini. Oke. Tapi di dalam
+[12:05] sebuah harga ini adalah disebutnya
+[12:09] price.
+[12:11] Oke. Ada juga yang namanya fa value.
+[12:14] Ini yang tadi kita hitung pakai valuasi
+[12:16] fair value. Yang analis juga hitung di
+[12:18] 9.800. Ini analis satu dunia bukan gua
+[12:20] ya. Ketika fair value terjadi ya dia
+[12:23] begini nih. Nah, bisa gini. Oke ya. Jadi
+[12:28] perhatikan ada namanya price dan ada
+[12:30] value. Ketika ini terjadi gap di sini
+[12:34] ini namanya mouse
+[12:36] atau margin of safety.
+[12:39] Ibarat lu nyeberang truk,
+[12:41] lu [berdehem] akan lebih berani kalau
+[12:43] misalnya lebih jauh gitu gap-nya ya.
+[12:48] Untuk mengkalkulasi mouse-nya berapa
+[12:51] kalian tinggal gampang tinggal pakai
+[12:53] price. Price sekarang berapa 6.000 450
+[12:56] ya kan. Dan fair value tadi kita simpel
+[12:58] aja biar gampang hitungnya R.000. Nah,
+[13:01] jaraknya berapa ya kalian? Gampang
+[13:03] kalian tinggal 10.000 kan kurang 6450 /
+[13:07] 10.000
+[13:09] jadi 35,5%.
+[13:12] Jadi marino safety 35,5%.
+[13:17] Oke ya. Ketika
+[13:22] lu punya bisnis diskonnya segini, lu mau
+[13:25] beli atau enggak gitu.
+[13:28] Gua cuman lihatnya gini ya. Jadi kalau
+[13:30] gua salah ngitung 10.000 dia di sini pun
+[13:33] nih fair value-nya gua masih ada gap-nya
+[13:34] ini. Ini namanya marin safety nih.
+[13:36] Misalnya dia cuman ke 8.900 deh. Tapi
+[13:39] gua kalau belinya cukup dalam diskonnya
+[13:40] gua udah untung. Nah ini yang dapat
+[13:43] keuntungan di pasar modal dari Benjamin
+[13:46] Graham, Charlie Manger, Warren Buffet
+[13:48] orang-orang paling kaya di dunia. Chris
+[13:49] H. Kalau kalian TCI F management
+[13:51] semuanya pakai ini. Kalau kalian lihat
+[13:53] ada yang ngajarin pakai yang apalah
+[13:55] begitu ya biasa
+[13:58] kebanyakan teori gitu ya. Kebanyakan
+[14:00] teori ini yang paling banyak dipakai di
+[14:03] dunia sama orang-orang paling sukses di
+[14:05] dunia yang gua tahu juga semuanya pakai
+[14:06] ini ya.
+[14:08] dilihat diskonnya intrinsic value
+[14:10] seperti apa. Jadi untuk valuasi biasanya
+[14:12] kita akan pakai tiga case ya untuk
+[14:15] valuasi tadi. Jadi kalian sudah ngerti
+[14:16] konsep margin of safety. Kita akan bikin
+[14:19] eh bease,
+[14:21] base case sama bull case ya. Jadi karena
+[14:26] investasi itu cuman game semua
+[14:27] probabilitas be cas-nya itu berapa? Bare
+[14:30] cas-nya dia enggak pernah naik dia dari
+[14:31] 8.000 ya itu bear cas-nya. BS cas-nya
+[14:34] berapa tadi? 10.000 ya. Anggap bull
+[14:36] cas-nya R.000.
+[14:39] Oke, jadi kita lihat probabilitasnya
+[14:41] berapa. Oh, be cas kemungkinan mungkin
+[14:43] 25% karena misalnya mungkin orang enggak
+[14:45] percaya investorasi enggak percaya
+[14:47] dengan kondisi ekonomi domestik kita.
+[14:49] Tapi kita bisa lihat di sini base
+[14:50] cash-nya kemungkinan besar terjadi gitu
+[14:52] 50% 25%. Nah, jadi kalian tinggal sizing
+[14:57] posisi kalian sesuai dengan kepercayaan
+[14:58] kalian masing-masing. Apakah becase yang
+[15:00] terjadi base case atau bull? Jadi cara
+[15:03] valuasi begitu. Enggak bisa cuman lu
+[15:04] patok satu atau harga kira-kira segini.
+[15:06] lu harus bagi gitu probabilitas dan juga
+[15:09] persentase terjadinya sebuah prediksi
+[15:12] gitu. Jadi ketika lu jadi seorang
+[15:14] investor itu sangat haram untuk lu
+[15:16] nyalain orang lain gitu. Karena lu tadi
+[15:18] bilang orang Indonesia kan banyak punya
+[15:20] pikiran ya saham itu adalah judi ya kan.
+[15:21] Saham itu adalah ee financial market
+[15:24] kita ngomongnya financial market itu
+[15:25] judi. Cuman kalau lu kirim video ini
+[15:27] mereka belum tentu ngerti gitu ya.
+[15:31] Ini bukan game sederhana yang gampang.
+[15:33] Investing adalah infinite game dan
+[15:35] kemungkinan ketika lu mulai di awal lu
+[15:37] pasti rugi. Kenapa? Karena lawan lu
+[15:39] adalah orang-orang kayak gua gitu. Lu
+[15:41] jangan kira lu di financial market lawan
+[15:43] lu adalah temanteman sekolah lu. Enggak.
+[15:46] Lu berdua main itu kayak main sama-sama
+[15:48] bego. Ibaratnya financial market itu lu
+[15:50] main pingpong tapi lu gak bisa lihat
+[15:51] lawannya siapa. Kalau lu lebih bodoh
+[15:53] dibanding rata-rata konsensus lu akan
+[15:55] selalu rugi. Ya. Jadi financial market
+[15:58] tuh seperti itu konsepnya. Lebih bodoh
+[16:00] lu dari rata-rata konsensus yang kita
+[16:01] sebutin namanya market. Lu akan
+[16:03] mendapatkan kerugian. Kalau lu enggak
+[16:05] mau belajar kayak begini, ya lu silakan
+[16:07] nabungan jadi celengan ayam gitu. Lu
+[16:08] enggak usah investasi ya, enggak usah
+[16:10] trek-telek ke orang kalau rugi.
+[16:12] Lu harus bisa punya pemikiran yang
+[16:14] independen. Lu harus lihat diri lu dan
+[16:16] ini bukan game yang lu harus main kok
+[16:18] gitu. Kalau lu enggak pengin
+[16:19] berinvestasi, lu enggak pengin mengerti
+[16:21] sebuah bisnis, ya silakan enggak ada
+[16:22] yang maksa lu, gitu. Cuma ini gua akan
+[16:25] ngajarin gimana caranya framework gua
+[16:26] bisa melihat sebuah bisnis, ya. Jadi
+[16:29] kalau di ini ada manajemen dari BCA yang
+[16:31] nonton ini atau karyawan BCA silakan
+[16:33] kirim ke atasan kalian. Saran gua adalah
+[16:36] ya itu keep competitive advantage kalian
+[16:38] ya. Jangan sampai kesalib karena kalau
+[16:40] kita lihat dari segi internet banking
+[16:41] sekarang ada yang lagi ngejar kalian nih
+[16:43] ya itu mandiri dengan livinnya. Jadi
+[16:45] jangan sampai terlena nih karena growth
+[16:47] dari internet banking kalian bagus
+[16:48] sekali ya. Kalian bisa scaling cepat
+[16:50] sekali tanpa karen yang banyak dan
+[16:52] kalian bisa udah build trust gitu kan
+[16:54] selama puluhan tahun bisa dapat kasa.
+[16:56] Kalau bisa kasar naikin lagi sampai 84%
+[17:00] margin kalian gua forecast ya di 2027
+[17:03] kalian lihat di sini itu harusnya bisa
+[17:05] di sekitar ya hampir 6% ya dan kasa
+[17:07] kalian juga harusnya meningkat by 2027.
+[17:10] Jadi itu aja untuk video kali ini dan
+[17:12] sekian ya analisa gua antara BCA Mandiri
+[17:14] dan BRI. Yeah.

@@ -1,0 +1,194 @@
+# Cara Menentukan Support Resistance Part 1 | Kelas Trading Si Koko Saham Hari Ke-8
+# https://www.youtube.com/watch?v=8T9OxV0jRac
+# influencer: andy_senjaya
+# transcript: manual (id), retrieved 2026-10-18T12:26:28.732134+00:00
+
+[00:00] Jadi kamu masih bingung dimana harga berhenti dan berbalik arah?
+[00:03] Kalau kamu bisa membeli di saat yang tepat, saya yakin cuan kamu akan maksimal. Tonton sampai habis karena kita akan bongkar dan let’s go!
+[00:16] Halo Smart Traders, apa kabar? Balik lagi sama gua Andy Senjaya dan selamat datang di Kelas Trading Si Koko Saham Hari ke-8.
+[00:24] Di kelas sebelumnya, kita sudah belajar bagaimana caranya mengidentifikasi sebuah tren, apakah tren nya sedang naik, turun atau sedang sideways.
+[00:32] Nah seharusnya sekarang kamu udah jago melihat sebuah tren kalau misalkan kalian mengerjakan PR yang saya berikan sebelumnya!
+[00:38] Buat kamu yang belum hadir di Kelas Trading Si Koko saham hari ke-7,
+[00:42] kalian wajib hadir dulu ya karena video series ini akan berlanjut satu dengan yang lainnya!
+[00:46] Jangan ada yang dilewatkan karena kita akan menganalisis secara teknikal dengan bertahap.
+[00:52] Link nya ada di samping sini ya!
+[00:53] Oke jadi dari 5 elemen teknikal analisis, kita akan masuk ke elemen yang ke-2 yaitu Support dan Resistance.
+[01:01] Kalian bisa lihat gambar yang ada disini ada 5 elemen teknikal analisis dan hari ini kita akan belajar Support dan Resistance.
+[01:07] Nah sebelum kita mulai kelasnya, saya mau ajak kalian untuk subscribe dulu di channel ini buat yang belum subscribe.
+[01:13] Bantu saya untuk mengembangkan channel ini agar dapat bermanfaat untuk masyarakat Indonesia.
+[01:17] Dengan kamu berlangganan channel ini, pastinya tidak ada biaya apapun, saya akan membantu kalian untuk menjadi Smart Trader.
+[01:23] Jangan lupa nyalakan juga loncengnya biar kamu gak ketinggalan kelas-kelas trading selanjutnya dari saya!
+[01:28] Thank you untuk semua support dari kalian sampai detik ini dan langsung aja yuk kita mulai kelas hari ini!
+[01:33] Di Kelas Trading Si Koko Saham hari ke-8, kita akan belajar tentang Support dan Resistance.
+[01:39] Setelah saya siapkan materi untuk Support dan Resistance,
+[01:43] ternyata ada banyak yang harus dibahas agar kamu bisa mengerti dengan baik dan bermanfaat untuk kamu semua.
+[01:49] Oleh karena itu kita akan membagi video tentang Support dan Resistance menjadi 2 parts.
+[01:54] Part 1 kita akan belajar tentang konsep dan cara penggunaan Support dan Resistance,
+[01:59] dan nantinya di Part ke-2 kita akan coba bersama-sama untuk latihan mencari dan menentukan Support dan Resistance.
+[02:06] Saya mau kalian semua bisa paham dengan baik agar trading mu bisa semakin cuan lagi kedepannya.
+[02:12] Jadi apa itu Support dan Resistance?
+[02:15] Penjelasan sederhananya, Support adalah suatu area di mana harga berhenti bergerak ke bawah.
+[02:22] Sedangkan Resistance kebalikannya, yaitu suatu area di mana harga berhenti bergerak naik ke atas.
+[02:28] Kalian bisa lihat gambar yang ada di sebelah sini, di mana ketika harga berhenti turun ke bawah, kita bisa sebut itu sebagai area Support.
+[02:36] Sedangkan Resistance adalah kebalikannya ketika harga berhenti bergerak ke atas.
+[02:41] Untuk mempermudah kamu memahami tentang Support dan Resistance,
+[02:45] saya akan memberikan sebuah analogi yang sering digunakan untuk menjelaskan atau mengilustrasikan tentang Support dan Resistance.
+[02:52] Jadi bayangkan kamu sekarang ada di sebuah ruangan.
+[02:56] Kalau kamu menghadap ke atas, kalian akan melihat atap atau langit-langit dan kamu kalau melihat kebawah, kamu akan melihat ada lantai di bawah.
+[03:04] Nah Resistance tersebut kita bisa bayangkan adalah atapnya dan Support adalah lantainya.
+[03:11] Kemudian bayangkan kamu saat ini sedang memegang sebuah bola, dan ketika kamu mencoba untuk melemparkan keatas,
+[03:17] bola tersebut akan mengenai atapnya dan akan mantul kebawah kembali dan akan mengenai lantai yang ada di bawah.
+[03:24] Nah kejadian tersebut akan terus berulang kembali sampai ada salah satu diantara atap atau lantainya yang pecah akibat lemparan dari bola tersebut.
+[03:35] Kita ibaratkan bola ini bola yang kuat atau bola baja atau bola batu atau apapun itu, sehingga nanti salah satu diantara atap atau lantai nya akan hancur.
+[03:44] Kalian bisa lihat gambar yang ada di samping sini, itu merupakan ilustrasi yang baru saja saya ceritakan.
+[03:49] Semoga dengan analogi yang baru saja saya ceritakan, kalian bisa dengan mudah memahami apa itu Support dan Resistance.
+[03:56] Sekarang saya mau tanya, apa sih fungsi dari Support dan Resistance?
+[04:00] Jadi salah satu manfaat Support dan Resistance adalah mampu memberikan kita petunjuk
+[04:05] di mana sih area yang sulit untuk ditembus sebuah harga dalam periode tertentu.
+[04:10] Manfaat lainnya, Support dan Resistance juga bisa kita gunakan untuk membeli atau menjual saham di harga yang ideal.
+[04:18] Ini yang penting dan kamu gak akan kan kebingungan lagi untuk mengetahui di mana dan kapan waktu yang tepat untuk membeli atau menjual saham.
+[04:26] Ternyata ada banyak cara untuk menentukan Support dan Resistance,
+[04:30] dan hari ini kita akan membahas dan 5 cara untuk menentukan Support dan Resistance.
+[04:34] Yang pertama adalah Classic Support dan Resistance, atau Support dan Resistance statis.
+[04:40] Kita biasanya menggunakan garis horizontal untuk menentukan Support dan Resistance seperti gambar yang ada di samping ini.
+[04:45] Yang kedua adalah Dynamic Support and Resistance, atau Support dan Resistance yang dinamis.
+[04:52] Biasanya kita bisa menggunakan trendline atau indikator Moving Average sebagai Support dan Resistance.
+[04:58] Setelah ini nanti kita akan bahas dan kita akan coba melihat bagaimana cara menentukan trendline dan menggunakan Moving Average.
+[05:05] Yang ketiga adalah Fibonacci.
+[05:07] Seperti yang kita ketahui bahwa angka-angka Fibonacci dapat menghasilkan sebuah ratio yang memiliki pengaruh dengan kehidupan kita sehari-hari.
+[05:15] Saat ini Fibonacci juga banyak digunakan dalam berbagai ilmu seperti biologi, astronomi, geologi, musik dan financial market tentunya. Coba akan kita lakukan sebentar lagi!
+[05:27] Yang keempat adalah Angka Psikologis. kita bisa menggunakan Angka Psikologis untuk menentukan Support dan Resistance.
+[05:34] Maksud dari Angka Psikologis adalah angka-angka yang bulat seperti 1.000, 2.000, 5.000, 10.000 dan sebagainya.
+[05:42] Jadi kita sebagai manusia cenderung untuk menyebut angka-angka seperti 50.000an. Padahal angkanya adalah 50.125.
+[05:51] Nah yang kelima dan yang terakhir adalah Gap.
+[05:53] Jadi Gap adalah sebuah celah dalam grafik karena tidak adanya transaksi di harga tersebut.
+[05:59] Gap ini biasanya terjadi pada saat pembukaan market, ketika harga pembukaan itu berbeda dengan harga penutupan hari yang kemarin.
+[06:07] Contohnya kalian bisa lihat sendiri seperti gambar yang di samping.
+[06:10] Nah itu dia 5 cara untuk menentukan Support dan Resistance,
+[06:13] biar mempermudahkan untuk mengerti, sebentar lagi kita akan coba melihat layar monitor yang ada di depan saya.
+[06:20] Oke yang pertama kita langsung aja menentukan Classic Support dan Resistance. Dan di depan kalian ini sudah ada sebuah grafik saham BBCA.
+[06:28] Buat kalian yang suka nanya saya pakai website apa untuk menganalisis, jadi ini saya membuka tradingview.com teman-teman ya.
+[06:34] Oke kita langsung mulai aja!
+[06:35] Nah sekarang kita mau menentukan dimana Support dan Resistance yang statis atau yang classic untuk saham BBCA ini.
+[06:43] Jadi kalau kalian lihat paling atas di sini, ini harga tertinggi nya di angka 35.000 kemudian dibawa turun ke bawah.
+[06:50] Nah disini kita bisa jadikan ini sebagai Resistance. Kita bisa menggunakan garis horizontal sebenarnya seperti ini,
+[06:56] tapi seperti yang kita tahu bahwa Support dan Resistance merupakan sebuah area,
+[07:01] jadi saya lebih suka menggunakan Rectangle Tool yang ada di sini untuk membuat sebuah area Support atau Resistance.
+[07:07] Jadi di sini saya membuat sebuah area seperti ini, biasanya saya akan atur dari harga yang paling tinggi sampai harga closing paling bawahnya dimana, kurang lebih ada disini.
+[07:16] Oke jadi disini adalah sebuah area Resistance, kemudian yang dibawah kita bisa tentukan juga sebagai sebuah area Support.
+[07:22] Jadi ini akan saya tarik dari sini, ini dari shadow nya ke closing yang terakhir. Closing nya ada di sekitar sini yang paling bawah.
+[07:31] Oke jadi kita udah menentukan Support dan Resistance yang paling luar seperti itu ya.
+[07:35] Nah kemudian kita bisa menentukan Support dan Resistance yang lainnya juga. Di sini kalau kalian lihat ada sebuah pantulan ya.
+[07:41] Nah disini kita bisa gambar juga ada sebuah Support di sebelah sini.
+[07:45] Nah kalau kalian lihat teman-teman, ini ketika lantainya di break ke bawah atau di breakdown istilahnya,
+[07:51] harganya itu biasanya akan naik ke atas dan kemudian akan langsung turun lagi ke bawah.
+[07:56] Jadi kita bisa bilang bahwa lantainya ketika sudah dihancurkan ke bawah, dia akan berfungsi sebagai atap seperti itu ya.
+[08:03] Nah disini kalau kalian lihat, di sini juga ada sebuah area Support di sebelah sini, dan kalian lihat ternyata setelah Supportnya ini ditembus juga,
+[08:12] harga setelahnya itu mantul di area Support yang sebelumnya jadi Resistance.
+[08:16] Nah ini adalah sebuah teori Support Becomes Resistance.
+[08:19] Dan nanti kita akan melihat bahwa Resistance juga kalau di break, itu bisa menjadi Support. Jadi ketika atapnya sudah di break ke atas,
+[08:26] dia akan berfungsi sebagai lantai seperti itu.
+[08:28] Seperti analogi bola yang tadi kita ceritakan. Nah oke kita lanjutkan!
+[08:32] Setelah dia mantul ke bawah sini, ini sebenarnya garis ini bisa kita panjangkan ke kanan ya seperti ini, dan kalau kalian perhatikan,
+[08:40] ini sebuah Support dan Resistance yang ada di harga 30.000 ini menjadi valid dan kuat.
+[08:45] Kenapa? Karena berkali-kali harga itu mantul dari area 30.000 tersebut.
+[08:50] Jadi kalau kalian lihat pas ke bawah, dia naik ke atas terus ke bawah lagi. Jadi belum bisa di break karena atapnya cukup kuat gitu ya.
+[08:56] Dan ketika dia melakukan sekali lagi percobaan untuk naik ke atas, lagi-lagi di pantul ke bawah hingga akhirnya dia jebol juga, akhirnya retak retak retak dan pecah ke atas.
+[09:05] Nah sekarang ketika atapnya sudah hancur, sekarang dia akan berfungsi sebagai lantainya.
+[09:11] Jadi kalau kalian lihat di sini ada pantulan dan ini menandakan bahwa di sini ada area Support yang cukup kuat.
+[09:16] Nah selain itu kalau kalian lihat yang kecil-kecilnya atau pergerakan kecil-kecilnya, kalian juga bisa menemukan Support dan Resistance teman-teman.
+[09:23] Seperti yang di sini kalian lihat, kalau kalian tarik ke kanan, ini ada sebuah Support kemudian di tembus ke bawah menjadi Resistance.
+[09:30] Kemudian di atas sini juga kalau kalian lihat, di sini juga berfungsi sebagai Resistance. Nah kalau kalian lihat gambar yang di sini, ini ada atap di sini ya.
+[09:39] Harganya gagal untuk nembus atap yang ada di atas sini dan ketika dia break ke atas, dia berfungsi sekarang menjadi lantai atau Support nya.
+[09:47] Nah kalau kalian sudah bisa menggambar seperti ini, kalian akan lebih mudah mengidentifikasi gimana sih level-level yang cukup kuat.
+[09:53] Dan kalau kalian lihat, kalian bisa tentukan sekarang atapnya ada di sebelah sini.
+[09:58] Dan kalau misalkan atap ini berhasil untuk dipecahkan atau di break ke atas, artinya dia akan menuju atap yang selanjutnya.
+[10:06] Nah seharusnya ada di sekitar sini dan kalau misalkan nanti dia mantul, sepertinya mantulnya akan ke lantai yang ada di sini.
+[10:13] Nah kalau misalkan kalian sudah paham ini akan lebih mudah karena menganalisa sebuah pergerakan harga. Nah jadi ini adalah Classic Support dan Resistance.
+[10:21] Kita akan lanjut ke pembahasan Yang ke-2. Oke sekarang kita akan belajar tentang Dynamic Support dan Resistance.
+[10:26] Nah gimana caranya kita menentukan Support dan Resistance yang dinamis.
+[10:29] Jadi ada dua cara. Yang pertama adalah dengan menggunakan trendline. Kita akan coba terlebih dahulu. Nah trendline ini kalian bisa klik disini, kemudian ada trendline disini.
+[10:38] Nah caranya adalah kalian harus menghubungkan dua titik yang paling luar. Kalau saya biasanya dua titik yang paling luar.
+[10:44] Jadi yang ini yang paling bawah, titik yang paling bawah, kalian hubungkan ke titik terluar yang ada atasnya.
+[10:49] Jadi ada garis miring atau diagonal ke atas dan itu merupakan support yang dinamis. Jadi naik terus ke atas.
+[10:55] Nah kemudian dari sini, kalian bisa meng-copy garis tersebut ke atasnya seperti ini.
+[11:01] Nah kemudian ini akan menjadi Resistance atau atapnya. Oke jadi area tersebut kita namakan dengan Channel. Jadi harga itu cenderung bergerak di dalam sebuah Channel tersebut.
+[11:12] Jadi kalau kita tahu ini pergerakannya naik ke atas, seharusnya kita bisa punya patokan bahwa
+[11:16] nanti harganya akan mantul di support yang di bawah, kemudian akan naik sampai ke yang atas.
+[11:20] Nah selain itu kita bisa menggunakan Moving Average sebagai acuan Support dan Resistance. Jadi biasanya yang paling umum kita gunakan adalah Moving Average 20.
+[11:31] Untuk menambahkan indikator, kalian bisa klik tombol yang ada di atas ini, kemudian kalian cari Moving Average. Ini saya sudah save.
+[11:37] Nah kemudian kalian ganti settingan nya menjadi 20. Default nya 9 kalian ganti menjadi 20.
+[11:43] Dan untuk memperjelas garisnya, saya akan rubah warnanya menjadi warna merah dan ketebalannya saya tingkatkan seperti ini.
+[11:50] Nah kalau kalian lihat di sini, harganya ini setelah dia break ke atas, jadi ini awalnya dia berfungsi sebagai Resistance.
+[11:57] Ketika dia kena Resistance, dia akan ke bawah dan harganya selalu ada di bawah Moving Average 20.
+[12:03] Tapi ketika dia sudah break ke atas, dia akan berfungsi sebagai Support yang menjaga bagian bawah atau area bawah.
+[12:10] Kalau kalian nih, berkali-kali harganya mantul di Support Moving Avarage, kemudian naik lagi ke atas seperti itu.
+[12:15] Di sini menyentuh lagi Moving Average 20, kemudian naik lagi ke atas. Kemudian di sini kena lagi Moving Average 20, kemudian naik lagi ke atas
+[12:22] dan sekarang kalau kalian lihat, ini harganya ada di Moving Average 20, kalau begini kita bisa tahu ada kemungkinan dia bergerak lagi ke atas seperti ini.
+[12:31] Oh ya sedikit tips aja, kalau kalian mau menggunakan Moving Average, kalian harus menggunakan ketika trend nya sedang bergerak Uptrend atau Downtrend sebenarnya.
+[12:40] Kalau kalian Sideways, biasanya Moving Average nya ini jadi tidak relevan atau tidak berguna.
+[12:45] Oke sekarang kita masuk yang ketiga yaitu menentukan Support dan Resistance menggunakan Fibonacci.
+[12:50] Nah di depan kalian ini udah ada grafik saham BBCA, dan kalau kalian menggunakan Fibonacci, kalian bisa klik tools yang ada di sebelah sini, kemudian kalian cari Fibonacci.
+[13:01] Oke dia ada di sebelah sini.
+[13:02] Gimana cara menggunakan Fibonacci?
+[13:04] Kalian harus mencari titik low di bawah dan titik high di atas atau Swing Low dan Swing High.
+[13:10] Nah kalau digambar seperti ini, Swing Low nya ada disini, kita klik disini dan kita tarik ke atas, dan kita tarik ke Swing High yang ada di atas.
+[13:18] Dan ketika dia membuat sebuah koreksi, itu kemungkinan dia akan rebound atau mantul di angka Fibonacci 61.8.
+[13:27] Jadi angka 61.8 ini merupakan ratio dari Fibonacci itu sendiri. Dan biasanya yang paling kita sering digunakan adalah ratio 61.8 dan kemudian juga 38.2.
+[13:41] 50% ini sering kita gunakan juga karena angka Fibonacci satu kalau dibagi dua itu menjadi 50%.
+[13:47] Nah seperti ini kalau kita lihat kita tarik kita tahu bahwa harganya ini mantul di area 61.8. Kemudian dia naik lagi ke atas.
+[13:56] Jadi kita bisa pakai Fibonacci ini sebagai Support dan Resistance.
+[14:00] Kemudian kita coba cari lagi ke atas. Oke nah di sini kita akan coba kembali menggunakan Fibonacci Retracement.
+[14:06] Kita tarik dari swing nya yang di sini ke high yang ada di sebelah sini, atau kalau misalkan mau di high yang sebelah sini juga silahkan.
+[14:13] Nah kalau kalian lihat ketika harganya itu jatuh ke area 61.8, harganya itu langsung berbalik kembali ke atas. Jadi area 61.8 ini cukup efektif sebagai Support.
+[14:25] Oke kita delete, kita coba cari lagi ke atas. Nah di sini coba kita ukur lagi menggunakan Fibonacci. Kalau kita tarik dari bawah ke atas, kita lihat ini harganya itu mantul di ratio harga 38.2%.
+[14:38] 38.2% merupakan pengurangan 100 dikurangi 61.8. Oke jadi seperti ini ketika dia mantul ke area 38.2 dan ada candle reversal, dia langsung bergerak lagi ke atas seperti itu.
+[14:52] Nah itu tadi sebagai Support, dan sekarang kita akan melihat Fibonacci sebagai Resistance. Jadi high yang ada di sini kalau kita tarik ke Swing Low yang ada di sini,
+[15:00] nah kita lihat harganya itu mantul di 61.8 dan tidak sanggup lagi bergerak naik ke atas.
+[15:05] Artinya ini bisa dibilang Fibonacci nya bisa sebagai Resistance, dan setelah itu turun lagi ke bawah.
+[15:12] Oke sekarang kalau kalian tarik Fibonacci dari swing paling atas sini ke swing paling bawah yang ada di sini,
+[15:18] nah kita lihat ketika harganya mantul dari bawah ke atas, dia akan mantul terlebih dahulu di Fibonacci 61.8. Nah ini juga bisa menjadi Resistance yang efektif.
+[15:28] Oke sekarang kita membahas yang keempat, yaitu Angka Psikologis.
+[15:31] Nah di depan saya ini sudah ada sebuah chart Gudang Garam dengan timeframe monthly.
+[15:36] Seperti yang kita tahu, jadi Gudang Garam ini adalah salah satu saham yang pernah mencatatkan harga tertinggi di Rp. 100.000.
+[15:45] Dan kalau kalian lihat, ketika Gudang Garam ini mencapai angka Rp100.000 di atas sini, harganya langsung turun ke bawah dan harganya tidak pernah menyentuh angka Rp. 100.000 kembali.
+[15:56] Nah kenapa ini bisa terjadi?
+[15:58] Karena Rp. 100.000 itu merupakan Angka Psikologis karena orang-orang yang berpikir “wah ini udah masuk ke Rp. 100.000”, dan ini harganya sudah cukup tinggi,
+[16:06] jadi orang-orang yang punya saham ketika beli di harga Rp60.000an mereka akan melihat Rp. 100.000 itu
+[16:11] sebagai angka yang cukup mahal dan akan mereka jual di sana untuk tracking profit seperti itu.
+[16:17] Kemudian setelah menyentuh angka Rp100.000 harganya langsung turun ke bawah. Kemudian satu lagi contoh di saham BBNI.
+[16:23] Kalau kalian lihat ini ada angka tertingginya yaitu di harga Rp10.000 dan ini dia sempat dua kali reject di area harga Rp10.000.
+[16:32] Dan Rp10.000 ini merupakan Angka Psikologis juga, yaitu angka bulat istilahnya. Nah kita bisa menetapkan angka tersebut sebagai Resistance.
+[16:40] Kemudian kalau kalian lihat di bawah sini, kalau kalian lihat ini pantulan-pantulan di sini kalau kita bisa lihat itu ada di angka Rp3.000. Jadi Rp3.000 ini bisa berfungsi juga sebagai Support.
+[16:52] Kalian lihat, ini ada tiga kali pantulan di area Rp3.000, dan ini kita bisa gunakan sebagai support yang cukup kuat.
+[16:58] Oke kemudian yang terakhir kita akan menentukan Support dan Resistance menggunakan Gap.
+[17:04] Jadi kalau kalian di depan ini adalah saham Bank Mandiri, dan kalau kalian lihat dari grafiknya aja ini sudah banyak meninggalkan gap-gap di atasnya.
+[17:13] Ada di sini, kemudian di sini, ada juga di sini, nah kalau kalian perhatikan di sini ini ada sebuah Gap
+[17:19] dan ketika harganya kembali menutup Gap tersebut, harganya langsung mantul ke bawah.
+[17:24] Artinya Gap di sini itu bisa kita jadikan Resistance. Dan kemudian satu lagi kalau kalian lihat di sini juga sebenarnya ada sebuah Gap.
+[17:32] Nah kalau kalian sudah hadir di Kelas Trading Si Koko Saham hari ke-6, kalian pasti sudah tahu dan mengerti kenapa ini bisa dibilang Gap.
+[17:39] Karena yang pertama penutupan candle sebelumnya itu ada di atas sini, bukan di bawah sini. Dan ketika hari berikutnya itu, pembukaannya itu ada di bawah sini.
+[17:49] Jadi dia meninggalkan Gap sebenarnya. Walaupun tidak tergambar kosong seperti yang di sebelah sini. Tapi ini bisa dibilang sebuah Gap,
+[17:56] dan kalau kalian lihat terakhir ini harganya itu masuk ke area Resistance dan kembali turun ke bawah.
+[18:03] Dan seharusnya dia sekarang ada di lantai dari Resistance yang classic di sini.
+[18:08] Nah itu dia Kelas Trading Si Koko Saham hari ke-8! Banyak banget pelajaran yang baru hari ini dan semoga bermanfaat untuk kamu semua!
+[18:16] Oh iyaaa! Saya mau kasih PR untuk kalian semua. Jadi coba buka 10 saham yang saat ini sedang bergerak Uptrend.
+[18:22] Seharusnya kamu sudah mengerjakan PR ini di kelas trading sebelumnya.
+[18:26] Kemudian kalian coba tentukan Support dan Resistance dengan menggunakan 5 cara yang sudah kita pelajari di kelas Trading hari ini.
+[18:34] Kalian bisa buka website tradingview.com atau rti.co.id untuk melihat grafik dan menentukan Support dan Resistance.
+[18:41] Siapa tahu di esok hari ada peluang untuk kalian beli saham tersebut.
+[18:45] Dan PR hari ini sama sekali bukan untuk menyulitkan kamu tapi untuk menempak kamu menjadi trader yang lebih hebat lagi!
+[18:52] Jadi jangan lupa PR nya, dan kita akan ketemu lagi di Kelas Trading Si Koko Saham hari ke-9.
+[18:57] Nanti kita akan praktek langsung berlatih cara menentukan Support dan Resistance dari 0.
+[19:03] Thank you semuanya! Oh ya buat kalian yang belum follow Instagram saya, silahkan follow di @andysenjaya
+[19:08] karena setiap harinya saya rutin memposting edukasi dan informasi seputar saham.
+[19:13] Dan kalau kalian penasaran dengan journal trading saya, silakan kalian join di channel Telegram saya. Link nya saya taruh di deskripsi di bawah ya.
+[19:20] Dan kalau kalian suka dengan Kelas Trading di hari ini dan ada manfaatnya buat kalian, saya mohon partisipasi kalian
+[19:26] untuk klik tombol like, subscribe dan share ke teman-teman kalian agar mereka semua bisa sama-sama belajar di Kelas Trading kita hari ini.
+[19:33] Saya sangat mengapresiasi sekali support dari kalian semua hingga saat ini untuk mengembangkan channel ini agar dapat bermanfaat untuk masyarakat Indonesia.
+[19:41] Dan kalau kalian belum sempat nonton Kelas Trading Si Koko Saham hari ke-7, silakan curi ilmunya dan linknya atau videonya ada di sebelah sini.
+[19:49] Akhir kata terima kasih untuk kamu yang sudah menonton video ini dan semoga bermanfaat!
+[19:53] Nama saya Andy Senjaya
+[19:54] Be a Smart Trader!
+[19:55] Salam Cuan!
+[19:56] Ciao!

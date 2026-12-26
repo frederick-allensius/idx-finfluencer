@@ -1,0 +1,1444 @@
+# Rivan Kurniawan | Intrinsic Value for Multibagger Profit
+# https://www.youtube.com/watch?v=E0TJHzJeRhE
+# channel: TAMPANS CHANNEL | published: 2025-11-25T05:22:57Z | influencer: Rivan Kurniawan
+# transcript: auto (id), retrieved 2026-10-17
+
+[00:05] Sebelum mulai ke sesinya Pak Rifan, Pak
+[00:07] Rifan akan ee membawa materinya tentunya
+[00:11] kita ee sudah enggak sabar lagi. Tapi
+[00:13] sebelum ee Pak Rifan membawakan
+[00:16] materinya, izinkan kami untuk ee
+[00:19] membacakan
+[00:20] profile
+[00:22] tentang Pak Rivan. Pak Rifan Kurniawan
+[00:25] adalah seorang Indonesia value investor
+[00:28] yang memulai perjalanan investasi saham
+[00:31] sejak tahun 2008.
+[00:34] Sempat merintis karir profesional selama
+[00:36] lebih dari 10 tahun di beberapa
+[00:38] perusahaan nasional dan multinasional.
+[00:41] Pak Rivan memutuskan untuk menjadi full
+[00:44] time investor sekaligus sebagai praktisi
+[00:46] di pasar modal sejak tahun 2016. Pak
+[00:50] Rivan juga telah mendapatkan lisensi
+[00:52] penasihat investasi dari OJK.
+[00:55] Pak Rifan juga menjabat sebagai direktur
+[00:57] PT Indovesta Utama Mandiri yang
+[00:59] memberikan jasa edukasi secara
+[01:01] profesional kepada para investor melalui
+[01:04] berbagai workshop dan webinar. Hingga
+[01:06] saat ini Pak Rifan telah memberikan ee
+[01:10] pelatihan kepada ribuan eh orang di
+[01:12] Indonesia, masyarakat Indonesia. Lalu
+[01:14] Pak Rifan juga aktif menjadi pembicara
+[01:16] dalam berbagai event investasi dan
+[01:19] menjadi narasumber di berbagai media
+[01:21] seperti IDX Channel dan CNBC Indonesia.
+[01:25] Kalau Bapak Ibu lihat di YouTube, Pak
+[01:26] Rifan juga belakangan ini sering muncul.
+[01:28] Betul ya, Pak?
+[01:29] Menjadi pembicara dan bintang tamu di
+[01:31] berbagai acara.
+[01:32] Pak Rifan juga aktif menulis buku
+[01:34] investasi. Saat ini Pak Rifan telah
+[01:36] menulis dua buah buku yang berjudul
+[01:40] Multibagger dan Fundamental Versus
+[01:42] Tchnikal.
+[01:44] with which side are you in? Dan saat ini
+[01:46] juga Pak Rifan tergabung dalam komite
+[01:49] indeks bisnis 27 yang mengevaluasi
+[01:53] konstituen indeks bisnis 27 secara
+[01:56] periodik. Betul ya, Pak?
+[01:58] Betul. Betul. Masud
+[01:59] mantap. Sudah lengkap ya, Pak. Kalau ada
+[02:00] mau yang kurang boleh ditambahkan, Pak.
+[02:02] Sudah lengkap.
+[02:03] Sudah lengkap. Baik. Iya, terima kasih,
+[02:06] Pak. Baik Bapak, Ibu tanpa berlama-lama
+[02:08] ee kita mulai saja sesi dari Pak Rifan.
+[02:11] Oke, ee pertama-tama saya mengucapkan
+[02:13] terima kasih nih buat ee panen sekuritas
+[02:15] yang telah mengundang ya ee ke dalam
+[02:18] acara e investment bootcamp ya. Dan hari
+[02:21] ini saya akan ee membawakan topik yang
+[02:24] menarik yaitu intrinsic value for
+[02:28] multibagger profit gitu ya. Nah, jadi
+[02:30] mungkin kalau sahabat PANS di sini ee
+[02:34] mendengar gitu ya kata valuation. Nah,
+[02:36] mungkin boleh tahu enggak kira-kira ee
+[02:40] apa sih yang ee terlintas di benak
+[02:43] Sahabat Pans gitu kalau misalkan
+[02:45] mendengar kata eh intrinsic value
+[02:48] seperti itu. Jadi kalau kita dengar kata
+[02:51] valuasi ya. Oke mungkin saya coba baca
+[02:54] beberapa dari Mas Adrian bilang laporan
+[02:56] keuangan beserta rasio. Oke nanti kita
+[02:59] bahas ya. Ada lagi enggak nih? Coba kita
+[03:01] lihat apa nih yang ee terbesit di benak
+[03:05] teman-teman. Sahabat kalau mendengar
+[03:07] kata eh valuation ya
+[03:10] ee bentar valuasi ee ini dari Mas Albert
+[03:16] eh valuation sama dengan nilai saham,
+[03:18] nilai intrinsik berarti ya. Oke.
+[03:21] Kemudian ada lagi enggak nih? Coba kita
+[03:23] lihat nilai perusahaan nih kata Pak Arif
+[03:26] Zainul ya. Mencari harga wajar ee Mas
+[03:29] Adrian. Oke betul. Jadi ee thank you eh
+[03:34] teman-teman, sahabat semuanya ya. Wah
+[03:36] ini ada yang nyangkut di BRI. Nah ini
+[03:39] menarik nih ada dari Tekno Makassar. Nah
+[03:41] kadang nih ee mungkin teman-teman
+[03:43] investor sulit gitu membedakan ya antara
+[03:47] nyangkut dengan opportunity. Nah
+[03:49] nyangkut ini sebelum kita lanjut ya.
+[03:51] Jadi nyangkut itu kalau misalkan gini
+[03:53] nih sahabat. Nyangkut itu kalau ee harga
+[03:58] beli kita gitu ya. misalkan di 1.000.
+[04:01] Nah, terus misalkan teman-teman beli di
+[04:04] 1.000 kemudian harganya turun nih ke 900
+[04:06] atau 800 ya, tapi nilai intrinsiknya
+[04:10] katakanlah di 1.00. Nah, itu namanya
+[04:12] nyangkut ya. Tapi kalau misalkan Sahabat
+[04:15] PAN beli di ee 1.000 gitu ya. Eh sori
+[04:19] tadi saya saya ulang teman-teman Sahabat
+[04:21] Pans beli di 1.000 sekarang harganya 900
+[04:23] atau 800 tapi nilainya di 500 ya kan
+[04:27] nilai intrinsiknya. Nah, itu mungkin
+[04:29] Sahabat Pans ee nyangkut gitu kan karena
+[04:31] belinya aja sudah ketinggian. Nah, tapi
+[04:33] kalau misalkan nih Sahabat Pans beli di
+[04:35] 1.000 kemudian sekarang harga 900 tapi
+[04:38] nilai intrinsiknya itu di 2.000 itu
+[04:41] sebenarnya bukan nyangkut ya, tapi itu
+[04:45] adalah kesempatan. Nah, jadi sahabat F
+[04:47] nih perlu membedakan nih mana yang
+[04:49] nyangkut, mana yang kesempatan gitu.
+[04:52] Jangan yang nilai intrinsiknya jauh di
+[04:54] bawah ya ee terus average down itu
+[04:56] kemudian ya nyangkut nyangkutnya makin
+[04:58] lama makin gede. Tapi kalau nilai
+[05:00] intrinsiknya di atas ya dan kita beli di
+[05:03] harga bawah harga sahamnya turun itu
+[05:05] adalah kesempatan gitu. Nah, jadi balik
+[05:07] lagi ke dalam topik yang mau saya
+[05:09] bawakan yaitu valuation. Valuation itu
+[05:12] diambil dari kata bahasa Inggris ya
+[05:14] teman-teman. Jadi valuation itu kita
+[05:16] ambil dari kata value. Value itu artinya
+[05:18] nilai. itu artinya proses. Jadi artinya
+[05:21] valuation itu adalah proses menentukan
+[05:24] nilai ya. Nah, nilai apa nih yang mau
+[05:27] kita cari? Nilai ee wajar sebuah aset.
+[05:32] Nah, jadi kalau kita bicara aset itu kan
+[05:34] ada saham, ada properti, dan aset
+[05:36] lainnya. Cuman dalam webinar hari ini
+[05:39] kita akan fokus ke dalam ee yang namanya
+[05:43] aset saham seperti itu ya. Nah, jadi
+[05:45] valuation balik lagi adalah proses
+[05:47] menentukan nilai wajar sebuah aset dalam
+[05:50] konteks kali ini adalah saham. And why?
+[05:54] Why do you need to do it? Ya, kenapa sih
+[05:56] kita perlu untuk melakukan valuasi atau
+[05:59] menghitung nilai intrinsik saham? Ya,
+[06:01] jawabannya adalah supaya kita ee tidak
+[06:05] membeli sebuah aset terlalu mahal gitu
+[06:07] loh. Ya, saya ambil contoh deh biar
+[06:09] kebayang. Misalkan kan sekarang lagi ini
+[06:12] ya iPhone 17 gitu ya, iPhone 17 Pro
+[06:14] misalkan. Mungkin kalau kita taksir nih
+[06:17] harganya adalah ee R5 jutaan. Nah, kalau
+[06:21] misalkan nih tiba-tiba ada yang ee
+[06:23] nawarin ke Sahabat PS, mau enggak nih ya
+[06:26] iPhone 17 Pro harganya R0 juta ya pasti
+[06:30] kita akan berpikir wih mahal amat ya
+[06:33] kan. Karena kenapa? Kita sudah tahu nih
+[06:36] nilai atau harganya si ee apa? iPhone e
+[06:40] 17 Pro ini kurang lebih di 25 jutaan
+[06:42] gitu kan ya. Nah, sama saham pun juga
+[06:45] demikian sahabat. Jadi kita ketika kita
+[06:48] berinvestasi di sebuah saham ya setiap
+[06:51] saham itu punya namanya nilai intrinsik.
+[06:54] Nah, kalau kita enggak tahu berapa nilai
+[06:56] intrinsiknya, kita nih enggak tahu nih
+[06:58] nih saham kita beli secara
+[07:02] murah di bawah harga, di bawah nilai
+[07:04] intrinsiknya, Kak. Atau jangan-jangan
+[07:06] kita beli kemahalan. Nah, jadi
+[07:08] analoginya mirip kayak iPhone tadi ya.
+[07:10] Kalau kemahalan ibaratnya kayak kita
+[07:12] beli iPhone dengan iPhone 14 eh 17 Pro
+[07:15] dengan harga mungkin R juta atau R juta
+[07:17] seperti itu ya. Ee buat lebih memudahkan
+[07:20] Sahabat PAN, saya sudah siapin satu
+[07:22] studi kasus nih ya. Jadi misalkan nih di
+[07:24] sini saya ambil contoh ee misalkan
+[07:28] sahabat Mans dan 10 orang itu sepakat
+[07:31] nih membuat sebuah restoran ya restoran
+[07:34] seafood dengan modal dasar itu sebesar
+[07:37] Rp500 juta dan total lembar sahamnya
+[07:40] adalah 500 lembar. Nah, katakanlah
+[07:45] sahabat PANS dan teman-teman ini yang
+[07:47] totalnya adalah bersepakat nih untuk
+[07:50] menaruh masing-masing adalah Rp50 juta
+[07:54] ya. Berarti kan R00 juta dibagi dengan
+[07:56] 10 orang masing-masing chip in nih Rp50
+[07:58] juta. R juta, R juta ya. Nah, Rp50 juta
+[08:02] dibagi dengan 500 lembar. Artinya satu
+[08:05] lembarnya itu senilai Rp100.000 per
+[08:07] lembar ya. Nah, masing-masing karena
+[08:10] cipinnya adalah Rp50 juta, tiap orang
+[08:13] masing-masing memiliki ee 10% share.
+[08:16] Nah, sampai sini kebayang dulu ya. Kita
+[08:19] lanjut.
+[08:21] Nah, katakanlah nih di bulan pertama dan
+[08:23] bulan kedua, restoran seafood-nya nih
+[08:26] mendapatkan revenue atau omset sebesar
+[08:28] Rp50 juta per bulan dan laba bersihnya
+[08:32] katakanlah Rp10 juta per bulan. lumayan
+[08:36] ya baru buka sudah dapat R juta nih.
+[08:39] Nah, kemudian di bulan ketiga sampai 12
+[08:42] revenue-nya nih meningkat menjadi 60
+[08:43] juta per bulan dan laba bersihnya
+[08:47] meningkat juga menjadi Rp12 juta per
+[08:50] bulan. Lumayan nih naik sekitar 20%.
+[08:53] Artinya apa? Artinya adalah pada tahun
+[08:55] pertama ya ee restoran sifut ini sudah
+[08:59] menghasilkan revenue sebesar Rp700 juta
+[09:03] ya. tadi 2 bulan pertama revenue-nya Rp0
+[09:06] juta. Berarti Rp0 juta * 2 = 120 juta
+[09:10] kemudian 10 bulan berikutnya meningkat
+[09:12] menjadi Rp60 juta. Rp60 juta * 10 Rp600
+[09:16] juta ya berarti Rp100 juta + Rp800 juta
+[09:20] revenue-nya menjadi Rp700 juta.
+[09:23] Laba bersihnya juga sama nih 2 bulan
+[09:25] pertama R10 juta per bulan berarti Rp10
+[09:28] juta * 2 = Rp20 juta. Nah, kemudian laba
+[09:31] bersih di bulan ketiga sampai ke-12
+[09:34] berarti 10 bulan dikali dengan R2 juta =
+[09:37] Rp10 juta. Rp120 juta ini ditambah
+[09:41] dengan apa? Ditambah dengan Rp20 juta 2
+[09:43] bulan pertama digabungkan menjadi Rp140
+[09:47] juta.
+[09:48] Nah, Rp140 juta ini kita bagi dengan 500
+[09:52] ee lembar saham. Artinya satu lembar
+[09:55] sahamnya sudah naik nih ke 280.000.
+[10:00] Rp.000 per lembar saham. Ya, sampai sini
+[10:05] kita cerna dulu ya. Jadi, bulan pertama,
+[10:08] bulan kedua revenue Rp50 juta, laba R10
+[10:11] juta. Bulan ketiga sampai 12 revenue-nya
+[10:14] meningkat nih, revenue jadi Rp0 juta,
+[10:16] laba bersih menjadi R juta per bulan.
+[10:18] Jadi tahun pertama revenue-nya R00 juta,
+[10:21] laba bersihnya R10 juta. Berarti laba
+[10:24] per lembar sahamnya dibagi dengan 500
+[10:27] lembar adalah Rp280.000 R.000 per lembar
+[10:30] saham. Nah, terus lanjut lagi nih di
+[10:33] tahun kedua ternyata restoran seafood
+[10:36] ini makin laris ya, revenue-nya naik
+[10:40] lagi ya dari yang tadinya [berdehem] apa
+[10:44] Rp60 juta per bulan menjadi Rp100 juta
+[10:47] per bulan dan laba bersihnya naik juga
+[10:50] nih dari R juta per bulan menjadi R juta
+[10:54] per bulan. Artinya kalau kita setahunkan
+[10:57] revenue 1 tahun di tahun kedua menjadi
+[11:00] 100 juta per bulan dikali 12 bulan = 1,2
+[11:03] miliar dan laba bersihnya yaitu Rp2 juta
+[11:07] * 12 bulan = Rp240 juta
+[11:11] atau earnings per share-nya sebesar
+[11:13] Rp480.000
+[11:16] per lembar saham ya. Nah, sampai sini
+[11:19] bisa dipahami dulu ya. Eish per share
+[11:21] sudah naik nih Rp480.000
+[11:23] R.000 per lembar saham. Nah, terus
+[11:26] tiba-tiba datang nih ee seseorang gitu
+[11:30] ya ee investor. Dia nawar nih ke Sahabat
+[11:34] Fans. Wah, ini apa ee restorannya laku
+[11:39] ya? Enak nih makanannya ya. Invest
+[11:43] Racing nih datang nih mau akuisisi atau
+[11:45] mau beli ee saham di restoran siput
+[11:47] tadi. Nah, mereka hitung nih ya lihat
+[11:50] pembukuan. Oh, tadi kamu belinya ee
+[11:54] masuknya modal awalnya Rp50 juta, ya.
+[11:58] Nah, kemudian si investor ini ya,
+[12:02] oke saya sudah hitung kamu masuknya Rp50
+[12:05] juta. Gini deh, saya beli ya ee saham
+[12:08] kamu tiga kali lipat yaitu Rp150 juta
+[12:14] untuk 10% kepemilikan atau Rp300.000
+[12:18] per lembar saham. Tadi kan awalnya cuma
+[12:21] satu lembarnya Rp100.000 nih. Sekarang
+[12:22] ditawar tiga kali lipat dari modal ya ee
+[12:26] eh sori dua kali lipat dari modal. Nah,
+[12:28] dan eh tiga kali lipat dari modal tapi
+[12:29] sudah dua kali beger gitu kan. Nah,
+[12:31] pertanyaannya adalah apakah Sobat Pans
+[12:34] akan jual? Nah, mungkin boleh ee apa
+[12:38] namanya diedback teman-teman apakah
+[12:41] dengan ee 300.000 per share atau R50
+[12:45] juta Sahabat nih akan jual. Yuk boleh.
+[12:49] Bantu saya. Oke. Kata Bu Sheri jual yang
+[12:53] lain sahabat PS jual.
+[12:56] Oke. Nah, ini ada yang bilang tidak,
+[12:59] tapi ada juga yang bilang jual. Oke,
+[13:01] banyakan bilang jual. Nah, ini ada juga
+[13:03] nih yang bilang nih dari byte-bte ya
+[13:06] tidak jual ya karena dibawa IPS. Nah,
+[13:09] ini dari Pak Rusli ini no no no karena
+[13:12] earn per share-nya R00.000.
+[13:14] Nah, oke. Nah, ini menarik nih. Ada yang
+[13:17] jual, ada yang tidak jual. Mungkin yang
+[13:20] jual tadi mikirnya adalah kan lumayan
+[13:23] saya masuk Rp50 juta, tapi saham saya
+[13:25] dibeli Rp150 juta, ya. Nah, kalau
+[13:29] misalkan Sobat Prans jeli ya harusnya
+[13:32] tidak dijual. Kenapa? Karena dalam waktu
+[13:35] 1 tahun aja restorannya itu sudah bisa
+[13:38] menghasilkan earnings per share
+[13:41] Rp480.000
+[13:42] R.000 per lembar saham. Ya, berarti
+[13:46] kalau misalkan sahabat pas jual di
+[13:48] earnish per share ee ee apa sori ee
+[13:51] jualnya adalah di Rp300.000 per lembar
+[13:54] saham. Memang kalau dari modal awal udah
+[13:56] naik nih ya. Tapi kalau dibandingkan
+[13:59] dengan laba setahun, wah kita sayang nih
+[14:02] kita kehilangan opportunity karena apa?
+[14:04] Investor baru menawar di bawah earnings
+[14:07] per share setahun restoran ya. Nah,
+[14:10] kemudian
+[14:12] apa ee
+[14:15] ada lagi nih yang nawar gitu kan. Oke
+[14:17] deh kalau gitu saya tingkatin ya menjadi
+[14:21] 240 juta ya atau earnings per share-nya
+[14:24] Rp480.000 nih. Kan tadi kamu bilang ee
+[14:28] labanya udah Rp480.000 ya kan per lembar
+[14:31] saham. Kalau dibandingkan dengan nilai
+[14:33] awal ee kamu masuk itu udah 4,8 kali
+[14:36] begger tuh. Nah, kira-kira Sahabat Pans
+[14:39] akan jual enggak? Nah, coba
+[14:45] ayo. Kira-kira bakal jual enggak nih
+[14:47] kali yang kedua?
+[14:49] Oke, enggak jual tergantung siapa orang
+[14:52] yang beli apakah akan buat restoran ini
+[14:54] tambah besar. Oke. Nah, jual karena
+[14:58] sudah disebut tidak ada grow ya. Jual di
+[15:01] sekitar 4 sampai Rp4,8 juta per lembar.
+[15:05] Nah, lumayan kan daripada tadi dijual
+[15:08] kerendahan ya mungkin kita bisa
+[15:10] pertimbangan untuk jual. Nah, tapi yang
+[15:13] perlu Sahabat PAN ee ketahui adalah
+[15:17] memang labanya stagnan ya, tapi bukan
+[15:19] berarti ee tidak ada profit ya. IPS-nya
+[15:23] pun ee saat ini Rp480.000
+[15:26] per lembar saham. Tahun depan pun sama
+[15:29] ya ee tahun depannya lagi sama. Jadi
+[15:32] R80.000 RIB per lembar saham. Kalau kita
+[15:36] dengan 5 tahun ke depan ya, maka
+[15:39] sebenarnya kita bisa menghasilkan 2,4
+[15:42] juta
+[15:44] per lembar saham. Nah, jadi apakah
+[15:48] Sahabat PANS akan tetap menjual atau
+[15:50] justru tidak menjual? Nah, jadi maksud
+[15:52] saya gini, Sahabat PAN. Kalau misalkan
+[15:55] ya kita tadi dengan ee awalnya tadi
+[15:59] masuk dengan Rp100.000 per lembar saham.
+[16:02] Nah, kita lihat nih laba per lembar
+[16:05] saham di ee apa di tahun kedua itu sudah
+[16:09] R80.000
+[16:10] per lembar saham. Memang kalau misalkan
+[16:13] dia beli dengan Rp480.000 per lembar
+[16:16] saham ya sudah 4 kali beger ya 4,8 kali
+[16:19] begger. Tapi kita nih perlu untuk
+[16:22] melihat ya kalau kita menjual
+[16:24] kepemilikan saham ke investor asing,
+[16:26] kita sudah enggak dapat labanya lagi.
+[16:29] Nah, jadi seharusnya value daripada
+[16:32] restoran seafood ini ya Rp480.000
+[16:36] per lembar saham kita kali dengan 5
+[16:38] tahun ya Rp2,4 juta per lembar saham.
+[16:42] Nah, jadi kalau saya jadi sahabat PAN,
+[16:44] saya akan nego nih ke investor ini.
+[16:46] Tunggu dulu Pak ya. Memang R80.000 nih
+[16:50] udah ee 4 kali lipat, 4,8 lipat dari ee
+[16:54] modal saya. Tapi setiap tahunnya saya
+[16:57] bisa menikmati Rp480.000 per lembar
+[16:59] saham nih ya. Saya mau jual asalkan
+[17:03] PI-nya 5 kali ya. Berarti Rp480.000 di*
+[17:07] 2,4 eh sori dikali 5 = R2,4 juta per
+[17:11] lembar saham. Di angka Rp2,4 juta per
+[17:14] lembar saham baru saya jual. Nah, kurang
+[17:16] lebih sebenarnya itu adalah basic dari
+[17:19] valuasi, Teman-teman, ya. Jadi, kita
+[17:21] bisa menghitung sebenarnya berapa sih
+[17:24] nilai ee apa e nilai wajar dari sebuah
+[17:28] aset ya. Dalam hal ini restoran siput
+[17:30] ini ya sebenarnya adalah nilai
+[17:32] intrinsiknya itu bisa Rp2.400.000
+[17:35] per lembar saham seperti itu ya. Nah,
+[17:39] kalau dalam konteks saham ya yang kita
+[17:42] nilai adalah perusahaan. Nah,
+[17:44] pertanyaannya adalah bagaimana cara kita
+[17:47] mem-vue sebuah perusahaan? Nah, kita
+[17:50] bisa memvalue sebuah perusahaan dari
+[17:52] berbagai sudut pandang, Sahabat. Mulai
+[17:55] dari laba bersih, ekuitas, kemampuan
+[17:59] mengembalikan modal ya, kemudian free
+[18:01] cash flow ya, kemudian eh aset ya, dan
+[18:05] juga kemudian dividen. Nah, jadi kita
+[18:08] ini bisa
+[18:10] apa namanya? menilai nilai intrinsik
+[18:13] sebuah saham itu dari berbagai sudut
+[18:16] pandang seperti itu ya. Nah, pertanyaan
+[18:19] saya selanjutnya nih. Kadang kan mungkin
+[18:22] sahabat L pernah dengar istilah press to
+[18:24] earning ratio, press to book value,
+[18:26] press to cash flow ratio, EV prebidda,
+[18:28] gitu ya. Nah, pertanyaannya adalah
+[18:31] apakah rasio-raso yang di sebelah kiri
+[18:33] ini mencerminkan nilai intrinsik? Yuk,
+[18:36] boleh bantu saya lagi sahabat PANS ya.
+[18:39] Kira-kira apakah PE ratio, price to book
+[18:43] value, price to cash flow ratio, EP
+[18:45] perid itu adalah nilai intrinsik. Oke,
+[18:48] kita lihat dariahnya bilang tidak ya.
+[18:53] Mas Adrian bilang iya ya. Kemudian Mars
+[18:56] Aradi bilang iya. Wah, banyak yang
+[18:58] bilang iya nih ya.
+[19:02] Mas Samuel bilang bukan. Nah, mix lagi
+[19:04] nih jawabannya. seru nih. Nah, jadi
+[19:07] jawabannya adalah bukan teman-teman ya.
+[19:11] Kenapa? Nah, ini menarik kalau ya kita
+[19:17] recall lagi nih, kita back to basic dulu
+[19:19] ya. Apa sih price to earning ratio?
+[19:22] Press to earning ratio itu adalah harga
+[19:24] saham dibagi dengan earnings per share,
+[19:27] dibagi dengan laba bersih per lembar
+[19:29] saham. Ya, harga sahamnya adalah harga
+[19:32] saham saat ini. Earnings per share-nya
+[19:35] atau laba persi per nomor sahamnya
+[19:37] adalah laba saat ini juga. Ya, demikian
+[19:40] pula dengan price to book value. Harga
+[19:42] sahamnya saat ini dibagi dengan book
+[19:44] value per share untuk kinerja saat ini
+[19:47] juga. Nah, jadi sahabat PE ratio, price
+[19:51] to book value, price to cash flow ratio,
+[19:53] EV perdida ini adalah
+[19:57] eh kita membandingkan harga saham dengan
+[19:59] kinerja yang sekarang. Sementara kalau
+[20:03] misalkan sahabat pas ingat tadi slide
+[20:05] saya sebelumnya yang kita mau menghitung
+[20:07] nilai intrinsik dari restoran sifut tadi
+[20:11] kita bukan hanya bicara mengenai nilai
+[20:14] intrinsik atau mengenai laba restoran
+[20:17] sifot tadi tahun ini, tapi kita
+[20:20] memproyeksikan ya restoran seafood ini
+[20:24] akan bertumbuh di tahun-tahun yang akan
+[20:26] datang. Nah, jadi balik lagi ke
+[20:29] pertanyaan apakah PE ratio, PBV pras
+[20:32] ratio, dan EV pribit adalah value?
+[20:35] Jawabannya adalah bukan ya. PE ratio,
+[20:39] press to book value, press to cash for
+[20:41] ratio, EV previdda ini hanya rasio ya
+[20:46] yang mengukur harga saham saat ini
+[20:48] dengan apa ee laba atau ekuitas per
+[20:52] lembar saham saat ini ya. Jadi fokusnya
+[20:55] adalah ke kondisi saat ini. Sementara
+[20:58] nilai intrinsik itu bukan hanya melihat
+[21:02] atau menghitung kondisi saat ini, tapi
+[21:05] juga memperhitungkan kondisi di masa
+[21:07] yang akan datang. Nah, jadi fokusnya
+[21:10] adalah future. Itu perbedaan pertama.
+[21:14] Perbedaan kedua adalah press to earning
+[21:17] ratio, press to book value, press to
+[21:19] cash for ratio, if bind ini tidak
+[21:21] memperhitungkan growth ya atau
+[21:23] pertumbuhan.
+[21:25] intrinsic value ya itu memperhitungkan
+[21:28] pertumbuhan.
+[21:30] Nah, jadi dari dua perbedaan ini
+[21:33] harusnya sudah jelas bahwa PE ratio,
+[21:36] press to book value, eh press to casual
+[21:38] ratio EV perbeda itu bukan nilai
+[21:41] intrinsik ya. Mudah-mudahan sahabat PAN
+[21:44] bisa menangkap ya. Jadi, PE ratio PBV,
+[21:47] VCF, RVID enggak guna dong. Kifan tetap
+[21:49] berguna tapi hanya sebagai ee screening
+[21:55] awal ya. Hanya sebagai screening awal
+[21:58] ya. Sementara nilai intrinsik ya itu
+[22:01] kita menghitung ee apa? Nilai wajar di
+[22:05] masa yang akan datang. Nah, nanti di
+[22:07] next slide-nya saya ada contoh kasus
+[22:09] yang ee supaya sahabat PANS nih lebih ee
+[22:13] kebayang gitu ya.
+[22:15] Nah, kalau kita bicara mengenai nilai
+[22:17] intrinsik ya mungkin sahabat P di sini
+[22:20] ada yang sudah pernah dengar, ada yang
+[22:21] belum. Nah, sebenarnya apa sih nilai
+[22:24] intrinsik? Nah, sesuai dengan namanya
+[22:27] nilai intrinsik. Intrinsik itu berarti
+[22:29] sebenarnya nilai yang tidak terlihat.
+[22:32] Jadi artinya mungkin kalau Sahabat Pans
+[22:34] di sini ee pakai ee apa ee pakai ee
+[22:40] lihat dari ee apa ee ini sekuritas gitu
+[22:44] ya, mungkin tidak ada. Yang ada tadi
+[22:46] cuman PE ratio, p to cash flow dan lain
+[22:48] sebagainya. Kenapa? Namanya juga nilai
+[22:51] intrinsik nih, kita harus ada
+[22:52] perhitungannya lagi ya. Nanti saya akan
+[22:55] coba jelaskan ee beberapa ee perhitungan
+[22:58] untuk menghitung nilai intrinsik ya.
+[23:00] Tapi di sini saya pengin jelaskan bahwa
+[23:02] nilai intrinsik itu berbeda dengan harga
+[23:05] saham. Nah, jadi kalau misalkan harga
+[23:07] saham di sini mungkin
+[23:10] kalau kalau ee apa harga saham mungkin
+[23:13] sahabat PANS nih tahu gitu bahwa harga
+[23:16] saham hari ini misalkan BRI berapa nih
+[23:18] hari ini ya BCA berapa, kemudian ee Bank
+[23:21] Mandiri berapa, Bank BNI berapa. Mungkin
+[23:23] sahabat PAN tiap hari tahu nih ya
+[23:25] pergerakan harga saham ya. Tapi kalau
+[23:28] nilai intrinsik enggak ada gitu. Nah,
+[23:30] kita perlu menghitung dulu nih ya
+[23:32] sebenarnya berapa sih nilai intrinsik
+[23:34] dari saham-saham ini ya. Tujuannya apa?
+[23:36] Supaya kalau misalkan harga sahamnya
+[23:38] turun ya kita nih enggak panik. Nah,
+[23:41] orang yang panik itu biasanya kalau
+[23:43] harga sahamnya turun tapi dia enggak
+[23:45] tahu sebenarnya berapa sih nilai
+[23:47] intrinsik dari perusahaan ini. Nah,
+[23:48] kalau Sahabat Pans tahu berapa nilai
+[23:50] intrinsiknya ya Sahabat Pans pasti tidak
+[23:53] akan panik ya, melainkan happy gitu ya.
+[23:56] Ibaratnya kayak tadi iPhone 17 Pro ya,
+[24:00] ternyata tiba-tiba harganya didiskon
+[24:03] jadi R juta ya. Wah, mestinya kan R5
+[24:07] juta tapi didiskon jadi R15 juta ya.
+[24:11] Artinya apa? Apakah teman-teman akan
+[24:12] panik? Harusnya tidak karena kan artinya
+[24:14] wah ini kesempatan nih ya buat saya bisa
+[24:18] beli iPhone 15 Pro eh iPhone 17 Pro
+[24:21] dengan harga diskon. Nah, sama saham
+[24:23] juga demikian. Kalau misalkan harga
+[24:25] sahamnya turun, kalau kita tahu berapa
+[24:28] nilai intrinsiknya, ya kita enggak akan
+[24:30] panik, melainkan kita akan happy. Yes.
+[24:33] Ya, [mendengus] akhirnya saya bisa dapat
+[24:35] kesempatan untuk beli di harga murah.
+[24:39] Nah, jadi ini permainan mindset gitu ya.
+[24:42] So, balik lagi ke sini. Pertanyaannya
+[24:44] adalah ee sebenarnya kalau dalam kaidah
+[24:47] eh fundamental atau valent fing
+[24:49] sebenarnya kapan sih kita itu membeli
+[24:52] saham? Nah, jadi kita akan membeli saham
+[24:56] kalau harga sahamnya berada di bawah
+[24:58] nilai intrinsiknya, Sahabat P. Contoh
+[25:01] misalkan ee apa kita sudah hitung nih
+[25:04] nilai intrinsiknya 1.000 gitu ya. Nah,
+[25:06] ternyata harga saham saat ini adalah
+[25:08] misalkan R700.000 eh Rp700.
+[25:11] Artinya apa? Ada margin of safety 30%
+[25:15] ya. Buat ee supaya gampang dipahami.
+[25:19] Bayangin margin of safety itu kayak
+[25:20] diskon ya. Misalkan di sini ada yang
+[25:24] hobi koleksi sepatu sneakers gitu ya.
+[25:27] Misalkan katakanlah harganya Rp1 juta eh
+[25:30] tiba
+[25:31] diskon jadi R00.000. Nah, artinya apa?
+[25:35] Artinya adalah
+[25:37] status sneakers tadi ya diskon 30%. Nah,
+[25:40] saham juga sama. Kalau nilai
+[25:43] intrinsiknya di 1000 ternyata harga
+[25:45] sahamnya saat ini 700 artinya kita
+[25:47] mendapatkan diskon 30%.
+[25:50] ya. Nah, bahasa sederhana seperti itu.
+[25:52] Jadi, kita akan beli kalau harga
+[25:55] sahamnya pas kita hitung ya berada di
+[25:58] bawah nilai intrinsiknya. Nah,
+[26:00] pertanyaannya adalah kapan kita akan
+[26:02] jual? Nah, beda dengan mungkin
+[26:04] teman-teman di sini yang trading. Kalau
+[26:06] teman-teman yang trading mungkin
+[26:07] acuannya adalah support atau resistance
+[26:09] gitu ya. Nah, kalau di dalam kaidah
+[26:11] fundamental itu berbeda ya. Di dalam
+[26:14] kaidah fundamental, kita akan menjual
+[26:17] saham tersebut ketika harga sahamnya
+[26:19] mencapai nilai intrinsiknya atau
+[26:21] intrinsic value-nya. Nah, jadi
+[26:25] sebenarnya dari sini sahabat sudah ee
+[26:27] harusnya bisa menangkap nih setiap kali
+[26:30] kita beli saham ya kita hitung dulu
+[26:32] berapa nilai intrinsiknya dan nilai
+[26:35] intrinsiknya tadi itu adalah acuan untuk
+[26:38] TP-nya,
+[26:40] acuan untuk taking profitnya ya. Nah,
+[26:43] jadi kita pun kalau di di di fundamental
+[26:46] itu kita juga sudah tahu kita kalau beli
+[26:48] saham maksimal tuh harga sekian jualnya
+[26:51] di harga sekian ya di sesuai dengan
+[26:54] nilai intrinsiknya tadi. Nah, bedanya di
+[26:56] situ sahabat pan gitu. Nah, hal terakhir
+[26:58] yang saya mau jelaskan di dalam slide
+[27:00] ini adalah nilai intrinsik itu apakah
+[27:02] flat? Tidak. Ya, kalau teman-teman lihat
+[27:05] di sini nilai intrinsik itu bisa
+[27:07] bergerak naik dan juga turun kalau
+[27:10] kinerja perusahaan terus meningkat. Jadi
+[27:13] artinya labanya terus meningkat ya atau
+[27:15] ekuitasnya terus meningkat, nilai
+[27:17] intrinsiknya juga bisa meningkat. Kalau
+[27:19] misalkan tahun ini saya nilai atau saya
+[27:22] hitung
+[27:23] nilai intrinsik perusahaan adalah di
+[27:25] Rp1.000
+[27:26] per lembar saham belum tentu tahun depan
+[27:28] 1.000 juga bisa jadi karena labanya naik
+[27:32] tahun depan ya nilai intrinsiknya jadi
+[27:34] 1.200 tahun depannya lagi jadi 1400 dan
+[27:38] seterusnya ya. Jadi memang nilai ini
+[27:41] harus kita evaluasi setiap 3 bulan
+[27:43] sekali saat laporan keuangan rilis
+[27:46] seperti itu ya. Nah,
+[27:50] tadi jadi margin of safety itu adalah
+[27:52] seperti jaring pengaman ya atau diskon
+[27:55] bahasa gampangnya ya. Cara menghitungnya
+[27:57] nilai intrinsik dikurangi dengan harga
+[27:59] saham ya dibagi dengan nilai intrinsik
+[28:01] lagi dikali 100%. Jadi kalau misalkan
+[28:03] tadi tuh nilai intrinsiknya 1.000, harga
+[28:06] sama 700 berarti 1.000 di- 700 ya dibagi
+[28:10] lagi dengan 1000 di* 100% itulah nilai
+[28:13] intrinsiknya yaitu 30%. Nah, yang
+[28:16] disarankan itu berapa? Yang disarankan
+[28:19] adalah setidaknya margin of safety 30%
+[28:22] nih, Sahabat Bans ya. Boleh dicatat tuh.
+[28:25] Nah, kalau misalkan ee berarti kita tahu
+[28:29] nih kalau saya hitung nilai intrinsiknya
+[28:31] 1000 ya, Orifan sudah bilang nih eh
+[28:35] margin of safety minimal 30%. Artinya
+[28:38] kita sudah tahu kalau nilai intrinsiknya
+[28:40] 1.000, harga maksimal yang saya boleh
+[28:42] masuk itu adalah Rp700. Jadi kalau
+[28:45] misalkan kita dapat harga di bawah R,
+[28:48] kita justru happy. Wah, ini diskonnya
+[28:51] lebih gede nih. Seperti itu ya. Cuman
+[28:53] hati-hati, gunakan margin of safety yang
+[28:56] lebih besar untuk emiten dengan risiko
+[28:58] yang lebih tinggi. Contoh, misalkan
+[29:01] kalau ee emiten yang mau kita beli nih
+[29:04] emiten yang punya ee hutang yang besar
+[29:07] itu kan pasti risikonya lebih tinggi ya.
+[29:10] Atau emiten cyclical. Nah, emiten
+[29:12] cyclical ini biasanya pergerakan harga
+[29:15] sahamnya cukup volatile ya. Nah, kita
+[29:17] pakai mergin of safety 50% kalau saya
+[29:21] gitu. Jadi kalau dalam ee apa ee emiten
+[29:23] yang mungkin labanya eh sori hutangnya
+[29:26] enggak terlalu besar mungkin kita bisa
+[29:27] pakai 30%. Tapi kalau misalkan yang
+[29:30] hutangnya besar kita pakai 50% ya. Jadi
+[29:33] supaya kita nih lebih aman seperti itu
+[29:36] ya. Nah sekarang masuk ke dagingnya nih
+[29:40] teman-teman. Kalau kita bicara mengenai
+[29:42] ee menghitung nilai intrinsik ya apa aja
+[29:45] sih pendekatannya? Ternyata ada banyak.
+[29:49] Nah, jadi yang dimaksud dengan metode
+[29:51] untuk menghitung nilai intrinsik bukan
+[29:54] price to earning ratio, bukan price to
+[29:56] book value, bukan price to cash flow
+[29:59] ratio, bukan perbit, tapi yang
+[30:02] teman-teman bisa lihat di layar berikut
+[30:05] ini ya, ada metode namanya EPS
+[30:07] discounted model. Ini cocok untuk
+[30:10] perusahaan yang laba bersihnya konsisten
+[30:12] meningkat ya.
+[30:15] Ada lagi nih ee perusahaan yang mungkin
+[30:18] labanya enggak konsisten tapi naik turun
+[30:21] ya. Mungkin kalau dibikin chart itu
+[30:23] kayak apa namanya? Kayak naik turun gitu
+[30:26] ya. Jadi misalkan nih ee tahun 2022
+[30:28] labanya 100 miliar, tahun 2023 turun
+[30:31] jadi 50 miliar ya. Tahun 2024 naik lagi
+[30:34] jadi 150 miliar ya. Tahun 2025 turun
+[30:38] lagi jadi 70 miliar. Jadi naik turun ya.
+[30:41] Nah, kalau teman-teman sahabat menjumpai
+[30:45] ee perusahaan seperti itu, kita bisa
+[30:46] gunakan equity growth namanya. Nah,
+[30:49] kemudian ada lagi nih perusahaan yang
+[30:51] tipical fast grower. Jadi, yang return
+[30:53] on equity-nya bisa 20%, 30% atau lebih.
+[30:57] Itu nanti kita bisa pakai metode namanya
+[30:59] ROE PVV ya. Nah, ada lagi nih perusahaan
+[31:03] yang eh kita bisa lihat dari sisi cash
+[31:06] flow-nya ya. eh kita bisa pakai metode
+[31:09] namanya discounted cash flow ya. Masih
+[31:11] ingat ya tadi yang slide saya
+[31:13] sebelumnya. Kalau kita mau menghitung
+[31:14] dari sisi laba, kita gunakan metode
+[31:16] namanya EPS discount model. Kalau kita
+[31:18] mau lihat dari sisi ekuitas, kita pakai
+[31:21] equity growth model. Kalau kita mau apa
+[31:23] melihat dari sisi cash flow-nya, kita
+[31:25] pakai discounted cash flow. Kalau kita
+[31:27] mau lihat eh apa nilai intrinsik
+[31:30] perusahaan dari sisi kepemilikan
+[31:31] tangible asetnya, kita bisa gunakan
+[31:33] namanya aset base approach. Kalau kita
+[31:36] mau menghitung nilai in dari sisi
+[31:39] dividen yang dibagikan, kita bisa pakai
+[31:41] dividen disunted model dan lain
+[31:43] sebagainya ya. Jadi sebenarnya ada
+[31:45] banyak cara nih, Teman-teman. Nah, di
+[31:47] dalam ee sesi hari ini mungkin karena
+[31:50] keterbatasan waktu mungkin nanti kita
+[31:52] hanya akan bahas beberapa saja ya. Jadi
+[31:54] enggak bisa semuanya mungkin tiga
+[31:55] seperti itu ya.
+[31:58] [berdehem] Oke. Nah, ini beberapa
+[31:59] catatan ya ee untuk Sahabat Fan ketika
+[32:03] mau menghitung nilai intrinsik.
+[32:05] Yang pertama adalah karena [berdehem]
+[32:07] sifatnya yang subjektif, lebih baik
+[32:09] menghitung nilai intrinsik dengan
+[32:10] beberapa metode untuk meminimalisir
+[32:13] subjektivitas. Nah, jadi artinya kalau
+[32:15] misalkan nih nanti kita akan bahas ee
+[32:18] beberapa metode, kita hitung
+[32:19] tiga-tiganya supaya nih ee apa tidak
+[32:23] tidak subjektif perhitungan kita ya.
+[32:26] Kadang kalau misalkan kita cuman pakai
+[32:27] satu eh ternyata subjektif nih nilainya.
+[32:30] Artinya dia nilainya beda sendiri. Nah,
+[32:34] kita hitung tiga supaya kita tahu mana
+[32:37] metode yang paling mendekati nih, ya.
+[32:40] Kemudian yang kedua, perhatikan
+[32:41] karakteristik perusahaan untuk
+[32:42] menentukan metode mana yang cocok
+[32:44] digunakan. Kayak tadi yang di slide
+[32:46] sebelumnya, kalau labanya konsisten
+[32:48] kayak anak tangga, kita bisa pakai EPS
+[32:50] disconted model. Tapi kalau labanya naik
+[32:52] turun enggak cocok ya. Cocoknya pakai
+[32:55] apa? Equity growth model, ya. Yang
+[32:58] ketiga, gunakan margin of safety yang
+[33:00] tinggi untuk emiten yang lebih berisiko.
+[33:02] Kayak tadi saya sampaikan, kita
+[33:04] normalnya pakai mouse 30% udah cukup.
+[33:07] Tapi kalau buat perusahaan dengan nilai
+[33:08] ee perusahaan dengan ee apa ee hutang
+[33:12] yang tinggi ya, kita bisa pakai eh
+[33:15] margin of safety 50%.
+[33:18] Nah, tadi ketika ada satu metode valuasi
+[33:21] yang menghasilkan nilai outlayer, maka
+[33:23] hasil tersebut bisa diabaikan.
+[33:26] Dan kelima, gunakan asumsi yang
+[33:28] konservatif ketimbang terlalu optimis,
+[33:33] ya. Dan keenam, ya, tidak semua ee
+[33:37] emiten ya bisa kita ee hitung nilai
+[33:41] intrinsiknya, ya. Jadi apa [berdehem]
+[33:44] namanya ee atau errornya akan tinggi.
+[33:48] Nah, dalam kondisi apa aja nih kita bisa
+[33:52] menghitung nilai ee kita tidak bisa
+[33:54] menghitung nilai intrinsik ya. Satu
+[33:56] perusahaan yang tidak menghasilkan free
+[33:59] cash flow ya itu susah tuh kita hitung
+[34:01] nilai intrinsiknya ya. Kedua, perusahaan
+[34:05] yang rugi secara terus-menerus. Ya, kita
+[34:07] enggak bisa hitung nilai intrinsiknya
+[34:09] atau errornya akan tinggi, apalagi
+[34:12] sampai ekuitasnya negatif ya. Dan tentu
+[34:16] saja kalau misalkan ada manipulasi dalam
+[34:18] laporan keuangan. Nah, jadi
+[34:19] catatan-catatan ini yang perlu sahabat P
+[34:22] tahu sebelum menghitung nilai inensik
+[34:23] ya. Nah, sebelum kita masuk ke dalam
+[34:25] dagingnya ya perhitungannya saya pengin
+[34:28] ajak hitung-hitungan sederhana dulu nih
+[34:30] buat sahabat. Jadi katakanlah ada dua
+[34:33] perusahaan nih ya, perusahaan A ya,
+[34:37] press to book value-nya 1,5 kali ya.
+[34:40] Sementara perusahaan B press to book
+[34:43] value-nya 0,8 kali ya. Jadi emiten A
+[34:47] tubuk value-nya 1,5 kali, emiten B press
+[34:50] to book value-nya 0,8 kali. Nah, menurut
+[34:52] sahabat PAN kira-kira mana yang lebih
+[34:56] murah ya? Apakah perusahaan A atau
+[35:01] perusahaan B? Coba
+[35:04] yo kita lihat ya.
+[35:09] Oke [berdehem]
+[35:10] kita lihat dari Syukanahnya emiten A.
+[35:14] Mas Adrian emiten A. Marvin emiten A.
+[35:17] Masa sih? Kan eh press to book value-nya
+[35:21] mahal loh. Maksudnya lebih mahal 1,5 ya.
+[35:24] Sementara emiten B 0,8 bukannya harusnya
+[35:27] emiten B? Ayo. Oh, ada juga nih yang
+[35:30] jawab B. Mas Syamser dan Mas Ricky ya.
+[35:33] Ini jawab B gitu ya. Oh, ada yang tapi
+[35:36] banyakan A. Nah, kenapa? Ayo, sekarang
+[35:39] saya tanya nih. Kenapa kok jawabnya pada
+[35:43] emiten A? Ya. Nah, dari apa? Bait-bait
+[35:48] nih. ROE 20% 5 tahun balik modal. Tapi
+[35:51] kalau emiten B RO-nya 5% 20 tahun baru
+[35:55] balik modal gitu ya. Nah, jadi kita
+[35:59] tidak bisa hanya melihat face to book
+[36:01] value-nya aja nih eh sahabat F, tapi
+[36:03] juga kita perlu bandingkan dengan return
+[36:06] on equity ya. Jadi kalau misalkan emiten
+[36:11] price to book value-nya 1,5 kali tapi
+[36:14] return on equity-nya 20% itu ternyata
+[36:17] lebih murah loh ya karena dia bisa balik
+[36:20] modal 5 tahun. Tapi kalau emitenb
+[36:23] meskipun price to book value-nya 0,8
+[36:26] kali tapi dengan return on equity 5% ya
+[36:31] balik modalnya 20 kali. Nah, supaya
+[36:33] lebih jelas ya, oh inih harga SAMnya
+[36:36] sama-sama di 100 book value serta jumlah
+[36:39] sama dua emiten ini mana yang lebih
+[36:40] potensial tadi jawabannya adalah emiten
+[36:43] A meskipun price to book value 1,5 kali
+[36:46] lebih tinggi ya tapi return on
+[36:48] equity-nya 20%. Nah, supaya lebih
+[36:50] kebayang saya tampilkan
+[36:52] perhitungan seperti ini sahabat ya. Jadi
+[36:57] kalau emiten ee jadi gini sahabat
+[37:00] boleh dicatat nih. Kalau perusahaan ini
+[37:03] return on equity-nya 10% ya dia layak
+[37:07] dihargai di press to book value satu
+[37:10] kali. Saya ulangi, return on equity 10%
+[37:13] press to book value satu kali ya. Return
+[37:16] on equity 15% dia layak dihargai di 1,5
+[37:19] kali book value-nya. return on
+[37:22] equity-nya 20% dia live dihargai di dua
+[37:25] kali book value-nya seperti itu ya ingat
+[37:29] ya RW 10% PBV 1, RW 15% PBV 1,5 RW 20%
+[37:36] PBV 2 kali. Nah, jadi PBV itself ya
+[37:40] tidak mencerminkan apapun ya selama kita
+[37:43] belum bandingkan dengan return on
+[37:44] equity-nya. Nah, jadi kalau Sahabat Pans
+[37:48] lihat di dalam tabel Excel sederhana ini
+[37:51] ya, di sini saya tuliskan
+[37:54] dengan ya return on equity 20% maka PBV
+[37:58] wajarnya adalah dua kali. Nah, book
+[38:01] value per share-nya tadi sama-sama 100
+[38:04] artinya 100 di* 2 = R200
+[38:09] per lembar saham nilai-nya
+[38:12] ya. Sementara harga sahamnya sekarang
+[38:14] 100. Artinya justru emiten A meskipun
+[38:18] press to book value-nya eh tadi adalah
+[38:20] 1,5 kali tapi memberikan marginal 50%.
+[38:25] Nah, sementara emitenb ya dia value per
+[38:29] share-nya 100 ya dengan kalau RO-nya di
+[38:33] bawah 10% ya mau 8% 5% gitu ya maka PBV
+[38:38] wajar itu satu kali ini RW 5% ya anyway
+[38:42] ya RW 5% itu PB wajar tetap satu kali
+[38:45] jadi mau RW 5% 6% 7% 8% pokoknya selama
+[38:49] ee di bawah 10% itu kita anggap dia
+[38:52] layak dihar di PWV satu kali Nah, satu
+[38:55] kali apa? 1 kali book value. 1 * 100 =
+[38:59] 100. Nah, jadi meskipun emiten A tadi
+[39:03] nilai apa eh PBV-nya di atas satu, tapi
+[39:07] justru memberikan margin of safety yang
+[39:10] lebih besar ketimbang emiten B yang PBV
+[39:12] cuma 0,8 tapi RO-nya di bawah 10%. Nah,
+[39:16] jadi sampai sini P harusnya sudah mulai
+[39:18] melek nih. Oh, jadi PBV itu enggak
+[39:22] berarti apapun kalau tidak dibandingkan
+[39:26] let's say dengan return on equity.
+[39:28] Seperti itu ya sahabat ya. Nah, sekarang
+[39:31] kita masuk ke yang lebih ngejelimetnya
+[39:33] nih. Kita mau ya sor ternyata dengan PBV
+[39:38] lebih tinggi emiten A menawarkan potensi
+[39:40] capital yang lebih besar. Nah, sekarang
+[39:43] sudah siap untuk kita masuk ke
+[39:46] hitung-hitungan yang mungkin sedikit
+[39:48] lebih kompleks ya. Langsung kita mulai.
+[39:52] Jadi, ya di sini saya akan coba share
+[39:54] beberapa metode nih. Yang pertama itu
+[39:57] ada namanya IPS disconted model. Nah,
+[39:59] step by step-nya saya jelasin dulu ya.
+[40:02] Pertama kita hitung dulu book value per
+[40:04] share ya. Kedua, hitung earnings per
+[40:07] share-nya. Ketiga, hitung Cagr net
+[40:10] profit. Keempat, estimasi future value
+[40:13] earnings per share tadi berdasarkan CAGR
+[40:16] yang sudah kita hitung di nomor 3. Nanti
+[40:18] saya share di slide berikutnya. Yang
+[40:20] kelima adalah kita present value earning
+[40:23] per share tadi dengan diskon rate ya.
+[40:25] Dan yang keenam jumlahkan total
+[40:28] discounted EPS dengan book value pers.
+[40:31] Kalau Sahabat Pans bingung langsung aja
+[40:33] kita pakai contoh kasus biar lebih
+[40:35] kebayang. Misalkan di sini saya mau
+[40:37] menghitung nilai intrinsik dari salah
+[40:40] satu bank yaitu Bank BNI ya. Nah, Bank
+[40:45] BNI ya untuk kita menghitung nilai
+[40:48] intrinsik dengan menggunakan EPSed model
+[40:50] kita kita butuh empat input nih sahabat
+[40:53] PS. Yang pertama adalah
+[40:56] net profit yang menjadi tahun basis ya.
+[40:59] Di sini saya pakai tahun basisnya
+[41:01] misalkan 2017 ya. Di tahun 2017, BNI ee
+[41:07] mencatatkan laba persis Rp13,6 triliun.
+[41:11] Kemudian input kedua, kita butuh data
+[41:14] net profit tahun ini, tahun yang terbaru
+[41:17] yang disetahunkan
+[41:19] ya. Di tahun 2025 ini kalau kita eh
+[41:23] analyze ya laba BNI estimasinya adalah
+[41:27] di Rp20,19 triliun.
+[41:30] Input ketiga yang kita butuhkan adalah
+[41:32] equity ya atau ekuitas. Ekuitas BNI saat
+[41:35] ini sekitar Rp160,3 triliun. Dan input
+[41:39] keempat yang kita butuhkan adalah jumlah
+[41:40] saham beredar. Nah, sekarang kita
+[41:43] sama-sama ya mau coba menghitung berapa
+[41:46] sih nilai intrinsik dari ee BBNI ya.
+[41:51] Nah, jadi yang pertama kita hitung dulu
+[41:53] nih book value per share BNI ya, yaitu
+[41:58] 160,37
+[42:01] triliun which is adalah ekuitas BNI saat
+[42:05] ini dibagi dengan 37,3
+[42:09] miliar. Ini bukan rupiah tapi lembar
+[42:11] saham. Jadi saya ulangi 160,37
+[42:15] triliun
+[42:16] dibagi dengan 37,3 miliar lembar saham.
+[42:21] ya. Nah, dengan menggunakan kalkulator
+[42:24] atau perhitungan sederhana, kita bisa
+[42:25] dapatkan book value per share daripada
+[42:28] BNI adalah R.343
+[42:33] per lembar saham. Seperti itu ya.
+[42:38] Kemudian langkah kedua tadi kita hitung
+[42:41] earnings per share. Nah, earning per
+[42:43] share adalah laba bersih yang
+[42:45] disetahunkan dibagi dengan jumlah saham
+[42:48] beredar. Nah, laba bersih yang
+[42:50] disetahunkan adalah Rp20,19 triliun
+[42:53] perembar saham dibagi dengan jumlah
+[42:55] saham beredarnya 37,3 miliar lembar ya.
+[42:59] Maka earnings per share-nya adalah Rp547
+[43:02] per lembar saham. Nah, setelah kita
+[43:05] dapatkan eh perhitungan book value per
+[43:08] share dan admin per share per lembar
+[43:11] sahamnya, langkah ketiga adalah kita mau
+[43:14] hitung CAGR net profit-nya ya. CAGR net
+[43:19] profit daripada Bank BNI adalah 5%. Nah,
+[43:24] 5% ini dapat dari mana, Pak Rifan? Nanti
+[43:26] saya akan jelaskan di slide berikutnya
+[43:29] ya. Ini kita ee tangkap dulu aja yaitu
+[43:33] CAGR net profit-nya dari 2017 sampai
+[43:35] 2025 ya. Ini 2025 adalah 5%. Nanti saya
+[43:39] jelaskan ya. Nah, di sini saya tulis nih
+[43:43] sahabat Fans Maxcap CAGR itu adalah 15%.
+[43:47] Jadi nanti kalau misalkan nih di contoh
+[43:49] kasus lain ee sahabat Fans hitung oh
+[43:52] CGR-nya 20% atau 5 ee 25% jangan pakai
+[43:56] angka itu ya pakai tetap angka maksimal
+[44:00] 15% ya. Jadi Cager ini kayak eh
+[44:03] compounded annual growth rate. Jadi
+[44:06] rata-rata pertumbuhan lah ibaratnya ya
+[44:09] rata-rata ee apa ee pertumbuhan laba
+[44:13] bersih dari BNI itu adalah 5%. nanti ee
+[44:17] apa saya share perhitungannya di slide
+[44:19] berikutnya gitu ya.
+[44:21] Nah, step satu sudah, step du sudah,
+[44:24] step 3 sudah. Nah, step berikutnya
+[44:26] adalah kita mau future value-an nih ya,
+[44:30] IPS yang sekarang Rp547
+[44:33] per lembar saham kita asumsikan dia akan
+[44:36] bertumbuh 5% setiap tahunnya. Jadi cara
+[44:41] ngitungnya gimana, Pak Rifan?
+[44:44] Rp547
+[44:46] per lembar saham ya kita kali dengan
+[44:49] 1,05.
+[44:50] 1,05 ini dapat dari mana? 100% ditambah
+[44:54] dengan CAGR tadi 5% ya. 100 + 5 = 105%.
+[45:01] 105%
+[45:02] didesimalkan menjadi 1,05
+[45:07] ya. Nah, 547 kita kalikan dengan 10 1,05
+[45:13] = R574 per lembar saham. Rp574 per
+[45:17] lembar saham kita asumsikan akan
+[45:19] bertumbuh 5% lagi ke depannya menjadi
+[45:22] Rp603 per lembar saham. Rp603 per lembar
+[45:26] saham kita kalikan lagi dengan 105. Jadi
+[45:28] kita anggap kita asumsikan dia akan
+[45:30] tumbuh lagi 5% menjadi 633 dan
+[45:34] seterusnya sampai tahun kelima ya.
+[45:38] earnings per share dari Bank BNI menjadi
+[45:40] 698
+[45:43] ya. Nah, jadi dari 547 earnings per
+[45:46] share tahun ini tahun depan jadi 574,
+[45:49] tahun depannya lagi jadi 603, tahun
+[45:51] depannya lagi jadi 633 tahun depannya
+[45:54] lagi jadi 665, tahun depannya lagi jadi
+[45:56] 698. Sama kayak restoran seafood yang
+[45:59] saya sebutkan di awal ya. Tahun ini laba
+[46:02] bersihnya misalkan tadi ee berapa?
+[46:06] Tahun pertama laba bersihnya itu adalah
+[46:09] ee Rp10 juta ya atau Rp280.000
+[46:14] ee per share. Nah, bisa jadi tahun kedua
+[46:17] akan meningkat, tahun ketiga akan
+[46:18] meningkat sampai 5 tahun. Nah, di sini
+[46:21] kita asumsikan kita hitung 5 tahun ke
+[46:23] depan. Nah, kemudian langkah berikutnya
+[46:27] tinggal kita tambahkan aja nih 574 + 603
+[46:31] + 633 + 665 + 698 = 3172.
+[46:36] Nah, apakah cukup sampai di sini? Belum,
+[46:39] Sahabat PS, karena kita perlu diskonan,
+[46:43] kita perlu present value-kan ya dengan
+[46:45] apa? Dengan tingkat inflasi nih, Sahabat
+[46:48] PS kalau saya. Nah, tingkat inflasi
+[46:50] Indonesia selama 10 tahun terakhir itu
+[46:52] kan 5% ya. Nah, maka 5% ini kalau saya
+[46:57] saya tambahkan 2% tambahan nih. Jadi, 5%
+[47:02] inflasi
+[47:04] rata-rata ya. Kalau rata-rata 10 tahun
+[47:06] itu inflasi kita rata-rata 5 tahun ya.
+[47:09] Saya tambahkan dengan 2% ya. 2%-nya dari
+[47:12] mana? Itu supaya hitungan saya lebih
+[47:13] konservatif ya. Jadi itu hitungan yang
+[47:16] saya modif sendiri ya. Jadi saya mau
+[47:19] pakai tingkat inflasi rata-rata bukan 5%
+[47:21] tapi 7%. Nah, jadi kita akan present
+[47:25] value-an dengan cara 3.172
+[47:29] ini adalah total feature IPS 5 tahun ke
+[47:32] depan tadi dibagi dengan 1,07. 1,07 ini
+[47:36] dapat dari mana? 3.172
+[47:39] di apa? Ee sori 1,07 ini dapat dari
+[47:42] mana? 100% ditambah dengan 7% berarti
+[47:45] jadi 107%.
+[47:47] 107% didesimalkan jadi 1,07
+[47:52] ya. Nah, jadi 3.172
+[47:54] kita bagi dengan 107 = 2965. 2965 ini
+[47:59] kita bagi lagi dengan 1,07 dapat 2. 771.
+[48:04] 2771 kita bagi lagi dengan 1,07 jadi
+[48:08] 2589 dan seterusnya sampai 5 kali juga.
+[48:11] Karena di sebelah kiri ini tadi kita
+[48:13] future valekan 5 tahun ya, maka di
+[48:16] sebelah kanan kita juga person valu 5
+[48:18] tahun. Nah, artinya apa sahabat pan?
+[48:22] Artinya adalah total future IPS 5 tahun
+[48:25] yang sebesar 3.172.
+[48:28] Ya, nilai sekarang nilainya tahun ini
+[48:34] itu adalah 2.262
+[48:36] ya. Nah, inilah yang disebut dengan time
+[48:40] value of money.
+[48:43] Oke, ya kita lihat dulu angkanya tadi.
+[48:45] Pertama 547 ini ya, IPS sekarang kita
+[48:49] asumsikan akan tumbuh 5%. per tahun.
+[48:52] Jadi 574, 603, 633, 665, 698. Ya, lima
+[48:58] angka ini kita totalkan jadi 3172.
+[49:02] 3172 kita ee apa diskonkan dengan
+[49:05] tingkat inflasi rata-rata 7% ya, dibagi
+[49:07] 1,07 jadi 2965, 2771,
+[49:12] 2589, 2420 dan 2262 ya. Nah, langkah
+[49:17] terakhirnya adalah tinggal kita
+[49:19] tambahkan ya.
+[49:22] 4343 which is adalah book value per
+[49:25] share-nya ditambah dengan 2262 ya total
+[49:30] discounted IPS eh total IPS 5 tahun yang
+[49:33] didiskonkan atau yang dipresent value ya
+[49:36] 2262 tinggal kita tambah 4343 + 2262 ya
+[49:42] sama 6605.
+[49:46] Nah, harga sahamnya saat ini berapa,
+[49:49] Sahabat Pan? Harga sahamnya saat ini
+[49:51] adalah Rp4.05
+[49:53] per lembar saham. Ini saya pas apa
+[49:56] namanya? Pas saya ee bikin presentasi
+[49:58] ini dan coba kita cek penutupan hari ini
+[50:01] adalah wah naik 3% ya 4370
+[50:06] gitu. Nah, jadi artinya apa? Artinya
+[50:09] adalah kalau misalkan harga S BNI ini
+[50:11] katakanlah misalkan ada koreksi gitu ya,
+[50:13] let's say misalkan balik ke kayak
+[50:16] kemarin tuh tanggal 14 eh 15 Oktober di
+[50:20] 3.770
+[50:22] ya harusnya kita jangan panik ya tapi
+[50:25] kita justru happy. Kenapa? Oh saya sudah
+[50:30] ee saya bisa dapat kesempatan nih beli
+[50:32] saham Bank BNI yang kalau kita hitung
+[50:35] secara nilai intrinsiknya di 6.600-an
+[50:37] 00-an, tapi saya bisa dapat di harga
+[50:39] 3.700-an.
+[50:41] Mirip kayak iPhone 17 Pro tadi yang
+[50:43] harusnya Rp25 juta, tapi saya bisa beli
+[50:45] dengan harga Rp15 juta. Nah, pola pikir
+[50:48] ini yang perlu Sahabat Fans ee tanamkan
+[50:51] ya. Jadi bisa kalau misalkan nih ada
+[50:54] yang bilang, "Aduh, tadi kayak di awal
+[50:55] tuh aduh Kifan saya nyangkut di BRI."
+[50:57] Mungkin ada juga yang aduh saya nyangkut
+[50:59] di Bni ya. Nah, dengan melihat ee apa
+[51:04] perhitungan ini harusnya sahabat PS
+[51:07] ganti kalimatnya bukan nyangkut tapi
+[51:10] saya dikasih kesempatan ya saya dikasih
+[51:14] kesempatan buat beli BNI untuk di harga
+[51:18] yang lebih murah ya. Nah, nyangkut itu
+[51:22] nyangkut itu apa? Kalau misalkan
+[51:24] ternyata pas kita hitung ternyata nilai
+[51:26] intrinsiknya Bank BNI katakanlah
+[51:29] Rp2.000.
+[51:31] Nah, berarti pas kita beli di harga
+[51:34] 4.000-an pun ya atau di 4.300
+[51:38] ya dan harga SAM turun berarti kita
+[51:41] nyangkut. Nah, itu definisi nyangkut
+[51:43] sahabat PANS ya. Jadi kalau BNI ya
+[51:46] berarti bukan nyangkut tapi kita lagi
+[51:49] dikasih kesempatan seperti itu. Tapi
+[51:51] disclaimer on ya. ya. Jadi tetap harus
+[51:53] di ee hitung dengan ee apa dianalisa
+[51:57] lebih jauh ya kinerjanya seperti apa dan
+[52:00] lain sebagainya gitu ya. Tapi di slide
+[52:02] ini menggambarkan bahwa kalau misalkan
+[52:05] nilai intrinsik BNI di 6.000 ya dan
+[52:07] sekarang saya ee harga sahamnya di 4.000
+[52:10] atau 4.300-an berarti masih terdiskon
+[52:12] nih ya. Jadi kalau misalkan kita beli
+[52:15] kita tahu nih ya kita akan jual di harga
+[52:17] berapa kira-kira? Oh di 6.600-an
+[52:21] 00an seperti itu ya. Nah, tadi saya
+[52:24] katakan 6.600 ini apakah flat? Belum
+[52:27] tentu. Bisa jadi tahun depan kita hitung
+[52:30] nilai intrinsiknya udah bukan 6.600 lagi
+[52:33] ya, tapi di 7.000-an ya. Anyway, dulu
+[52:37] saya pernah tahun 2020 ya ee ke 2022
+[52:42] saya pernah dapat multibagger juga dari
+[52:43] Bank BNI ya. Waktu itu saya beli di
+[52:46] harga R5.000 sebelum stok split. Berarti
+[52:49] waktu itu harganya adalah 2.500 ya dan
+[52:52] nilai intrinsiknya adalah saat itu
+[52:54] 10.000 sebelum stok split ya. Berarti
+[52:57] sekarang harganya ee nilai intrinsiknya
+[52:59] 5.000 saat itu waktu kinerja 20002
+[53:04] ya. Waktu 2022 nilai intrinsiknya 5.000
+[53:07] ternyata 2025 nilai intrinsiknya sudah
+[53:10] 6.600.
+[53:11] Kelihatan kan tiap tahun nilai
+[53:12] intrinsiknya akan bertambah. Tahun depan
+[53:14] bisa jadi bukan 6.600, bisa jadi sudah
+[53:17] 7.000. tahun depannya lagi mungkin bisa
+[53:18] jadi udah 7. Ee 500 misalkan. Nah, jadi
+[53:22] nilai intrinsik itu terus ee apa bisa
+[53:25] terus bertumbuh selama kinerja
+[53:27] perusahaannya meningkat, Sahabat PS gitu
+[53:29] ya.
+[53:31] Nah, ini tadi saya ee ada h apa ada ee
+[53:35] hutang penjelasan mengenai cara
+[53:36] menghitung CAGR ya. Jadi CAGR itu adalah
+[53:40] ending value dibagi beginning value
+[53:43] dipangkat satu perjumlah tahun ya. Jadi,
+[53:46] ending value itu maksudnya adalah laba
+[53:48] bersih yang jadi tahun terakhir, tahun
+[53:51] terupdate ya, 20,19 triliun dibagi
+[53:54] dengan beginning value. Beginning value
+[53:56] itu adalah laba bersih yang menjadi
+[53:58] tahun basis. Tadi kita pakai 2017 13,6
+[54:01] triliun ya. Jadi 20,19 triliun dibagi
+[54:04] 13,62 triliun ya itu kita bagi dulu kita
+[54:07] akan apa? Terus kemudian kita pangkat
+[54:10] 1/8.
+[54:12] 8 ini dari mana Kifan? 8 ini adalah 2025
+[54:17] dikurangi 2017 ya berarti 8 tahun ya
+[54:21] jadi 8 ini maksudnya adalah 8 tahun ya
+[54:23] dipangkat 1/8 hasilnya dikurangi 1. Nah
+[54:26] nanti teman-teman hitung pakai
+[54:28] kalkulator ya maka kita akan dapatkan
+[54:30] perhitungannya adalah 1,05.
+[54:33] Nah, 1,05 ini kemudian dikurangi 1 jadi
+[54:36] 0,5 ya atau kalau kita apa namanya ee
+[54:40] persentasekan yaitu adalah 5% seperti
+[54:44] itu. Eh, sori ini apa namanya 0,05%
+[54:48] ya. Seperti itu cara menghitung CAG.
+[54:51] Nah, itu tadi cara pertama. Cara kedua
+[54:54] ya kita mau hitung dengan equity growth
+[54:57] model. Nah, ini cocok untuk perusahaan
+[54:58] yang laba bersihnya naik dan turun nih
+[55:01] ya. Kurang lebih sama hitung book value
+[55:03] per share kemudian hitung return on
+[55:05] equity kemudian estimasi future
+[55:08] value-nya 5 tahun berdasarkan ro-nya ya.
+[55:12] Supaya lebih kebayang kita langsung
+[55:14] pakai contoh kasus sahabat ya. Misalkan
+[55:17] di sini saya mau menghitung nilai
+[55:18] intrinsik dari eh NCKL gitu ya.
+[55:23] [berdehem] Nah
+[55:26] apa nih yang kita butuhkan? Sama seperti
+[55:28] tadi, kita butuh net profit tahun ini
+[55:31] yang disetahunkan, kemudian kita butuh
+[55:33] ekuitas dan kita butuh informasi jumlah
+[55:35] saham beredar. Ya, tiga input ini yang
+[55:38] kita butuhkan. Nah, cara menghitungnya
+[55:40] seperti apa? Hampir sama seperti tadi.
+[55:43] Yang pertama kita hitung dulu book value
+[55:44] per share, yaitu 32,7 triliun ekuitas
+[55:48] tahun ini dibagi dengan 63,1 miliar
+[55:51] lembar saham sama Rp518 per lembar
+[55:54] saham. Ya. Kemudian yang membedakan
+[55:57] adalah di langkah keduanya nih, kalau di
+[55:58] EPS discounted model tadi, langkah
+[56:00] keduanya adalah kita hitung EPS earnings
+[56:02] per share. Nah, di equity growth model
+[56:05] ini yang kita hitung adalah return on
+[56:06] equity ya. Nah, return on equity itu kan
+[56:09] laba dibagi dengan ekuitas. Labanya
+[56:11] adalah 8,2 triliun dibagi ekuitas 32,7
+[56:16] triliun * 100% = return on equity 25%.
+[56:20] Nah, jadi kita mau hitung nih nilai
+[56:22] intrinsiknya berdasarkan eh book value
+[56:25] yang sekarang Rp518
+[56:27] per lembar saham ya dan asumsi akan
+[56:29] tumbuh 25% ke depan itu jadi berapa ya
+[56:33] 518 kita kali dengan 1,25 1,25 dapat
+[56:37] dari mana 100% + 25% = 125% ya atau
+[56:42] didesimalkan jadi 1,25 = 648
+[56:47] ya. Nah, 648 kita kalikan lagi dengan
+[56:50] 1,25 dapat 811. Kita kalikan lagi dengan
+[56:54] 1,25 dapat 1014 dan seterusnya ya di
+[56:58] tahun kelima kita dapat 1587.
+[57:01] Nah, bedanya equity growth model ini
+[57:04] tidak perlu untuk di eh present value
+[57:08] lagi sahabat PAN ya. Kalau yang di IPS
+[57:12] content model yang pertama itu kita
+[57:13] perlu eh present value plan. Nah, kalau
+[57:15] di equity grade model ini tidak perlu
+[57:17] untuk dipersentalekan lagi. Nah, jadi
+[57:20] kita bisa apa namanya? Menghitung bahwa
+[57:24] nilai intrinsik dari NCKL adalah di
+[57:27] Rp1.587
+[57:29] per lembar saham. Nah, harga saham per e
+[57:32] saat PPT ini dibuat itu di sekitar 1260
+[57:37] dan kita coba lihat
+[57:39] per penutupan hari ini adalah turun 2,7%
+[57:42] yaitu 1245.
+[57:45] ya. Nah, jadi sama seperti tadi nih ya,
+[57:48] kita bisa hitung ternyata nilai
+[57:50] intrinsiknya saat ini 1587 dan harga
+[57:54] sahamnya saat ini 1245 berarti slightly
+[57:57] under value ya. Udah cukup under mungkin
+[58:01] ee masih di bawah 30%. Nah, kalau saya
+[58:04] sahabat pas misalkan nih saya mau masuk
+[58:06] ke dalam NCKL gitu ya. Nah, saya akan
+[58:09] hitung nih kira-kira di harga berapa
+[58:12] saya bisa masuk. Nah, sederhananya saya
+[58:16] kasih trik sederhana adalah
+[58:19] 1587
+[58:21] nilai intrinsiknya ya. Kita kan mau
+[58:23] masuk dengan margin of safety minimal
+[58:25] 30% ya. Kita kali dengan 0,7
+[58:30] berarti 11110. Jadi artinya kalau
+[58:35] misalkan harga sahamnya masih di bawah
+[58:37] 1110 saya akan masuk. Tapi kalau
+[58:40] misalkan harga sahamnya sudah di atas
+[58:41] itu mungkin saya belum akan masuk ya.
+[58:44] Kenapa? Margin of safety-nya enggak
+[58:45] cukup ya cuman ee di bawah 30%.
+[58:49] Nah, jadi kapan nih? Oh, ternyata
+[58:51] kemarin di bulan ee di bulan Juli masih
+[58:54] tuh dapat harga 670-an,
+[58:57] 700-an ya. Nah, begitu di 900-an
+[59:00] sebenarnya masih oke. Nah, begitu masuk
+[59:03] di tanggal berapa nih? Ee di tanggal
+[59:09] nah ini nih. Di tanggal 16 September
+[59:12] sudah mencapai 1110. Berarti itu
+[59:14] harusnya kita sudah mulai stop untuk
+[59:16] beli gitu ya. Supaya apa? Supaya kita
+[59:18] bisa aman nih masuk ke sebuah saham
+[59:21] seperti itu ya. Nah, ini adalah
+[59:23] perhitungan menghitung dengan
+[59:25] menggunakan equity growth model. Nah,
+[59:27] yang terakhir kita mau menghitung dengan
+[59:30] menggunakan RO PBV model. Nah, caranya
+[59:33] mirip dengan yang kedua. Pertama, hitung
+[59:35] book value per share. Kedua, hitung
+[59:37] return equity. Ketiga, hitung PBV wajar
+[59:40] berdasarkan ROE-nya. Nah, supaya lebih
+[59:42] jelas kita pakai contoh kasus lagi ya.
+[59:46] Ini sama seperti yang tadi saya katakan,
+[59:48] kita butuh tiga input ya. Net profit
+[59:50] tahun ini, ekuitas tahun ini, dan jumlah
+[59:53] saham beredar. Ini contoh kasusnya
+[59:55] sekarang saya pakai HRTA atau harta
+[59:58] dinata abadi ya, perusahaan yang bergas
+[60:01] di bidang penjualan ee emas gitu ya
+[60:03] secara downstream. Nah, kita coba hitung
+[60:06] nih berapa nilai intrinsikinya HRTA. Ini
+[60:08] kan harga SAMnya naik banget ya. Ini
+[60:10] kadang ada yang wah harga sekarang masih
+[60:12] bisa beli enggak ya? Nah, kita coba
+[60:13] hitung sama-sama.
+[60:15] Book value per share 2,59 triliun
+[60:19] ekuitasnya dibagi jumlah saham berita
+[60:21] dari 4,6 miliar lembar saham sama Rp563
+[60:24] per lembar saham. Return on equity-nya
+[60:27] tadi laba bersihnya R97 miliar ya. Laba
+[60:31] yang disetunkan dibagi dengan ekuitas
+[60:33] 2,59 triliun di* 100% = 27%.
+[60:38] Ya, tadi saya katakan kalau perusahaan
+[60:41] dengan return on equity 27% artinya dia
+[60:44] layak dihargai di PPV 2,7 kali ya. Nah,
+[60:50] artinya apa? Nah, ini tadi nih RO 10%
+[60:52] PBV wajar satu kali, R PV wajar 2 kali,
+[60:55] 30% 3 kali dan seterusnya. Artinya kalau
+[60:58] ROE-nya 27% dia layak dihargai di 2,7 *
+[61:02] PBV. Nah, 2,7 dikali dengan eh book
+[61:07] value per share 563
+[61:09] ya. Nah, ini 2,7 * dengan 563
+[61:14] maka kita akan dapatkan sekitar Rp1.514
+[61:17] per lembar saham. Nah, harga sahamnya
+[61:20] HRTA per presentasi ini dibuat adalah
+[61:23] 1355
+[61:24] dan kalau kita ee update dengan
+[61:27] penutupan ee sore ini 1250
+[61:31] ya. Jadi artinya ee harga sahamnya saat
+[61:36] ini ya ee sebenarnya masih sedikit em
+[61:41] apa namanya? Sedikit
+[61:43] under tapi udah enggak cukup gitu. Jadi
+[61:46] terlalu tipis margin of safety-nya ya.
+[61:49] Agak berisiko kalau misalkan kita mau
+[61:51] masuk di harga sekarang karena paling
+[61:53] margin of safety cuman e nyampai 10
+[61:55] sekitar 10% doang. Terlalu berisiko
+[61:58] kalau kita mau masuk di harga sekarang
+[62:00] gitu. Jadi, makanya saya sebut overvue.
+[62:03] Nah, emang wajarnya kalau gitu gimana
+[62:05] for refund kalau misalkan saya mau masuk
+[62:07] di ee HRTA ini itu di harga berapa ya?
+[62:10] Sama kayak tadi ya, kalau misalkan
+[62:14] kita hitung sama-sama
+[62:16] kalau kita mau aman masuk ke RTA itu
+[62:18] adalah 5 ee 1514 di* 0,7 ya sama 1059.
+[62:26] di harga 10.59 okelah kita masih dapat
+[62:28] margin of safety 30%. Tapi kalau
+[62:30] misalkan saya mau lebih aman lagi nih
+[62:32] for refund ya. Saya ee enggak nyaman nih
+[62:35] sama herta kalau cuman margin of safety
+[62:37] 30%. Saya mau diskon 50% boleh 1514 di*
+[62:42] 0,5
+[62:43] ya 75
+[62:46] artinya ee waktu di bulan Agustus itu
+[62:49] masih dapat tuh harga di bawah 700-an
+[62:52] ya. Begitu mulai harganya naik ke di
+[62:54] atas 750 tuh mulai di bulan September.
+[62:58] Nah, itu sudah mulai di atas 750 itu
+[63:00] sudah kita stop pembelian gitu. Nah,
+[63:03] jadi buat teman-teman yang mungkin sudah
+[63:05] pegang dari harga bawah, bingung nih ee
+[63:07] jual di berapa ya harga sekarang
+[63:09] sebenarnya sudah mulai mencapai nilai
+[63:11] intrinsiknya gitu. Jadi teman-teman bisa
+[63:13] pertimbangan untuk mulai taking profit
+[63:15] seperti itu, Sahabat TS ya. Jadi itu
+[63:18] adalah beberapa cara untuk menghitung
+[63:19] nilai intrinsik sebuah saham. Nah, untuk
+[63:22] tahu apakah nilai intrinsik ini akurat
+[63:24] atau tidak, saya mungkin akan ee izin 5
+[63:26] menit ya share eh apa success story saya
+[63:30] dalam ee apa mendapatkan multibagger
+[63:33] dengan menggunakan eh nilai perhitungan
+[63:36] nilai intrinsik ini sahabat P ya. Jadi
+[63:38] mungkin kalau Sahabat Pans pernah baca
+[63:40] buku saya tadi sudah disebutkan ee saya
+[63:44] apa menuliskan buku Multibagger di situ
+[63:46] saya tuliskan ee apa namanya eh
+[63:50] proses thinking-nya thought prosesnya eh
+[63:53] untuk mendapatkan saham Mibager. Nah, di
+[63:56] mana beberapa saham yang saya dapatkan
+[63:58] beberapa waktu belakangan ini ada AGI,
+[64:01] Samator ya, aneka gas Industry, ada
+[64:04] Auto, ada Adaro, ada BBNI dan ada MMLP
+[64:08] ya. Dan di luar ini sebenarnya ada juga
+[64:09] SMA, Arch dan ee apa namanya? Ee dan
+[64:14] lain-lainnya. Nah, saya mulai dengan
+[64:17] misalkan Arci dulu yang saya dapat
+[64:19] profit eh 400% di tahun ini ya. Jadi
+[64:23] saya mulai masuk ARC itu di 290-an,
+[64:26] Teman-teman. Di bawah harga 300 lah, ya.
+[64:28] Sekarang mungkin harga saham Arci udah
+[64:30] di ee sempat di 1400 ya, belakangan
+[64:34] turun jadi 1185. Tapi modal saya rendah
+[64:37] ya di 300. Nah, sekarang gimana sih cara
+[64:40] menghitungnya ya?
+[64:42] Ini ya jadi apa namanya [berdehem]
+[64:44] average buy saya di 290-an ya, average
+[64:47] taking profitnya itu di eh 1000-an gitu
+[64:49] ya.
+[64:51] Nah, jadi ya waktu itu saya beli di
+[64:53] tahun 2024 nih ketika harganya masih 250
+[64:56] sampai 300 dan nilai intrinsiknya itu
+[64:58] pas saya hitung dengan ee kinerja saat
+[65:01] itu ya adalah di ee 500 eh sori di ee
+[65:07] 500 sampai ini kalau pakai metode tahun
+[65:09] lalu ya di 500-an. Tapi kalau pakai
+[65:11] metode tahun ini ya atau kinerja tahun
+[65:13] ini itu di 700 sampai 1.000 teman-teman
+[65:15] ya. Nah, makanya kita bisa yakin ketika
+[65:18] kita ee masuk di Arci di harga 300-an ya
+[65:21] berarti harga sahamnya sebenarnya
+[65:23] relatif ee murah seperti itu ya. Dan
+[65:26] demikian pula kalau misalkan saya ketika
+[65:28] saya dapat tahun ini dapat begger juga
+[65:30] di SMA ya ee saya ambil itu di harga
+[65:33] 140-an ya dan saya tak profit di 300
+[65:36] sampai 400-an ya berarti lumayan lah ya
+[65:38] sekitar 150%.
+[65:40] Nah, sama tadi saya hitung juga dengan
+[65:43] metode book value tadi ya. yang tadi
+[65:46] caranya sama ya, eh book value per
+[65:48] share-nya itu kita hitung di Rp101 per
+[65:51] lembar saham ya dan kemudian kita
+[65:54] estimasi dia akan bertumbuh sesuai
+[65:56] dengan return and equity-nya. Ternyata
+[65:58] nilai intrinsiknya itu pas kita hitung
+[66:00] adalah di 300-an.
+[66:02] Yaah berarti kalau kita beli di 140-an
+[66:04] nilai intrinsiknya di 300 sampai 400 ya
+[66:07] artinya apa? kita beli dengan diskon 50%
+[66:10] saat itu ya, potensial profitnya adalah
+[66:13] 107%.
+[66:16] Nah, dengan demikian ya, jadi intinya
+[66:18] yang mau saya sampaikan dengan kita
+[66:20] menghitung nilai intrinsik kita itu jadi
+[66:22] punya bayangan ya eh kita mau beli base
+[66:26] buy-nya di harga berapa tadi? margin of
+[66:28] safety 30% atau dalam kasusnya emiten
+[66:31] dengan hutang yang besar atau emiten
+[66:33] cyclical kita minta diskon 50% dan
+[66:36] dengan nilai intrinsik ini ya kita pun
+[66:38] juga jadi tahu di mana kita harus
+[66:41] menjual ya pada harga berapa kita harus
+[66:44] jual oh ternyata di 300400-an nah
+[66:46] berarti saat ini ya kita sudah bisa
+[66:49] mulai menjual kepemilikan di SCMA jadi
+[66:52] kita taking profitnya kita juga terukur
+[66:54] seperti itu ya oke ee Ee mungkin itu aja
+[66:58] ya. Terima kasih.
+[66:59] I terima kasih ee Pak Rifan. Materinya
+[67:02] super lengkap. Kita diajarin ya Bapak
+[67:04] Ibu untuk bisa eh ngitung nih intrinsic
+[67:07] value dari setiap emiten gitu. Nah tadi
+[67:10] sudah dicontohkan tiga ya, tiga model eh
+[67:13] cara ngitung intrinsic value. Yang
+[67:14] pertama itu EPS discounted model dengan
+[67:18] contohnya itu BNI. Yang kedua itu equity
+[67:20] growth model contohnya NCKL. Dan yang
+[67:23] ketiga itu ROE PBV model eh dengan
+[67:27] contoh emitennya itu harta gitu, Pak.
+[67:30] Kalau yang ARC sama SCMA itu tadi ada ee
+[67:34] pakai model yang mana, Pak?
+[67:36] Kalau Arch itu tadi saya pakai yang
+[67:41] bentar,
+[67:43] kalau Arch itu pakai book value
+[67:44] kebetulan karena kan dia masuk ke dalam
+[67:46] emiten yang eh ciklikal ya. Eh, gold itu
+[67:49] kan juga sebenarnya komoditas kan cik
+[67:51] klikal dia naik turun juga kan. Nah, itu
+[67:53] pakai book apa book value. Kalau
+[67:55] misalkan yang SCMA sebenarnya pakai dua
+[67:57] sih. Eps discounted model bisa sama book
+[68:00] value. Eh, book value atau equity gr
+[68:02] model juga bisa.
+[68:05] Oh, gitu. Siap.
+[68:06] Oke, kita tutup e sesi intrinsic value
+[68:08] for multipit. Terima kasih, Pak Rifan
+[68:11] dari Indonesia Value Investor. Bapak Ibu
+[68:13] eh terima kasih.

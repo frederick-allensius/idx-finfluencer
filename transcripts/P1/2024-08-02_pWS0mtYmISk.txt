@@ -1,0 +1,923 @@
+# Emtrademology: Musim Laporan Keuangan, Pilih Saham Apa?
+# https://www.youtube.com/watch?v=pWS0mtYmISk
+# channel: Ellen May | published: 2024-08-02T10:30:09Z | influencer: Ellen May
+# transcript: auto (id), retrieved 2026-11-13
+
+[00:00] sama kita di
+[00:01] mtretmologi Biasanya kita adain setiap
+[00:04] hari Jumat sore Nah ketemu lagi di
+[00:07] kesempatan kali ini bareng dengan saya
+[00:09] coach Hanin di awal Agustus
+[00:13] 2024 Halo teman-teman yang ada di
+[00:15] YouTube Dan juga teman-teman mungkin
+[00:17] yang ada di Instagram juga Halo
+[00:22] teman-teman Gimana nih kabarnya buat
+[00:24] teman-teman yang udah join sore hari ini
+[00:27] dan aku juga pengin tahu juga nih buat
+[00:30] teman-teman yang join sore hari ini
+[00:33] teman-teman dari mana aja nih kalau dari
+[00:36] teman-teman followers-nya yang ada di
+[00:38] mtrade di Instagramnya ataupun
+[00:40] teman-teman yang ada di YouTube Nah
+[00:43] kalau nanti misalkan teman-teman pengin
+[00:45] tahu terkait dengan sharing saham yang
+[00:48] lagi Saya bahas itu chart teknikalnya
+[00:52] ada di YouTube jadi teman-teman boleh
+[00:54] join dua ya Join dari Instagram dan juga
+[00:58] join lewat YouTube streaming kita
+[01:00] Oke Hai
+[01:03] Kak Oke buat teman-teman kenalin dulu
+[01:06] sore hari ini di 2 Agustus 2024
+[01:09] mmologinya bareng dengan sayaachin
+[01:11] mungkin teman-teman di Instagram ataupun
+[01:14] di YouTube ada yang belum kenal nah
+[01:15] Biasanya kan ada pepatah Tak Kenal Maka
+[01:17] Tak Sayang nah sehingga kita kenalan
+[01:19] dulu halo selamat sore Kak haranto hai
+[01:23] Kak hai Kak ber Oke sore semuanya wahar
+[01:28] biasa banget nih S hari ini teman-teman
+[01:31] boleh dong diinfo Wah ada yang dari
+[01:33] Jember dari pasbar pasbar tuh daerah
+[01:35] Pasar Baru bukan ya soalnya disingkat
+[01:38] jadi saya gak tahu pasb tu di mana ada
+[01:41] dari Palangkaraya dari Malang coach Oke
+[01:45] sore Kak
+[01:46] Rahma Hai Kak Cin halo sore semuanya oke
+[01:52] teman-teman udah pada pulang atau belum
+[01:54] nih atau masih kerja ada dari Simalungun
+[01:58] Sumatera Utara wah mantap dari Bintaro
+[02:01] dari Kak Puji Wah luar biasa oke oh
+[02:05] salah pasbar itu Pasaman Barat Sumatera
+[02:08] Barat oke oke oke oke Hai Kak Dedi luar
+[02:11] biasa banget ya dari Tangerang hadir
+[02:13] coach Wah mantap luar biasa banget di
+[02:16] kesempatan sore hari ini teman-teman
+[02:18] kita bakal ngebahas beberapa hal yang
+[02:21] bisa dibilang cukup menarik karena kalau
+[02:24] kita perhatiin kemarin itu ihsg itu dia
+[02:27] gerakannya atau
+[02:31] gerakan dari ihsg di sini naik turunnya
+[02:33] itu juga dipengaruhi oleh musim rilis
+[02:36] laporan keuangan Nah ada beberapa saham
+[02:40] yang memang secara rilis laporan
+[02:42] keuangan itu dia hasil keuangannya itu
+[02:45] naiknya cukup tinggi cukup signifikan
+[02:49] ada juga yang kinerja keuangannya biasa
+[02:52] aja atau bahkan turun tapi malah
+[02:54] direaksi dengan harga sahamnya yang naik
+[02:57] Ah sahamnya kira-kira gimana man Terus
+[03:00] strateginya gimana sih ketika musim
+[03:03] laporan keuangan seperti ini nah itu
+[03:05] nanti bakalan Saya bahas kalau
+[03:07] teman-teman misalkan ada pertanyaan
+[03:09] boleh langsung dikomen-komen aja ataupun
+[03:11] diinfokan di kolom q&a-nya ya yang ada
+[03:15] di live pertanyaan di sini nah kalau
+[03:18] teman-teman di sini yang dari YouTube
+[03:20] mau ada pertanyaan juga boleh nanti
+[03:22] tinggal ditanyakan aja sebelum kita
+[03:25] bahas terkait dengan market kayak gimana
+[03:27] kita pengin disclaimer dulu ya
+[03:29] teman-teman bahwa kalau nanti ada saham
+[03:31] yang coach hananin bahas ini sifatnya
+[03:33] adalah sebagai edukasi aja bukan sebagai
+[03:36] perintah beli ataupun jual karena ini
+[03:38] sifatnya sebagai study case kita juga
+[03:40] sama-sama tahu bahwa di market itu bisa
+[03:42] naik dan turun sehingga segala Resiko
+[03:44] yang terjadi di market ini menjadi
+[03:47] tanggung jawab kita masing-masing
+[03:49] sebagai seorang trader ataupun investor
+[03:51] nah sebelum kita bahas marketnya
+[03:53] teman-teman sudah pada download aplikasi
+[03:55] mtrade belum nih jadi di aplikasi mtrade
+[03:58] itu ada banyak banget yang bisa
+[04:02] dipelajarin ada materi edukasi ada
+[04:04] update juga Jadi buat teman-teman ini
+[04:08] bisa langsung Segera aja di-download
+[04:10] untuk aplikasi mtrade-nya karena itu
+[04:12] bakalan bisa tersedia baik di Google
+[04:15] Store ataupun di Play Store kalau
+[04:16] misalkan udah di-download nanti juga
+[04:19] bakal dapatin beberapa notif dari kita
+[04:21] terkait dengan update kinerja ataupun
+[04:24] ada saham yang RUPS ataupun ada yang
+[04:28] comdate dividen nah Selain itu besok ya
+[04:31] teman-teman mungkin di sini ada enggak
+[04:33] yang teman-teman yang masih pemula nih
+[04:36] Boleh dong dikomen ataupun di YouTube
+[04:38] mau sharing yang baru pertama kali ikut
+[04:41] mtretmologi ini atau baru kenal saham
+[04:44] mungkin baru di tahun 2024 ini boleh
+[04:47] dikomen kalau misalkan teman-teman di
+[04:49] sini masih pemula karena kita juga
+[04:52] pengin tahu nih kalau buat teman-teman
+[04:54] yang ada di Instagramnya MTR itu udah
+[04:56] pada Advance ngikutin edukasi yang kita
+[04:59] beri kan baik itu di MTR di mfest
+[05:01] ataupun lewat Instagramnya elonm
+[05:04] official atau benar-benar masih pemula
+[05:07] Wah ada yang pemula nih coach belum
+[05:10] ngapa-ngapain oke udah tapi saya baru
+[05:14] mengenal mulai dari minus Enggak apa-apa
+[05:17] saya dulu kalau misalkan awal pertama
+[05:19] kali saya trading saham itu juga diawali
+[05:23] untungnya waktu itu alhamdulillahnya
+[05:25] Cuan ya tapi model yang saya gunain tuh
+[05:27] benar-benar model yang benar-benar
+[05:29] sedikit jadi kunci ketika kita melakukan
+[05:32] trading ataupun investing itu harus
+[05:33] diawali dari start small kalau misalkan
+[05:36] teman-teman di sini masih pemula enggak
+[05:38] masalah dan teman-teman interest banget
+[05:40] buat trading itu nanti kita bakal
+[05:42] belajar pelan-pelan dan download aja
+[05:44] aplikasi mtrade-nya karena nanti kita
+[05:46] juga bakalan ada Insight menarik terkait
+[05:49] dengan mtrade trading Academy gitu ya
+[05:52] Nah kita mau bahas soal market dulu nih
+[05:55] marketnya kalau teman-teman mau lihat
+[05:57] chart sahamnya boleh langsung meluncur
+[06:00] aja ke youtube-nya kita jadi boleh
+[06:02] langsung ke YouTube ini adalah tampilan
+[06:04] buat teman-teman yang ada di YouTube
+[06:05] tampilan dari dashboard aplikasi kita
+[06:08] dan yang belum punya saham mungkin di
+[06:10] sini ada yang belum sempat berani beli
+[06:13] jual saham atau bahkan ada yang belum
+[06:15] tahu kalau misalkan cara beli jual saham
+[06:18] itu gimana sih sebenarnya coach nah cara
+[06:21] beli dan jual saham itu melalui salah
+[06:24] satunya adalah sekuritas dan kebetulan
+[06:26] kita juga di bulan ini itu ada Buka akun
+[06:30] saham jadi langsung aja caranya langsung
+[06:32] ke
+[06:33] mtk.id/buka akun saham nanti bakalan
+[06:35] dibantu untuk pembukaan rekening saham
+[06:38] apalagi kalau misalkan kita trading
+[06:40] ataupun investing trading dan investing
+[06:43] kan strateginya berbeda ya strategi
+[06:45] trading kita akan mengikuti tren
+[06:47] pergerakan harga sahamnya ketika
+[06:49] sahamnya sudah patah uptrend Line atau
+[06:51] sudah mulai ngekor ketika berada di area
+[06:53] resisten otomatis kita bisa jual
+[06:55] terlebih dahulu sedangkan kalau
+[06:57] investing selama kinerja perusahaan nya
+[06:59] bagus valuasinya meskipun premium
+[07:02] kinerjanya tetap oke ya kita masih bisa
+[07:04] hold saham tersebut Sedangkan kalau
+[07:07] misalkan sahamnya valuasinya sudah mulai
+[07:09] premium gerakannya sudah mulai
+[07:11] belok-belok ya investing boleh juga kita
+[07:13] untuk profit taking itu dibahas
+[07:14] lengkapnya di mvest Nah sekarang kita
+[07:17] mau bahas dulu nih teman-teman soal
+[07:19] kondisi market hari ini di awal Agustus
+[07:22] ini kira-kira teman-teman portofolionya
+[07:25] hijau atau pada merah nih Boleh dong
+[07:27] dikomen kondisi portofolionya gimana
+[07:29] karena kalau misalkan melihat katalis di
+[07:32] mana The Fat kemarin itu bilang bahwa
+[07:36] melihat data-data itu sudah mulai sesuai
+[07:39] dengan apa yang mereka harapkan artinya
+[07:43] pemangkasan suku bunga di Bulan
+[07:44] September itu Semakin oke semakin
+[07:47] menambah keyakinan pelaku pasar dan ini
+[07:50] otomatis menjadi katalis positif buat
+[07:52] market di semua sektor tak terkecuali ya
+[07:56] karena otomatis kalau misalkan suku
+[07:58] bunga suku bunganya dipangkas itu bisa
+[08:01] menggerakkan perekonomian perekonomian
+[08:03] kembali bergaira pelaku industri ataupun
+[08:06] pengusaha-pengusaha mereka Jadi mau
+[08:09] untuk mengambil atau menambah pinjaman
+[08:11] yang bertujuannya untuk menambah
+[08:13] ekspansi ketika ekspansinya bertambah
+[08:16] manufakturnya jalan itu akan
+[08:18] menggerakkan pertumbuhan perekonomian
+[08:20] Jadi sebenarnya katalis soal theat
+[08:23] turunin suku bunga di bulan September
+[08:25] dan sudah mulai memberikan tanda-tanda
+[08:28] kepastian ini ada potensi bisa membuat
+[08:31] market kita semakin menguat kembali Nah
+[08:34] ada yang sudah pada beli saham apa nih
+[08:36] mungkin ada yang udah sempat akumulasi
+[08:39] beberapa saham boleh juga
+[08:41] diinfokan saham apa yang menjadi jagoan
+[08:44] teman-teman apalagi kalau ngelihat eh
+[08:47] marketnya bbca bbca itu kalau ngelihat
+[08:51] teknikalnya juga udah hampir sempat
+[08:54] menyamai level tertinggi sebelumnya
+[08:57] yaitu pada periode-periode di Kisaran
+[09:00] bulan Maret Nah di sini teman-teman saya
+[09:03] juga sharing menggunakan salah satu
+[09:05] fitur charting tools yang ada di
+[09:07] aplikasi mtrade jadi Segera download
+[09:09] aplikasi mtrade-nya mumpung kita juga
+[09:12] lagi masih ada promo nih teman-teman
+[09:14] jadi kita ada promo join
+[09:19] untuk trading Academy itu bakalan ada
+[09:22] dapat bonus ada diskonannya karena
+[09:25] spesial dalam rangka Tema kita di bulan
+[09:27] Agustus ini kan Soal kemerdek kan jadi
+[09:29] langsung aja
+[09:31] mtad.id/academi buat belajar soal
+[09:33] tradingan nah charting tools yang tampil
+[09:36] ini adalah charting tools Milik mtrade
+[09:39] Kita sesuaikan dengan layout yang mirip
+[09:42] dengan yang punya trading Academi dan
+[09:44] ini saya udah save beberapa coretan saya
+[09:47] saya biasa coret-coret di sini juga di
+[09:50] mana Kalau kita ngelihat tadi kan kita
+[09:52] lagi bahas bbca Ya teman-teman bbca itu
+[09:55] dia udah sempat menyamai di high 13
+[09:58] Maret 2020 4empat artinya Memang secara
+[10:01] kinerja itu bbca itu cukup strong banget
+[10:03] gitu ya Nah ada enggak sih di sini
+[10:06] teman-teman yang nge-hold bbca coach
+[10:08] Bedanya mvest sama mtrade itu apa Oke
+[10:11] beda ya teman-teman Jadi kalau misalkan
+[10:13] mvest itu kita adalah fokusnya pada
+[10:16] saham-saham yang menarik buat
+[10:18] diinvestasiin jadi ibaratnya mfest Ini
+[10:20] kalau misalkan kita lagi belajar mfest
+[10:23] ini adalah pondasinya mfes itu adalah
+[10:25] kita belajar di sd-nya kalau di SD kita
+[10:28] udah lulus di mvest kita udah jadi
+[10:31] alumni nanti bisa naik level ke mtrade
+[10:34] trading Academy Nah itu ibarat katanya
+[10:36] itu yang belajar di level smp-nya gitu
+[10:39] ya Jadi enggak usah bingung kalau mvest
+[10:41] fokusnya adalah untuk investing dulu
+[10:44] kalau buat pemula kita sarankan join
+[10:46] dulu ke mvest baru nanti naik level ke
+[10:49] MTR trading Academy Oke kalau di mvest
+[10:53] nanti diajarin trading enggak kach tetap
+[10:55] diajarin karena kita mvest kita
+[10:58] kembangkan terus
+[10:59] dan kita belajar juga bahwa dalam
+[11:02] melakukan entry ataupun exit itu kita
+[11:04] barengin juga dengan view technikal jadi
+[11:07] kita cari saham-saham yang valuasinya
+[11:09] murah kemudian entry kapan Harus ngegas
+[11:13] banget Kapan harus diem dulu nih
+[11:15] sabar-sabar dulu kapan Harus ngegas Nah
+[11:17] itu bakal diajarin di mvest teman-teman
+[11:21] dan kebetulan mungkin di sini ada
+[11:22] teman-teman dari alumni mfest ataupun
+[11:25] teman-teman dari yang masih join aktif
+[11:28] di mfest besok di hari Minggu kita bakal
+[11:31] ada gathering jadi buat teman-teman
+[11:33] alumni mfes boleh diluangkan waktunya
+[11:36] besok Di Hari Minggu jam .00 malam kita
+[11:38] bakal ada gathering yang ngebahas soal
+[11:41] laporan keuangan saham-saham dan juga
+[11:43] update portofolio desainnya kayak gimana
+[11:46] gitu ya Jadi saran Kita buat teman-teman
+[11:50] yang masih pemula belajar dulu di mvest
+[11:52] tapi kalau misalkan teman-teman coach
+[11:54] aku udah mulai bisa trading nih coach
+[11:56] aku udah ada rekening saham Nah itu
+[11:58] boleh kalau misalkan mau join ke event
+[12:02] kita ini eventnya gratis buat
+[12:04] teman-teman yang join saat ini itu boleh
+[12:08] langsung aja ke
+[12:11] mtrad.id/live kita batasin jadi buat
+[12:13] teman-teman yang udah join hari ini kita
+[12:16] kasih gratis edukasinya di
+[12:19] mtrade.id/live Nah kita mau bahas market
+[12:21] dulu nih sebelum ngebahas yang lain ada
+[12:23] enggak tadi aku sempat tanyain nih
+[12:25] teman-teman Ada yang punya saham bbca
+[12:27] enggak nih Boleh dong di komen Siapa di
+[12:30] sini yang menjadi holder dari saham bbca
+[12:33] Ada siapa aja di sini teman-teman yang
+[12:36] udah nge-hold saham perbankan bikaps
+[12:40] perbankan bikaps itu ada empat ya bbca
+[12:42] bbri bbni bmri dan tiga ini itu adalah
+[12:46] BUMN yang satu itu adalah banking baps
+[12:50] ada yang nge-hold bbca atau ada yang
+[12:52] coach bbca itu harganya mahal kod saya
+[12:55] enggak kuat beli bbca oke enggak masalah
+[12:58] kalau misalkan bbca dirasa di harga
+[13:00] r1.000-an itu ngerasa mahal ada
+[13:03] alternatif ada opsi saham yang lain oke
+[13:06] Ada yang punya bbca dulu empek Big Bang
+[13:08] jadi investasi coach
+[13:12] Oke sempat covid-nya ambruk Iya benar
+[13:15] Pas covid saya juga ngalamin bbri saya
+[13:18] minus 4 45% karena saya belinya harganya
+[13:21] di agak-agak atas 45 sampai 35% pas
+[13:25] covid itu di portofolio benar-benar
+[13:27] tulisannya minus 45%
+[13:29] sampai 35% saya lupa sekitaran 35 sampai
+[13:32] 45% minusnya dan yang saya lakukan
+[13:35] adalah hold karena saya nge-hold saham
+[13:38] bbri itu sesuai dengan kesiapan saya
+[13:42] jadi Kalau ternyata saya harus Cut Los
+[13:45] ataupun saham bbri-nya enggak balik saya
+[13:47] udah ikhlas dengan uang tersebut jadi
+[13:49] artinya saya sudah start small nah dan
+[13:53] alhamdulillahnya untuk saham bbri itu
+[13:56] naiknya lebih tinggi lagi bahkan rugi
+[13:59] yang 45% itu sudah bisa berubah jadi
+[14:01] Cuan teman-teman Jadi kalau misalkan
+[14:04] banking BAP di ihsg itu menjadi favorit
+[14:07] atau bisa dibilang kalau misaleling
+[14:10] Sharing itu bisa dibilang sebagai
+[14:12] institution darling jadi buat
+[14:14] teman-teman banking Bap ini bisa menjadi
+[14:17] pondasi karena banking BAP dia punya
+[14:20] market cap yang gede punya jadi dia
+[14:23] menggerakkan ihsg juga gitu ya Nah untuk
+[14:26] banking BAP kalau misalkan bpca
+[14:28] kemahalan gima ada alternatif yang lain
+[14:31] Contohnya kayak bbri bbri itu dia secara
+[14:35] harga kalau kita berbicara harga
+[14:37] teknikal Itu posisinya masih cenderung
+[14:39] murah jadi bisa di-watch buat
+[14:41] teman-teman kalau misalkan belum bisa
+[14:43] beli gimana coach Karena harganya bbri
+[14:47] itu ada di
+[14:50] 4.700-an ya enggak masalah kalau
+[14:52] misalkan belum bisa beli ada alternatif
+[14:55] saham-saham di sektor lain yang dia
+[14:58] Menar ik Nah sahamnya apa beberapa di
+[15:01] antaranya aku spill sedikit ya itu
+[15:03] adalah dari saham-saham di sektor
+[15:06] properti kalau untuk banking baps tadi
+[15:09] yang udah rilis laporan keuangan itu ada
+[15:11] tiga bbca bbri dan juga bmri di mana
+[15:15] kalau melihat secara revenue grow yang
+[15:18] paling tinggi itu memang dari saham bbca
+[15:20] bbca itu revenue grow-nya adalah
+[15:24] 8,12% sedangkan kalau untuk yang bbri
+[15:28] coach Kenapa gerakannya cuman di
+[15:30] situ-situ aja karena kalau ngelihat
+[15:32] secara profit growth-nya bbri itu
+[15:35] naiknya paling kecil
+[15:37] 0,95%. enggak masalah kalau bbri itu
+[15:41] memang tahunnya bukan di tahun
+[15:43] 2024 dia bakalan growth nanti di tahun
+[15:47] 2025 Kenapa demikian karena bbri itu dia
+[15:51] adalah salah satu perbankan yang banyak
+[15:54] menaungi UMKM ketika suku bunganya
+[15:57] dipangkas otomatis kemampuan orang untuk
+[16:00] bisa
+[16:01] membayar pinjamannya itu dia bisa
+[16:04] meningkat jadi dia akan bagus nanti
+[16:07] ketika suku bunga sudah dipangkas yang
+[16:09] artinya itu adalah di tahun 2025 kalau
+[16:12] untuk di tahun 2024 Yang growth-nya
+[16:15] pasti bakalan tinggi itu ada di bbca dan
+[16:18] juga bmri karena segmentasinya mereka
+[16:20] adalah di segmentasi korporasi itu
+[16:23] bakalan good buat bbca dan juga buat
+[16:26] bmri tapi kalau kita berbicara looking
+[16:29] di tahun 2025 nanti ataupun di akhir
+[16:32] 2024 bbri ini menjadi salah satu
+[16:35] opportunity yang bisa kita pertimbangkan
+[16:37] untuk saat ini gitu ya Jadi teman-teman
+[16:39] enggak usah khawatir kalau misalkan
+[16:41] bbri-nya masih jalan di tempat ini
+[16:44] menjadi sebuah kesempatan oke nah ada
+[16:48] beberapa saham juga di sini mungkin
+[16:50] teman-teman ada juga yang ngikutin nih
+[16:53] Ada enggak yang punya saham properti
+[16:55] dari kameo yang di youtube k Coba dong
+[16:58] tanya mra kalau untuk bbca dan bbri udah
+[17:02] aku bahas ya kita coba bahas properti
+[17:04] teman-teman ada yang punya saham
+[17:06] properti atau mungkin teman-teman ada
+[17:07] yang demen coach Kayaknya aku lagi
+[17:10] senang investasi propertinya langsung
+[17:13] atau mungkin aku kemarin lihat-lihat
+[17:15] rumah nih coach kpr-nya segini segini
+[17:17] Segini Nah itu merepresentasikan juga
+[17:20] terkait dengan saham properti ada yang
+[17:22] punya ctra dari Kak makdw Nah kalau
+[17:25] untuk saham-saham di sektor properti
+[17:27] yang rilis skin kerja laporan keuangan
+[17:29] itu sebenarnya baru ada dua yaitu dari
+[17:32] ctra dan juga pwon secara refenu growth
+[17:35] ctra dan juga P1 itu mengalami kenaikan
+[17:38] ctra naik 12,7% sedangkan p1on itu
+[17:42] 9,17%. yang punya profit growthnya si
+[17:45] pewon itu dia agak-agak turun secara
+[17:47] tahunan tapi itu gara-gara ada selisih
+[17:49] kurs jadi enggak masalah kalau kita
+[17:51] ngelihat ctra dan juga smra secara
+[17:53] teknikal di sini cta itu dia gerakannya
+[17:57] udah mulai keluar dari fase stage
+[17:59] pertamanya jadi kalau kita melihat di
+[18:01] sini kalau kita melihat tchnikal dari
+[18:04] saham CT cta itu dia sudah break out
+[18:07] dari level area
+[18:09] 1205 sekitar level
+[18:12] 1205 dan 1205 itu menjadi level area
+[18:15] supportnya Jadi kalau misalkan mau
+[18:18] nunggu level 12205 itu menjadi level
+[18:20] support dari saham ctra dan ctra di sini
+[18:23] itu masih oke selama dia tidak turun
+[18:26] dari 12205 upsetnya itu bisa ke area
+[18:30] 1330 untuk saham cta Nah kalau smra
+[18:35] gimana kalau smra smra ini sebenarnya
+[18:38] dia punya katalis yang cukup bagus
+[18:40] karena kalau melihat diskon yang
+[18:42] diberikan pemerintah PPN dtp yang
+[18:44] kemarin di tahun
+[18:46] 2000 23 sampai di bulan Juni 2024 ini
+[18:51] itu memberikan efek yang cukup bagus
+[18:53] untuk dua saham emiten properti yang
+[18:56] pertama itu adalah CT yang kedua adalah
+[18:58] smr yang terdampak paling Positif itu
+[19:00] adalah smra Kenapa karena range harga
+[19:03] jual rumah dari saham smra itu memenuhi
+[19:06] kriteria yang dapat diskon 50% Nah itu
+[19:09] dia berefek atau memberikan dampak
+[19:11] positif kepada marketing sales dari
+[19:13] saham smra itu sendiri secara teknikal
+[19:16] Kalau ngelihat saham smra hari ini
+[19:17] mungkin agak-agak doji candle doji
+[19:20] candle itu dia gerakan
+[19:22] sahamnya kayak yang tanda plus aja Nah
+[19:26] kalau tandanya kayak plus aja itu
+[19:28] menunjukkan bahwa harganya itu ketika
+[19:32] permintaannya banyak tapi yang pengin
+[19:35] jualan itu banyak jadi harganya mau naik
+[19:37] eh ada yang jualan jadi harga sahamnya
+[19:40] turun ke bawah jadi yang tercipta adalah
+[19:42] tanda plus Jadi kalau teman-teman nemu
+[19:44] sebuah ngelihat chart saham kemudian
+[19:47] yang terbentuk itu adalah tanda plus di
+[19:50] candle-nya otomatis itu menunjukkan
+[19:52] bahwa sahamnya itu dia membentuk sebuah
+[19:55] doji candle di mana antara permintaan
+[19:59] dan orang yang orang yang mau beli dan
+[20:01] orang yang mau jual itu dia sama-sama
+[20:03] kuat masih oke enggak kalau untuk smra
+[20:06] smra masih oke di sini kalau melihat
+[20:08] upset dari smra ini bakalan bisa ke
+[20:10] level sekitaran
+[20:12] 595 jadi masih oke untuk saham smra
+[20:15] supportnya ada di level
+[20:17] 540 Nah ada juga enggak nih yang punya
+[20:21] saham bsde atau hanya teman-teman catera
+[20:24] aja atau coach saya belum entry nih
+[20:27] untuk saham di sektor
+[20:29] propertinya belum masuk sama sekali It's
+[20:32] ok kalau misalkan belum masuk sama
+[20:34] sekali Mungkin bisa diwatch beberapa
+[20:37] saham kita coba cek bareng-bareng ya
+[20:38] untuk saham p1on Seperti apa Nah p1on
+[20:41] ini dia malah udah naik duluan p1on ini
+[20:44] dia udah Break Out sekitaran level
+[20:46] 420 dan udah sempat naik sampai di level
+[20:50] 450 kalau naiknya udah 1 2 3 4 5 5 hari
+[20:55] berturut-turut gerakan candlnya semakin
+[20:57] naik semakin naik Nah itu tidak worthed
+[20:59] untuk dikejar karena otomatis resikonya
+[21:02] semakin besar jadi yang namanya kita
+[21:04] trader kan kadang yang dipengin adalah
+[21:07] aku maunya beli yang paling murah
+[21:09] harganya ya kan Nah kalau misalkan
+[21:11] naiknya sudah 5 hari ya jangan dikejar
+[21:14] nanti jatuhnya beli di pucuk kalau beli
+[21:16] di pucuk nanti bingung kalau harga
+[21:18] sahamnya turun signifikan jadi tungguin
+[21:20] aja retracement-nya untuk pwan ini dia
+[21:23] bisa nungguin level retracement itu ada
+[21:26] di level-level area
+[21:31] di
+[21:35] sini ini bisa nungguin di level-level
+[21:38] sekitaran 420 dapat dari mana coach
+[21:41] level 420 ini di sini ada Breakout
+[21:44] seperti Breakout Flag di Kisaran level
+[21:47] 420 mungkin enggak sampailah dikasih 420
+[21:50] ya 430 420 di level-level ini itu saham
+[21:54] pewon menarik kalau untuk yang belum
+[21:57] jalan signifikan kita coba cek dulu
+[21:59] untuk bsde-nya bsde-nya hari ini baru
+[22:01] saja menguat dengan volume yang cukup
+[22:03] tinggi ada enggak nih teman-teman yang
+[22:05] ikut beli bsde tadi kita sempat ada
+[22:08] review juga untuk bsde dari Kak Elis
+[22:11] bsde dan Kak Mardi Oke Mantap kalau
+[22:14] untuk bsde di sini bsde itu dia baru
+[22:17] saja menguat hari ini disertai dengan
+[22:19] volume nah volume ini sebenarnya penting
+[22:21] banget teman-teman bisa kita cermati
+[22:23] apalagi kalau Harga sahamnya naik di
+[22:25] mana Kalau harga sahamnya naik disertai
+[22:27] dengan volume artinya demand atau
+[22:30] permintaan atau orang yang pengin beli
+[22:32] saham tersebut tuh banyak banget nah
+[22:34] kalau misalkan yang pengin Beli banyak
+[22:37] harga sahamnya itu dia jadi naik berarti
+[22:39] kan kita bareng-bareng pengen nih saham
+[22:41] nih Nah itu potensi ngebuat harga
+[22:43] sahamnya bisa lanjut naik beda halnya
+[22:45] kalau misalkan harga sahamnya koreksi
+[22:47] turun volumenya gede nah itu malah
+[22:50] bahaya Kenapa bahaya karena kalau
+[22:52] misalkan harga sahamnya merah volumenya
+[22:55] tinggi itu artinya banyak yang jual Dan
+[22:57] Kita perlu berhati-hati kita harus lihat
+[23:01] dia posisinya lagi uptrend atau lagi
+[23:04] downtrend atau lagi peralihan dari
+[23:06] uptrend mau turun nah ini dibahas
+[23:08] dipelajari lengkap ada di fitur mfest
+[23:12] trading MTR trading Academy nah di MT
+[23:14] trading Academy kebetulan kita lagi ada
+[23:17] promo teman-teman langsung aja Caranya
+[23:20] tinggal di
+[23:21] mtret.id/academy ada mungkin teman-teman
+[23:23] di sini yang udah belajar di MTR trading
+[23:26] Academy Boleh dong absen Siapa tahu ada
+[23:28] teman-teman dari mtraders yang udah
+[23:31] belajar Boleh dong di-sharing di sini
+[23:33] supaya kita juga tahu Dan mungkin ada
+[23:36] teman-teman yang ngikutin edukasi kita
+[23:37] juga di M retmologi salut banget karena
+[23:41] edukasi kita pagi kita ada morning
+[23:44] briefing kemudian siang Kita ada
+[23:46] debriefing sore kita bahkan lengkapi
+[23:48] dengan summary sore Nah malamnya
+[23:52] biasanya ada live Instagram dari Miss en
+[23:55] juga jadi kita udah lengkapin pagi siang
+[23:58] si yang sore kita bisa belajar dan
+[24:00] biasanya di akhir pekan bisa di hari
+[24:02] Sabtu atau Minggu kita biasanya akan
+[24:05] mengadakan kayak cantastik ataupun
+[24:07] gathering secara online Nah ada Kak koka
+[24:09] nih mungkin Boleh di-sharing dong Kak
+[24:11] koka kalau materi dari trading Akademi
+[24:13] gimana nih Kak koka biar teman-teman
+[24:15] yang dari Instagram ataupun di youtube
+[24:17] di sini bisa tahu kira-kira materinya
+[24:20] cukup mudah dipahami enggak Kalau dari
+[24:22] saya pribadi sebagai seorang trader
+[24:25] melihat materi dari trading akademi itu
+[24:27] benar-benar mudah dipahami teman-teman
+[24:28] jadi di sini kalau misalkan teman-teman
+[24:31] masih pemula itu enggak masalah karena
+[24:33] di trading Academy kita benar-benar
+[24:34] ajarin dari yang basic bahkan kita
+[24:37] lengkapi juga day to day-nya supaya bisa
+[24:39] lebih Advance lagi gimana dengan study
+[24:42] case gitu ya oke coach bahas saham Wika
+[24:46] dong Oke kita tampung dulu ya untuk
+[24:48] saham wikanya sekarang kita bahas dulu
+[24:50] buat saham properti intinya properti
+[24:53] berarti gimana coach karena yang rilis
+[24:55] laporan keuangan baru dua oke materinya
+[24:59] singkat sangat jelas Wah mantap Nah ini
+[25:03] luar biasa banget
+[25:04] nih sharing dari Kak koka oke nah kita
+[25:09] bahas dulu ya kalau untuk saham properti
+[25:11] di
+[25:12] sini yang masih menarik yang mana Kalau
+[25:15] kita ngelihat base on
+[25:27] technicalnya kalau kita ngelihat
+[25:29] teknikalnya itu yang masih cukup oke
+[25:31] dari saham smra Jadi kalau misalkan
+[25:33] teman-teman belum ada yang punya untuk
+[25:35] saham smra itu properti terutama smra
+[25:39] boleh diwatch dan tentu saja teman-teman
+[25:42] di sini penting banget untuk do your own
+[25:45] research jadi meskipun kita ada mtrade
+[25:47] ada mfest kita juga pengin teman-teman
+[25:50] juga tetap belajar karena tujuan kita
+[25:54] nantinya adalah selepas teman-teman
+[25:56] sudah menjadi alumni mfest alumni mtrade
+[25:59] bisa trading secara mandiri gitu ya oke
+[26:03] bbni belum rilis laporan keuangan ya
+[26:05] coach belum makanya tadi kita mention
+[26:07] baru tiga yang sudah rilis laporan
+[26:08] keuangan Oke kemudian ada juga yang mau
+[26:13] sharing terkait dengan pani dong coach
+[26:17] Boleh dong
+[26:18] di kasih insight-nya soal saham Pani nah
+[26:23] bsde sama smra better mana coach yang
+[26:26] sudah naik Sebenarnya hari ini bsde
+[26:28] kalau ngincer yang harganya agak-agak
+[26:30] murah kita lebih oke secara teknikalnya
+[26:32] ada di smra gitu ya kalau ngelihat
+[26:35] valuasi yang paling murah smra ada
+[26:38] rekaman enggak coach untuk yang ini
+[26:40] nanti coba cek ya di YouTube kita Oke
+[26:43] kalau saham properti hold Berapa lama
+[26:45] saham properti boleh hold kalau misalkan
+[26:47] trennya naik selama trennya naik bisa
+[26:49] dicombine dengan strategi supertrader
+[26:51] strategi jangka menengah Nah itu ada
+[26:52] dipelajarin di mtrade trading Academy
+[26:55] kalau untuk PNY PNY ini dia gerakannya
+[26:57] masih si cenderung dia set WS hari ini
+[27:00] dia sempat agak-agak naik 2 hari ini
+[27:02] terdekatnya itu bisa sampai di level
+[27:04] sekitaran
+[27:06] 5.675 gitu ya itu untuk PNY tapi better
+[27:10] di antara empat ini deh kalau ngelihat
+[27:14] secara teknikalnya kan bsde hari ini
+[27:16] baru naik option pertamanya bisa kalau
+[27:18] untuk bsde cuman diukur lagi secara
+[27:21] ristu reward kalau misalkan beli nanti
+[27:24] di besok Senin di lastpres sekarang itu
+[27:27] reward Ris rewardnya gimana itu ada
+[27:30] dipelajariin di mtrade juga kalau untuk
+[27:32] smra saya rasa Karena dia gerakannya
+[27:34] masih berada di base itu lebih safe
+[27:36] kalau misalkan memang ingin melakukan
+[27:38] trading pada saham tersebut Tapi tetap
+[27:40] dianalisis lagi ya gitu Oke selanjutnya
+[27:43] tadi ada request terkait dengan saham
+[27:45] Wika coach kalau kita ngelihat sektor
+[27:48] konstruksi itu memang mulai ada
+[27:50] perbaikan tren tetapi kita juga tetap
+[27:53] perlu ngw juga di mana properti itu sor
+[27:57] konstruksi itu kalau ngelihat secara
+[27:59] volumenya itu memang sudah mulai ada
+[28:01] akumulasi gede sekitaran di bulan
+[28:03] Desember nah di bulan Desember di sini
+[28:07] itu mulai ada
+[28:08] akumulasi-akumulasi dan Kalau ngelihat
+[28:10] untuk saham Wika hari ini Memang agak
+[28:13] koreksi
+[28:14] 5,45% Tapi ini masih oke oke selama
+[28:18] saham Wika di sini itu tidak breakdown
+[28:21] dari level
+[28:23] 185 jadi Wika selama tidak breakdown
+[28:26] dari 185 itu masih Oke tapi kalau
+[28:28] breakdown
+[28:29] 185 better kalau punya di harga agak
+[28:33] atas atau di bawah 185 mau profiting
+[28:36] dulu atau mau jualan dulu boleh kalau
+[28:38] untuk DM kemarin kita tap titip
+[28:41] sendalnya ada di
+[28:43] saham ptpp nah overall ada potensi kalau
+[28:47] saya lihat secara keseluruhan ptpp Adi
+[28:50] Pik itu ada potensi dia bisa terjadi
+[28:53] perbaikan tren Tetapi kalau sektor BUMN
+[28:56] konstruksi ini kan dia sedikit
+[28:58] challenging karena bisa terjadi
+[29:00] perubahan naturan terkait dengan
+[29:02] infrastruktur dana infrastrukturnya
+[29:04] ataupun secara Sisi utang kalau ternyata
+[29:07] mereka tidak ada perbaikan kinerja itu
+[29:09] dia masih menjadi tantangan tapi kalau
+[29:12] ngelihat dari sentimen suku bunga itu
+[29:14] sebenarnya bagus juga untuk sektor
+[29:15] konstruksi karena mereka utangnya gede
+[29:18] gitu oke selain dari saham dari sektor
+[29:22] konstruksi tadi juga ada teman-teman
+[29:25] yang
+[29:28] bertanya coach pembukaan akun minimal
+[29:31] deposit berapa Nah pembukaan akun
+[29:34] biasanya rata-rata beberapa sekuritas
+[29:36] itu udah bisa mulai start dari Rp100.000
+[29:38] Jadi Kak Kak Anjar di sini enggak usah
+[29:41] khawatir jadi start r00.000 itu sudah
+[29:43] bisa buka akun saham sudah bisa
+[29:45] transaksi contoh sahamnya kayak apa
+[29:48] contoh saham-sahamnya kayak misalkan
+[29:50] tadi sektor properti yang kita bahas
+[29:52] smra smra ini harganya 500 per lembar
+[29:54] saham ya Artinya kita masih bisa masih
+[29:56] bisa beli sekitaran satu lot saham 1u
+[29:59] lot itu 100 lembar jadi masih ada kok
+[30:02] saham-saham yang bisa ditransaksikan
+[30:04] dengan harga 100.000-an dan teknikalnya
+[30:09] masih cukup oke teknikalnya menarik
+[30:12] gitu
+[30:14] kemudian tadi ada request pesap ya Kalau
+[30:17] enggak salah pesap naiknya udah tinggi
+[30:19] banget pesap di sini kenaikannya udah
+[30:21] cukup signifikan bahkan ini dia rawan
+[30:24] kalau misalkan pesap di sini dia
+[30:25] breakdown ini dia bisa dia nampak
+[30:28] seperti racing wch Jadi kalau untuk
+[30:30] saham pesap ini mulai ada reversal
+[30:33] pattern seperti racing Wich kalau
+[30:35] terkonfirmasi jika terjadi breakdown
+[30:37] sehingga ini kurang Oke kalau misalkan
+[30:40] untuk trading saat ini Nah ada dari kak
+[30:45] Koko sharing cood saya alumni mtrade dan
+[30:47] mvest Wah mantap luar biasa banget nih
+[30:50] teman-teman dan udah rajin ngikutin
+[30:53] edukasi kita di manapun dan juga
+[30:55] kapanpun Oke kemudian
+[30:59] coach lk-nya bagus tapi sahamnya merah
+[31:02] kenapa nah ini ada good question dari
+[31:04] Kak be sahamnya bagus saham lk-nya bagus
+[31:09] tapi sahamnya merah Kenapa ada mungkin
+[31:12] di sini teman-teman yang ikutan ada yang
+[31:14] ikutan beli Java enggak ada yang ikutan
+[31:16] beli Java atau ada yang punya Java
+[31:18] enggak boleh dong di-sharing di sini ada
+[31:21] yang punya
+[31:22] Java ada yang sudah sempat Cuan dari
+[31:25] saham Java
+[31:36] Java gimana nih Ada yang udah sempat
+[31:39] dapat Java kalau ada
+[31:43] yang belum kita bahas strateginya gimana
+[31:46] Tapi kita juga pengin share
+[31:48] saat ini kita udah sempat profit taking
+[31:50] dari saham Java waktu itu Nih kita
+[31:53] tunjukin juga ya jadi di M itu Enggak
+[31:55] cuman ada saham yang cuan-cuan tapi kita
+[31:58] juga sempat ada rugi juga dan kebetulan
+[32:00] nih kita sempat trading beberapa kali di
+[32:04] saham Java Java di sini itu dia kalau
+[32:08] kita lihat beberapa kali kita trading
+[32:10] sempat dapat Cuan sempat ada yang jual
+[32:13] bep sempat juga ada yang merah nah ada
+[32:17] di sebelumnya kita juga sempat kena cutl
+[32:20] jadi enggak cuman yang Cuan aja yang
+[32:23] kita tunjukin tapi kalau misalkan kita
+[32:24] rugi kita juga cerita karena kalau di
+[32:26] saham itu kan pasti ada Riko dan
+[32:29] pembatasan risiko itu menjadi salah satu
+[32:31] seat beltnya kita kalau ternyata
+[32:33] harganya naik Gimana Enggak boleh baper
+[32:36] Karena yang namanya saham itu naik turun
+[32:39] nah Java di sini congratulation kalau
+[32:41] misalkan teman-teman ada yang dapat Java
+[32:44] Java itu teman-teman kita udah sempat
+[32:47] review buy saham Java kita pertama kali
+[32:50] masuk itu pada tanggal 19 Juni 19 Juni
+[32:54] itu di sini saya mau sharing sedikit ya
+[32:56] kenapa sih mtrade di sini beli saham
+[32:58] Java karena Java sebelumnya ini dia
+[33:01] break out dari area down TR Line dan ada
+[33:04] nampak seperti pola Flag Nah pas
+[33:07] Breakout di sini kita beli kita
+[33:10] jualannya bukan pas laporan keuangan
+[33:12] keluar karena kalau kita ngomongin
+[33:15] laporan keuangan Java laporan keuangan
+[33:17] Java itu naiknya
+[33:19] signifikan dan kita udah sempat jualan
+[33:21] itu pada tanggal 29 Juli Kenapa coach
+[33:26] kok 29 Juli di di jual padahal 29 Juli
+[33:30] itu belum rilis laporan keuangan laporan
+[33:32] keuangan itu baru rilis sekitaran
+[33:34] tanggal 31 Juli 2 hari setelahnya Nah
+[33:38] karena kita udah ngelihat secara
+[33:40] pergerakan chartnya kayak gimana
+[33:42] chartnya tampilin di sini coach Kak
+[33:45] debase bisa join ke Youtube kita ya
+[33:47] karena kalau di YouTube clear kelihatan
+[33:49] chatnya kalau di Instagram kita eh
+[33:52] sharing kayak gini tapi kalau mau lihat
+[33:53] chat di YouTube kita juga Nah di sini
+[33:56] kalau kita lihat m tuh sudah jualan dulu
+[33:58] pas tanggal 29 Juli Kenapa sudahah
+[34:01] jualan dulu pas tanggal 29 Juli karena
+[34:03] mulai ada peningkatan volume Jadi kalau
+[34:07] teman-teman lihat di bagian bawah di
+[34:08] sini ini kan dia 26 Juli volumenya masih
+[34:11] kecil tapi pas tanggal 29 Juli volumenya
+[34:15] ketika dia koreksi itu semakin tinggi
+[34:17] nah ini udah rawan apalagi kalau
+[34:19] ngelihat dari uptrend line-nya Java
+[34:21] uptnya Java itu dia udah terbreakdown
+[34:25] gitu nah jadi kita sempat jualan dulu
+[34:28] dan Alhamdulillah kita bisa amanin
+[34:31] profit sekitar 18 sampai
+[34:33] 21%. sedangkan baru tanggal 31 Juli
+[34:37] laporan keuangannya keluar meskipun
+[34:39] laporan keuangannya bilang bahwa Java
+[34:43] itu laporan keuangannya secara kuartelan
+[34:45] yoy-nya itu membaik tapi pelaku pasar
+[34:48] itu sudah antisipasi tahunya dari mana
+[34:51] karena melihat Oh harga ayamnya naik
+[34:54] harga pakannya agak-agak turun harga
+[34:57] jagungnya turun itu bakalan bagus buat
+[35:00] emiten Java main dan sektor poltri yang
+[35:03] lain Nah itu kita bahas secara day to
+[35:06] day di mtrade dan lebih Detailnya ada di
+[35:09] mvest kalau berkaitan dengan yang
+[35:10] investing Jadi kalau misalkan lk-nya
+[35:13] bagus itu enggak jamin harga sahamnya
+[35:15] langsung naik mungkin di hari tersebut
+[35:17] harga sahamnya akan direspon dengan gap
+[35:20] up ataupun naik cukup signifikan tetapi
+[35:23] bukan berarti langsung harga sahamnya
+[35:25] naik nah yang terjadi saat ini gimana
+[35:29] setelah tanggal 31 Juli harga sahamnya
+[35:31] naik dua candle setelahnya 2 hari
+[35:34] setelahnya yang artinya saat ini
+[35:36] gerakannya itu cenderung setwis
+[35:38] gerakannya masih di level hari ini itu
+[35:41] dia di 1560 lownya hannya ada di level
+[35:45] 1620 artinya Java ini kan gerakannya
+[35:48] masih setwis dan ketika laporan keuangan
+[35:51] turun itu biasanya digunakan sebagai
+[35:54] sarana untuk sell on news sudahah tahu
+[35:57] proyeksinya bakalan bagus Nah tahu
+[35:59] proyeksinya bakalan bagus kayak gimana
+[36:01] nah itu bisa dipelajari di mtad ataupun
+[36:03] di mvest kayak gitu ya teman-teman Jadi
+[36:07] kalau misalkan sahamnya merah itu bisa
+[36:10] jadi direspon gap up dulu harga sahamnya
+[36:12] karena pelaku pasar bereaksi bahwa Oh
+[36:15] laporan keuangannya bagus naik
+[36:16] signifikan tapi ternyata di akhir sesi
+[36:19] kedua ditutup turun merah atau bisa juga
+[36:22] di tanggal tersebut harga sahamnya ribon
+[36:24] tapi karena tren besarnya dia sudah
+[36:26] mulai patah sudah mulai jadi perlambatan
+[36:28] harga sahamnya jadi setwis kayak gitu
+[36:30] nah edukasi itu Kak Bub dan juga
+[36:33] teman-teman yang lain biar tahu
+[36:36] kira-kira kapan sih harus melakukan
+[36:38] akumulasi bahkan sebelum rilis laporan
+[36:41] keuangan bisa tahu saham yang bakalan
+[36:43] potensi turn around potensi laporan
+[36:46] keuangan yang bakal Bagus ke depan kayak
+[36:48] gimana itu ada
+[36:50] dipelajari di trading Academy Jadi kalau
+[36:53] misalkan teman-teman di sini coach aku
+[36:56] belum ada biaya buat di trading Academi
+[36:58] enggak apa-apa enggak masalah karena
+[37:00] kita kasih edukasi gratis khusus buat
+[37:02] teman-teman yang masih stay tune join
+[37:05] live kita sampai saat ini bisa langsung
+[37:08] daftar aja di
+[37:11] mtrade.id/live jadi tinggal diklik aja
+[37:13] di
+[37:15] mtrad.id slce live kayak gini nah
+[37:19] tinggal diketikin namanya tinggal diklik
+[37:22] daftar sekarang kemudian diisi nama
+[37:24] lengkap kemudian Emailnya apa beserta
+[37:27] juga nomor hp-nya kita batasin kita
+[37:30] batasin buat teman-teman jadi langsung
+[37:32] aja di-capture dulu boleh kalau misalkan
+[37:34] teman-teman dari Instagram mau dicapture
+[37:36] dle untuk domainnya
+[37:39] mtr.id/live atau teman-teman yang udah
+[37:42] ada di YouTube boleh langsung
+[37:43] dipraktekin aja caranya tadi lewat
+[37:46] mtrad.id/li kita kasih gratis buat
+[37:49] teman-teman buat belajar Gimana sih cara
+[37:52] tahu kok bisa sih sebelum laporan
+[37:54] keuangan rilis kita udah bisa masuk
+[37:56] duluan nah ini kita pelajari melihat
+[37:59] dari pergerakan big money-nya pergerakan
+[38:02] dari Smart money-nya tuh Seperti apa
+[38:03] lewat chat saham dan itu dibahas lengkap
+[38:07] ada di trading Academy Kalau belum mau
+[38:09] belajar di trading Academy boleh enggak
+[38:11] apa-apa enggak masalah karena kita kasih
+[38:13] edukasi selanjutnya teman-teman karena
+[38:16] kita penginnya kan edukasi itu bertahap
+[38:17] ya kan enggak bisa langsung Oh langsung
+[38:21] belajar yang trading Advance itu enggak
+[38:23] kita penginnya step by step jadi
+[38:24] teman-teman yang pemula ataupun yang
+[38:26] sudah Advance itu benar benar bisa
+[38:28] ngikutin selangkah demi selangkah Nah
+[38:30] jadi langsung aja digunain langsung
+[38:32] masuk ke mtrad.id/l
+[38:34] Oke gitu ya buat teman-teman yang udah
+[38:37] bergabung bareng dengan kita sore hari
+[38:40] ini luar biasa banget jangan lupa buat
+[38:42] teman-teman yang udah jadi alumni mvest
+[38:45] kita besok bakal ada geting ataupun di
+[38:49] sini masih ada user aktifnya mvest dari
+[38:51] hari Minggu jam . malam kita bakal ada
+[38:54] update terkait dengan portofolio desain
+[38:56] Jadi kalau mfest itu Banyakin ngomong
+[38:58] soal desain portofolio yang bagus tuh
+[39:00] gimana Karena view-nya mfest itu adalah
+[39:03] untuk yang lebih longter kalau untuk
+[39:05] yang mtrade itu kan buat yang
+[39:07] tradingannya bagus yang mana Kost
+[39:09] dua-duanya bagus kalau misalkan kita
+[39:11] bisa investasi dan bisa trading secara
+[39:13] bersamaan kenapa enggak maka dari itu
+[39:17] sebaiknya karena strategi investing dan
+[39:19] trading ini dia strateginya berbeda maka
+[39:21] sebaiknya akunnya dipisah supaya
+[39:24] sahamnya enggak kecampur strateginya
+[39:26] kalau pengin Java yang agak panjang yang
+[39:29] jangka pendek yang jangka panjangnya
+[39:31] enggak kejual kalau misalkan pas
+[39:33] pendeknya agak-agak turun gitu ya Thank
+[39:35] you buat teman-teman yang udah join sore
+[39:38] hari ini dan
+[39:39] manfaatin
+[39:41] mtrade.id/l karena kita kasih gratis
+[39:44] buat belajar basic trading mastery-nya
+[39:46] besok tanggal 10 Agustus jadi diamanin
+[39:49] dulu seat-nya sekarang langsung masuk
+[39:52] aja ke
+[39:53] mtrad.id/li Thank you buat teman-teman
+[39:55] yang sudah di YouTube dan di Instagram
+[39:57] udah mau sharing bareng kita di
+[40:00] mtetmologi dan tentunya di next
+[40:02] kesempatan kita bakal kasih edukasi
+[40:05] lainnya thank you so much semuanya salam
+[40:07] profit selamat melanjutkan aktivitas
+[40:10] happy weekend dadah

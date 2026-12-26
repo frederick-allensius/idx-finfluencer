@@ -1,0 +1,892 @@
+# Mencari Saham Undervalued dengan Cheat Sheet
+# https://www.youtube.com/watch?v=qSd4FdbGTT0
+# channel: Rivan Kurniawan | published: 2024-06-14T09:58:16Z | influencer: Rivan Kurniawan
+# transcript: auto (id), retrieved 2026-10-20
+
+[00:00] Oke selamat malam teman-teman investor
+[00:03] semuanya di mana pun berada Semoga
+[00:04] semuanya dalam keadaan sehat ya Jadi eh
+[00:08] malam hari ini ya sesuai agenda eh saya
+[00:10] coba akan share ke teman-teman ya Ee
+[00:14] Bagaimana sih cara kita ee kan kalau di
+[00:17] Bursa itu ada 900 emiten lebih ya
+[00:21] teman-teman ya Ada 950 Kalau enggak
+[00:24] salah sekarang dan apa terus bertambah
+[00:27] Nah kan kayaknya enggak mungkin gitu
+[00:29] kalau misalkan kita ee mencari saham
+[00:32] atau menganalisa saham satu persatu gitu
+[00:35] kan Nah Oleh karena itu ee catit ini
+[00:37] hadir sebagai tools atau sebagai alat
+[00:39] bantu dan nanti saya coba akan peragakan
+[00:42] kepada teman-teman How to utilize Jit
+[00:44] ini gitu ya Nah anyway saya juga perlu
+[00:47] disclaim dulu bahwa cheatit ini memang
+[00:49] eh adalah bagian dari proses penganalisa
+[00:53] tapi eh perlu dicombine juga nih
+[00:55] teman-teman ya dicombine Dengan apa
+[00:57] dicombine Dengan hal-hal kualitatif ya
+[01:00] Jadi kalau cheat ini kan memang banyakan
+[01:02] e kita akan ngomongin soal angka soal
+[01:04] kinerja perusahaan kinerja laporan
+[01:06] keuangan dan lain sebagainya nah
+[01:08] alangkah baiknya kalau misalkan ya tidak
+[01:10] hanya menggunakan saja tapi teman-teman
+[01:13] juga combine gitu dengan analisa
+[01:16] kualitatifnya seperti itu tapi khusus
+[01:18] malam ini ya kita fokus dulu eh kita e
+[01:22] apa namanya coba menganalisa ya
+[01:26] Eh kita kita menganalisa e b Bagaimana
+[01:30] mencari saham under value dengan cheatat
+[01:33] ya Oke Eh kalau gitu langsung kita mulai
+[01:36] aja Nah jadi Mungkin saya akan mulai
+[01:40] pertama ya dengan
+[01:42] Eh gimana sih cara kita mengakses
+[01:44] cheatsat dulu ya itu kan langkah yang
+[01:46] paling basicnya lah ya nah jadi saya
+[01:48] asumsikan teman-teman di sini semuanya
+[01:50] Eh newb ya saya asumsikan semuanya baru
+[01:54] ya dalam e menggunakan cheatseat ini
+[01:56] meskipun saya yakin ya Ee banyak juga
+[01:59] yang sudah eh bertahun-tahun untuk
+[02:01] menggunakan eh cheat ini ya nah jadi ee
+[02:06] pertama-tama ya yang e teman-teman
+[02:08] Silakan masuk dulu nih kalau misalkan
+[02:10] ada yang Eh sudah berlangganan ya
+[02:12] tentunya teman-teman perlu untuk sign in
+[02:15] terlebih dahulu ya ini saya sudah dalam
+[02:18] kondisi sign in ya dan kemudian silakan
+[02:22] teman-teman klik e loginnya di sini ini
+[02:25] nama
+[02:26] sayaurniaan ya Saya klik kemudian pilih
+[02:29] ke my
+[02:30] gitu ya dan kemudian silakan pilih my
+[02:33] content ya my content kan di sini ada
+[02:35] Mip adaq ada cheat ya kalau yang
+[02:38] platinum teman-teman yang platinum
+[02:40] semuanya dapat ya tapi kalau misalkan
+[02:43] yang aja Silakan masuk
+[02:45] keat ini Nah tadi Seperti yang
+[02:48] disampaikan oleh Mas Yosua sekarang ini
+[02:50] kita ada dua versi ya teman-teman ya
+[02:53] Jadi ada yang versi onine ada yang versi
+[02:57] Exel Nah untuk Excel silakan teman-teman
+[03:01] klik download terlebih dahulu ya
+[03:03] kemudian nanti di-save ya ke ee laptop
+[03:06] masing-masing dan kemudian nanti di situ
+[03:08] ada eh txt file-nya yang berisikan eh
+[03:13] apa namanya eh password-nya seperti itu
+[03:16] ya Nah kemudian silakan teman-teman
+[03:18] masukkan ke dalam password-nya dan EE
+[03:21] teman-teman akan terbuka ya file
+[03:24] cheatset ini seperti itu ya Jadi ini
+[03:27] adalah versi yang EE Excel fil-ya nanti
+[03:31] saya akan coba ajak teman-teman untuk
+[03:32] kita explore sama-sama sebenarnya apa
+[03:35] aja nih e fitur dari cheatat ini dan
+[03:37] bagaimana kita e bisa utilize cheat ini
+[03:40] ya untuk mencari saham yang under value
+[03:43] gitu ya dan kemudian ya saya loncat dulu
+[03:46] eh di sini ada juga versi cheatsat
+[03:49] online nah versi cheat online ini memang
+[03:52] versi eh terbaru kita ya jadi eh eh
+[03:57] sebelumnya beberapa tahun lalu kita
+[03:58] hanya eh saja tapi banyak masukan dari
+[04:01] teman-teman member yang bilangan nih ee
+[04:04] saya Agak repot nih kalau misalkan harus
+[04:06] ee Download apa Download berulang-ulang
+[04:09] Bisa enggak sih ee supaya kita nih bisa
+[04:12] langsung akses ya Ee tanpa perlu
+[04:14] m-download berulang-ulang Nah Oleh
+[04:16] karena itu Eh kita coba untuk berinovasi
+[04:19] di rktim dan ya hadirlah cheatat versi
+[04:23] online ini seperti itu ya Nah jadi ee
+[04:27] harapannya teman-teman yang sudah eh apa
+[04:30] namanya yang sudah berlangganan cheatsit
+[04:32] Ya setidaknya bisa aksesnya dulu ya
+[04:35] jangan sampai udah beli udah
+[04:36] berlangganan eh enggak bisa aksesnya
+[04:38] gitu Nah kalau misalkan teman-teman ada
+[04:40] pertanyaan nanti bisa ee sampaikan di
+[04:43] kolom q& ya atau chat ke host and
+[04:46] panelis gitu ya Nanti coba akan dibantu
+[04:50] oleh teman-teman dari RK tim Ya gimana
+[04:52] kalau misalkan ada kesulitan eh
+[04:55] mengakses Eh cheat-at ini seperti itu ya
+[04:59] Nah
+[05:00] Oke tadi kita sudah bahas mengenai
+[05:02] bagaimana cara untuk mownload atau
+[05:05] mengakses Eh cheatit nah langkah
+[05:08] selanjutnya ya Saya pengin kasih
+[05:11] gambaran dulu nih ke teman-teman ya Saya
+[05:14] ingin memulai dengan sebuah Framework
+[05:16] terlebih dahulu nah sebenarnya yang saya
+[05:18] pengin Arahkan teman-teman itu adalah di
+[05:21] sini nih ya yaitu perusahaan yang
+[05:25] memiliki fundamental bagus dan juga
+[05:27] valuasi yang terdiskon Nah jadi
+[05:29] hati-hati dengan istilah
+[05:31] ee valuasi murah nih teman-teman karena
+[05:35] kalau kita bicara soal valuasi ya
+[05:39] Terkadang kita bisa mislead ya jadi saya
+[05:43] sering masih sering menemukan ada
+[05:45] teman-teman investor yang dia enggak
+[05:47] terlalu peduli dengan fundamentalnya
+[05:49] seperti apa yang penting selama pe-nya
+[05:51] di bawah 10 pbv-nya di bawah sat ya dia
+[05:54] beli ya saya saya bisa katakan bahwa
+[05:57] tidak semua ee
+[05:59] perusahaan yang memiliki Pi di bawah 10
+[06:02] atau pbv di bawah 1 itu layak untuk
+[06:04] investasi ya karena bisa jadi pi
+[06:07] rationionya rendah atau pbv-nya rendah
+[06:10] itu karena memang kinerjanya yang eh
+[06:13] turun ya tapi turunnya itu juga eh
+[06:16] secara permanen bukan turun yang secara
+[06:20] temporer dan sebaliknya ya yang bisa
+[06:23] saya katakan tidak semua perusahaan yang
+[06:25] kinerjanya lagi turun itu kemudian
+[06:28] langsung kita ee apa ya langsung kita
+[06:31] katakan tidak layak investasi tidak juga
+[06:33] ya karena saya Mungkin sering share
+[06:35] kepada teman-teman member juga bahwa
+[06:38] yang eh seringkiali memberikan saya eh
+[06:41] keuntungan di pasar modal justru berasal
+[06:45] dari perusahaan yang kinerjanya lagi
+[06:47] turun gitu loh Ya tapi dengan catatan
+[06:51] kita punya e hipotesa yang kuat ya harga
+[06:54] sahamnya bisa kembali Eh sor kinerjanya
+[06:57] bisa kembali meningkat di masa yang akan
+[07:00] datang sekarang saya selanjutnya pengin
+[07:03] coba untuk ajak teman-teman ya kita
+[07:06] sama-sama explore dari
+[07:10] ehat ini fiturnya apa saja seperti itu
+[07:14] ya Nah saya coba akan mulai dari yang e
+[07:18] Excel fileenya dulu ya teman-teman Ya
+[07:20] sudah terlihat di layar teman-teman
+[07:23] Excel filenya boleh tolong bantu di
+[07:24] feedback eh di sini saya sedang
+[07:27] menampilkan apa namanya layar cheat
+[07:32] sudah ya I sudah sudah oke thank you Nah
+[07:37] sekarang gini di cheatat ini teman-teman
+[07:40] ya eh kami di RK tim itu ada memintin
+[07:45] sekitar
+[07:46] 949
+[07:48] eh saham yang melantai di Bursa Efek
+[07:52] Indonesia termasuk dengan perusahaan
+[07:55] yang baru Ipo tapi perusahaan yang baru
+[07:57] Ipo ini biasanya kita eh refres setiap
+[08:00] Kuartal sekali seperti itu ya Jadi
+[08:03] kurang lebih sekarang ada sekitar 949
+[08:06] emiten yang kita maintain kinerjanya
+[08:08] dari tahun 2011 ya database kita dari
+[08:11] tahun 2011 sampai tahun
+[08:14] 2024 ya Nah apa aja yang bisa kita lihat
+[08:18] dari sini ya kita eh lihat e
+[08:20] fitur-fiturnya dulu ya secara lebih
+[08:22] saksama yang pertama pastinya ada eh
+[08:25] stock code dan stock name-nya jelas ya
+[08:28] kemudian yang kedua yang berikutnya ada
+[08:31] di sini teman-teman lihat ada harga
+[08:33] saham ya di sini kalau misalkan dibuka
+[08:35] ya harga sahamnya ini kita maintain juga
+[08:38] dari 2011 sampai 2024 di mana tahun 2011
+[08:42] sampai 2023-nya adalah
+[08:44] eh tanggal terakhir di tahun berjalan ya
+[08:48] jadi supaya nanti ee di rasio-rasio di
+[08:50] belakang itu menggunakan ee tanggal
+[08:53] terakhir di bulan ber eh tanggal
+[08:54] terakhir di tahun berjalan sementara
+[08:57] untuk tahun 2024nya ini kita akan update
+[08:59] setiap minggunya gitu ya Jadi ini akan
+[09:02] ee berjalan terus nih sampai akhir 2024
+[09:06] nanti kemudian ada sektor ya dan
+[09:09] kemudian ada subsektor ya di mana Kalau
+[09:13] sektor ya teman-teman lihat ada idx
+[09:15] basic kemudian ada clial ada energy ada
+[09:19] Finance ada health industri
+[09:21] infrastruktur nonslial dan lain
+[09:23] sebagainya ya Jadi kalau misalkan nanti
+[09:25] teman-teman mau eh memfilter eh misalkan
+[09:28] Saya pengin tahu atau pengin
+[09:30] membandingkan kinerja ee perusahaan ee
+[09:34] properti misalkan itu bisa ya tinggal di
+[09:36] ee pilih saja salah satunya ya kemudian
+[09:40] di sini juga ada subsektornya seperti
+[09:42] itu ya kemudian informasi berikutnya ada
+[09:45] market cap ya di market cap atau
+[09:48] kapitalisasi pasar ini juga sama dari
+[09:51] tahun 2011 sampai dengan tahun
+[09:54] 2024 ya nah kemudian kita lanjut dulu ke
+[09:57] kanan ya di sini teman-teman bisa lihat
+[10:00] ada revenue ya revenue atau sales
+[10:03] revenue ini kita maintain datanya dari
+[10:05] tahun 2011 sampai dengan tahun 2024 e di
+[10:10] sini masih pakai yang Kuartal S
+[10:12] diahunkan ya karena kan yang terupdate
+[10:15] di sini adalah Kuartal 1 2024 nanti
+[10:18] kalau misalkan sudah rilis lagi yang
+[10:20] Kuartal ya kita update lagi Kuartal 3
+[10:23] Ril kita lagi danusnya Jadi ini akan
+[10:25] terus ya
+[10:28] kemudi eh teman-teman perhatikan di sini
+[10:30] juga ada growth versus last ya jadi grow
+[10:34] versus lasier ini adalah growth dari
+[10:36] tahun 2023 ke tahun
+[10:39] 2024 ya dan kemudian di sebelah kanannya
+[10:42] ini ada grow cagr ya cagr itu apa cag
+[10:46] itu adalah Comp annual growth rate ya
+[10:50] atau rata-rata pertumbuhan lah bahasa
+[10:53] sederhananya Nah jadi cag ini kita
+[10:56] hitung dari tahun berapa ke tahun berapa
+[10:59] secara default ya secara default cagr di
+[11:02] sini menghitung dari
+[11:04] 2011 ya ke tahun 2023 jadi contoh nih
+[11:08] misalkan si ini saya lagi
+[11:12] highlightii dari 2011 ya revenya 10,7
+[11:16] triliun menjadi 19,2 triliun di Kuartal
+[11:19] 1 yangahunkan tahun 2024 nah artinya apa
+[11:23] rata-rata revenya a ya naik 4,5% per
+[11:28] tahunnya rata-rata seperti itu ya Nah
+[11:32] Bagaimana dengan ee saham yang di 2011
+[11:35] ini belum melantai korifan ya Nah di
+[11:39] sini saya ambil contoh misalkan nih adcp
+[11:41] misalkan ya adcp dia baru listed di
+[11:44] tahun 2021 ya dan
+[11:48] EE sampai 2020-nya belum ada Nah di sini
+[11:52] ya teman-teman lihat Ee kita sudah Ee
+[11:55] coba bikinkan formula dari ee tahun bas
+[11:59] nya bukan 2011 tapi 2021 jadi tahun
+[12:01] pertama ee perusahaan tersebut melantai
+[12:04] atau listed di Bursa Efek Indonesia
+[12:06] seperti itu ya nah eh dari
+[12:11] 949 emiten yang melantai di Bursa e
+[12:14] Indonesia saat ini yang sudah merilis
+[12:17] laporan keuangan ya ini blanksnya saya
+[12:20] uncek ya itu ada
+[12:25] sekitar 786 emiten yang sudah eh rilis
+[12:29] laporan keuangan Ya Sisanya ada yang
+[12:32] belum ya ada yang memang sudah D listing
+[12:34] juga ada yang memang sudah beberapa
+[12:36] tahun tidak rilis laporanang jadi
+[12:37] macam-macam seperti itu ya Jadi kita
+[12:40] tiap minggu akan kita
+[12:41] eh apa lengkapi juga lalu kemudian kita
+[12:45] lanjut lagi di dalam cheat ini ya juga
+[12:49] menyediakan
+[12:50] eh gross profit ya kemudian ada EB ya
+[12:56] kemudian ada
+[12:59] profit kemudian ada net profit ya
+[13:03] semuanya sama ya teman-teman ya Ada grow
+[13:05] versusirnya sama ada e gragrnya kemudian
+[13:10] ada cash ya Nah ini udah mulai masuk ke
+[13:12] dalam e Balance nih kalau yang tadi
+[13:15] sebelumnya itu di income statement Nah
+[13:18] kalau di balanceet ini ada cash ada
+[13:20] piutang ada inventory ada aset lancar
+[13:24] ada aset tidak lancar kemudian total
+[13:26] asetabilitas jangka pendekabilitas
+[13:29] jangka panjang kemudian totalabilitas ya
+[13:32] interesting ya interest EXP kemudian
+[13:36] uitas nah kemudian masuk ke apa namanya
+[13:39] ke cash flow itu ada operating cash flow
+[13:42] investing cash flow dan financing cash
+[13:44] flow ya kemudian di sini juga ada
+[13:46] informasi jumlah saham beredar Nah masuk
+[13:49] ke kanan lagi kalau di dalam yang Exel
+[13:52] ini kalau teman-teman Perhatikan ya Eh
+[13:55] sudah mulai masuk ke dalam rasioasio ya
+[13:58] jadi di ini sudah di eh perhitungkan
+[14:01] atau dibantu hitung ya rasio-rasio yang
+[14:04] nantinya bisa mendukung keputusan kita
+[14:07] dalam berinvestasi ya di sini kalau
+[14:09] misalkan teman-teman lihat ada GR profit
+[14:12] margin kemudian ada operating profit
+[14:15] margin kemudian ada net profit margin
+[14:19] kemudian ada ear
+[14:21] per Ra
+[14:29] eh cash flow per ya cas
+[14:33] FL ya kemudian masuk lagi ke dalam rasio
+[14:38] unuk menghit kemampuan membayar hutang
+[14:43] sepertiid kemudian juga
+[14:46] ada kemudian
+[14:52] ada ya samp ke divid ya Ada divid dan
+[14:57] jug ada Div out eh raso gitu ya jadi ee
+[15:02] cukup lengkap ya harusnya ee apa namanya
+[15:05] untuk eh cheatseat ini ya Eh teman-teman
+[15:08] nanti kita sama-sama bakal ee bedah
+[15:11] lebih lanjut Bagaimana cara
+[15:13] penggunaannya ya jadi di sini saya masih
+[15:16] apa namanya
+[15:17] Masih memperagakan ya bagaimana ee
+[15:21] fitur-fitur dari si citit ini ya nah
+[15:25] kemudian kita lanjut dulu ke fitur
+[15:28] berikutnya n nah di cheat-at yang eh
+[15:31] sekarang ini juga sudah dilengkapi
+[15:33] dengan rasio perbankan nih teman-teman
+[15:36] ya Di mana rasio perbankan ini eh juga
+[15:40] memuat eh informasi mengenai rasio-rasio
+[15:43] perbankan Ya seperti Capital quacy ratio
+[15:48] kemudian net interest margin kemudian
+[15:51] ada yang namanya non Performing loan ya
+[15:54] nonperforming loan ini juga eh apa kita
+[15:57] bedah ya eh ada yang npl gross ya ada
+[16:01] yang eh nplnet seperti
+[16:04] itu ya kemudian ada loan to deposit
+[16:07] ratio curent account saving account atau
+[16:09] Casa kemudian ada bopo eh ratio juga dan
+[16:14] lain sebagainya ya nah jadi ini eh juga
+[16:18] improvement baru dari kami di RK tim ya
+[16:21] mengenai rasio perbankan nah kemudian
+[16:24] lanjut dulu ke sini dulu ya ini
+[16:27] teman-teman kalau sambil buka cheats
+[16:29] boleh sambil dibuka juga ya Nah di sini
+[16:32] e ada se GR ya Nah ini sebenarnya mirip
+[16:37] seperti yang di database tadi cuman kan
+[16:39] kalau database itu kan Ya memang e
+[16:42] semuanya gitu ya Nah untuk mempermudah
+[16:45] kita juga Tampilkan ini ya Di mana ini
+[16:50] kita satu persatu emitennya jadi tergant
+[16:54] nih tem- mau analisa sah miskan Dian
+[16:59] saham e Ali atau atau Astra Agro Lestari
+[17:04] Ya kurang lebih informasinya sama dengan
+[17:07] yang di database tadi ya cuman
+[17:09] tampilannya lebih rapi aja ya lebih
+[17:12] lebih bagus lebih e lebih eh terstruktur
+[17:16] gitu ya Nah di sini dibagi menjadi tadi
+[17:20] ya Ada balanceet ada income statement
+[17:23] ada cash flow
+[17:24] statementabil
+[17:27] raquidityv dan valuation ratio ya dan
+[17:30] juga dividen seperti itu ya kemudian
+[17:34] kalau buat teman-teman yang lebih suka
+[17:36] ngelihat grafik juga kita tampilkan di
+[17:38] sini ya seat grafik Ya jadi ada eh
+[17:42] kadang ada member yang saya lebih suka
+[17:44] pakai angka Ya silakan Eh pakai yang di
+[17:47] se GR tadi ya Atau ada juga yang bilang
+[17:50] saya lebih senang grafik Ya sudah itu
+[17:52] pilihan ya jadi eh bisa manfaatkan di
+[17:56] seat grafik ini seperti itu ya dan
+[17:59] kemudian yang berikutnya nah ini di ini
+[18:02] juga disediakan ya yang namanya
+[18:04] intrinsic value culator nah bicara soal
+[18:08] intrin value ya metode untuk menghitung
+[18:11] nilai intrinsik itu searnya kalau yang
+[18:13] kita sering pakai ada sekitar 6 sampai 7
+[18:17] pendekatan teman-eman nah cuma yang bisa
+[18:19] kita modeling saat ini ya itu ada t yang
+[18:23] pertama ada yang
+[18:25] namsow ya Jadi ini Ma menghitung nilai
+[18:29] intrinsik denganfuture value si earning
+[18:33] pernya sederhananya seperti itu ya
+[18:36] kemudian yang kedu ada book value atau
+[18:40] growah mirip
+[18:43] sepers mod Peradi di book value ini kita
+[18:47] mauure value tapi fokus utamanya bukan
+[18:51] dieps melain diue
+[18:54] per ya dan kemud ketig adae RO di
+[18:58] membandingkan antara return on equity
+[19:00] dan juga
+[19:01] eh apa namanya Press to book value-nya
+[19:05] seperti itu ya nanti kita bahas Lebih
+[19:08] detail lagi di
+[19:09] eh studi kasus ya teman-teman ya
+[19:13] Nah itu tadi sekilas Oh sama satu lagi
+[19:16] sor saya kelupaan Nah di sini ada seat
+[19:18] reference ya Di mana seat reference ini
+[19:21] eh apa namanya kita siapkan ini ada eh
+[19:24] informasi untuk harga penutupan dan
+[19:26] listate share-nya kemudian di sini juga
+[19:29] ada data-data pendukung Ya seperti
+[19:32] eh data-data makro Ya seperti ada birate
+[19:36] kemudian ada inflation rate ya kemudian
+[19:38] ada eh jumlah uang beredar kemudian ada
+[19:41] cadangan devisa hutang luar negeri ya
+[19:44] naca perdagangan dan lain sebagainya ya
+[19:47] Jadi ini untuk eh apa E data-data
+[19:50] makronya seperti itu Nah itu tadi Bicara
+[19:54] soal
+[19:55] eh apaat yang Excel file-nya Nah
+[19:59] sekarang Saya pengin ajak teman-teman
+[20:02] untuk kita touring dulu ya mengenal
+[20:05] fitur-fitur yang ada di dalam
+[20:07] eh cheatsit
+[20:14] online ya Nah di cheatsit online ini ya
+[20:19] teman-teman lihat kalau dari atas ya ini
+[20:22] ada data data ini menunjukkan
+[20:26] eh data terakhir ya jadi data per
+[20:31] Kuartal 1 2024 untuk Balance sheet dan
+[20:34] data Kuartal 1 2024 yang disetahunkan
+[20:38] atau yang diannualize untuk untuk income
+[20:41] statement ya kemudian ada juga cash flow
+[20:43] statement kemudian ada juga Eh
+[20:46] rasio-rasio yang tadi kita bahas seperti
+[20:50] itu ya Kemudian yang kedua ya ada seet
+[20:55] eh performance nah di seet performance
+[20:58] ini nih ya Ee datanya
+[21:01] lebih lengkap di mana kita coba
+[21:04] tampilkan ya supaya nyaman itu 5 tahun
+[21:07] terakhir ya di sini berarti dari tahun
+[21:09] 2020 sampai dengan Kuartal 1
+[21:12] 2024 nanti kalau misalkan sudah masuk
+[21:14] tahun 2025 berarti nanti dari 2021
+[21:18] sampai
+[21:19] 2025 ya Nah kemudian ee komponennya apa
+[21:24] saja di sini sama seperti yang tadi
+[21:26] sudah dijelaskan ya untuk Balance sheet
+[21:28] ada cash piutang persediaan aset lancar
+[21:31] aset tidak lancar total aset dan
+[21:34] lain-lainnya ya kemudian di income
+[21:36] statement juga sama tadi ada revenue
+[21:38] gross profitb operating profit Eh net
+[21:40] profit kemudian di cash flow statement
+[21:42] ada operating cash flow investing cash
+[21:44] flow financing cash flow ya kemudian di
+[21:48] ratio ya ini ada liquidity ratio cash
+[21:51] ratio interest cover Ratio dan lain
+[21:53] sebagainya seperti itu ya Jadi ini
+[21:55] rasio-rasio yang nanti akan mendukung eh
+[21:58] Apa keputusan kita dalam
+[22:01] berinvestasi nah
+[22:03] kemudian lanjut dulu ya kita masih
+[22:06] berkenalan dengan fitur-fiturnya diit ya
+[22:08] di sini kita siapkan juga grafik di mana
+[22:12] grafik ini
+[22:13] e ada apa namanya informasinya sama
+[22:18] seperti tadi Nah cuma di sini
+[22:20] bedanyaalah dalam bentuk grafik yaik
+[22:23] lagi ada member
+[22:27] yang suka ngelihatin grafik Ya dan Ini
+[22:31] teman-teman kalau misalkan agak kecil
+[22:33] nih ya teman-teman bisa Klik Sebenarnya
+[22:36] ya teman-teman bisa Klik ya kemudian
+[22:38] bisa dihover ya supaya terlihat dengan
+[22:41] lebih jelas ya berapa angka yang tertera
+[22:44] di masing-masing pos ini seperti itu ya
+[22:48] jadi dari Balance sheet Eh pos-posnya
+[22:51] sama seperti yang tadi sudah di eh
+[22:53] sampaikan ya untuk income statement-nya
+[22:56] juga sama kemudian cashfow statementnya
+[22:58] nya sama kemudian rasio dan valuasinya
+[23:01] juga sama seperti yang tadi sudah
+[23:04] dibutkan seperti itu ya nanti kita habis
+[23:06] ini langsung kita akan coba eh apa studi
+[23:10] kasusnya seperti itu ya dan juga nah ini
+[23:14] ada eh valuation ya sama seperti tadi
+[23:17] yang di Excel file nah Cuma bedanya ini
+[23:20] karena masukan dari teman-teman juga ya
+[23:23] eh di sini untuk menentukan apakah
+[23:26] perusahaan tersebut margin of safet apa
+[23:28] tidak Nah di sini Peran kita sebagai
+[23:31] investor yang menentukan sendiri ya
+[23:34] berapa margin of safety yang saya
+[23:37] inginkan karena ada tipical investor
+[23:39] yang cenderung misalkan eh sangat
+[23:42] konservatif gitu ya Saya hanya ingin
+[23:44] masuk kalau misalkan margin of
+[23:46] safety-nya setidaknya 50% seperti itu ya
+[23:49] tapi ada juga investor yang mungkin
+[23:51] lebih raking ya Oh gak perlu enggak
+[23:54] perlu margin of safety 50% tapi 30% pun
+[23:58] cukup Nah jadi silakan teman-teman
+[24:00] masukkan di sini sesuai dengan
+[24:02] eh apa namanya sesuai dengan e Ris dari
+[24:07] masing-masing e investor seperti itu ya
+[24:11] contoh misalkan di sini saya ambil
+[24:13] e apa margin of Say yang moderate yaitu
+[24:17] 30% Nah tinggal klik remar di sini ya
+[24:21] nanti akan muncul eh apa namanyanya
+[24:24] apakah underue apakah dia value atau dia
+[24:29] overue seperti itu ya jadi di sini kita
+[24:32] sendiri yang
+[24:34] akanentukan ya berapa Mar yang diing
+[24:38] seperti itu ya Nah kemudian lanjut lagi
+[24:42] nah kalau Diat online ini ada satu fitur
+[24:46] yang tidak ada
+[24:49] Diat yang ex F tadi teman-eman ya yaitu
+[24:54] apa yang namanya fitur atau ya
+[24:59] perbandingan nah fitur compare ini
+[25:01] teman-teman bisa manfaatkan ya untuk
+[25:04] membandingkan antara kinerja perusahaan
+[25:07] yang satu dengan kinerja perusahaan yang
+[25:11] lainnya biasanya ini digunakan untuk
+[25:13] compare perusahaan di industri yang sama
+[25:17] contoh ya contoh misalkan Saya mau e
+[25:22] membandingkan kinerja antara industri
+[25:25] telco misalkan saya bisa masukkan di di
+[25:28] sini saya membandingkan antara ee
+[25:31] mitratel kemudian misalkan dengan tor
+[25:35] dan juga
+[25:37] tbig ya Nah di sini saya mau bandingkan
+[25:42] let say eh saya mau bandingkan e dari
+[25:46] segi return on equity-nya misalkan nah
+[25:51] return on equity-nya ya Katakanlah
+[25:53] durasinya Saya mau 5 tahun terakhir ya
+[25:57] kemudian saya klik eh apply di sini Nah
+[26:01] di sini Kelihatan nih
+[26:02] teman-teman ya perbandingan antara e
+[26:05] return on equity-nya mitratel tbig sama
+[26:09] twr ya Nah di sini terlihat nih bahwa
+[26:13] twr per Kuartal 1 2024 misalkan eh
+[26:17] mencetak return on equity-nya 18%
+[26:20] sementara eh tbig
+[26:23] 12% dan mtel itu sekitar ee
+[26:28] 6% ya nah jadi ini bisa teman-teman
+[26:32] customize senyaman mungkin ya baik dari
+[26:36] segi matriknya maupun dari segi ee saham
+[26:40] yang ingin teman-teman bandingkan
+[26:43] seperti itu ya Nah jadi kurang lebih itu
+[26:47] adalah
+[26:47] ee fitur-fitur yang ada di cheatsit
+[26:53] Katakanlah misalkan kita mau lakukan
+[26:56] analisa bottom up
+[26:58] sekarang ya Jadi ada dua pendekatan yang
+[27:01] tadi saya katakan Top Down ya tadi
+[27:03] contohnya misalkan kita ambil kasusnya
+[27:05] eh oil and gas ya kita tadi ambil contoh
+[27:08] misalkan ada ada Elsa ya Nah sekarang
+[27:12] saya mau coba peragakan gimana kalau
+[27:15] misalkan kita mau menggunakan pendekatan
+[27:18] e bottom up teman-teman ya bottom Up G
+[27:22] gimana contoh nih
+[27:25] misalkan saya lihat misalkan ya eh ada
+[27:28] emiten blue chip yang harga sahamnya
+[27:33] lagi turun nih di bulan Mei kemarin kita
+[27:35] ambil contoh misalkan Astra deh ya Astra
+[27:39] ini kan kalau kita lihat secara kita
+[27:43] saya pakai yaho Finance deh
+[27:47] ya Nah Katakanlah misalkan saya ambil
+[27:51] Eh contoh kasusnya Astra ini kadang
+[27:54] soalnya juga banyak juga nih teman-teman
+[27:57] yang nanya ke kita tentang Astra gitu ya
+[28:01] Nah Astra ini kan secara harga sahamnya
+[28:06] turun dari sekitar berapa nih nih ya
+[28:09] dalam 1 tahun terakhir harga sahamnya
+[28:11] turun
+[28:13] 33,19% ya dari tahun lalu mungkin di
+[28:17] berapa nih eh 6.700-an saat ini di 4.000
+[28:22] 500-an seperti itu ya kan nah bagaimana
+[28:26] ee kinerjanya Apakah eh menarik seperti
+[28:30] itu ya Nah kita bisa gunakan eh bottom
+[28:34] up analisis sekarang teman-teman jadi
+[28:36] kalau tadi kan Top Down kita analisa
+[28:37] dulu eh apa misalkan geopolitik gimana
+[28:41] suku bunga gimana nah ini Katakanlah
+[28:43] kita lakukan bottom up ya bisa juga nah
+[28:48] jadi kita mau tahu apakah dengan
+[28:50] penurunan harga di 4.500-an ini ya
+[28:55] Ee merupakan peluang atau tidak untuk
+[28:57] asr Katakanlah seperti itu ya Nah di
+[29:00] sini kita bisa gunakan Nah sekarang saya
+[29:02] mungkin mau coba pakai ee peragakan Yang
+[29:07] cheatsat online-nya ya Biar teman-teman
+[29:08] kebayang Nah dari sini ya kita eh bisa
+[29:14] lihat ini data terbarunya ya Ini kalau
+[29:17] misalkan teman-teman pengin lihat eh
+[29:19] snapshot di tahun ini ya misalkan dari
+[29:21] segi gross profit margin opating profit
+[29:24] margin net profit margin return on
+[29:26] equity secara quick ini bisa dari sini
+[29:29] tapi kalau mau detail ya teman-teman
+[29:31] bisa buka tadi Ya tab performance
+[29:33] ataupun grafik Nah di sini saya pakai
+[29:36] grafik deh ya biar teman-teman lebih e
+[29:38] mudah gitu ya nah saya ambil contoh
+[29:41] misalkan dari income statementnya dulu
+[29:45] ya Nah di sini kita bisa katakan bahwa
+[29:48] revenya Astra ya 2024 di setahunkan
+[29:53] 324 triliun Ya sementara tahun lalu 316
+[29:57] Trili sebenarnya secara ee revenue ini
+[30:01] meningkat ya menggunakan laporan
+[30:04] keuangan Kuartal sat yang disetahunkan
+[30:06] kemudian Nah dari segi gross profitnya
+[30:08] ini agak turun Sedikit nih Nah berarti
+[30:10] kan di sini kita bisa mengambil sebuah
+[30:13] hipotesa revenuya naik profitnya turun
+[30:17] Oh berarti ada eh HPP ya atau beban
+[30:21] pokok penjualan meningkat lebih besar
+[30:23] daripada kenaikan revenu itu sendiri ya
+[30:25] tapi kalau kita lihat penurunan nya juga
+[30:28] quite ee enggak signifikan gitu loh ya
+[30:31] dari 73 triliun menjadi 70 triliun ya
+[30:36] Kemudian dari segi operating profitnya
+[30:38] memang juga turun sedikit dari 44
+[30:40] triliun menjadi 4 triliun mungkin
+[30:42] sekitar
+[30:43] 89% ya Kemudian dari segi net profitnya
+[30:48] dari 33 trilion menjadi 29 trilion
+[30:50] berarti kurang lebih sekitar 8 sampai
+[30:52] 10% juga gitu ya ya Oke jadi kita sudah
+[30:55] tahu nih snapshotnya oke di tahun 24 ini
+[30:58] si Astra eh so far sampai dengan Kuartal
+[31:01] 1 kinerjanya turun sekitar 8 sampai 10%
+[31:04] ya terus kemudian kita lihat dari segi
+[31:07] balanceetnya ada masalah gak sih sama
+[31:09] Astra ya Nah di sini kita lihat misalkan
+[31:12] dari total aset lancar ini total aset
+[31:14] lancarnya meningkat aset tidak lancarnya
+[31:17] meningkat ya kemudian liabilitas jangka
+[31:20] pendek jangka panjang Okelah meningkat
+[31:22] meningkat enggak ada yang aneh gitu Kan
+[31:24] sekilas kita lihat nah untuk lebih
+[31:26] jelasnya kita bisa pakai eh indikator
+[31:29] nih teman-teman ya nih tadi ya dari segi
+[31:33] liquidity ratio tadi saya katakan eh di
+[31:36] atas satu itu sehat si Astra ini 1,3
+[31:39] berarti sebenarnya Enggak ada masalah
+[31:41] dari sisi liquidity raationya ya terus
+[31:45] kemudian cas ratio tadi saya katakan
+[31:47] biasanya di di atas 0,3 kali Asra 0,4
+[31:50] masih sehat ya kemudian interest cover
+[31:53] tadi saya katakan eh apa namanya minimum
+[31:56] tig kali ya ini dia 10,4 kali masih aman
+[32:00] ya Dep to equity ratio ya Eh kalau bisa
+[32:03] di bawaah satu kali dia juga sama satu
+[32:05] kali jadi enggak ada masalah ya
+[32:07] hutangnya Enggak ada masalah ya terus
+[32:10] kemudian gross profit margin juga masih
+[32:12] Okelah di sekitar 22 23% operating
+[32:15] profit margin di sekitar 13 14% kemudian
+[32:18] net profit margin di sekitar 9 sampai
+[32:20] 11% masih enggak ada masalah ya return
+[32:23] on equity 14% masih oke ya terus
+[32:26] kemudian kan dia juga baru Bagi EE
+[32:29] dividen ya kemarin dengan yieldnya
+[32:31] sekitar 9% ya jadi dari sini kita bisa
+[32:35] mengambil sebuah eh hipotesa gitu ya
+[32:38] Secara kinerja memang sedikit agak turun
+[32:41] ya turunnya itu ya mungkin hanya sekitar
+[32:44] 9 sampai 10% tadi kita katakan tapi
+[32:47] kalau kita compare ke sini ya harga
+[32:50] sahamnya secara yearly turun 33%. nah
+[32:55] ini teman-teman yang seringkiali terjadi
+[32:57] di market ya seringkiali terjadi di
+[33:00] market ketika misalkan laba turun tadi
+[33:04] misalkan e 10% ya sahamnya atau harga
+[33:08] sahamnya turun 30 40% ya bukan cuman
+[33:12] Astra tapi ada juga banyak emiten yang
+[33:14] lainnya Nah jadi kan kita sebagai
+[33:16] seorang investor kita bisa melihat gitu
+[33:18] dengan kacamata ee bahwa ya ini
+[33:21] sebenarnya Apakah ini sebuah kesempatan
+[33:23] atau tidak Gitu ya nanti kita lihat
+[33:25] secara evuasinya tapi tadi kita mau
+[33:27] katakan
+[33:29] bahwa kayaknya dengan laba yang mungkin
+[33:33] hanya turun sekitar 9 sampai
+[33:36] 10% yearly ya tapi market menghargai
+[33:41] Astra ini harga sahamnya turun
+[33:46] 33% ya Bahkan ya di akhir Mei kemarin
+[33:49] sempat di
+[33:51] 4.300 ya berarti lebih dari 35% ya kan
+[33:56] Nah apakah ini sebuah opportunity
+[33:58] Katakanlah seperti itu Nah caranya
+[34:01] gimana kita bisa lihat Nah dari sini nih
+[34:04] teman-teman
+[34:06] Oh
+[34:08] ternyata dengan harga samya turun 33%
+[34:12] tadi ya ternyata di harga 4.500an saat
+[34:16] ini Raya Astra itu hanya di perdagangan
+[34:21] 6,2 k atau bahkan kalau kita bandingkan
+[34:24] dengan 10 tahun
+[34:26] sebelumnyaat ini adalah yang
+[34:29] termurah ya dibandingkan dengan
+[34:31] tahun-tahun sebelumnya di sini sudah
+[34:32] kelihatan dengan jelas gitu teman-teman
+[34:35] ya Kemudian dari segi PR to book
+[34:38] value-nya ya sekarang 0,9 kali di
+[34:41] tahun-tahun sebelumnya enggak pernah Ya
+[34:44] enggak pernah Astra ini diperjagangkan
+[34:46] pada eh pbv di bawah satu
+[34:50] kali ya baru di tahun ini nih Astra
+[34:54] diperdagangkan di bawah book value-nya
+[34:58] ya Kemudian dari segi to Cash Flow Raya
+[35:01] juga ternyata sama-sama di bawah
+[35:04] rata-rata tahun sebelumnya ya hanya 3
+[35:08] E 5 kali seperti itu Nah jadi dari sini
+[35:12] kita bisa mengatakan bahwa secara rela
+[35:14] valation penurunan harga ya Sebesar 33%
+[35:19] ini
+[35:21] ya ternyata
+[35:26] membuat ter buat valuasinya dia itu
+[35:30] lebih murah dibandingkan dengan
+[35:32] tahun-tahun sebelumnya gitu loh ya Nah
+[35:36] sekarang kita mau lihat berapa sih nilai
+[35:38] intrinsiknya si Astra gitu ya Nah tadi
+[35:42] nih Katakanlah misalkan Saya mau ambil
+[35:45] Katakanlah saya e tipical investor yang
+[35:48] moderat mungkin margin of safety
+[35:52] 30% aman buat saya maka di harga
+[35:56] 4.600-an saat ini
+[35:58] ya harga saat ini masuk ya Kita bisa
+[36:02] mulai mencicil beli tapi Katakanlah
+[36:05] sayapest yang
+[36:08] sangat saya
+[36:11] mau50ipun jarang-arang juga
+[36:14] yaa diag
+[36:18] di50 ya kalau
+[36:20] miskanang yang sangat
+[36:27] nilai intrinsik yang di
+[36:29] .000an ya maka teman-teman mungkin harus
+[36:32] menunggu sampai di harga
+[36:34] 4.000 nah tapi kan ggak ada kepastian
+[36:36] nih Apakah harga 4.000 ini akan tercapai
+[36:38] atau tidak gitu nah jadi ini balik lagi
+[36:41] akan e adalah justifikasi dari e Ris
+[36:45] dari masing-masing investor Ya tapi
+[36:48] kalau saya pribadi nih ya saya pribadi
+[36:52] ngelihat bahwa Astra ini dengan bisnis
+[36:55] model yang dia kan perusahaan holding ya
+[36:58] Selain otomotif ya dia juga punya eh apa
+[37:01] namanya
+[37:02] eh alat berat dari wtr-nya kemudian ada
+[37:07] e apa namanya sawit juga ya dari aalinya
+[37:12] kemudian juga di dalamnya juga ada
+[37:14] bisnis-bisnis lainnya financial Services
+[37:16] dan lain sebagainya ya
+[37:19] rasanya mungkin Marin of 30 4% cukuplah
+[37:23] untuk Astra ini g Nah jadi di sini kita
+[37:27] bisa misalkan tadi ya Eh 40 deh ya
+[37:31] ternyata harga saham saat ini juga sudah
+[37:33] tergolong under value nah jadi dari sini
+[37:36] teman-teman bisa mengambil sebuah
+[37:39] hipotesa gitu ya bahwa dengan asumsi Ya
+[37:43] saya percaya bahwa ke depannya kinerja
+[37:46] Astra akan membaik nah ini balik lagi
+[37:48] adalah kealita analisis ya contoh
+[37:51] misalkan sekarang kan banyak beredar eh
+[37:54] Astra ini diserang oleh eh apa namanya
+[37:57] eh mobil electric vehicle segala macam
+[38:00] Nah itu kan masih menjadi pro and cons
+[38:02] ya apakah benar
+[38:03] eh electric vehicle ini menjadi Ancaman
+[38:07] bagi Astra nah saya pernah ngobrol sama
+[38:09] eh apa namanya sama investor relationnya
+[38:12] Astra mereka aware gitu bahwa Astra ini
+[38:16] bukan tidak aware dengan electric
+[38:18] vehicle tidak tapi eh Astra melihat
+[38:22] bahwa di kondisi saat ini belum wise
+[38:24] untuk langsung masuk ke dalam full bv
+[38:28] atau bateri electric vehicle Nah makanya
+[38:31] sekarang Astra ini lagi Eh apa
+[38:33] mengeluarkan varian-varian produk yang
+[38:36] Hybrid ya sebelum nanti e apa namanya eh
+[38:40] distudi lebih lanjut kalau memang
+[38:42] diputuskan untuk mengeluarkan biv baru
+[38:44] akan dikeluarkan biv seperti itu
+[38:46] teman-teman ya Nah jadi balik lagi
+[38:49] tergantung dari hipotesa kita nih kalau
+[38:51] kita percaya bahwa kinerja Astra ini
+[38:55] akan membaik ke depannya maka tadi kita
+[38:57] bisa lihat dari cheatsit ini bahwa
+[38:59] secara valuasi ya dia diperdagangkan the
+[39:03] lowest in 10 years ya kita enggak
+[39:07] ngomong harga saham ya kita ngomong
+[39:09] valuasi relative valuation ya kan eh apa
+[39:12] eh harga saham turun Kalau kinerjanya
+[39:15] turun juga ya buat apa tapi di sini kita
+[39:17] bisa lihat kinerjanya meningkat tapi pe
+[39:19] raationnya menurun Nah itu kan sebuah
+[39:22] anomali ya kan pe raationnya turun
+[39:25] pbv-nya turun ya kan kan lebih the
+[39:28] lowest in 10 years ya kan dan kemudian
+[39:30] tadi kita lihat secara valuasinya juga
+[39:32] margin of safet-nya juga cukup eh tinggi
+[39:34] gitu kan Ya berarti kita bisa
+[39:37] ee apa namanya ya Bisa berkesimpulanlah
+[39:41] ya bahwa Astra ini ya sebuah opportunity
+[39:44] di tengah penurunan harga sahamnya
+[39:47] seperti itu ya
+[39:50] Nah itu tadi Mungkin eh dua contoh kasus
+[39:54] ya
+[39:54] ee tadi saya contohkan p pertama
+[39:57] teman-teman bisa gunakan Oh satu lagi
+[39:59] mungkin ee saya lupa ini ee supaya
+[40:03] melengkapi analisa teman-teman tadi ya
+[40:06] misalkan Saya mau bandingkan Astra
+[40:07] dengan kompetitornya let's say Indomobil
+[40:11] gitu ya Nah di sini Katakanlah Saya mau
+[40:14] bandingkan eh apa dari segi let's say
+[40:18] return on equity misalkan
+[40:21] tadi saya mau bandingkan antara Astra
+[40:24] dengan Indomobil Ya gimana sih
+[40:27] pencapaian si eh return on equitynya Nah
+[40:31] di sini kita bisa lihat Oh ternyata
+[40:33] Astra dengan saat ini ya dalam 5 tahun
+[40:37] terakhir selalu lebih tinggi
+[40:39] dibandingkan dengan
+[40:41] eh Im atau Indomobil gitu kan Terus
+[40:45] kemudian kita mau ambilrik lain contoh
+[40:49] misalkan Saya mau
+[40:51] ambil ini
+[40:54] deh saya peng
+[40:56] bandingkan n si Astra sama Imas itu
+[40:59] lebih sehat mana
+[41:01] yaan Nah di sini kita bisa lihat nih ya
+[41:06] ini Imas De to equity Ranya 3,7 kali
+[41:10] sementara Astra De to equity R sat kali
+[41:13] berarti di sini kita bisa katakan bahwa
+[41:16] eh financial healthy atau kesehatan
+[41:19] finansialnya si eh Asra itu lebih baik
+[41:23] dibandingkan dengan si eh
+[41:27] Imas seperti itu
+[41:30] ya Oke jadi itu mungkin eh apa
+[41:34] eh cara ya teman-teman yang kita bisa
+[41:37] lakukan ya dengan mengutize si cheat ini
+[41:41] jadi tadi teman-teman bisa lakukan
+[41:43] analisa Top Down ya dengan misalkan eh
+[41:47] memilih subsektor atau subsektor apa
+[41:50] yang ingin kita analisa lebih lanjut
+[41:51] gitu ya ee tadi kita e saya peragakan ya
+[41:55] contoh-contohnya misalkan Saya mau
+[41:58] kemudian saya punya kriteria revenuya
+[42:00] bertumbuh kemudian
+[42:01] eh apa namanya Saya punya kriteria
+[42:04] misalkan net profitnya juga bertumbuh
+[42:07] kemudian to equity Raya di bawah 1,5
+[42:10] return on equitynya di atas 15% tadi
+[42:13] kemudian pe Raya di bawah 15 kali dan
+[42:16] sebagainya ternyata tadi ketemu tuh
+[42:18] beberapa kandidatnya tinggal teman-teman
+[42:20] analisa lebih lanjut ya kemudian bisa
+[42:22] teman-teman gunakan juga Eh intrin
+[42:25] valueulator ini untuk mudah apakah nilai
+[42:28] intrinsiknya ee saat ini harga sahamnya
+[42:31] diperdagangkan di bawah nilai intrinsik
+[42:33] atau tidak ya dan Demikian pula
+[42:35] sebaliknya teman-teman bisa gunakan
+[42:37] analisa bottom up ya tadi contohnya
+[42:39] misalkan kita ambil contoh si
+[42:41] e apa namanya si as tadi ya kita bisa
+[42:47] apa namanya kita bisa lakukan analisa B
+[42:51] up tadi
+[42:53] yaara kinerjanya tadi sudah kita lihat
+[42:56] sama-sama ya dan ternyata penurunan
+[42:58] harga saat ini membuat eh valuasi baik
+[43:02] itu relative valuation baik dari pe
+[43:05] maupun pbv relatif lebih rendah ya
+[43:08] dibandingkan dengan ee tahun-tahun
+[43:10] sebelumnya gitu oke mungkin teman-teman
+[43:13] kalau gitu Saya ucapkan eh terima kasih
+[43:15] atas partisipasinya eh sampai ketemu
+[43:18] lagi di waktu eh apa E yang akan datang
+[43:21] dalam kesempatan-kesempatan berikutnya
+[43:24] kita masih ada webinar company nanti
+[43:25] masih ada webinar eh bermiten juga dan
+[43:28] masih banyak Eh apa E webinar lainnya
+[43:30] juga dan kita juga ada RK forum ya Jadi
+[43:33] teman-teman bisa diskusi eh di RK forum
+[43:36] ya Eh kita juga nanti akan ada
+[43:38] update-update lebih lanjutnya lagi
+[43:40] kemudian nanti juga eh apa namanya ee
+[43:43] selain RK forum kita juga lagi ada promo
+[43:45] 66 Jadi silakan dimanfaatkan ya Ee
+[43:49] berlangganan atau perpanjangan ee
+[43:51] cheatsat Mip iqo yang e dirasa akan
+[43:54] bermanfaat buat Eh teman-teman sekalian
+[43:56] ataupun Platinum juga tadi ya hanya 3
+[43:58] hari 6 sampai 8 Juni oke eh atas namaan
+[44:02] Saya mengucapkan terima kasih eh Selamat
+[44:05] malam semuanya dan sampai bertemu di
+[44:07] webinar berikutnya Selamat malam
+[44:08] semuanya

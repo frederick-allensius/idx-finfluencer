@@ -1,0 +1,551 @@
+# Cara Membaca Volume Saham | Kelas Trading SKS Hari ke-22
+# https://www.youtube.com/watch?v=a1cpJL3mIqs
+# influencer: andy_senjaya
+# transcript: auto (id), retrieved 2026-10-18T12:25:59.711969+00:00
+
+[00:00] Bagaimana cara membaca volume saham dan
+[00:03] bagaimana cara mendapatkan Cuan dari
+[00:05] analisis volume ini adalah the only
+[00:08] video tentang volume yang kamu perlukan
+[00:11] let's go
+[00:17] [Musik]
+[00:30] y
+[00:35] [Musik]
+[00:57] [Musik]
+[01:06] Halo semater apa kabar balik lagi sama
+[01:09] saya Andi Senjaya Selamat datang di
+[01:11] kelas trading si Koko saham hari ke-22
+[01:15] jadi kita udah belajar banyak banget
+[01:17] dari hari pertama sampai hari ke-21
+[01:20] tentang trading Bagaimana cara membaca
+[01:23] harga candlestick pola indikator sampai
+[01:26] ke strateginya Saya yakin kalian semua
+[01:29] udah bisa trading dan enggak sedikit
+[01:31] yang udah dapat Cuan dari video-video
+[01:33] tersebut semua edukasi tersebut secara
+[01:35] gratis kamu bisa akses dan tonton di
+[01:38] playlist kelas trading SKS linknya di
+[01:41] sini ya buat yang belum belajar sampai
+[01:43] hari ke-21 tapi ada satu hal yang belum
+[01:46] Saya bahas di kelas trading SKS ini di
+[01:49] mana ini menjadi elemen penting dalam
+[01:51] melakukan analisis yaitu volume Jadi
+[01:54] kalau kamu buka sebuah chart atau grafik
+[01:57] kamu pasti akan menemukan bar-bar yang
+[01:59] ada di bawah candlestick itu yang
+[02:01] berwarna merah dan hijau biasanya dan
+[02:03] itu biasa kita sebut dengan volume Jadi
+[02:06] bagaimana sih cara membaca volume pada
+[02:09] saham dan cara analisisnya sebelum kita
+[02:11] bahas Seperti biasa saya mau ajak
+[02:13] teman-teman untuk subscribe dulu di
+[02:15] channel ini buat yang belum subscribe
+[02:17] bantu saya juga untuk mengembangkan
+[02:18] channel ini agar dapat bermanfaat untuk
+[02:20] masyarakat Indonesia dengan kalian
+[02:22] berlangganan di channel ini saya akan
+[02:24] membantu kalian untuk menjadi Smart
+[02:26] trader dan langganan ini pastinya gratis
+[02:29] jangan lupa nalkan juga lonceng
+[02:30] notifikasinya biar kamu enggak lupa dan
+[02:33] ketinggalan kelas-kelas trading
+[02:34] selanjutnya dari saya terima kasih untuk
+[02:37] support kamu sejauh ini karena sangat
+[02:39] berarti buat saya Oke Langsung aja kita
+[02:41] mulai kelas hari
+[02:44] ini volume adalah Jumlah lembar saham
+[02:48] yang ditransaksikan atau yang berpindah
+[02:50] tangan dalam suatu periode tertentu
+[02:53] biasanya satuannya adalah lembar saham
+[02:55] atau lot kalau per lembar saham artinya
+[02:58] tinggal dikali 100 aja dari jumlah lot
+[03:01] contohnya ada saham abcd saya membeli
+[03:04] saham abcd hari ini dari teman saya si
+[03:07] Kenny sebanyak 10 lot lalu si eeko
+[03:10] membeli saham yang sama dari si Charles
+[03:13] sebanyak 20 lot artinya total volume
+[03:15] saham abcd hari ini adalah 30 lot atau
+[03:19] 3.000 lembar saham karena kalau 30 lot
+[03:23] dikali 100 sama dengan 3.000 lembar
+[03:26] saham lalu besoknya si Adit membeli
+[03:29] saham abcd dari intan sebanyak 200 lot
+[03:33] artinya volume saham abcd ini di hari
+[03:36] besoknya itu meningkat Dari hari
+[03:39] sebelumnya lalu Informasi apa yang bisa
+[03:41] kita peroleh dari kenaikan atau
+[03:43] penurunan volume suatu
+[03:47] saham volume merupakan sebuah data yang
+[03:51] penting selain kita melihat pergerakan
+[03:53] harga dalam bentuk candlestick di dalam
+[03:55] sebuah chart data dari volume tersebut
+[03:58] dapat kita gunakan sebagai konfirmasi
+[04:01] pergerakan dari sebuah harga Ketika
+[04:03] suatu harga naik signifikan di atas
+[04:06] rata-rata kenaikan Biasanya kita bisa
+[04:08] melihat volumenya Apakah besar atau
+[04:11] ternyata kecil apabila volumenya besar
+[04:14] artinya memang kenaikan tersebut itu
+[04:16] diikuti dengan transaksi yang juga besar
+[04:19] sehingga kita dapat menyimpulkan
+[04:21] kenaikan harga tersebut valid atau
+[04:24] confirm namun Sebaliknya apabila suatu
+[04:27] harga saham naik signifikan di atas tas
+[04:29] kenaikan rata-ratanya Namun ternyata
+[04:31] volumenya kecil atau standar aja
+[04:34] rata-rata artinya kenaikan tersebut
+[04:36] tidak disertai dengan transaksi yang
+[04:38] besar artinya kita bisa melihat
+[04:41] pergerakan naik tersebut less confirm
+[04:43] atau less valid sehingga ada potensi
+[04:46] harganya akan turun lagi dalam waktu
+[04:48] yang singkat Oleh karena itu volume juga
+[04:50] bisa disebut sebagai indikator
+[04:52] konfirmasi pergerakan harga Lalu
+[04:55] bagaimana cara membaca volume untuk
+[04:57] mengetahui sebuah kenaikan atau
+[04:59] penurunan harga saham itu valid atau
+[05:02] tidak
+[05:04] [Musik]
+[05:05] Oke sekarang kita coba lihat langsung
+[05:07] chart di depan saya sebagai contoh di
+[05:09] sini ada saham Adaro kita mau lihat di
+[05:12] perdagangan hari terakhir tanggal 22
+[05:15] Juli 2022 kita bisa lihat di atas sini
+[05:18] ada informasi tentang jumlah volume
+[05:20] perdagangan di hari tersebut itu ada di
+[05:22] 94 juta Nah di trading view ini
+[05:25] satuannya adalah lembar saham berarti
+[05:28] kalau dalam lot ada transaksi yang
+[05:30] terjadi atau ada perpindahan suatu
+[05:32] barang atau saham adro ini sebanyak
+[05:36] r42.000 lot saham Nah kita juga bisa
+[05:39] melihat volume-volume di hari-hari
+[05:41] sebelumnya itu dengan memindahkan
+[05:43] kursornya aja misalkan ini di tanggal 23
+[05:45] mei 2022 kalau kita lihat volumenya ke
+[05:48] atas itu jumlah volume transaksinya
+[05:51] sekitar
+[05:52] R7 juta lembar saham jadi ini adalah
+[05:55] informasi yang bisa kita peroleh dari
+[05:57] sebuah data volume tersebut Oke kemudian
+[05:59] di sini kita bisa lihat volume tersebut
+[06:01] ada dua warna yang pertama adalah warna
+[06:04] hijau dan yang kedua adalah warna merah
+[06:06] Apa perbedaannya dan kenapa bisa terjadi
+[06:09] warna hijau dan satu lagi bisa terjadi
+[06:11] warna merah jadi warna hijau dan merah
+[06:13] di dalam volume ini sebenarnya
+[06:15] berdasarkan harga atau candlestick yang
+[06:18] ada di atasnya apabila pada hari itu
+[06:20] closing daripada harganya ada di atas
+[06:24] daripada closing sebelumnya artinya ada
+[06:26] kenaikan sebuah harga dan kenaikan
+[06:29] sebuah harga ini akan membuat volume di
+[06:31] hari tersebut akan berwarna hijau kurang
+[06:33] lebih seperti ini di sini kalau kita
+[06:35] lihat candlestick-nya warna hijau karena
+[06:37] closing-nya ada di atas closing
+[06:39] candlestick yang sebelumnya kurang lebih
+[06:41] seperti itu dan kalau kita lihat di
+[06:42] dalam sebuah volume di sini juga
+[06:44] volumenya warnanya adalah hijau
+[06:46] sedangkan kalau kita lihat candlestick
+[06:48] yang ada di sini di sini kita lihat
+[06:49] jelas bahwa candlestick-nya itu berwarna
+[06:52] merah artinya ada penurunan harga saham
+[06:55] daripada closing yang sebelumnya di sini
+[06:57] sekarang closing-nya ada di bawah jadi
+[06:58] kalau kita perhatikan di sini warna
+[07:00] daripada volumenya juga akan menjadi
+[07:03] warna merah itu sebenarnya hanya untuk
+[07:05] memudahkan kita melihat Oh hari ini
+[07:07] terjadi penurunan dan berapa sih volume
+[07:10] daripada penurunan harga saham di hari
+[07:12] tersebut tapi kalau misalkan ada case
+[07:15] yang lain kita bisa lihat di sini
+[07:16] candlestick-nya ada dua berwarna merah
+[07:19] tapi kalau kita perhatikan di volumenya
+[07:22] ini sebenarnya warnanya hijau dua-duanya
+[07:24] warnanya hijau Kok bisa Kenapa
+[07:26] candlesticknya berwarna merah sedangkan
+[07:29] volume ya berwarna hijau ini karena dia
+[07:32] ada gap yang terjadi ketika dia Open
+[07:34] Jadi sebenarnya walaupun di sini
+[07:36] candlesticknya berwarna merah tapi
+[07:38] closing harganya atau closing price-nya
+[07:41] itu ada di atas daripada closing yang
+[07:44] sebelumnya Kalau di sini kita perhatikan
+[07:46] closing harga sebelumnya itu ada di
+[07:48] 2770 kemudian closing di hari
+[07:51] selanjutnya atau di besoknya ada di
+[07:54] 2830 jadi ada kenaikan harga saham
+[07:57] sehingga volumenya di bawah ber warna
+[07:59] hijau walaupun candlestick-nya di sini
+[08:01] berwarna merah karena ada Open gap naik
+[08:04] ke atas itu juga sama di hari
+[08:06] selanjutnya tapi kalau misalkan warna
+[08:09] daripada volume ini mau disesuaikan
+[08:11] dengan warna daripada candlestick itu
+[08:13] juga kita bisa lakukan caranya bagaimana
+[08:15] tinggal kita rubah aja settingannya kita
+[08:18] double klik volumenya kemudian di sini
+[08:20] ada opsi color based on previous close
+[08:23] kita bisa uncheck di sini kemudian nanti
+[08:26] akan berubah warnanya dan ini akan
+[08:28] mengikuti warna daripada candlestick
+[08:30] yang ada di atasnya jadi ini preference
+[08:32] masing-masing sebenarnya enggak terlalu
+[08:34] esensial kita mau pakai yang tadi atau
+[08:36] mau pakai yang ini dan jangan sampai
+[08:38] salah aja Bagaimana cara nanti kita
+[08:40] membaca volume tersebut untuk kita
+[08:42] trading saham Nah kalau sudah jelas
+[08:44] Langsung aja kita mau melihat bagaimana
+[08:46] sih Kondisi daripada relationship harga
+[08:50] dengan volume yang baik dan bisa
+[08:52] memberikan kita informasi yang clear
+[08:54] atau yang jelas nah di sini Saya punya
+[08:56] sebuah gambar dan gambar ini bisa
+[08:58] dibilang adalah rumusan daripada
+[09:01] relationship antara harga dengan volume
+[09:04] Jadi teman-teman kalau misalkan mau
+[09:06] direenshot Boleh silakan di screenshot
+[09:08] terlebih dahulu Jadi kurang lebih
+[09:09] seperti ini chartnya jadi kita mau coba
+[09:11] untuk melihat satu persatu di sini kalau
+[09:14] misalkan harganya ternyata naik kemudian
+[09:16] volumenya juga naik di sini artinya
+[09:19] sebuah tren atau pergerakan harga saham
+[09:22] itu cenderung sedang bullish atau naik
+[09:24] ke atas nah lalu di bawahnya ada juga
+[09:27] indikasi di mana ketika harganya tuh
+[09:29] Turun ke bawah tapi di sini volumenya
+[09:32] juga ikutan turun artinya Ini adalah
+[09:34] sebuah kondisi di mana sebenarnya masih
+[09:37] bulis Kenapa karena ternyata ada
+[09:39] penurunan harga tapi volume yang terjadi
+[09:42] atau volume jualnya itu ikut turun juga
+[09:45] jadi kita bisa simpulkan Sebenarnya ini
+[09:47] adalah bagian daripada koreksi sebuah
+[09:49] trend bullish Jadi kalau misalkan di
+[09:51] sini saya coba untuk Gambarkan Bagaimana
+[09:54] sih kondisi sebuah harga ketika dia
+[09:55] sedang bullish jadi kalau kita tahu
+[09:57] sebuah pergerakan harga itu bergerak
+[10:00] seperti tangga naik ke atas jadi saya
+[10:02] gambarin aja kurang lebih seperti ini ya
+[10:04] kita sudah belajar di kelas trading
+[10:05] sebelumnya tentang membaca tren saham
+[10:08] kalau misalkan kita tahu di sini dia
+[10:09] membuat kenaikan membuat high kemudian
+[10:12] di sini dia membuat koreksi di sini
+[10:14] membuat yang namanya higher low
+[10:16] merupakan low yang lebih tinggi daripada
+[10:17] low yang sebelumnya kemudian dia membuat
+[10:19] struktur yang kurang lebih sama seperti
+[10:21] ini Ini adalah sebuah kondisi di mana
+[10:24] sebuah harga saham itu sedang bergerak
+[10:26] bullish Nah kita tahu di sini membentuk
+[10:28] yang namanya higher high dan higher low
+[10:31] nah bagaimana idealnya sebuah pergerakan
+[10:33] harga bullis kita lihat dari volumenya
+[10:36] Nah kita bisa lihat di bawah sini pasti
+[10:38] ada volumenya sesuai dengan chart yang
+[10:40] tadi di sini kita lihat ada chart kita
+[10:42] coba untuk copy kita paste di sini dan
+[10:44] kita sedikit perbesar biar bisa terlihat
+[10:46] dengan lebih jelas aja di sini kondisi
+[10:48] bullish adalah ketika harganya naik
+[10:51] artinya harganya di sini ketika harganya
+[10:53] di sini Naik kita ganti dulu jadi warna
+[10:55] putih itu ternyata volume yang ada di
+[10:58] bawahnya itu itu juga cenderung ikut
+[11:00] naik jadi volumenya itu akan ada di atas
+[11:03] volume rata-rata kecenderungannya Nanti
+[11:05] kalian akan lihat volumenya itu akan
+[11:07] naik daripada biasanya atau daripada
+[11:09] rata-ratanya nah sedangkan ada momen
+[11:11] ketika di mana sebuah tren saham itu
+[11:13] lagi bullish namun ada pergerakan
+[11:16] koreksi atau pergerakan turun daripada
+[11:18] sebuah harga biasanya bisa dibilang
+[11:21] koreksi yang sehat apabila volume yang
+[11:23] ada di bawahnya sini itu juga ikut turun
+[11:26] jadi itu masih merupakan sebuah koreksi
+[11:28] yang sehat dan juga masih bisa kita
+[11:30] simpulkan bahwa trennya itu masih
+[11:32] bullish karena ketika harganya turun
+[11:34] ternyata tidak ada transaksi yang besar
+[11:36] yang terjadi ketika volumenya atau
+[11:38] ketika harganya itu turun kemudian nanti
+[11:40] akan berlanjut lagi ketika harganya naik
+[11:42] kembali dan kemungkinan besar di sini
+[11:44] ketika dia break daripada High yang
+[11:47] sebelumnya di sini juga kita bisa
+[11:49] melihat bahwa volumenya akan ikutan naik
+[11:51] kembali dan seterusnya jadi ini ketika
+[11:54] harganya turun lagi kita bisa melihat
+[11:56] bahwa volumenya juga ikut Turun ke bawah
+[11:58] nanti kita kita akan lihat contohnya dan
+[12:00] ini bisa menjadi sebuah data atau
+[12:02] informasi bahwa sebuah tren bullish ini
+[12:04] masih bergerak ideal atau masih akan
+[12:06] bergerak naik lagi karena walaupun turun
+[12:09] volumenya pun cenderung turun Jadi kalau
+[12:11] tadi kita udah lihat bagaimana sih
+[12:13] sebuah saham itu bergerak bullish dan
+[12:15] ini adalah sebuah contoh saham yang
+[12:17] sedang bergerak beris atau trennya lagi
+[12:19] beris kalau misalkan sebuah harga
+[12:20] bergerak beris kita tahu dia akan
+[12:22] membuat yang namanya lower low lower
+[12:24] high lower low lower high dan seterusnya
+[12:27] Nah di sini itu kebalikannya dari
+[12:29] bullish kalau misalkan bullish di sini
+[12:31] price-nya harusnya naik volumenya
+[12:33] harusnya naik di sini ketika price-nya
+[12:36] naik berarti ketika price-nya naik di
+[12:38] sini kita bisa lihat bahwa volumenya itu
+[12:41] cenderung malah turun sedangkan ketika
+[12:44] dia turun atau harganya Turun ke bawah
+[12:47] di sini kita bisa lihat bahwa volumenya
+[12:49] naik artinya ada transaksi yang besar
+[12:52] ketika harganya itu turun artinya ada
+[12:54] selling power yang cukup besar ketika
+[12:56] marketnya itu mengalami penurunan atau
+[12:58] harga sah sahamnya Mengalami penurunan
+[13:00] jadi kita bisa lihat nanti di dalam
+[13:02] sebuah grafik ini ketika harga sahamnya
+[13:04] naik kurang lebih di sini itu ternyata
+[13:06] volumenya cenderung turun lalu ketika
+[13:09] harga sahamnya Turun malah volumenya itu
+[13:12] cenderung akan naik jadi ini adalah
+[13:14] kebalikan daripada skenario bullish tadi
+[13:16] yang sudah kita lihat dan seterusnya
+[13:18] ketika harganya naik lagi tapi kalau
+[13:20] misalkan kita lihat di dalam sebuah
+[13:22] volume itu ternyata volumenya malah
+[13:25] turun lagi artinya itu hanya koreksi
+[13:27] singkat aja daripada p penurunan atau
+[13:29] harga saham yang lagi beris jadi dengan
+[13:31] kita belajar volume kita bisa tahu Oh
+[13:34] ini masih beris karena ketika harganya
+[13:36] naik ternyata volumenya itu ikutan turun
+[13:39] juga tapi ada skenario di mana Nanti di
+[13:41] ujung ketika dia turun atau pergerakan
+[13:43] harga sahamnya turun tapi ternyata
+[13:46] volumenya pun malah ikut turun Lalu
+[13:48] nanti dia akan membuat sebuah kenaikan
+[13:51] misalkan kita lihat di sini dia ada
+[13:52] kenaikan lagi dan malah kenaikannya ini
+[13:54] cenderung volumenya itu naik artinya di
+[13:57] sini ada yang namanya indikasi reversal
+[14:00] artinya di sini ketika harga sahamnya
+[14:02] turun sudah tidak ada selling power lagi
+[14:05] atau tidak ada transaksi lagi yang besar
+[14:07] sedangkan ketika di bawah sini ketika
+[14:09] harganya mencapai di bawah atau mencapai
+[14:12] bottom kemudian tiba-tiba harganya naik
+[14:15] dan juga volumenya naik kurang lebih Di
+[14:17] sini ternyata ada transaksi dengan
+[14:19] jumlah yang cukup signifikan atau cukup
+[14:21] besar di mana membuat harganya naik
+[14:24] dengan transaksi atau jumlah volume yang
+[14:26] naik juga atau yang besar juga artinya
+[14:28] di sini ini ada sebuah indikasi reversal
+[14:31] Mungkin dia akan membuat sebuah pola
+[14:33] yaitu pola reversal double bottom atau
+[14:36] malah inverted head and shoulder itu
+[14:38] juga bisa so teman-teman sampai di sini
+[14:40] semoga kalian bisa jelas melihat dan
+[14:42] bisa mendapatkan informasi yang lebih
+[14:44] valid lagi dengan mempelajari volume
+[14:46] tadi walaupun kita belajar tentang
+[14:48] pergerakan harga bullish itu skenarionya
+[14:50] seperti apa Tapi alangkah lebih baiknya
+[14:52] apabila dikonfirmasi dengan volume Kita
+[14:55] juga bisa lebih yakin dalam following
+[14:57] the trend oke sekarang kita mau melihat
+[14:59] contoh saham yang sedang bergerak bullis
+[15:02] di sini ada saham Adaro saya menggunakan
+[15:04] contoh saham Adaro dan di sini saya akan
+[15:06] Nyalakan dulu indikator volumenya Nah
+[15:09] kita akan mulai dari bawah sini kalau
+[15:11] kita perhatikan di sini ada sebuah
+[15:13] pergerakan yang cenderung sideways dan
+[15:16] kalau kita perhatikan secara volumenya
+[15:18] di sini volumenya cenderung rata-rata
+[15:20] aja tapi di sini ada beberapa kali
+[15:22] volume Spike atau pergerakan volume yang
+[15:24] tiba-tiba besar dan kalau kita
+[15:25] konfirmasi dengan harganya di sini juga
+[15:28] pergerak kan harganya itu naik Jadi
+[15:30] sebenarnya di sini ada indikasi Kalau
+[15:32] bahasa volumenya itu ada indikasi
+[15:34] akumulasi Which is di mana memang
+[15:37] biasanya akumulasi itu terjadi ketika
+[15:39] sebuah harga itu ada di fase sideways
+[15:42] seperti ini dan kemudian kalau kita
+[15:43] perhatikan lagi saham adraw ini ketika
+[15:46] dia break daripada fase sideways yang
+[15:49] ada di sini dan juga dia berhasil break
+[15:51] daripada High yang sebelumnya ada di
+[15:54] sini kalau kita perhatikan dengan
+[15:55] volumenya di sini volumenya cenderung
+[15:58] naik dariada pada rata-rata volume yang
+[16:00] ada di sini kalau kita bisa lihat
+[16:02] mungkin rata-ratanya di sekitar sini
+[16:04] kemudian kalau kita perhatikan ketika
+[16:05] harga sahamnya naik dan juga Break Out
+[16:08] di sini volumenya malah naik itu
+[16:10] menunjukkan sebuah penguatan atau
+[16:12] kenaikan harga saham yang valid atau
+[16:14] confirm jadi di sini kita bisa lihat
+[16:16] breakout-nya juga valid kemudian setelah
+[16:18] dia mencapai area topnya di atas
+[16:21] mencapai swing yang ada di atas dan
+[16:23] mencapai High yang ada di atas ini maka
+[16:25] kita bisa melihat ada koreksi yang
+[16:27] terjadi Sekarang kita mau melihat lihat
+[16:29] bagaimana sih Kondisi volume ketika
+[16:31] saham Adaro ini koreksi jadi kalau kita
+[16:34] perhatikan di sini volumenya juga
+[16:36] ternyata ikut turun atau volumenya juga
+[16:39] ikut menurun kalau kita lihat di sini di
+[16:41] mana harganya koreksi itu volumenya
+[16:43] cenderung turun dibandingkan dengan
+[16:46] ketika volumenya harga sahamnya itu naik
+[16:48] artinya di sini merupakan koreksi yang
+[16:50] masih sehat dan kita bisa melihat bahwa
+[16:52] ini masih di dalam sebuah tren yang
+[16:54] bullish karena volume transaksinya juga
+[16:57] turun nah kemudian kalau kita perhatikan
+[16:59] lagi di sini ketika harganya mantul dari
+[17:02] support di sini kemudian harganya
+[17:04] kembali naik lagi dari support dan juga
+[17:06] pada akhirnya berhasil Break Out di sini
+[17:08] kalau kita perhatikan di sini volumenya
+[17:10] juga mulai naik kembali di sini kita
+[17:12] bisa lihat ya volumenya perbandingannya
+[17:14] itu sangat signifikan dibandingkan
+[17:16] volume ketika dia koreksi artinya Ini
+[17:18] adalah sebuah pergerakan bullish yang
+[17:21] valid ya kemudian kalau kita perhatikan
+[17:23] lagi di sini ketika marketnya koreksi
+[17:25] ini cenderung volumenya menurun daripada
+[17:29] volume ketika saham adero ini berhasil
+[17:31] naik signifikan ini merupakan sebuah
+[17:34] ciri-ciri saham yang bullish dan kita
+[17:36] juga sebenarnya udah pernah bahas saham
+[17:38] Adaro ini beberapa kali di video-video
+[17:41] sebelumnya tentang trading saham r
+[17:43] juta20 hari di mana saya keep following
+[17:46] the trend saham Adaro salah satunya
+[17:48] karena saya juga melihat secara volume
+[17:50] analisis saham Adaro ini masih di dalam
+[17:53] sebuah tren bullish yang sehat Jadi
+[17:55] kalau enggak salah Waktu itu saya sempat
+[17:56] hold saham Adaro ini sampai ke kurang
+[17:59] lebih 6 bulan baru kita take profit di
+[18:01] atas nah satu lagi contoh yang mau kita
+[18:03] pelajari adalah dari saham Telkom ini
+[18:05] adalah skenario yang sebaliknya yaitu
+[18:08] skenario ketika saham tersebut ada di
+[18:10] dalam sebuah kondisi beris jadi kalau
+[18:12] kita perhatikan di sini sebelumnya saham
+[18:14] Telkom ini sempat naik tapi ketika dia
+[18:16] naik malah volumenya enggak ikutan naik
+[18:19] cenderung malah flat sampai atas ini
+[18:22] lalu kalau kita coba buat yang namanya
+[18:24] support Resistance di sini akhirnya dia
+[18:26] breakd ke bawah penurun turunannya
+[18:29] lumayan signifikan dan ternyata di sini
+[18:31] dikonfirmasi dengan volume yang malah
+[18:34] naik artinya ketika harga sahamnya itu
+[18:36] turun ada transaksi dalam jumlah besar
+[18:39] saham tersebut sehingga membuat saham
+[18:41] tersebut itu turun atau ada selling
+[18:43] power yang cukup besar Oleh karena itu
+[18:45] ini merupakan indikasi di mana trend
+[18:47] beris ini sudah mulai terjadi di saham
+[18:50] Telkom kemudian ketika dia mencapai area
+[18:53] bawahnya atau support yang ada di bawah
+[18:55] sini dan harga sahamnya itu kemudian
+[18:57] naik kita teman-teman berpikir Oh iya
+[18:59] ini udah mulai kembali bullish tapi
+[19:02] kalau kita cuman melihat dari harga yang
+[19:04] naik doang tidak dikonfirmasi dengan
+[19:06] volume di sini kita bisa melihat bahwa
+[19:08] volumenya cenderung malah turun
+[19:10] dibandingkan dengan momentum ketika
+[19:12] harganya turun jadi kalau kita lihat di
+[19:13] sini harganya turun volumenya malah naik
+[19:16] signifikan di sini ada volume yang besar
+[19:18] tapi ketika dia koreksi naik ke atas
+[19:21] volumenya cenderung kecil atau volumenya
+[19:24] menurun kemudian kalau kita lihat lagi
+[19:25] ketika saham Telkom ini kembali turun ke
+[19:28] bawah di sini kita perhatikan volumenya
+[19:30] kembali naik lagi artinya ini masih
+[19:33] merupakan sebuah kondisi market yang
+[19:36] sedang beris ke bawah jadi kalau
+[19:38] misalkan kita menemukan situasi seperti
+[19:40] ini jangan buru-buru langsung untuk beli
+[19:42] atau buy on weakness tapi kita Tunggu
+[19:44] konfirmasi di mana volume ketika dia
+[19:46] turun udah enggak besar lagi dan kalau
+[19:48] kita lihat lagi di sini ketika harganya
+[19:50] koreksi naik ke atas volumenya juga
+[19:52] masih ikutan Turun ke bawah atau
+[19:55] volumenya cenderung kecil dan kemudian
+[19:57] ketika harganya turun lagi signifikan di
+[19:59] sini volumenya juga ikutan naik Kembali
+[20:02] jadi itu adalah sebuah contoh di mana
+[20:04] skenario market yang sedang baris dan
+[20:07] dikonfirmasi dengan volume juga jadi
+[20:09] dengan mempelajari relationship antara
+[20:11] price dan volume kita bisa jauh lebih
+[20:14] yakin menilai sebuah pergerakan harga
+[20:16] saham ini lagi bullish atau lagi berish
+[20:18] jadi ini sangat penting untuk kita
+[20:20] pelajari dan juga semoga kalian semua
+[20:22] bisa mengerti dari contoh-contoh yang
+[20:24] sudah diberikan di kelas trading hari
+[20:26] ini jadi hari ini kamu sudah belajar
+[20:28] tiga hal di kelas trading pikoko saham
+[20:30] hari ke-22 pertama apa itu volume kedua
+[20:34] Tujuan membaca volume dan ketiga cara
+[20:37] membaca volume untuk trading saham
+[20:39] Semoga hari ini kamu bisa mengerti
+[20:41] dengan baik tentang volume kita belum
+[20:43] masuk ke cara trading saham menggunakan
+[20:45] volume jadi kita akan ketemu lagi di
+[20:47] kelas trading pikofos saham hari ke-23
+[20:51] tentang cara trading saham menggunakan
+[20:53] volume jadi buat yang belum subscribe
+[20:55] Ayo buruan subscribe sekarang dan
+[20:57] Nyalakan lonceng notifikasi si biar
+[20:58] enggak ketinggalan kelas-kelas trading
+[21:00] selanjutnya buat yang belum follow
+[21:02] instagram saya silakan follow di @andis
+[21:04] Senjaya karena setiap hari ada postingan
+[21:06] edukasi tentang saham maupun criripto
+[21:08] kalau kalian penasaran tentang analisis
+[21:09] saham saya silakan join channel telegram
+[21:12] saya linknya ada di deskripsi anyway
+[21:14] Coba deh menurut kamu kalau kita
+[21:15] analisis sebuah harga atau candlestick
+[21:18] tanpa menggunakan volume itu bisa atau
+[21:20] enggak sih atau lebih baik menggunakan
+[21:22] volume Yuk kita ngobrol di komen ya like
+[21:24] video ini kalau kamu suka dan share ke
+[21:26] teman-temanmu Biar mereka juga bisa
+[21:28] mendapat ilmu di kelas trading ini buat
+[21:30] kamu yang belum sempat nonton kelas
+[21:31] trading SKS hari ke-21 tentang rbs
+[21:35] strategi silakan curi ilmunya di sebelah
+[21:37] sini Akhir kata Thanks for watching
+[21:39] jangan lupa bersyukur hari ini Nama saya
+[21:41] Anis senja Be a smart trader salam Cuan
+[21:44] C
+[21:46] [Musik]

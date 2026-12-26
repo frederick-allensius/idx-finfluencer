@@ -1,0 +1,610 @@
+# Tutorial Trading Saham Terupdate 2022 Part 1 | Belajar Trading Saham
+# https://www.youtube.com/watch?v=pffgldLpiM0
+# influencer: ryan_filbert
+# transcript: auto (id), retrieved 2026-10-18T12:44:13.219906+00:00
+
+[00:00] harga yang kita bayar
+[00:02] tidak mencerminkan apa-apa terkait
+[00:05] dengan kinerja perusahaannya secara
+[00:08] langsung kinerja perusahaan itu kadang
+[00:10] bisa Bagus sekali harga sahamnya turun
+[00:12] kinerja saham jelek harganya bisa turun
+[00:15] tidak bisa mencerminkan secara langsung
+[00:17] karena harga berjalan sendiri
+[00:20] kadang-kadang tapi kinerja perusahaan
+[00:22] berjalan sendiri
+[00:42] [Tepuk tangan]
+[00:44] Oke mungkin katakan bicara ijin saya
+[00:48] akan mulai langsung aja saya Perkenalkan
+[00:50] sekali lagi Nama saya Ryan Filbert saya
+[00:52] di Indonesia sebenarnya lebih banyak
+[00:53] dikenal sebagai penulis buku ya karena
+[00:55] total judul buku investasi keuangan yang
+[00:58] saya sudah tulis dan bisa dicari di
+[01:01] Gramedia terdekat lumayan ya jadi 3
+[01:03] menit pertama jualan buku dulu jadi saya
+[01:05] ada 22 judul buku yang mana buku-buku
+[01:09] tersebut semuanya mengenai investasi dan
+[01:11] keuangan tapi nggak melulu hanya
+[01:13] mengenai saham dan nggak melulu mengenai
+[01:16] reksa dana jadi petualangan investasi
+[01:18] saya dimulai dari usia 18 tahun hari ini
+[01:20] saya usia 36 tahun dan saya sudah 18
+[01:22] tahun mengenal dunia investasi dan
+[01:24] keuangan ya kalau dibilang sudah kaya
+[01:26] atau belum Ya lumayan sudah bisa
+[01:28] hidup itu berarti ya berarti cukup Gitu
+[01:30] ya Karena yang namanya orang bicara kaya
+[01:32] itu setiap orang punya target yang
+[01:34] berbeda-beda nah harapan saya pada hari
+[01:36] ini Ketika saya diminta untuk berbagi
+[01:39] mengenai trading gitu ya bagaimana kita
+[01:41] bisa menyikapi trading ini dengan cara
+[01:45] berpikir yang baik dan benar kenapa
+[01:47] karena ketika saya pertama kali kenal
+[01:50] saham saya bicara ke orang tua saya saya
+[01:54] membeli saham saya itu langsung dibilang
+[01:58] Eh ini hati-hati ya nggak ada bedanya
+[02:00] sama judi
+[02:02] lah berarti kita sedang melakukan apa
+[02:05] kalau saya membeli saham itu disebut
+[02:08] sebagai judi berarti ini adalah sebuah
+[02:10] kegiatan perjudian kah Padahal kalau
+[02:14] kita buka lembaran penawaran investasi
+[02:17] saham disebut sebagai investasi
+[02:20] lalu kok ada orang juga yang bilang
+[02:23] adalah trading saham
+[02:27] ada juga orang yang bilang main saham
+[02:29] Berarti ada 4 penamaan yang
+[02:32] membingungkan di dalam hidup kita ketika
+[02:34] kita ketemu saham Apakah saya itu
+[02:37] disebut judi saham Apakah saya itu
+[02:40] disebut dagang saham trading is dagang
+[02:43] atau saya investasi saham atau saya main
+[02:46] saham kita mulai dulu dari pemahaman
+[02:48] yang paling ngaco kalau kita merasa kita
+[02:51] ingin serius dalam sesuatu kita buang
+[02:54] kata-kata main
+[02:57] Apa pentingnya sih kata-kata main boleh
+[03:00] nggak apa-apa saya cuma ngetes dulu ya
+[03:02] gitu ya kepada teman-teman semua nih
+[03:04] terutama wanita gitu ya boleh nggak
+[03:06] kalau yang namanya pacaran kita ganti
+[03:07] dengan kata-kata main perempuan
+[03:11] dari ruangan ini kalau saya bicara bahwa
+[03:15] menyamaratakan kata-kata pacaran
+[03:17] berkenalan dengan main perempuan betul
+[03:21] Berarti kata-katanya menjadi negatif
+[03:23] betul nggak jadi Oleh karena itu ketika
+[03:25] kita berbicara mengenai saham Kita buang
+[03:28] dulu kata-kata yang disebut dengan main
+[03:30] oke kita mau serius nih berarti tinggal
+[03:32] 3 sisanya nih yaitu adalah trading
+[03:36] nebak atau judi atau investasi nah saya
+[03:40] mau kasih tahu ada saya ini sudah
+[03:42] edukasi di Indonesia itu tepatnya sejak
+[03:45] 2015 dan pergi keliling dari Sabang
+[03:50] sampai Merauke bersama Otoritas Jasa
+[03:52] Keuangan
+[03:53] dan Bursa Efek Indonesia dan banyak lagi
+[03:56] gitu ya Bank Indonesia juga sekalian Dan
+[03:59] ternyata saya mendapatkan satu
+[04:02] pertanyaan-pertanyaan kumpulan
+[04:03] pertanyaan-pertanyaan umum gitu ya misal
+[04:06] gini pertanyaannya pertanyaannya gampang
+[04:08] banget ya Kapan waktu membeli saham yang
+[04:11] tepat Ayo coba Siapa di sini bisa jawab
+[04:14] ayo ini apa ada kolom chat ya Coba dicat
+[04:16] diapain kayak boleh atau mungkin Mbak
+[04:19] moderator bisa ngasih saya jawaban nggak
+[04:22] kira-kira apa Kapan waktu membeli saham
+[04:26] yang tepat ayo
+[04:28] bantu Pak pas saham turun nah Gua paling
+[04:31] suka nih dengan kata-katanya
+[04:33] Ketut pradyan
+[04:36] parperatnya Jadi pas Ketut Jaya ya gini
+[04:40] ya saya jadi makhluk ya ini umur udah
+[04:42] hampir 40 kadang-kadang mata blur
+[04:44] sendiri gitu ya saya sudah sadar bahwa
+[04:46] diri saya sudah semakin hari semakin tua
+[04:48] jawabannya bener Pas saham turut nah
+[04:51] saya punya gambarnya dan betul dan betul
+[04:55] ketika kita jawab kayak gitu tuh
+[04:58] jawabannya nggak salah tapi kapan waktu
+[05:01] yang tepat membeli saham kita bilang
+[05:03] Gampang sekali ya yaitu jawabannya tadi
+[05:06] udah bener tuh bahwa ketika sahamnya
+[05:09] sedang turun atau sedang murah-murah
+[05:11] terus turun gitu ya kalau naik is mahal
+[05:13] itu kan sudah rahasia umum ya seluruh
+[05:15] orang juga punya pemikiran kayak gitu
+[05:17] gitu ya Nah coba deh kita sekarang
+[05:19] perhatikan layar di depan depan
+[05:21] teman-teman semua dimana harga pada
+[05:25] gambar di layar teman-teman yang disebut
+[05:28] murah pasti bilangnya di sini Betul
+[05:30] nggak setuju dong masa nggak sih Iya
+[05:34] dong kelihatan ya ini kan udah harga di
+[05:36] sini berarti yang murah di sini ya oke
+[05:39] saya lanjutkan oke Kita uji coba yang
+[05:41] pertama lihat yang paling kanan oke kita
+[05:44] kan nggak bisa melihat masa lalu masa
+[05:46] lalu kalau kita bilang mestinya beli di
+[05:48] sini kan kita nggak punya sahamnya betul
+[05:49] Oke sekarang kita posisinya ada di sini
+[05:52] nih sekarang ya Oke ini kan masa depan
+[05:54] ya kita nggak tahu ya masa depan
+[05:55] pertanyaan saya ini kan udah turun nih
+[05:58] berarti kan udah turun sedekat ini dong
+[06:00] pertanyaannya sederhana ini kan berarti
+[06:02] turun adalah murah kan beli atau tidak
+[06:05] Ayo saatnya beli atau tidak Jawab Come
+[06:08] on 123 jawab atau sudah pula tidak punya
+[06:10] pandangan beli oke baik ya ternyata Coba
+[06:15] kita lihat bener nggak waktu tempat beli
+[06:17] tadi yang murah itu lebih murah lagi lho
+[06:22] ini nih posisi yang tadi itu di sini tuh
+[06:25] tuh di sini tuh saya turunin lanjut ke
+[06:28] bawah berarti benar di sini waktu tepat
+[06:30] beli enggak
+[06:32] kan syaratnya katanya beli pas lagi
+[06:34] murah pas lagi turun di sini nih
+[06:36] sekarang murah turunnya Berarti udah
+[06:37] kejebak sekali ya di sini ya betul oke
+[06:41] di sini parah ya turun lagi
+[06:42] pertanyaannya Saya ulang di sini saatnya
+[06:45] beli nggak
+[06:46] Ayo dengan ilmu apapun lah mau pakai
+[06:48] ilmu statistik kek fundamental kek makro
+[06:52] kek lempar koin kek ah boleh apalah
+[06:55] boleh pakai ilmu semua pakai ilmunya ya
+[06:58] kan boleh tanya temen tanya tetangga
+[06:59] tanya Pak RT pak RW boleh tanya aja
+[07:02] semua saat beli kan lagi turun beli ya
+[07:04] beli oke turun lagi
+[07:07] turun lagi lah ayo Ini kan ada dua kali
+[07:10] nih di sini kena nih di sini sekali lagi
+[07:12] dong turun lagi loh oke udah salah dua
+[07:15] kali nih beli
+[07:17] Ayo rekan ini katanya bisa analisa orang
+[07:20] bisa pakai analisa teknikal pakai jarum
+[07:23] jarum kek ilmu pasang lilin Oh kayak
+[07:26] apapun boleh
+[07:27] atau Tunggu dulu nih karena udah kena
+[07:29] dua kali biasa mental sudah getar kalau
+[07:32] udah turun dua kali kita udah bilang
+[07:33] apakah saya salah ya Emang udah salah
+[07:36] orang dua kali salah beli bener dong
+[07:40] saya diam dulu dah kayaknya pasar tidak
+[07:42] kondusif biasa ilmu ekonominya baru gitu
+[07:45] ya terus naik mati lu dah ya di sini
+[07:49] kena di sini kena di sini jangan beli
+[07:52] naik deh ke sini Betul
+[07:55] Apa rasanya Ketika saya katakan seperti
+[07:58] itu berarti pernyataan membeli ketika
+[08:02] murah itu jargon
+[08:05] logikanya begitu tapi masalahnya logika
+[08:10] itu terpakai ketika sudah lewat Oke mau
+[08:15] dagang mau invest tetap ada rugi Kenapa
+[08:19] karena ketika naik beruntung kita kan
+[08:22] tadi sudah Buang nih makanya jangan
+[08:23] main-main ini bukan barang main nih dua
+[08:26] kali aja gagal tapi ilmunya tadi
+[08:29] kata-kata jangan main udah pasti dah
+[08:30] Emang bener jangan main di sini gitu ya
+[08:33] udah udah saya mau state bahwa yang main
+[08:35] udah pasti bablas gitu ya Nah sekarang
+[08:38] saya akan coba cerita kalau gitu Ryan
+[08:42] kalau dari 3 ini tadi kegiatan yang
+[08:44] namanya dagang trending sama invest sama
+[08:48] spekulasi yang membedakan apa tuh dari 3
+[08:51] kejadian itu dengan dari 3 pilihan itu
+[08:54] terhadap gambar tadi
+[08:56] jawabannya kalau orang yang orang yang
+[08:58] tebak-tebakan Ya udah ya udahlah saya
+[09:01] beli kali naik nih bagus nih
+[09:04] atau teman saya bagus beli ah tadi waktu
+[09:06] harga termurah pertama kali ini bagus
+[09:09] sih naik
+[09:10] kita akan seperti itu tuh jadi mindset
+[09:13] tebak-tebakan yang didepankan bukan
+[09:15] analisa tadi Kalau Anda yang pakai
+[09:17] analisa jarum dan lain sebagainya maka
+[09:19] mungkin dia ingin selalu mendapatkan
+[09:22] harga yang murah makanya dia pakai
+[09:23] analisa dan ketika analisa itu dilakukan
+[09:26] dengan tujuan jangka pendek ah kalau
+[09:29] nanti habis saya beli dia naik saya jual
+[09:31] berarti itu lagi dagang yang ketiga nih
+[09:34] adalah orang yang niatnya investasi
+[09:36] kalian lihat investasi itu agak beda
+[09:38] yang investasi itu secara yang dia
+[09:40] pikirkan dan cuma satu Oh kalau saya
+[09:43] beli ini sebenarnya apakah perusahaannya
+[09:45] dalam keadaan baik-baik saja Kenapa
+[09:46] karena harga yang kita bayar
+[09:50] tidak mencerminkan apa-apa terkait
+[09:53] dengan kinerja perusahaannya secara
+[09:55] langsung kinerja perusahaan itu kadang
+[09:57] bisa Bagus sekali harga sahamnya turun
+[10:00] kinerja saham jelek harganya bisa turun
+[10:03] tidak bisa mencerminkan secara langsung
+[10:05] karena harga berjalan sendiri
+[10:07] kadang-kadang tapi kinerja perusahaan
+[10:10] berjalan sendiri Makanya ada orang yang
+[10:12] investasi tapi ilmunya separuh dia bisa
+[10:15] begini saya kok bingung ya perusahaan
+[10:18] ini bagus sekali tapi kenapa harganya
+[10:20] turun terus kan saya rugi nah ini
+[10:24] ilmunya separuh Kenapa karena dia
+[10:27] berusaha menghubungkan secara langsung
+[10:28] Kalau perusahaan yang bagus harganya
+[10:31] mahal
+[10:34] sedangkan kalau kita yang bicaranya
+[10:36] adalah harga yang saya harapkan murah
+[10:38] dan saya mengharapkan mahal dalam suatu
+[10:41] waktu kedepan berarti mindsetnya adalah
+[10:43] harga untuk berdagang karena
+[10:46] satu-satunya cara untuk kita bisa
+[10:48] mendapatkan keuntungan dengan dagang
+[10:50] adalah belilah murah jual mahal
+[10:54] belilah mahal jualan lebih mahal
+[10:57] itu mindset perdagangan satu arah ya
+[10:59] karena kan kita bicara trading saham
+[11:02] sekarang saya akan coba Berikan beberapa
+[11:04] poin-poin sederhana Bagaimana caranya
+[11:07] agar kita itu trading itu bisa cenderung
+[11:10] untuk berarti kita harus punya sebuah
+[11:14] step by step dimana step by step itu
+[11:17] adalah disebut ciri-ciri menganalisa
+[11:20] bahwa saham itu murah dan mahal tidak
+[11:23] seperti tadi doang tuh kita tadi kan
+[11:25] cuma duduknya satu udah turun berarti
+[11:26] murah nanti dulu turunnya kayak apa dulu
+[11:29] Emang sekarang semua orang yang demam
+[11:31] pasti covid
+[11:34] itu kemarin saudara saya demam ternyata
+[11:37] demam berdarah kita semua paruhnya covid
+[11:40] salah analisa berarti
+[11:42] kita harus bisa mendefinisikan yang mana
+[11:45] sakitnya adalah DBD yang mana sakitnya
+[11:47] tipes yang mana sakitnya covid yang mana
+[11:50] sakitnya TBC itu kemarin ada rilis
+[11:54] jadi kita harus bisa nih menganalisa ini
+[11:57] nah Mari kita buka syarat-syaratnya Nah
+[12:01] sekarang
+[12:03] harga yang dibaca memiliki sinyal-sinyal
+[12:06] tertentu ini jangan kaget ya tiba-tiba
+[12:08] part 7 gitu bukan dari tadi sudah
+[12:10] 30 menit untuk 2 hari 2 malam ya jangan
+[12:13] kaget gitu ya harganya dibaca memiliki
+[12:16] sinyal-sinyal tertentu sama seperti
+[12:18] ciri-ciri orang mau sakit ciri-ciri
+[12:20] orang akan sukses ciri-ciri orang jatuh
+[12:22] cinta ciri-ciri orang patah hati tiap
+[12:25] hari bengong mulu itu nggak punya duit
+[12:27] belum tentu jatuh cinta hati-hati tuh
+[12:29] gitu ya Tapi bisa jadi semua ciri-ciri
+[12:32] sudah Adapun nggak terjadi paham ya Jadi
+[12:36] potensi untuk salah tuh selalu ada tapi
+[12:39] selalu tapi yang namanya ciri-ciri orang
+[12:42] sakit
+[12:43] meriang badannya Nah kita tuh berusaha
+[12:46] nih nyari ciri-ciri harga murah sama
+[12:48] mahal untuk Bagaimana Nah itu kita akan
+[12:50] ambil dengan grafik karena kita fokusnya
+[12:53] trading karena trading itu jangka pendek
+[12:55] Karena jangka pendek ngelihatnya harga
+[12:57] doang karena harga doang itu akan
+[12:59] berakhir dengan dua keputusan belilah
+[13:01] murah jual mahal beli padahal jualan
+[13:04] lebih murah jangan namanya nyumbang
+[13:06] belilah mahal jual lebih mahal gitu ya
+[13:08] oke bagaimana ciri-ciri nah keyakinan
+[13:13] utama seorang pedagang adalah harga masa
+[13:15] lalu adalah data yang bisa dibaca untuk
+[13:17] memprediksikan masa yang akan datang Mas
+[13:20] saya akan datang adalah sebuah proyeksi
+[13:22] akan kejadian hari ini dan kemarin kita
+[13:25] punya keyakinan tuh di sini ini dulu
+[13:26] gitu ya Nah sekarang ciri-ciri pertama
+[13:31] kita menguasai sebuah tools yang paling
+[13:34] dasar yang paling basic Dulu ketika saya
+[13:37] belajar trading pertama kali jujur saya
+[13:39] ini adalah pertama kali datang dari
+[13:40] trader saham saya yang pertama kali saya
+[13:44] tidak belajar basicnya saya belajar
+[13:46] langsung yang namanya Oh garis rata-rata
+[13:49] udah sesuatu yang gampang diterapkan
+[13:51] tanpa mengambil dasarnya dasarnya adalah
+[13:55] harga candle Nah jadi yang pertama kali
+[13:58] akan saya ceritakan kepada teman-teman
+[14:00] semua yaitu untuk trading saham bisa
+[14:04] menguasai grafik yang paling basic yaitu
+[14:08] adalah candlestick bagaimana sih cara
+[14:10] menggunakan candlestick bedanya
+[14:12] dibandingkan grafik yang kita lihat
+[14:15] sehari-hari maka saya buka dulu Pak saya
+[14:18] masih pakai grafik apa Pak Ya apapun
+[14:21] boleh ya Kenapa karena mau pakai yang
+[14:23] ada di sekuritaskah yang mau anda di
+[14:26] tempat-tempat umum seperti tradingview
+[14:31] yang penting yang dibaca ya harga sama
+[14:34] apa itu yang penting situ Itu harga
+[14:36] saham di Indonesia yang kita kenal BCA
+[14:39] Ya udah berarti ya harga saham BCA kita
+[14:41] baca gitu Ini adalah grafik saham BCA ya
+[14:45] Nah kalau orang awam ngebaca grafik itu
+[14:48] pakai grafiknya seperti yang ada di
+[14:51] layar jadi grafiknya itu bentuknya
+[14:53] garis-garis-garis seperti ini yang
+[14:55] disebut sebagai line chart
+[14:57] kalau dari kondisi ini kita sebenarnya
+[15:00] bisa menggambarkan
+[15:03] posisi harga ya kita bisa bilang Ini
+[15:05] harga yang termurah yaitu BCA pada
+[15:08] tanggal kurang lebih sekitar bulan Juli
+[15:10] lalu harga termahal BCA ada di sini gitu
+[15:15] Kita bisa bilang gitu tapi cara baca
+[15:18] seperti ini tidak bisa memberikan kita
+[15:22] tanda-tanda bahwa pasar ini mau berbalik
+[15:24] arah
+[15:25] karena kita mana bisa tahu kapan dia mau
+[15:28] belok ya kan jadi kan kita jadi nggak
+[15:30] ada gunanya tahu gambar ini nah
+[15:33] bagaimana caranya untuk kita bisa
+[15:35] membuat ada melihat belokan-belokan yang
+[15:38] potensial kita harus mengubah bahwa
+[15:41] bacanya tidak lagi menjadi mana harga
+[15:45] mahalnya betul ya Tapi ketika kita
+[15:48] mengubah menjadi candle kita jadi lihat
+[15:52] ada harga tertinggi yang tidak terkecer
+[15:56] ketika kita menggunakan garis Nah di
+[16:00] sini kita lihat perbedaan bahwa ada
+[16:02] pesan tertinggal yang kita bisa baca
+[16:05] dari grafik garis makanya orang yang
+[16:08] melakukan technical analisis untuk
+[16:10] trading pasti nggak pernah bacanya
+[16:13] grafik garis dia pasti pakai candlestick
+[16:16] Karena candlestick itu adalah paket
+[16:18] lengkap bisa baca langsung 4 hal 1
+[16:22] adalah Harga dibuka yaitu buat yang
+[16:25] bawah kalau hijau ini dibuka ini ditutup
+[16:28] dan ada jejak tertinggi yaitu pasar pada
+[16:32] saat itu menuju harga termahalnya di
+[16:34] level
+[16:35] 8875 dan harga terendahnya itu ditandai
+[16:39] dengan jejak yang ada di bawah jadi
+[16:42] kalau mau contoh yang ada jejak yang
+[16:45] lengkap contohnya Ini
+[16:47] nih grafik yang ini nih jejaknya lengkap
+[16:49] nih ada harga pembukaan ada harga
+[16:53] tertinggi ada harga terendah ada harga
+[16:56] penutupan pasti bilang begini dong
+[16:59] emangnya efek apa saya lihat harga
+[17:01] tertinggi dan harga terendah banyak
+[17:04] banyak efeknya Kenapa karena ada logika
+[17:08] pada pasar yang bisa kita baca contoh
+[17:11] saya zoom in ya
+[17:14] Perhatikan gambar ini
+[17:19] ini bukan tanpa ada logika bahwa
+[17:22] besoknya turun kok bisa tahu ada Tan
+[17:24] Bukannya nggak ada logikanya ada
+[17:26] logikanya bayangannya ini kan jam 9
+[17:29] market Buka di sini oke sempat naik
+[17:33] terus berarti ada satu waktu di tanggal
+[17:37] 4 Oktober 2022 harga saham BCA sempat
+[17:41] menyentuh
+[17:42] 8625 Andaikan kita tidak mengawal sampai
+[17:47] dengan penutupan maka kita bisa pikir
+[17:49] harga Biasanya hari ini naik tinggi ya
+[17:51] ke 8625 ya Eh tidak loh harga basenya
+[17:55] tidak nyampe 8625 ditutup tapi melainkan
+[17:58] ditutup di sini
+[18:00] di level berapa di level
+[18:04] 8550 jadi cuma selisih 25 perak dari
+[18:08] harga pembukaan di sini terasa sesuatu
+[18:11] Rasanya apa rasanya gini
+[18:15] pagi-pagi buyer itu nafsu beli tapi
+[18:19] menjelang penutupan bayar kalah oleh
+[18:21] keinginan seller menjual sehingga seller
+[18:25] taking control dan akhirnya ditutup
+[18:27] hanya mendekati nilai pembukaan
+[18:30] berarti kita punya evidence di sini
+[18:34] bahwa kok kayaknya bahaya banget ya
+[18:37] Andaikan marketnya nggak ditutup lanjut
+[18:39] dia lemahnya itulah yang disebut membaca
+[18:41] secara analisa teknikal grafik dengan
+[18:44] hanya berpegang pada candlestick
+[18:49] jadi candlestick ini bukan sembarangan
+[18:51] nih kalau yang kakinya panjang-panjang
+[18:53] di atas harus hati-hati nih
+[18:55] kenapa kalau kaki panjang yang di atas
+[18:57] Berarti ada tekanan ke bawah tapi kalau
+[19:00] kaki yang di bawah naik ke atas Berarti
+[19:03] ada tekanan dari bawah naik ke atas
+[19:04] betul yang menonjok untuk naik betul
+[19:08] itulah candlestick yang bisa kita baca
+[19:13] kalau kita baca seperti itu semua candle
+[19:16] mungkin jenggotan deh tambah panjang
+[19:18] gitu ya sama kayak pendekar beladiri ya
+[19:21] bisa kebakaran juga nih kepala nih botak
+[19:23] maka ada beberapa candle-kendel yang
+[19:25] bisa kita perhatikan yang mungkin
+[19:28] menjadi ciri pasar mau berbalik arah
+[19:30] saya coba pasti referensi melalui the
+[19:34] pattern site bacalah dulu pertama kali
+[19:37] belajar yang top 10 riversal candle
+[19:39] karena itu yang secara statistik kalau
+[19:44] muncul kemungkinan besar kejadian karena
+[19:47] di atas 50% kemungkinan kejadiannya jadi
+[19:50] misalnya nih kita lihat ya yang gambar
+[19:53] tadi itu mirip-mirip seperti evening
+[19:55] start yang tadi ini Perhatikan ya yang
+[19:58] paling kanan yang paling kanan itu
+[20:01] sebenarnya mirip-mirip seperti BCA
+[20:03] evening start
+[20:05] kita bandingkan sekali lagi ya
+[20:08] harga naik mencapai sesuatu titik Lalu
+[20:13] muncul merah dia lanjut turun bener ya
+[20:16] ini lanjut turun kan
+[20:18] Coba kita ambil lagi gambarnya
+[20:22] ini dari sini dari tiga Kejadian ini ini
+[20:25] lanjut turun ya betul ya berarti kita
+[20:29] tinggal tunggu di support kan di sini
+[20:31] kan
+[20:32] Berarti ada orang yang lebih cerdas mana
+[20:35] beli di posisi merah ini atau dia dan
+[20:40] nunggu turun karena udah ada sinyal
+[20:42] turun dan dia berusaha untuk membeli di
+[20:43] sini lupa Kenapa nggak dapet harga
+[20:46] terendah biasa hidup ini emang kalau
+[20:47] udah dikasih harga deket terendahnya dia
+[20:50] cari harga paling rendah
+[20:51] karena masyarakat luar biasa kalau perlu
+[20:53] orang lain rugi gua doang yang untung di
+[20:55] dunia ini ya Nah itu yang membuat orang
+[20:57] kadang-kadang trading gampang ruginya
+[20:59] karena niatnya bukan trading mencari
+[21:02] harga bisa profit tapi mencari harga
+[21:06] yang paling murah
+[21:09] artinya kadang-kadang Malah dapat barang
+[21:11] yang murahan gitu Jadi mesti bisa
+[21:13] bedakan jadi teknikal trading Ya
+[21:16] kira-kira seperti yang ada di layar step
+[21:20] pertamanya yaitu kita bisa melihat yang
+[21:23] namanya adalah
+[21:24] ingat reversal candle semua reversal
+[21:28] candle syaratnya adalah harus terjadi
+[21:30] trennya dulu jadi di layar Ini kan ada
+[21:33] tren naik dulu lah baru muncul reversal
+[21:37] candle Pelemahan Bukan dia itu ada di
+[21:39] bawah muncul reversal candle ini jadi
+[21:41] dia mau naik loh jadi terbalik gitu
+[21:43] Kenapa karena kalau kayak lagi di bawah
+[21:46] reverse yang dipakai adalah reverse lagi
+[21:50] turun contoh yang ini yang ini yang ini
+[21:54] yang ini ya beda tuh arah panahnya lihat
+[21:58] ke arah panahnya beda tuh
+[22:00] kira-kira seperti itu tuh ini poin
+[22:03] pertama ya kalau kita mau trading Saya
+[22:06] ulang sekali lagi ya kalau kita mau
+[22:08] trading forget lancar lancar itu tidak
+[22:12] bisa dipakai bagi orang yang mau trading
+[22:14] Kenapa kayak karena memang trading itu
+[22:17] kan tidak ada orang yang trading mungkin
+[22:19] satu mingguan ada orang yang mau trading
+[22:21] harian Kalau orang mau trading harian
+[22:24] pasti dia akan perlu banyak memonitor
+[22:27] chart lebih sering dibandingkan orang
+[22:28] yang trading mingguan apalagi bulanan
+[22:30] kan begitu ya Nah kalau kita bicara
+[22:33] mengenai trading juga kita sudah pakai
+[22:37] tidak pakai lensa tapi pakai candlestick
+[22:39] candlestick itu ada powerful thingsnya
+[22:42] Yang tadi kita sudah bahas bahwa terdiri
+[22:44] dari 4 harga yang interpretasi pada satu
+[22:47] gambar maka lanjutannya adalah mana
+[22:50] formasi informasi candle yang tidak
+[22:53] perlu kita cari sendiri logikanya kalau
+[22:55] tadi saya ajarin kan cari cara cari
+[22:57] logikanya sendiri ya yaitu dengan potong
+[23:00] Kompas pelajari yang namanya
+[23:02] Major pattern nah ini mager patter nih
+[23:06] formasi-formasi yang secara statistik
+[23:08] kalau muncul Bisa balik itu dulu tuh Ini
+[23:12] udah 2 poin ya pakailah riversal jangan
+[23:15] pakai lancar kita lanjut ke step ketiga
+[23:18] boleh ya biar lebih seru gitu ya step
+[23:21] ketiga itu gunakanlah yang namanya chart
+[23:25] pattern Loh tunggu dulu Ren tadi
+[23:27] kayaknya pattern juga ini apa ini
+[23:30] namanya candle
+[23:35] itu biasanya dibaca ya 1-3
+[23:40] 1-3 candle itu disebut endlestick tapi
+[23:45] sekumpulan candlestick yang lebih
+[23:48] daripada 3 maka biasa disebut sebagai
+[23:50] chart tertentu Gimana cara lihatnya ada
+[23:54] nggak rumus-rumusnya selalu ada tapi
+[23:56] kita ambil dasar-dasarnya dulu ya
+[23:59] chart pattern yang paling sederhana dari
+[24:02] yang kita bisa lihat adalah ya
+[24:05] sekumpulan garis ini berada di harga
+[24:07] terendah dan ter harga termahal dalam
+[24:10] chart yang kita miliki maka itu yang
+[24:12] disebut sebagai
+[24:14] support dan resistance
+[24:16] oke nah tapi Ketika kita melihat dalam
+[24:21] waktu yang panjang jangan-jangan kita
+[24:23] menemukan support dan resisten yang
+[24:26] berkumpul contoh saya zoom out ya
+[24:30] Nah posisi ini misal
+[24:36] lihat di sini saja nah
+[24:42] ini
+[24:44] bisa kita anggap sebagai chart patter
+[24:48] yang disebut sebagai triple top berarti
+[24:52] ketika double top terjadi ini modelnya
+[24:54] begini ketiga kali kita jadikan acuan
+[24:57] itu untuk sel
+[24:59] Kenapa wah dua kali mau tembus susah
+[25:02] kali kau berat banget ya berarti kalau
+[25:06] yang ketiga saya jadikan tuh target
+[25:07] selnya jadi kita jadikan target sales
+[25:11] dan benar saja dia turun ke bawah dan
+[25:13] ketika dia turun ke bawah di area inilah
+[25:17] yang dijadikan sebagai support kan
+[25:20] berarti kan orang Smart enough dong
+[25:22] sebenarnya ketika dia berhasil membeli
+[25:24] dengan harga yang murah waktu dia mau
+[25:26] jual dia bisa menentukan titik jual yang
+[25:28] relevan dan titik jual yang masuk akal
+[25:31] kenapa ada nggak orang yang punya titik
+[25:33] jual yang gak masuk akal ada
+[25:35] dalam kondisi lagi trading di sini dia
+[25:39] bilang titik jual yang masuk akal tuh di
+[25:40] sini nih di sini ya kalau dia titik jual
+[25:45] di sini itu namanya nanti tercapai tapi
+[25:49] waktunya nggak nggak cocok orang trading
+[25:52] itu kan harus bisa pekat terhadap waktu
+[25:54] ya saya trading satu minggu yang mulai
+[25:57] trading ngawur itu adalah tadinya mau
+[26:00] beli satu minggu dari jual-jual itu
+[26:02] pedagang dia tadinya beli untuk trading
+[26:06] dia ubah gayanya jadi investasi jangka
+[26:09] panjang jadi yang kayak orang yang kayak
+[26:11] begini Biasanya banyak ruginya kenapa
+[26:13] kalau untung dijual kalau rugi ditahan
+[26:16] pertanyaannya jadi begini nih Rain
+[26:18] angkanya itu rata-rata berapa hari kalau
+[26:22] kita pakai chart harian kan namanya
+[26:24] harga rata-rata harian nih berarti
+[26:26] berapa harinya yang diambil seminggu 3
+[26:29] minggu 2 minggu 100 200 700
+[26:32] Halo Terima kasih sudah menyaksikan
+[26:35] video di RF channel on YouTube
+[26:38] RF channel adalah channel edukasi untuk
+[26:41] kita secara bersama-sama belajar dan
+[26:44] mendapatkan aktualisasi mengenai
+[26:46] investasi keuangan dan bisnis bersama
+[26:49] saya Ryan Filbert dan tim
+[26:52] nomor WhatsApp saya di 0895
+[26:58] 07080789
+[27:00] 0895
+[27:04] 07080789 download aplikasi My RF di
+[27:08] Android atau iOS untuk mendapatkan
+[27:11] artikel dan tema-tema khusus mengenai
+[27:14] edukasi investasi keuangan dan bisnis
+[27:17] pada aplikasi My RF sekarang juga
+[27:21] setiap bulan saya bersama dengan tim
+[27:23] memiliki kelas mulai dari belajar
+[27:25] trading dengan analisa teknikal yang
+[27:28] strateginya bisa anda terapkan pada
+[27:30] seluruh market mulai dari saham Forex
+[27:33] hingga cryptocurrency atau kelas
+[27:36] investasi saham bernama fundamental cam
+[27:38] untuk mengetahui kelas lainnya dan
+[27:41] bertanya mengenai kelas hubungi tim
+[27:44] sekarang juga di 0852 trip
+[27:48] 826187 sekali lagi 0852 triple
+[27:54] 826187 semoga terus bermanfaat dari saya
+[27:58] ranveer salam investasi untuk Indonesia

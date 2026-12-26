@@ -1,0 +1,1265 @@
+# SUKU BUNGA NAIK ,GINI STRATEGY CUAN ALA OM BEN (CI KELLY & OM BEN TRADER) SUCORSEKURITAS
+# https://www.youtube.com/watch?v=sha4xcha-NA
+# channel: Zeplin Nanda Pratama | published: 2026-09-22T16:01:54Z | influencer: Om Ben
+# transcript: auto (id), retrieved 2026-11-19
+
+[00:00] Halo.
+[00:01] Halo. Apa kabar?
+[00:03] Baik. Apa kabar, Om Ben?
+[00:06] Baik. Baik, baik.
+[00:07] Udah makan belum?
+[00:09] Belum. Lapar nih.
+[00:11] Oh, ya.
+[00:12] Udah malam gini masa belum makan sih?
+[00:15] Belum. Nanti habis live aja deh.
+[00:17] Eh, habis live jam 09.00.
+[00:20] I gimana,
+[00:22] Om Ben? Apalagi dandan dulu. Iya, tadi
+[00:24] dia baru dandan makanya dia belum sempat
+[00:26] makan juga.
+[00:27] Bohong. Bentar bentar bentar
+[00:29] rambutnya rapi banget habisnya.
+[00:32] Bentar belum mandi dari tadi. Bentar ini
+[00:33] tadi agak burem. Nah.
+[00:37] Nah better
+[00:38] better ya.
+[00:39] Better better.
+[00:40] Oke.
+[00:42] Oke Om Ben. Mungkin aku langsung tanya
+[00:44] eh Om Ben ya. Jadi mulai dari pandangan
+[00:47] Om Ben deh tentang IC kan baru saja The
+[00:50] Fet naikin ya.
+[00:52] Jadnya gimana nih pandangan Om Ben?
+[00:55] Ya, sebenarnya udah kelihatan kan
+[00:58] arahnya kan. Aku pakai kacamata aja ya.
+[01:00] Nah, udah kelihatan kan arahnya. Jadi
+[01:01] memang
+[01:03] I Harry Potter
+[01:05] sudah kelihatan bahwa memang memang ee
+[01:07] The Fat ini bakal naikin suku bunga ya
+[01:09] dan ee inflasi kan. Jadi gini, saya
+[01:13] kemarin ada bikin video di komunitas itu
+[01:17] kayaknya minggu ee 3 minggu yang lalu, 3
+[01:20] minggu yang lalu bahwa kita ini ee agak
+[01:24] rawan ya, agak rawan koreksi ya seperti
+[01:26] itu karena data dari PPI ya, PPI itu
+[01:31] data inflasi juga di Amerika ya. Jadi
+[01:33] inflasi di Amerika indikatornya ada PPI,
+[01:34] ada CPI ya. Dan dua indikator itu
+[01:38] menunjukkan bahwa inflasi cukup tinggi.
+[01:40] Makanya ee probabilitas untuk dinaikkan
+[01:43] suku bunga itu cukup besar ya dari
+[01:45] sekitar 50% kalau enggak salah. Jadi
+[01:47] naik jadi 67 kemudian CPI keluar jadi
+[01:49] naik 90% ya. Jadi ya udah udah udah
+[01:52] ketahuan arahnya ke sana. Dan itu ee
+[01:54] sejak 3 minggu yang lalu ya saya sudah
+[01:56] bilang bahwa ISG kita rawan koreksi ya
+[01:59] karena ada satu reason yaitu
+[02:02] kekhawatiran naikin suku bunga. Nah,
+[02:03] kenapa sih naikin suku bunga itu bikin
+[02:05] IHSG koreksi? Karena dengan suku bunga
+[02:07] naik di Amerika maka kan intinya gini,
+[02:10] kalau bunganya naik kamu nyimpan uang
+[02:12] aja lebih tinggi kan daripada kamu harus
+[02:15] masukin ke saham dan lain sebagainya ya.
+[02:17] menyimpan uang di bank jauh lebih tinggi
+[02:18] dan itu membuat ya ee saham ini kan
+[02:21] termasuk instrumen yang cukup high risk
+[02:23] ya, cukup high risk ya. Makanya ya uang
+[02:25] kembali ke Amerika parkir di sana lagi.
+[02:28] Makanya kita kan lihat ya dari 3 minggu
+[02:30] yang lalu ISG sudah mulai outflow karena
+[02:32] arahnya sudah kelihatan arahnya memang
+[02:34] mau naikin suku bunga. Jadi seperti itu.
+[02:38] Oke. Buat Om Ben sendiri sebagai trader
+[02:41] nih Om Ben pengin pemerintah tuh
+[02:43] melakukan apa sih buat strengthen
+[02:45] ekonomi kita dengan kan katanya ee
+[02:49] kemungkinan besar ada konsensus hold
+[02:51] bahwa BI rate kita akan stay. Ya,
+[02:54] betul. ee BI kemungkinan akan stay cuman
+[02:58] ada potensi naik juga menurut aku ya.
+[03:00] Ada potensi naik. Kenapa begitu? Karena
+[03:02] rupiah kita tertekan ya kan. Nah, rupiah
+[03:05] tertekan ya harus naikin suku bunga
+[03:07] supaya duit enggak keluar ke negara lain
+[03:10] ya tetap stay ya tetap nyimpan di di
+[03:12] Indonesia kan seperti itu. Itu ee yang
+[03:14] terjadi. Jadi ee buat saya pribadi apa
+[03:18] yang harus datang pemerintah menurut
+[03:19] saya sih agak sedikit cukup rumit ya.
+[03:22] agak sedikit cukup rumit karena
+[03:24] permasalahan di kita ini bukan di
+[03:26] emitennya, bukan di perbankannya ya.
+[03:29] Kinerja perban kita oke-oke aja kok
+[03:30] semuanya oke ya. Ee laporan keuangan
+[03:33] baik-baik saja semuanya yang barusan
+[03:35] keluar kelihatan ya baik-baik aja. Cuman
+[03:37] permasalahannya adalah makro kita tuh
+[03:39] yang enggak mendukung ya. Makro kita
+[03:41] enggak mendukung. Makro itu ee
+[03:43] dipengaruhi apa aja ya? dipengaruhi oleh
+[03:46] seperti cadangan devisa ya, seperti ee
+[03:50] keadaan rupiah kita yang memang melemah
+[03:52] ya seperti itu kan. Terus kemudian juga
+[03:54] dipengaruhi oleh pengaruh dari ekonomi
+[03:56] global ya adanya perang harga oil turun
+[03:59] ya harga oil turun komoditas yang
+[04:02] kemarin ISG juga ikutan turun kan begitu
+[04:04] kan. Nah jadi akhirnya penyebabnya ee
+[04:07] sedikit lebih rumit ya kan. Nah
+[04:09] pemerintah harus ngapain sih? Menurut
+[04:10] saya pemerintah harus membuat kebijakan
+[04:13] yang jangan banyak berubah. Kalau saya
+[04:15] bilang seperti itu aja ya, jangan banyak
+[04:16] berubah kemudian kebijakan yang lebih
+[04:18] ramah kepada investor. Itu aja sih
+[04:20] sebenarnya cuman ya kalau ngomong itu
+[04:23] kompleks juga ya. Ini seperti itu. Om
+[04:26] Ben kan tadi Om Ben sempat mention
+[04:28] tentang ee ada kemungkinan bakal stay,
+[04:31] ada kemungkinan juga bakal naik lagi ya.
+[04:34] Nah, kalau misalnya di senario 1 BI rate
+[04:38] stay nih, Om Band strateginya bagaimana?
+[04:41] Apakah Om Ben akan serok ee sekarang
+[04:45] langsung full out atau gimana? Atau
+[04:46] kalau misalnya senior kedua ada misalnya
+[04:49] kalau mereka naikkan suku bunga omb
+[04:52] strateginya juga gimana?
+[04:53] Ee jadi gini,
+[04:56] kenaikan suku bunga atau enggak itu jadi
+[04:58] gini gini kan kalau saya itu mengambil
+[05:00] strategi enggak berdasarkan adanya ee
+[05:03] kenaikan tadi ya karena karena gini yang
+[05:06] dikhawatirkan adalah market itu sudah
+[05:08] bergerak duluan, sudah price in duluan
+[05:10] sebelum ada keputusan-keputusan itu yang
+[05:11] teman-teman harus tahu ya kan sudah
+[05:13] price in duluan. Nah, sekarang kalau
+[05:15] saya lihat adalah saya ini kan jadi
+[05:17] gini, ini yang mesti teman-teman tahui.
+[05:19] Saya akan sedikit ee ulas ya, kenapa sih
+[05:21] saya bisa waktu itu ngomong ya, waktu
+[05:25] itu saya ngomong IASG itu dalam bahaya
+[05:28] ya, dalam bahaya koreksi padahal ISG-nya
+[05:30] masih 6.700. Saya coba akan share
+[05:33] chart-nya ya.
+[05:35] Saya akan share chart-nya indeks kita ee
+[05:38] ini ya.
+[05:42] Eh,
+[05:44] nah ini kan ee grafik hiasi kita ya.
+[05:47] Saya akan naikin dikit enggak kelihatan
+[05:49] bawahnya nih.
+[05:51] Ee komen bisa dimatiin enggak?
+[05:56] Tolong matiin komen dong.
+[05:57] Ee
+[05:59] oke, bentar ya. Coba
+[06:01] supaya supaya tulisannya enggak
+[06:03] ketutup-tutup.
+[06:05] Oke.
+[06:08] Wah, kayaknya aku enggak bisa tutup
+[06:11] komen deh. Enggak bisa ya? Oh, ya udah.
+[06:13] Ya udah. Kalau gak bisa saya bacain aja.
+[06:15] Semoga teman-teman kelihatan ya. Ini kan
+[06:17] kalian lihat ya
+[06:19] kita waktu di area sini di 6700 ini ya.
+[06:23] Saya udah udah bilang itu kapan? Sejak
+[06:26] di hari ini tanggal 6. Tanggal 6 ini.
+[06:29] Padahal Yay kita masih masih ee bullish
+[06:31] ya kalau kalian lihat di sini masih
+[06:33] bullish banget. Tapi kenapa saya bilang
+[06:35] di sini? Karena yang tadi saya bilang
+[06:36] itu karena faktor suku bunga yang mau
+[06:38] naik ya itu membuat ISI kita bakal rawan
+[06:41] ya. Satu alasannya itu. Yang kedua
+[06:43] adalah IS kita ini di tangga di area
+[06:46] sini tuh sudahud sudah nutup gap nih.
+[06:48] Kalau teman-teman lihat di sini saya
+[06:49] akan Nah, ini Iya sih. Tapi udah udah
+[06:53] udah tutup gap.
+[06:56] Nah ini.
+[06:58] Nah udah udah tutup gap ya. Sudah tutup
+[07:00] gap. Jadi e res. Terus eh cerita dari
+[07:05] fundamentalnya juga ada sedikit warning
+[07:08] adanya kenaikan suku bunga yang tadi
+[07:09] saya bilang ya. Kenaikan suku bunga itu
+[07:11] akan mempengaruhi dari yang namanya ee
+[07:15] outflow ya, outflow. Lalu ya lalu yang
+[07:18] yang lebih lebih warning lagi kalau
+[07:20] teman-teman ee boleh cek ya di tanggal 9
+[07:23] September ya. Di tanggal 9 September itu
+[07:26] ee untuk saham BBCA ya dari awalnya
+[07:30] baik-baik saja ya. Dari awal baik-baik
+[07:32] saja. Di tanggal 9 September mendadak
+[07:35] ada outflow 600 miliar ya. Di tanggal 9
+[07:38] itu tepat di sini ya ini ya di di kursor
+[07:41] saya ini tepat di sini tepat di IASG-nya
+[07:44] ee nyentuh di pucuk ya 6.000 6.700
+[07:48] something ini ya kemudian closing-nya di
+[07:52] 6.670.
+[07:54] Nah, Teman-teman harus mengerti bahwa ya
+[07:57] teman-tem
+[08:00] itu ya saya sudah membuat sebuah riset
+[08:02] berkali-kali ya ketika ya ketika indeks
+[08:05] kita masih naik baik-baik aja tiba-tiba
+[08:07] saham BBCA itu terjadi outflow ya
+[08:10] outflow ya mendadak outflow gede ya dan
+[08:12] dikonfirmasi 3 hari beruntun tuh 3 hari
+[08:15] beruntun tanggal 10 itu BBCA outflow 579
+[08:18] miliar kemudian di tanggal 11 outflow
+[08:21] 500 miliar berarti 3 hari beruntun itu
+[08:23] ISG ee di BBCA itu outflow sekitar 1,7
+[08:27] triliun ya. Nah, ini membuat tiba-tiba
+[08:30] jeder begini ke bawah begini. Ini kan
+[08:32] teman-teman pasti kaget ini di sini ya.
+[08:34] Teman-teman yang yang enggak
+[08:35] mempersiapkan diri, yang enggak ngerti
+[08:37] ini pasti akan kaget dan nyangkut ya.
+[08:39] Tiba-tiba ISG dari 6.711
+[08:42] koreksi sampai 6463 lowest-nya. Kemudian
+[08:45] dia jarum ya, dia jarum dan meninggalkan
+[08:47] gap di sini dan belum ketutup sampai
+[08:49] sekarang gap-nya ya. Nah, ini ya ini
+[08:52] terjadi karena apa? Karena outflow BBCA.
+[08:55] Kenapa sih outflow BBCA itu sangat
+[08:57] mempengaruhi? Ya, apa sih ee kenapa
+[09:00] harus BBCA? Kalian harus ngerti. BBCA
+[09:02] itu market nomor satu di Indonesia.
+[09:04] Yaitu yang pertama artinya saham ini
+[09:06] paling likuid, bobot paling besar dan
+[09:08] asing punya barang banyak di sana ya.
+[09:11] Nah, lalu ya BBCA ini adalah indikator
+[09:14] dari indeks kita ya. Apalagi sekarang
+[09:16] kan ee saham Pak PP sudah mulai tiarap
+[09:18] semua ya kan. Paling tinggal bian doang
+[09:20] kan. Tapi enggak menutup kemungkinan
+[09:22] bahwa BBCA ini tetap yang menjadi apa
+[09:25] ya, early warning ya. Ely warning-nya di
+[09:27] situ. Makanya saya bilang waktu turun
+[09:30] begini, apalagi ini jebol begini ini
+[09:31] bikinbikin lower loh, saya sudah bilang
+[09:33] hati-hati clear semua. Nah, teman-teman
+[09:36] yang enggak hati-hati nyangkut ya dan
+[09:38] terjadi outflow susulan dan sampai
+[09:39] sekarang BBCA setiap hari tidak ada
+[09:41] netby ya sampai di hari ini di IASG di
+[09:45] 6258.
+[09:46] Nah, jadi ya jadi saya tidak berdasarkan
+[09:51] melihat berdasarkan apakah ee suku bunga
+[09:54] bakal naik atau enggak sih atau stay
+[09:56] bakal enggak atau enggak sih. Saya lebih
+[09:57] melihat bahwa koreksi indeks kita ini
+[09:59] sudah mencapai supportnya. Hampir
+[10:01] mencapai supportnya ya. Hampir mencapai
+[10:04] supportnya. Di berapa? Kalau kita lihat
+[10:07] di sini ini ada support minor pertama
+[10:08] dan kedua di 63 eh sori 6238 dan 6230
+[10:13] range pertama di situ. Kemudian area di
+[10:16] 62
+[10:18] dan gap ya dan gap dan dan di area sini
+[10:21] ya di area sini ini kita perhatikan nih
+[10:24] untuk beberapa hari ke depan ya saya
+[10:25] bikin kotak kuning ini ya di area sini
+[10:27] ini perhatikan ya ini adalah pijakan IHS
+[10:30] kita ya untuk apa untuk technical
+[10:33] rebound ya technical rebound apakah
+[10:37] pasti mantul menurut saya kemungkinan
+[10:40] besar akan mantul karena apa karena kena
+[10:43] gap dan kena beberapa support kuat di
+[10:45] sini ya. Nah, ini harus diwaspadai ya.
+[10:48] Range-nya cukup lebar ya. Jangan sampai
+[10:51] teman-teman di sini malah cutlos ya. Ini
+[10:54] jangan sampai malah cutl loss di sini
+[10:55] nih. Kalau kalian cutl di sini
+[10:57] kemungkinan mantul ada ya. Ada chance
+[10:59] untuk mantul ya. Ya. Nah, kita
+[11:01] perhatikan untuk beberapa hari ke depan
+[11:03] nih di sini ada ada reject enggak? Ada
+[11:05] power buy enggak ada. Kalau ada power
+[11:07] buy ya kita bisa mulai mancing, mulai
+[11:09] trading kan seperti itu kan. Nah, jadi
+[11:12] ya jadi saya enggak ngerti skenario apa
+[11:14] yang akan dibuat oleh oleh market maker
+[11:16] ya. Tapi yang pasti saya tahu di sini
+[11:19] ini di area sini ya, di area sini
+[11:23] karena gini karena sebenarnya ya
+[11:25] kebijakan dari suku bunga kita naik atau
+[11:28] turun itu sudah enggak terlalu
+[11:29] mempengaruhi. Kalau kalian cek beberapa
+[11:31] periode terakhir ya ini enggak terlalu
+[11:33] ngefek. Enggak terlalu ngefek karena
+[11:35] apa? Karena asing ini sudah biasanya
+[11:38] sudah bergerak duluan. Jadi harga dari
+[11:40] sini ini sudahud udah mulai price in.
+[11:43] Lihat ya, dari 67 sampai ke 62 ini sudah
+[11:45] turun 500 poin ya, hampir 500 poin. Nah,
+[11:48] di sinilah yang teman-teman mesti
+[11:50] perhatikan ya. Menurut saya seperti itu
+[11:53] lah. Kalau ada technical rebound ya 6370
+[11:55] lah kali-kali kena ya atau syukur-syukur
+[11:57] bisa sampai 6.400-an ya tergantung dari
+[12:01] dari ee asing jualan atau enggak ya kan.
+[12:04] Nah, kalau teman-teman perhatikan hari
+[12:05] ini kan banyak yang yang ngomel nih ya.
+[12:09] Banyak yang ngomel kenapa ee kita ini
+[12:13] kok tidak hijau sendiri ya kan yang lain
+[12:15] market global hijau sendiri kan. Kita
+[12:17] enggak hijau sendiri ya. Karena sesimpel
+[12:19] bahwa memang memang ee kita lagi kena
+[12:21] netsell ya dari awal kena netsell dan
+[12:23] hari ini saham terbesar yang di netsell
+[12:26] adalah BBRI. Dan kalau kalian perhatikan
+[12:28] ya, BBC sudah enggak net gede ya. Jadi
+[12:30] digilir ya, digilir kemarin waktu BBCA
+[12:33] netsel gede, BBRI enggak netsel ya.
+[12:36] Kemudian BBCA sudah redah, BBRI-nya
+[12:38] diajar netsel hari ini. Hari ini
+[12:39] kayaknya gede deh hari ini. Coba saya
+[12:42] lihat. Nah, hari ini sekitar 364
+[12:46] miliar ya. Itu pun sebenarnya kalau
+[12:49] diperhatikan semuanya berdasarkan
+[12:51] teknikal kena semua ya. Teknikal kena
+[12:54] semua. Dan kalau teman-teman di sini ee
+[12:56] teman-teman Sukor di sini ngikutin kan
+[12:58] saya pernah ada podcast sama Pak Bernard
+[13:00] ya waktu itu ya dan saya waktu podcast
+[13:02] itu saya masih ingat waktu itu ee BBCA
+[13:05] eh sori BBRI itu harganya masih 2.900 ya
+[13:09] ada di IG-nya Sukor ya ee video saya
+[13:12] juga ada di YouTube-nya. Saya waktu itu
+[13:14] bilang kalau kalian beli BBRI di harga
+[13:16] sekarang, kemungkinan kalian rugi itu
+[13:18] cuman 10%.
+[13:20] 90% pasti c. Kenapa begitu? karena
+[13:23] momentumnya lagi dapat, momentumnya lagi
+[13:25] naik waktu itu ya. Dan saya juga beli,
+[13:28] saya sudah jual di 3350 tertingginya kan
+[13:30] di 34 something kan, 3420-an ya. 3350
+[13:33] saya sudah bersih. Nah, saya sekarang
+[13:35] lagi nyari barang lagi nih. Nah, ini kan
+[13:37] sudah mulai turun nih. Nah, lagi
+[13:39] cari-cari barang lagi nyicilin ya. Jadi
+[13:41] benar-benar teman-teman tuh harus
+[13:42] mengerti ya. Saya di sini ee karena saya
+[13:45] bukan seorang fundamentalis yang eksport
+[13:48] ya. Jadi saya lebih berdasarkan gini,
+[13:50] saya melihat pergerakan harga itu
+[13:52] berdasarkan dari teknikal, gabungan
+[13:54] teknikal, inflow, outflow asing, dan
+[13:56] juga ya sedikit bumbu fundamental tadi
+[13:59] karena fundamental dibutuhkan untuk
+[14:01] pembenaran ya untuk pembenaran aksi
+[14:03] asing itu kenapa ya kan seperti itu kan
+[14:05] ya. Tapi dari teknikalnya aja sudah
+[14:07] berbicara tadi ya saya bilang ya I sudah
+[14:09] kena resis, sudah tutup gap ya kan sudah
+[14:11] enggak ada PR lagi kan intinya kan dan
+[14:13] enggak ada power, enggak ada sentimen
+[14:14] lagi yang positif buat I kita. Malah
+[14:16] yang ada adalah kekhawatiran adanya
+[14:17] kenaikan the suku bunga yang sudah naik
+[14:19] ya kan makanya sudah turun duluan. Nah
+[14:22] ini yang yang mesti ketahui harga sudah
+[14:23] mulai price in nih sekarang nih ya sudah
+[14:25] mulai price in. Jadi ya teman-teman
+[14:27] harus menurut saya di sini yang harus
+[14:29] diperhatikan ya jangan jangan sampai
+[14:31] teman-teman itu bereaksinya terlambat
+[14:33] karena apa? karena dengarin dari ee data
+[14:36] yang ada padahal AC sudah bergerak
+[14:38] duluan ya kan seperti itu.
+[14:41] Om Ben. Tadi kan Om Ben sudah kasih
+[14:42] lihat ee tentang ee pergerakan ISG
+[14:45] kira-kira akan seperti apa ya ee
+[14:47] mantulnya di posisi apa juga. Nah untuk
+[14:50] strategi OmB om Band nanti ke depannya
+[14:53] akan masuk di sektor apa? mungkin bisa
+[14:54] sharing ke teman-teman di sini
+[14:57] kalau kita ngomong ya ee yang yang buat
+[15:00] teman-teman kan gini saya selalu
+[15:03] bertanya pada teman-teman. Teman-teman
+[15:04] ini ee appetite-nya apa ya? Risk
+[15:07] profile-nya apa? Kalau teman-teman
+[15:08] memang lebih suka yang agak adem-ayam ya
+[15:11] perbankan ini menarik BBRI ya. BBRI
+[15:13] kalau saya bilang mulai dari 3.140
+[15:17] ke bawah sampai 3.000-an ya. 3.000 itu
+[15:19] boleh nyicilin beli pelan-pelan.
+[15:21] Nyicilin beli pelan-pelan ya. Karena di
+[15:23] situ menurut saya ee ada potensi mantul,
+[15:25] ada area support di situ ya dengan
+[15:28] catatan begini asingnya enggak
+[15:29] ngeberjualan terus ya kan. Kalau
+[15:30] asingnya masih ngajualan terus ya kita
+[15:32] tentu saja ee harus sedikit sabar money
+[15:34] management harus lebih lebar lagi ya kan
+[15:36] seperti itu. Jadi ee sektor pertama yang
+[15:38] saya incer jelas perbankan ya kalau
+[15:40] koreksi begini ya. Karena apa? Karena ya
+[15:43] lumayan kan dapat lagi nge-swing lagilah
+[15:45] ya. Kemarin saya nge-swing 3 bulanan ya.
+[15:47] Ini saya mau mau cari barang lagi
+[15:49] nge-swing lagi pelan-pelan tunggu dulu
+[15:50] kan seperti itu ya kan. Tapi kalau
+[15:52] barang-barang yang lain ya, sektoral
+[15:54] lain menurut saya sih ee saham-saham
+[15:57] yang milik corporate action itu menarik
+[15:59] untuk dipantau ya yang ada corporate
+[16:01] action-nya seperti itu.
+[16:03] Oke. Jadinya buat sekarang Om Ben buat
+[16:05] sektor banking lihatnya BB RI ya?
+[16:08] Iya. BBRI saya. Kalau misalnya untuk
+[16:10] BMRI atau BBCA
+[16:12] ee entah kenapa saya kok lebih suka BBRI
+[16:16] ya.
+[16:17] Karena kalau BBMRI ini sebenarnya oke
+[16:20] cuman
+[16:21] ee asingnya tuh jualan terus ya asinnya
+[16:23] jualan terus ya walaupun memang di harga
+[16:25] 4.000 itu ee dekat-dekat support ya dari
+[16:28] BMRI ya. Menarik juga sih BMRI di 4.000
+[16:30] cuman ya karena asingnya jualan terus
+[16:32] jadi saya terkadang mikir aduh nanti
+[16:35] kalau jualan terus ya yang ee waktu dik
+[16:37] naik dia enggak naik sendiri ya malas
+[16:39] kan begitu kan. Kalau untuk BBCA-nya
+[16:41] saya merasa bahwa ee upside-nya sekarang
+[16:46] tuh kurang menurut saya ya. Menurut saya
+[16:48] ya menurut saya upset-nya kurang ya. BBC
+[16:50] juga menarik sih kalau kita bisa dapat
+[16:53] dan kuat sampai 5.000 900 6.000 lah ya
+[16:57] di area situ sih menurut saya. di area
+[16:59] situ dengan catatan ya asingnya biar
+[17:01] berhenti jualan dulu ya harus mereda
+[17:03] dulu. Kalau enggak enggak mereda sih
+[17:04] menurut saya agak sedikit ee rawan ya
+[17:07] harus pelan-pelan ya nangkap barangnya.
+[17:10] Oke Om Ben. Nah itu buat sektor banking
+[17:12] ya. Mungkin kita juga bisa tanya Om Ben
+[17:15] sedikit tentang sektor komodities.
+[17:18] Komodities. Komodities yang mana dulu
+[17:19] kan banyak komoditis.
+[17:20] Mungkin ee tentang ini kali ya emas.
+[17:25] Emas-emasan. emas-emasan ini paling
+[17:28] bentar saya coba lihat harga emas hari
+[17:31] ini berapa sih
+[17:36] pasnya
+[17:38] emas ini kan jadi gini kalau kalau kita
+[17:42] ngomong dari sektor emas-emasan
+[17:44] ee harus ngikutin harga harga emas
+[17:47] dunianya dulu ya emas-emas dunia ini
+[17:49] sekarang lagi sideways berat ya lagi
+[17:51] ranging aja di area-area situ-situ aja
+[17:54] 4.400 4% ya di dua area itu dan dia
+[17:57] mereka memang e masih mencari pattern ya
+[18:00] kalau saya bilang ya walaupun ee polanya
+[18:03] bisa terjadi pembalikan arah arah naik
+[18:06] ya masih ke400 sampai 4450 itu masih
+[18:09] dapat sih harusnya selama ya 4300 ke
+[18:12] bawah itu enggak jebol ya engak enggak
+[18:14] jebol dari 4290 lah. Nah kalau memang
+[18:16] emasnya begitu ya yang paling paling
+[18:20] biasanya paling inline dengan emas kan
+[18:21] Antam ya Antam Antam itu paling inline
+[18:24] ya. Antam menurut saya sih eh di area
+[18:27] dekat-dekat 3.000 itu menarik sih ya.
+[18:29] 3.100 sampai 3.000 itu menarik sih di
+[18:32] area situ Antam karena Antam juga netby
+[18:34] melulu ya. Net by melulu ya. Menurut
+[18:37] saya kalau kalau kalau saya emas ee saya
+[18:39] paling suka Antam sih yang biasanya
+[18:41] paling paling stabil ya. Paling stabil
+[18:43] dibandingkan yang lain. Kalau kayak arch
+[18:44] dan lain sebagainya terlalu volatile
+[18:46] menurut saya sih.
+[18:48] Oke. Karena Antam juga volumen-nya juga
+[18:50] oke ya Om ya.
+[18:51] Heeh. [berdehem] Antam-antam lumayan oke
+[18:53] volumenya dan dan memang asing ini
+[18:55] kemarin ee beli terus ya, borong borong
+[18:58] antam terus ya, borong antam terus. Jadi
+[18:59] menurut saya masih cukup [berdehem] oke
+[19:00] sih harusnya dan gerakannya kan enggak
+[19:02] enggak terlalu liar-liar amat ya, masih
+[19:04] ranging aja di situ-situ aja.
+[19:07] Oke, I see Om Ben. Mungkin aku juga mau
+[19:11] apa tanya Om Ben tentang ini ya koper
+[19:13] kan lumayan ramai ya ee tentang AMMN
+[19:17] juga ya Om Ben ya. Juga gara-gara kan
+[19:19] ada sentimen bahwa nanti kalau misalnya
+[19:22] dengan data centers ee nanti juga dengan
+[19:26] pembikinan apa baterai juga bahwa nanti
+[19:28] akan ee butuh koper. Jadi menurut Om Ben
+[19:31] gimana?
+[19:33] M untuk coper ya sebenarnya menarik ya,
+[19:38] tetap menarik ya. Cuman ya kita harus
+[19:40] ngerti kalau kita ngomongngomong ee
+[19:42] koper ini bakal dipakai untuk AI dan
+[19:44] lain sebagainya ya berarti kan kita
+[19:46] ngomong jangka panjang ya. Kita kita
+[19:47] kita enggak bisa ngomong jangka
+[19:48] pendeknya aja. Antam sebenarnya selama
+[19:51] dia masih di atas 4.500 masih oke
+[19:53] harusnya ya. Masih oke. Kemarin udah
+[19:55] udah spike sampai 5.300 kan ya sampai
+[19:59] 5.300 sekarang koreksi 47 ya. Cuman kan
+[20:02] kita ngerti ya ee news datangnya
+[20:04] belakangan ya. Kalau kalian perhatikan
+[20:05] bahwa memang laporan keuangannya kan
+[20:07] bagus banget kan cuman ya harga sudah
+[20:09] bergerak naik kan. Ee sori aman ini udah
+[20:12] udah rally dari bulan Juli dari 3.000
+[20:14] sampai ke 5.300 berarti kan rallynya
+[20:17] udah di atas 50% ya. Udah udah price in
+[20:19] lagi harganya ya. Udah price in lagi ya.
+[20:21] Mungkin ya cari momentum aja selama 45
+[20:24] 44 enggak jebol ya. Masih oke ya. Kalau
+[20:27] kalau koper saya sih lebih suka amannya
+[20:29] ya daripada MDKA.
+[20:32] MDK ini saya banget sih chartnya. Saya
+[20:35] kurang suka. Saya lebih suka aman sih
+[20:37] gitu.
+[20:39] Oke, Om Ben. Kenapa tuh?
+[20:42] Mungkin bisa lebih share lagi enggak?
+[20:46] Iya, kalau saya lebih lihat ke arah
+[20:47] teknikalnya aja ya. Teknikalnya jauh
+[20:49] lebih menarik ya. Jadi dibandingkan
+[20:51] dibandingkan MDKA ya. Jadi price
+[20:53] action-nya jauh lebih bagus lagi menurut
+[20:55] aku aman.
+[20:56] Oke. Eh, Om Ben, ini kita ada pertanyaan
+[21:00] nih, Om Ben, [berdehem] tentang sektor
+[21:02] properti.
+[21:03] Masih menarik enggak setelah pengesahan
+[21:05] reforma agraria hari ini BSDE dan BKSL?
+[21:10] Aduh, properti ini menurut saya sektor
+[21:13] yang paling malesin ya, paling malesin
+[21:17] dan paling enggak ada momentumnya sama
+[21:19] sekali ya. Kalau kalian lihat dari
+[21:21] teknikalnya juga ngacau semua ya. BSDE
+[21:24] juga ya sudah jebol ke bawah ya. Saya
+[21:27] kalau yang kalau begini kalau sudah
+[21:28] jebol-jebol begini apalagi jebol pakai
+[21:30] volume BSDE tanggal 18 ini saya sudah
+[21:32] skip dulu deh. Jadi ee properti saya
+[21:35] enggak deh enggak dulu dah. Karena
+[21:37] begini ee di market yang seperti
+[21:39] sekarang ini teman-teman jangan terlalu
+[21:40] banyak saham ya supaya apa? Supaya
+[21:42] mantaunya gampang ya. Jangan terlalu
+[21:44] supermarket portonya. Semakin kalian
+[21:46] supermarket portonya kalian ee semakin
+[21:48] enggak bisa mantau ya menurut saya ya.
+[21:51] kita kalau misalnya market lagi saat ini
+[21:53] seperti sekarang, kita yang bagus kita
+[21:56] ngincernya berapa persen nih?
+[21:58] Kalau sekarang sih kita enggak pakai
+[21:59] persen menurut saya pribadi enggak pakai
+[22:01] persen ya, saya lebih melihat
+[22:03] keseluruhan. Jadi gini, market kita ini
+[22:05] sangat sensitif dengan pergerakan IHSG
+[22:06] kita ya. Kalau IHSG-nya lagi turun ya
+[22:09] kan saham sebagus apapun akan rontok
+[22:10] semuanya ya, akan habis semuanya ya,
+[22:13] akan dinet sellel, akan dibuang semuanya
+[22:15] ya. Jadi menurut saya ya ee lihat
+[22:18] ISG-nya aja di mana areanya. Makanya
+[22:20] saya bilang kan untuk beberapa hari ke
+[22:21] depan perhatikan aja. Nah, ketika IHQ
+[22:24] sudah mendekati support, nah kalian
+[22:25] tinggal cari saham-saham mana sih yang
+[22:27] memang kalian suka. Ya enggak usah
+[22:29] terlalu banyaklah, enggak usah
+[22:30] supermarket semuanya lah. Cari aja
+[22:32] beberapa saham yang memang kalian sudah
+[22:33] incar. Nah, di situ kalian beli ya. di
+[22:36] kalian beli seperti itu.
+[22:37] Oke, tadi Om Ben juga sempat mention
+[22:39] tentang ee Om Ben juga sendiri lirik
+[22:42] saham-saham yang ee emiten-emiten yang
+[22:44] ada right issue. Mungkin bisa share juga
+[22:47] enggak Om Ben yang beberapa yang Om Ben
+[22:49] lagi lihat sekarang?
+[22:51] Kalau sekarang yang lagi RI yang udah
+[22:53] jalan dan memang sudah saya jual tuh
+[22:54] baja ya. Baja itu kemarin saya ada ambil
+[22:57] ya, ada ambil udah udah sudah saya buang
+[22:59] karena kan RI di 500 harga sudah nyentuh
+[23:01] 505 kan ya. Saya anggap aja ya sudahlah
+[23:04] ya sudah dapat momentumnya. Udah. Terus
+[23:06] kalau ke depannya ee apa ya ke depannya
+[23:09] ya yang ada RI apa aja sih? Yang ada RI
+[23:13] CBRE ada yang ngomong CBRE ya?
+[23:16] Iya kalau CBRE CBRE sih selama 700 itu
+[23:20] enggak jebol ya okelah ya cuman ya
+[23:22] pergerakannya masih sidewayis lah. Masih
+[23:24] sidewis aja ya CBRE. Lalu apaagi ya?
+[23:27] Bufa. Bufa katanya juga mau ada RI kan.
+[23:29] Iya akhir tahun ya. Nah, akhir tahun
+[23:32] Bufa ini ya udah ini Bufa diperhatikan
+[23:34] aja. Ini kan Bufa hari ditarik ya,
+[23:36] ditarik ya area 650 aja itu jadi
+[23:39] kuncinya Buvalak enggak usah jauh-jauh
+[23:41] lah 650 sampai 630 aja. Kalau yang model
+[23:44] kayak Ahab yang kecil-kecil menurut saya
+[23:46] sih ee
+[23:49] Ahab ini tricky chart-nya sih. Ahab.
+[23:51] Saya saya enggak ikut skip terlalu
+[23:53] banyak ee jarum-jarum atas bawah. Cuman
+[23:55] buat teman-teman yang punya hub kayaknya
+[23:57] selama 95 kuat masih oke sih harusnya
+[24:00] dari teknikalnya begitu.
+[24:01] Oke.
+[24:01] Jadi ee dari semua jadi gini ya, kalau
+[24:05] teman-teman mau lihat RI-nya kan juga
+[24:07] harus dibedah RI-nya tuh buat apa,
+[24:09] peruntukannya untuk apa, kemudian lihat
+[24:11] dari teknikalnya bagaimana ya kan. Terus
+[24:13] kenaikan harganya sudah seberapa jauh.
+[24:15] Nah, ini yang harus dimengerti. Kalau
+[24:16] sudah naiknya jauh ya mau apa ya kan
+[24:18] begitu kan ya. Itu yang harus dipahami
+[24:21] begitu.
+[24:21] Untuk ee misalnya emiten VKTR gimana?
+[24:25] Kan katanya bentar lagi mereka R isue
+[24:26] ya.
+[24:28] PKTR ini ee
+[24:34] VKTR pokoknya kalau enggak jebol 730 deh
+[24:37] bolehlah ya. Jangan jebol 730 aja deh.
+[24:41] Itu kalau jebol 30 agak agak agak mules
+[24:44] tuh ke bawah tuh ya. Tapi sekarang sudah
+[24:46] dieses nih sekarang di 800 sampai 770
+[24:50] nih area resis nih. Sini nih agak alot
+[24:53] ya. Ya, kita lihatlah kalau kalau ISG
+[24:56] membaik dan kemudian area 7 30 740 itu
+[24:59] kuat ya PKT harusnya masih bisalah masih
+[25:02] bisa di atas 800 lah harusnya dengan
+[25:04] catatan ISG-nya waras ya kalau ISG-nya
+[25:06] berat ya ee naiknya susah seperti itu.
+[25:10] Oke Om Ben mungkin bisa share pandangan
+[25:13] Omen tentang eh Ultramk UTJ kan mereka
+[25:16] baru gabungkan bisnis dengan Vision Flag
+[25:18] ya
+[25:19] ULTJ ya. ULTJ ini juga udah naik loh.
+[25:22] ULTJ udah naik. Mmm
+[25:27] udah naik sekarang area resis juga sih
+[25:29] menurut saya ya. Area resis ya. Karena
+[25:32] ditarik dari TA-nya 2.130 ke atas tuh
+[25:34] resis tuh. Kalau saya pribadi untuk UTJ
+[25:37] kalau mau masuk saya tunggu di
+[25:39] dekat-dekat ee 2000
+[25:42] 30 sampai 17 sori sampai 1950 lah di
+[25:47] situ kalau view saya ya. saya seperti
+[25:49] itu untuk karena kenaikannya kan cukup
+[25:51] tinggi tuh dari tanggal 14 sampai
+[25:53] sekarang tuh dari harga 1500 sudah ke
+[25:56] 2100 kan. Nah, ini biasanya kalau saham
+[25:58] begini harus nunggu sideways dulu sambil
+[26:00] nunggu moving average-nya naik dan lain
+[26:02] sebagainya. Uji support dulu ya kan
+[26:04] seperti itu dan ah keluar kan beritanya.
+[26:07] Jadi ee anggap aja kayak momentumnya
+[26:09] sudah mulai habis ya. Jadi waspada kalau
+[26:11] ada taking profit seperti itu.
+[26:13] Oke Om Ben mungkin juga ee mau tanya
+[26:16] pandangan Om Ben ini ada pertanyaan buat
+[26:19] DSSA ya. Kan recently juga DSA
+[26:23] eh banyak orang mengatakan bahwa DSA kan
+[26:26] cukup menarik ya sekarang di bawah 1006
+[26:28] root omband saatnya untuk kita serok
+[26:30] atau gimana?
+[26:32] DSSA ya coba saya lihat dulu DSSA.
+[26:36] DSSA ini menurut saya
+[26:39] harusnya sudah mulai bisa beli sih di
+[26:43] harga
+[26:45] ee oke di SSA kalau saya bilang besok
+[26:48] kalau ada koreksi
+[26:51] ke kayak 950 sampai 920 tuh menarik
+[26:54] untuk beli tuh loris di sana itu ya.
+[26:58] Coba jualannya banyak enggak sih di SS
+[27:00] hari ini?
+[27:03] Oke. I ya ya.
+[27:05] menarik sih di SSA menarik untuk untuk
+[27:07] mulai dipantau nih untuk beberapa hari
+[27:09] ke depan juga kalau ISG-nya kena di area
+[27:11] support saya rasa DSA juga bakal bisa
+[27:14] rebound sih seperti itu.
+[27:16] Heeh. Oke. Oke Om. Ini kita ada
+[27:20] pertanyaan buat saham Bakri nih.
+[27:22] Beberapa Bumi Dewa.
+[27:25] Bakri ini diell off beneran loh
+[27:27] chart-nya. Waduh.
+[27:29] Ya,
+[27:32] saya sih belum
+[27:35] yang paling mendekati area bayi saya sih
+[27:36] bumi sih.
+[27:38] Bumi 100
+[27:41] 182 ke bawahlah sampai 175 itu boleh tuh
+[27:44] bumi kalau dewanya kayaknya agak
+[27:48] kejauhan deh. Dewa, dewa, dewa sampai
+[27:52] Dewa. Kalau area 336 sampai 320 tuh
+[27:56] boleh tuh dewa di area situ nyicil
+[28:00] sambil nunggu ISG turun juga ya menurut
+[28:03] saya
+[28:04] mul nyicil dikit-dikit ya.
+[28:06] Heeh. Cuman ini penurunannya tajam juga
+[28:08] ya. Dewa dewa dari 460 ke 348. Astaga
+[28:12] nih jauh banget nih turunnya.
+[28:15] Iya iya iya.
+[28:18] Bumilah bumilah. lebih lebih suka bumi
+[28:20] deh saya menurut saya
+[28:21] lebih menarik ya.
+[28:23] Heeh.
+[28:23] Lebih ada momentum.
+[28:27] Oke. Ini juga ada JGLE sama MDI.
+[28:31] Nah, saya milih MDA-nya. Saya
+[28:36] saya lebih milih MDA. MDA ini kalau
+[28:38] amit-amit ya ini amit-amit sampai
+[28:40] dikasih 165 sampai 150 ini wah ini
+[28:44] support ini support penting ini enak nih
+[28:47] cuman enggak tahu dikasih atau enggak
+[28:48] karena hari ini d-cover terus tuh tadi
+[28:50] saya lihat ditahan-tahan melulu tuh
+[28:54] ya cuman ya kita lihatlah kita lihatlah
+[28:57] kita lihat apakah besok kuat atau jebol
+[29:00] bawah lagi ya seperti itu. Oke, Om mau
+[29:03] tanya juga dong pandangan Om tentang ini
+[29:06] kan e Bayan sama si Haji Isam ya. Haji
+[29:10] Isam baru Bain ke Bayan juga. Menurut Om
+[29:14] Ben Bayan masih menarik enggak untuk ee
+[29:16] orang-orang Bayin saat ini?
+[29:19] Bayan ini sellernya masih lumayan
+[29:22] kencang. Udah nutup gap nih hari ini
+[29:24] nih. Udah mulai nutup gap tapi ya CP
+[29:26] jualannya gede banget ya. [berdehem] CP
+[29:28] asing masih jualan terus.
+[29:30] Ee coba deh kalau kalau kalau mau kita
+[29:35] pantau dulu deh. Kalau besok ada ada
+[29:38] pantulan kayaknya menarik sih Bayan ya.
+[29:40] 11.200 lah sampai 10.600 itu coba di
+[29:45] area situ dulu tuh. Tapi dengan catatan
+[29:47] ya ee aslinya jangan sell off terus ya.
+[29:51] Kalau aslinya ini kan bayan itu dari
+[29:54] tanggal 18 sampai sekarang asing jualan
+[29:56] terus pakai ZP nih. Jualan terus nih
+[29:59] asinnya ya. Ini yang menurut saya agak
+[30:02] agak waspada cuman ya tadi yang saya
+[30:04] bilang ya dekat-dekat 11.000 sampai
+[30:07] 10.000-an itu menarik sih bayar.
+[30:10] Oke.
+[30:13] Eh oke. Kita juga ada pertanyaan buat
+[30:18] saham-sahamnya Haji Isam. Gimana Om Ben?
+[30:21] kayaknya udahan dulu deh ya, Pak Haji
+[30:24] ini udah udah capek kayaknya
+[30:27] sudah capek, udah rally, udah pada
+[30:28] jualan semua nih jarnya nih. Terutama
+[30:30] nih [tertawa] yang masih kencang pack
+[30:33] ya, cuman pack saya enggak berani ngejar
+[30:34] lah. Udah, udah terlalu gila. Cuman jar
+[30:38] selama enggak jebol dari 3.100 kayaknya
+[30:40] masih oke, masih bisa dapat momentum
+[30:43] untuk cari ya cari-cari trading lah ya
+[30:45] seperti itu.
+[30:48] Oke. Ee, Om, kita ada pertanyaan tentang
+[30:52] saham-saham Pak Happy.
+[30:55] Aduh, Pak Happy enggak ada momentum lah,
+[30:57] Pak Happy. Saya skip lah ini lower low
+[30:59] semua kecuali Bufa doang tadi ya.
+[31:02] Yang lain sih saya ee kurang sih. Raja
+[31:05] ratu ratu lower low lagi ya dari sisa
+[31:09] MSCI kemarin ya. Buangan MSI itu lower
+[31:13] low lagi ya ratu ya. Saya skip dulu deh
+[31:16] untuk raja ratu. Paling buka aja tadi
+[31:18] yang saya bilang ya.
+[31:20] Yang ada ada sentimen r isue juga ya.
+[31:23] Bu. Heeh. Heeh. Heeh.
+[31:25] Oke Om. Ee ini kita ada pertanyaan
+[31:28] tentang cuan.
+[31:31] Tuan, tuan ini selama 900-nya kuat masih
+[31:34] oke sih harusnya 920 lah ya. 900 lah.
+[31:38] 900 itu kuat. Oke, Masan masih sideway
+[31:41] itu aja cuan petrol itu masih sidewis
+[31:42] ya. Kalau petrol 5100-an lah itu
+[31:44] mirip-mirip sama cuan sih itu masih
+[31:47] ditahan terus ya. Ditahan terus tiap
+[31:49] kali kena MA20 naik ya kan.
+[31:53] Mundar-mandir aja ya. Enggak akan ke
+[31:55] mana-mana juga kalau ISG-nya begini ya.
+[31:57] Kalau masih berat ya enggak mungkin
+[31:58] digoreng ke atas kan kalau ditarik ke
+[32:00] atas kan pasti pada jualan semua juga.
+[32:02] Heeh. He Om. Ee mungkin aku juga mau
+[32:05] tanya tentang kemarin kan ada kayaknya
+[32:07] di hari Rabu ya kalau enggak salah
+[32:09] minggu lalu I think ee ee sektor
+[32:12] perkapalan juga naik ya cukup kencang
+[32:15] kalau enggak salah minggu lalu.
+[32:16] Heeh.
+[32:17] Pandangan Om Ben tentang perkapalan
+[32:18] gimana dengan harga minyak yang lumayan
+[32:20] naik sekarang ya? Kayaknya dia harga
+[32:22] minyak kan sempat di atas 100 sekarang
+[32:24] kayaknya sudah di bawah sih ya. Iya,
+[32:26] udah harga minyak sekarang per sekarang
+[32:29] udah yang US oil 90 eh UK oil-nya 98.
+[32:33] Menurut saya sih dengan adanya seperti
+[32:36] ini kok harusnya ee akan sideways ya
+[32:40] harga minyak ya akan sideways. Jadi
+[32:42] saham-saham perkapalan juga sudah rally
+[32:44] kemarin ya menurut saya ya paling
+[32:46] gitu-gitu aja sih. Paling kalau mau
+[32:48] Sociis yang paling paling sois sama SMDR
+[32:51] lah ya. Sisanya sih menurut saya kurang
+[32:54] ya
+[32:54] buat orang kalau misalnya mereka mau
+[32:56] masuk sochi sama SBM SMBR
+[33:00] S SMDR itu iya SMDR itu selama enggak
+[33:04] turun dari 380 okelah itu
+[33:07] kalau Soci Socinnya di 600 lah
+[33:12] ya di area situ. Okelah.
+[33:16] Oke.
+[33:18] Ee oke. Ada pertanyaan buat sahamnya
+[33:23] ee
+[33:25] Boy Tohir
+[33:26] yang mana nih? Boyahirnya banyak kan?
+[33:28] Oke, mungkin kita bisa mulai dari ADI
+[33:31] kali ya.
+[33:33] Ee AADI sudah rally kan? Aadi ini kan
+[33:37] kemarin udah e jadi gini, harga batu
+[33:41] bara itu biasanya ngikutin harga oil ya
+[33:43] kan? Harga oilnya kalau udah melempem,
+[33:45] udah capek ya harga batu bara bakal juga
+[33:47] turun ya kan. Dan ya kalau kalian lihat
+[33:50] untuk sentimennya ya udah mulai habis ya
+[33:53] untuk saham-saham batu bara sudah mulai
+[33:55] habis sih ya udah udah mulai sideways.
+[33:59] Kalau
+[34:01] aa AD ini mm biarin turun dulu deh nih
+[34:05] kalau saya bilang masih belum sih
+[34:07] harusnya ya dekat-dekat ini kan ada gap
+[34:10] nih ada gap di area 10.500
+[34:13] 10.000
+[34:13] 00 siapa tahu kenak ke sana lah ya.
+[34:15] Tungguin aja dulu deh kalau saya bilang
+[34:18] yang lain. [berdehem]
+[34:20] Heeh.
+[34:20] Apakah juga ada gara-gara sentimen
+[34:23] gara-gara ya apa si Elnino itu ya?
+[34:26] Mungkin bisa aja ya. Bisa aja cuman ya
+[34:28] apapun itu kan yang harus diperhatikan
+[34:30] adalah bahwa memang ee udah rally ya
+[34:33] sudah rally teman-teman harus paham
+[34:35] bahwa udah all time high ya. Jadi kalau
+[34:37] memang mereka mau taking profit ya
+[34:39] sah-sah aja kan ya. Tapi ril kan
+[34:41] berhadapnya kan yang all time aja lebih
+[34:43] tinggi lagi kan begitu.
+[34:46] Kalau Om sendiri Om lagi lirik ee
+[34:49] saham-saham Pak Boy Tohir yang mana Pak?
+[34:52] Ee so far saya belum lirik untuk Boy
+[34:55] Tohir.
+[34:55] Oke. Oke Om.
+[34:58] Oke Om ini ee ngomongin batu bara ee Om
+[35:02] suka enggak sama ITA?
+[35:04] Iata suka. Iata suka. IAT sekarang ee
+[35:08] adalah area buy menurut saya udah udah
+[35:09] mulai bolehlah udah mulai boleh beli
+[35:12] sampai area 99 100 tuh saya masih nyicil
+[35:16] beli terus tiap hari menurut saya
+[35:18] harusnya menarik itu. Iya karena udah
+[35:20] udah kena support ya sudah mulai loris
+[35:22] lagi ya seperti itu.
+[35:25] Oke untuk indie
+[35:28] indie juga sudah masuk area Bu
+[35:31] Indie ini sampai ke area 2.400. 400 lah
+[35:36] ya. Nah, IND tapi cuman indie ini kan
+[35:39] sahamnya tipis ya, tipis-tipis banget
+[35:41] ya. Kadang-kadang kalau turun juga
+[35:43] kencang banget kan seperti itu ya. Naik
+[35:45] kencang turun kencang kan indi kan.
+[35:47] Cuman ya kalau sudah mulai merda, sudah
+[35:49] kena support sideway itu mulai ya
+[35:51] bolehlah kita mulai nyicilin pelan-pelan
+[35:54] begitu.
+[35:56] Oke, Omen, kita ada pertanyaan tentang
+[35:58] NRG dari tadi sama Tetins.
+[36:02] Energy ini harga oil lagi turun. Udah
+[36:04] skip aja lah. Energi. Ini juga ribet
+[36:06] banget nih chartnya nih. Energi. Aduh
+[36:09] energi ini ribet ini energi. Pokoknya
+[36:12] kalau enggak bikin enggak jebol 1160
+[36:15] okelah Mas. Tapi kalau jebol ya udahlah.
+[36:18] Ini kalau tins lebih bagus ya. Tins
+[36:21] malah lebih bagus lagi. Tins ini kalau
+[36:24] ini kan lagi koreksi dalam nih hari ini
+[36:26] 5% nih hampir 6%. Kalau dikasih 4.
+[36:30] 470 ke bawah ya sampai 4.300 itu boleh.
+[36:34] nyicilin ya untuk ee tets. Bolehlah. Itu
+[36:37] menarik sih.
+[36:39] Oke.
+[36:42] Oke. [mendengus] Banyak yang beli ya
+[36:44] dari
+[36:45] Heeh. Aka aka banyak yang jual hari ini
+[36:48] ya?
+[36:50] Iya.
+[36:52] Menarik menarik. Tapi tapi itu menurut
+[36:54] saya menarik sih.
+[36:56] Oke Omen. Mungkin kita ada pertanyaan
+[36:59] tentang TPIA.
+[37:04] TPIA terus masih setwis deh kayaknya.
+[37:09] Saya kok daripada TPI lebih suka cuan
+[37:11] sama Petro ya daripada TPI ya.
+[37:15] Karena TPI ini kayaknya masih bisa
+[37:17] potensi turun lagi sampai 1750 ini
+[37:19] harusnya.
+[37:20] J naiknya kencang ya.
+[37:22] Iya. Udah cari yang naik-naiklah yang
+[37:24] lagi turun-turun begini skip duluah.
+[37:25] pusing.
+[37:27] Gimana kita bisa cari yang saham yang ee
+[37:30] naiknya lumayan drastis kalau di
+[37:32] waktu-waktu seperti sekarang? Jadi gini,
+[37:34] kalian ee cari screening aja pakai
+[37:37] screenernya scorer juga ada screener kan
+[37:39] di sekuritasnya kan ee cari screener aja
+[37:42] cari saham-saham yang masih ada di atas
+[37:44] MA50 dan di atas MA 100 ya kalau bisa
+[37:47] dapat dua saham itu. Nah, tinggal
+[37:49] dilihat chartnya ya. Itu menarik tuh
+[37:52] kalau yang yang begitu-begitu ya. Jadi
+[37:54] ee hindarin saham-saham yang sudah di
+[37:57] bawah MA50,
+[37:59] di bawah MA 100 bahkan. Nah, itu skip
+[38:01] dulu aja ya. Jadi teman-teman cari yang
+[38:04] lagi uptrend karena apa? Karena karena
+[38:06] lagi uptrend berarti kan sellernya
+[38:07] enggak terlalu gede nih. Misal contoh
+[38:09] cuan, contoh Ptro. Seandainya nanti
+[38:12] market akan recover sei lebih ringan
+[38:13] naiknya daripada siapa lagi turun ya
+[38:16] yang lagi jebol-jebol support itu
+[38:17] indarin duluah ya. Hindin dulu aja. Kita
+[38:20] cari di support yang lebih bawah lagi.
+[38:22] Kalau saya sih seperti itu.
+[38:24] Oke, Om. Gimana caranya kita bisa Oke,
+[38:27] ini kayaknya aku harus cutlos.
+[38:29] Iya, itu aja
+[38:30] sampai titik apa tuh?
+[38:31] Sampai titik titik jebol support aja.
+[38:33] [tertawa]
+[38:34] Jadi kalau saya biasanya cutl ketika
+[38:36] resiko sudah enggak enggak kuat ya. Saya
+[38:38] saya resiko sudah enggak terlalu kuat
+[38:39] ya. Dan ee jebol support kemudian
+[38:43] ris-nya saya lihat aduh udahlah saya
+[38:44] enggak enggak bisa nge-hold lagi. Saya
+[38:46] mendingan cut dulu nanti ambil di bawah
+[38:47] lagi ya. Jadi biasanya biasanya saya
+[38:49] begitu biasanya kayak kemarin ya misal
+[38:50] ya saya di 67 sudah warning tapi namanya
+[38:53] orang kan ya yang warning sendiri aja
+[38:54] kadang-kadang nakal saya masih ada
+[38:55] beli-beli saham beberapa ya begitu jebol
+[38:57] saya langsung cut aja ya saya langsung
+[38:59] buang jadi dragdown kemarin itu enggak
+[39:01] terlalu banyak mempengaruhi porto saya
+[39:03] sebenarnya ya paling dari cuan jadi beep
+[39:05] ah gitu aja ya karena ya ee saya udah
+[39:09] udah udah ngerti bahwa ISG mau turun ya
+[39:11] jadi saya pakai cash-nya juga enggak
+[39:12] terlalu gede di atas jadi buat obat
+[39:14] penasaran aja saya beli gitu kan tapi
+[39:16] begitu sudah dibanting ya, ISQ udah udah
+[39:18] drop ya. Saya langsung cut semuanya.
+[39:20] He. Jadi enggak boleh gitu rakus juga ya
+[39:22] sebagai orang ya.
+[39:23] Eh, agak susah sih sekarang ya. Ada sih
+[39:26] saya kemarin ada nge-hold saham juga
+[39:28] dari floating profit jadi floating loss
+[39:29] karena di akun swing saya gara-gara
+[39:31] [tertawa]
+[39:32] gara-gara gara-gara apa rakus kan. Cuman
+[39:35] kalau saya lihat ya sekarang masih oke
+[39:37] sih gara-gara ya kemarin pada taking
+[39:39] profit aja semuanya sih.
+[39:41] Oke, Om. Eh, sekarang Om lagi lihatin
+[39:45] apa nih? Emiten apa bisa
+[39:48] apa ya? Ayo. Apa ya? [tertawa]
+[39:51] SP dong ke teman-teman di sini.
+[39:54] Saya MDA, ITA ya, DSSA ya yang saya lagi
+[40:00] lihatin itu sih.
+[40:03] Oke. Ee buat Inet, ISAT gitu tertarik
+[40:07] enggak?
+[40:07] Oh, Inet.
+[40:09] Inet belum masuk area buy. Saya sih Inet
+[40:11] tuh kayak saya saya lagi nunggu Inet itu
+[40:15] di dekat-dekat
+[40:20] Iya ee dekat-dekat 300 lah. Hari ini
+[40:22] sudah sempat nyentuh ya 300 saya reject
+[40:24] lagi ya. Cuman ya kayaknya bisa jebol
+[40:28] nih kalau marketnya turun terus.
+[40:31] Ee ee bolehlah dekat-dekat 296 290 kalau
+[40:36] dikasih tuh. Saya lebih ke arah nawar
+[40:38] sadi sih sekarang. Kalau marketnya
+[40:40] begini lebih enakan nawar lah.
+[40:43] Kalau misalnya tentang ISAT sama DOH
+[40:46] gimana?
+[40:49] ISAT
+[40:50] ISAT ini sideways juga posisinya kan
+[40:53] kalau kalian lihat di TA-nya 2.300-an
+[40:55] itu ee ada support tapi ketika naik ya
+[40:58] enggak kuat lagi ya. Paling di situ-situ
+[41:00] aja sih range-nya sih. DOOH ini menarik.
+[41:05] Dewa menarik. Kalau dikasih di area
+[41:07] dekat-dekat 360 350 bolehlah.
+[41:12] Oke. Ee kita ada pertanyaan untuk wifi
+[41:16] sama bas.
+[41:20] Waduh, aku udah udah lama enggak
+[41:21] ngelihatin wifi ya. Wii, Wii.
+[41:25] Waduh, chart-nya begini saya skip deh.
+[41:27] Wi-Fi chart-nya udah turun-turun begini.
+[41:30] Skip dah. Yang jebol-jebol support
+[41:31] begini skip aja.
+[41:34] Lalu base BST.
+[41:36] BST ini
+[41:39] ya kalau 116 sampai 114 itu kuat ya
+[41:42] bolehlah diicip cuman ya momentumnya
+[41:45] kayaknya kurang kurang kurang kuat juga
+[41:47] sih.
+[41:49] Soalnya kan itu bergeraknya bareng sama
+[41:51] Demas sama Kija ya. Dema sama Kijanya
+[41:53] juga jebol support semua. Saya cek iya
+[41:56] jebol support semua.
+[41:59] Cobalah itu kalau mau mendingan kij lah
+[42:02] di bawah 170 itu kalau dikasih menarik
+[42:04] tuh. Kalau misalnya yang ee mirip-mirip
+[42:07] KJA, kota
+[42:09] kota ikutan sama MDA sih. Saya bilang
+[42:12] pilih salah satu aja deh menurut saya.
+[42:13] Kalau kalian kota atau MDA kalau pegang
+[42:16] dua-duanya, kalau pas turun kena
+[42:17] dua-duanya tuh
+[42:18] nangis ya. M
+[42:20] goreng enggak bisa makan wagyu.
+[42:22] Heeh. Nanti ee minta traktir kamu ya.
+[42:26] Loh, Om Ben dong yang traktir aku.
+[42:28] Kalau cutlos kan enggak bisa traktir.
+[42:30] [tertawa]
+[42:32] Ya udah, kita makannya mie goreng dong.
+[42:34] Boleh, boleh.
+[42:37] Ee, Om Ben, ini ada pertanyaan lagi
+[42:41] tentang koin. Kan lumayan ramai ya.
+[42:45] Hari ini juga
+[42:48] dia sempat naik ya. Iya, dia dia sudah
+[42:52] naik hari ini.
+[42:55] Coin kayaknya kena resis ya 900 ee udah
+[42:59] kena
+[43:01] ya. Selama
+[43:03] dia di atas 790 775 bolehlah koin
+[43:07] ada situ. Cuman biasanya saya begini ee
+[43:10] nunggu sideways ya. Dan dan biasanya dia
+[43:13] digoreng gara-gara kan BTC naik kemarin
+[43:15] ya. Bitcoin sekarang berapa ya
+[43:17] Bitcoin-nya hari ini naik enggak sih?
+[43:20] BTC BTC BTC ya. BTC-nya koreksi hari ini
+[43:23] sih koreksi bolehlah itu 7 780 di
+[43:28] dekat-dekat gaps itu harusnya kalau
+[43:30] masih mau oke harusnya ketahan bisa sih.
+[43:34] Oke.
+[43:37] Menurut Om Ben pandangan Om Ben tentang
+[43:39] Lucy gimana tuh? Wih, Lucy.
+[43:42] Lucy, Lucy. Hari ini ARB cuman ada yang
+[43:44] cover nih, ada yang buka ya tadi di ARB.
+[43:48] Oh, ya ini area-area kritis sih
+[43:51] sekarang. Kalau enggak jebol dari 318
+[43:54] harusnya masih oke sih ya. Kan sudah
+[43:57] naik kencang juga tuh. Naik kencang
+[43:58] kemudian ambruk ya. Ini cari area
+[44:01] sideways dulu ya. Kalau sellernya sudah
+[44:03] habis. Ini kan MG hari ini jual gede ya.
+[44:06] MG jual gede di 330 ya. Ya. Sok harusnya
+[44:10] bisa rebound lah ke 350-an harusnya
+[44:12] bisa.
+[44:14] Oke,
+[44:17] Lucy Sky ya. He he.
+[44:21] Oke, mungkin kita ke pertanyaan
+[44:23] selanjutnya ya. Untuk ERA kan
+[44:27] lumayan ramai ya sentimen tentang Era
+[44:30] ya.
+[44:31] Era bagus, era bagus. Era bagus. Cuman
+[44:33] Era enggak bisa enggak bisa diharapkan
+[44:36] kenyang kayak kemarin lagi ya karena
+[44:38] udah udah spike ya dia sideways lagiah.
+[44:40] Rehat dululah. Era selama di atas 570.
+[44:43] Okelah Era
+[44:44] hari ini juga AK juga beli ya.
+[44:47] Heeh.
+[44:48] Ya, saya berharapnya turun lagi sih era
+[44:50] sih supaya bisa ambil di bawah lah. Di
+[44:53] bawah 600.
+[44:54] Di bawah 600 menarik ya.
+[44:56] Heeh.
+[44:58] Oke. Yang dikit lagi.
+[45:02] Oke. Ee oke. Untuk PTBA.
+[45:09] PTBA 3.000 lah. 3.000 sampai 2950 itu.
+[45:17] Oke, untuk pack tadi Om Ben sudah jawab
+[45:20] ya. Ee teman-teman berani
+[45:23] nanti nanti bisa lihat juga.
+[45:26] Oke. Untuk SQMI.
+[45:32] SQMI ee kalau dekat-dekat ini menarik
+[45:36] sih harusnya SQMI
+[45:40] dekat-dekat
+[45:42] 104 sampai 98 nih boleh nih harusnya nih
+[45:47] ya bolehlah ini dia lagi konsol nih tapi
+[45:50] Yu-nya jualan terus ya di atas tapi Yu
+[45:52] udah udah enggak ada jualan hari ini ya
+[45:55] barangnya banyak banget nih di SQMI
+[46:01] Begitu begitu.
+[46:04] Jadi ini masih menarik ya untuk ee
+[46:06] orang-orang Ben.
+[46:08] Heeh.
+[46:11] Oke, Om. Ee kan kalau misalnya IHSG lagi
+[46:16] ee merah begini ya kan banyak third
+[46:19] liners yang justru maju. Ada beberapa
+[46:21] enggak yang Om Ben beneran lirikin
+[46:23] sekarang selain yang kita ngomong tadi?
+[46:26] Aduh, T liner sekarang SRSN lah paling
+[46:30] SRSN yang paling paling masih oke nih.
+[46:34] RSS RSSN ya. Yang lain kayaknya sih ya
+[46:38] gitu-gitu aja sih.
+[46:40] RSN kalau dikasih dekat-dekat 122 lagi
+[46:44] ini menarik sih. Cuma enggak tahu dapat
+[46:45] gak ya di-cover hari ini
+[46:48] RSSN-nya
+[46:55] ya. Kita lihatlah. Kita lihatlah ya.
+[46:57] Saya berhadap dibanting lagi sih kan
+[46:59] udah udah uji resis tuh 140-an tuh.
+[47:02] Hm.
+[47:04] Oke, Om. Eh, sekarang aku mau tanya
+[47:06] tentang trading style Om Band sendiri ya
+[47:10] sekarang.
+[47:11] Hm.
+[47:14] Hah? Kalau misalnya
+[47:16] kalau misalnya volatile jadinya semuanya
+[47:18] ee position size-nya Om Band sekarang ee
+[47:22] lagi mengecil atau gimana? Kalau
+[47:24] sekarang saya mengecil, saya jujur aja
+[47:26] untuk trading saya kecilin dulu karena
+[47:29] ya market enggak kondusif lah ya. Jadi
+[47:31] lebih sabar-sabar dulu aja ya kan.
+[47:34] Sabar-sabar dulu aja. Tujuannya apa?
+[47:36] Tujuannya ketika nanti kita ee kena drag
+[47:38] down ke bawah ya kalau los enggak sakit
+[47:40] ya. Jadi mental enggak kena. Karena
+[47:42] menurut saya ya mental ini sangat
+[47:44] penting untuk kita jaga sekarang. Kalau
+[47:46] teman-teman mentalnya kena nanti justru
+[47:47] yang tadi saya bilang ya dari awal
+[47:49] ketika nanti YG sudah di bottom
+[47:51] jangan-jangan sampai kalian malah cutlos
+[47:53] ya. Kalian malah cutlos dan sahamnya
+[47:55] mantul. Nah, itu sakit banget itu pasti
+[47:57] itu
+[47:59] sakit itu pastinya. Makanya ee saya
+[48:01] menjaga mental saya tetap kuat ya
+[48:03] walaupun capek ngelihatin market tiap
+[48:05] hari kan. Market gini-gini aja tiap
+[48:06] hari. Cuman ya itu ya kalau misalnya mau
+[48:08] trading ya ee duit kecil aja ya. Karena
+[48:11] menurut saya untuk sekarang bukan
+[48:13] saatnya kita untuk agresif untuk cari
+[48:14] profit, tapi kita harus lebih defensif
+[48:16] ya. Ya kalau mancing-mancing gagal ya
+[48:19] bagaimana ya. Nah gitu aja enggak perlu
+[48:21] baper ya. Kalau saya sih seperti itu aja
+[48:23] sih.
+[48:24] Oke Om mungkin aku juga mau tanya kan
+[48:27] tadi kita sempat ngomongin tentang
+[48:28] banking terus juga dari sisi fiskal
+[48:31] pemerintah ee baru saja apa mereka baru
+[48:35] taruh 200 T ya di bank BUMN untuk
+[48:38] support liquidity.
+[48:39] Hm. Nah, sekarang kan dengan tengah
+[48:42] foreign and outflow cukup besar, terus
+[48:45] BI rate juga kemungkinan akan hold,
+[48:46] kemungkinan akan eh naik juga. Seberapa
+[48:49] besar sih policy seperti ini actually
+[48:51] bisa membantu liquidity di market?
+[48:54] Ya, sebenarnya kan ee menurut saya kalau
+[48:57] eh sellernya sudah mereda di area
+[48:59] support ya itu akan sangat membantu
+[49:01] sekali ya. Akan sangat membantu sekali
+[49:03] karena problemnya sekarang itu kan NC
+[49:04] semua ya. Makanya kalau kalian lihat ya
+[49:07] market hari ini sepi, kemarin sepi juga
+[49:08] tapi seller semua ya karena bayarnya
+[49:11] nunggu. Nunggu apa ya mungkin nunggu ada
+[49:13] suku bunga besok kan. Suku bunga besok
+[49:14] kan tanggal 22 kan.
+[49:16] Iya
+[49:16] eh 23 ya besok ya suku bunga besok siang
+[49:18] kayaknya ya. Itu tinggal tunggu lah
+[49:20] waktu menunggu ini Maret akan sepi ya.
+[49:22] Akan akan sepi dulu nunggu kepastian
+[49:24] dulu baru baru mereka akan bergerak. Ya
+[49:26] saya berharap sih udah kenain support
+[49:28] sekalian dah biar cepat ya biar ada
+[49:31] power gitu
+[49:33] Om. Strateginya besok akan gimana nih?
+[49:36] Saya besok akan nunggu lagi. Sabar aja.
+[49:39] Tiap hari saya cuman bersabar dan berdoa
+[49:42] sambil ya lihat-lihat momentum lah
+[49:44] saham-saham mana. Kalau dibanting ya
+[49:46] siap-siap nada aja. Kalau naik ya ada
+[49:49] trading duluah ya. Buang dulu nanti ee
+[49:52] turun beli lagi gitu aja.
+[49:54] Oke Om Ben. Ini kita ada eh pertanyaan
+[49:57] buat project Giant Seawall menurut Om
+[50:00] Ben gimana nih?
+[50:02] Enggak terlalu ngapa-ngapa itu.
+[50:04] Sudahlah.
+[50:06] Yah, lupakan aja yang yang gitu-gitulah.
+[50:10] Oke, kita juga ada pertanyaan untuk
+[50:12] dividen investing bagus di perbankan
+[50:14] atau cool apa aja?
+[50:16] Mm perbankan sih kalau saya bilang
+[50:19] perbankan harusnya kalau kalian dapat
+[50:20] kayak WBRI di 3.000, BMRI di 4.000 itu
+[50:23] double digit harusnya dividennya ya.
+[50:24] Tapi dividen kan untuk hold panjang ya.
+[50:26] Kalau coal ee terlalu volatile sih.
+[50:29] Kalau kalian lebih cocok yang stabil ya.
+[50:31] Menurut saya perbankan lebih stabil
+[50:32] daripada CO sih.
+[50:33] Karena Col kan ngikutin ngikutin harga
+[50:35] ini ya, ngikutin harga ee komoditas.
+[50:39] He. Dan tadi kok Om Band juga udah
+[50:41] sempat pil ya banking yang mana yang Om
+[50:43] Band juga lagi lirik.
+[50:45] Heeh.
+[50:50] Oke. Ee Om Ben, kita juga ada
+[50:52] pertanyaan. Tanggapan Om Ben mengenai
+[50:54] batasam ke Rp1 itu gimana?
+[50:57] Kalau saya pribadi ee pasti akan turun
+[51:00] dulu tuh saham-saham yang begitu ya.
+[51:01] Pasti akan rontok dulu karena sellernya
+[51:03] gede kan ya. Saya pribadi nantilah
+[51:06] udahlah ini semua saham lagi turun
+[51:08] kalian ngincer yang begitu-begitu.
+[51:10] Ini juga semua lagi rontok yang
+[51:12] bagus-bagus kok yang likuiditas gede
+[51:13] lagi rontok. Ya cari yang itu dulu aja
+[51:15] lah. Nanti kalau yang itu sudah mulai
+[51:17] sideways baru kita lihatlah ya. Jadi
+[51:19] kalau ee lagi diterapin jangan buru-buru
+[51:23] beli saran saya karena ya kita enggak
+[51:25] ngerti seberapa impact-nya kan. Nah,
+[51:27] tungguin dulu aja tunggu dulu, sabarin
+[51:29] dulu. Nah, nanti baru begitu memang ee
+[51:32] kelihatan arahnya baru kita masuk.
+[51:35] Oke. Oke, Om Ben. Mungkin untuk IG live
+[51:39] malam ini itu aja kali ya.
+[51:41] Heeh. Boleh, boleh, boleh.
+[51:43] Oke, thank you so much for your time, Om
+[51:46] Ben. Dadah. Bye bye. Thank

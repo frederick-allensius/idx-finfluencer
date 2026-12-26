@@ -1,0 +1,2454 @@
+# 80% Trader RUGI, Siapa yang Sebenarnya Salah? | Trading Theories Ep 2 (Hendriawan, Cheng & Dennis)
+# https://www.youtube.com/watch?v=SCetbFzyYVo
+# channel: MIFX | published: 2026-09-29T00:00:00Z | influencer: Dennis SLL
+# transcript: auto (id), retrieved 2026-12-25
+
+[00:00] ada indikasi bahwa pemula ataupun orang
+[00:02] yang baru terjun ke market kalau gua
+[00:04] spend waktu gua lebih banyak, gua open
+[00:06] position lebih banyak mungkin gua bisa
+[00:07] cari. Kalau gua kan emang dari
+[00:09] background finance mungkin ya, jadi gua
+[00:10] selalu mikir resikonya dulu gitu. Dan
+[00:12] kalau misalkan emang enggak sesik-nya
+[00:14] gua enggak akan ambil. Jadi kalau gua
+[00:15] pribadi itu gua ada tiga count. Tiga
+[00:17] count ini yang bundle di flipping
+[00:18] walaupun ini cuannya ini bisa meng-cover
+[00:20] los yang ini frekuensi banyak berbentu
+[00:22] bagus sih sebenarnya menurut gua jadi
+[00:24] less trade more profit sih lebih better.
+[00:26] Nah, kalau ngomongin pas lagi lost,
+[00:27] ketika kita lost satu kali, dua kali,
+[00:29] tiga kali accountnya kena drop down, gua
+[00:31] pengin ngebalikin lah, buka posisi yang
+[00:32] lebih besar dan akhirnya los. Kalau
+[00:34] MM-nya gua salu 5%. Gua pakai resp
+[00:36] rate-nya itu adalah 0,5 sampai 1%.
+[00:39] Pernah enggak di at certain moment lu
+[00:40] rugi- rugi, rugi, rugi terus lu jadi
+[00:42] enggak disipin lu gedein posisi ini?
+[00:43] Pernah, pernah, pernah
+[00:44] dan akhirnya gimana?
+[00:49] Welcome to trading theories episode
+[00:51] kedua. Hari ini gua semangat banget
+[00:53] karena kita kedatangan dua tamu spesial.
+[00:55] yang teman dekat gue juga ada Kalvin.
+[00:58] Halo,
+[00:58] ada Hendriawan. Halo semuanya, gimana
+[01:01] kabarnya?
+[01:01] Sehat, puji Tuhan.
+[01:02] Kita gua mau tanya banyak banget nih.
+[01:05] Banyak banget pokoknya soalnya. Tapi
+[01:06] sebelum itu mungkin lu boleh kenalin
+[01:08] diri dulu lah ke teman-teman mungkin
+[01:09] yang belum kenal atau mungkin lu sudah
+[01:11] terkenal singkat aja.
+[01:13] Jadi kenalin nama saya Calvin Agustinus
+[01:16] panggilnya biasa kalau di sospet tuh
+[01:18] Koko Cheng. Agak jauh ya.
+[01:19] Ceng apa ceng sih?
+[01:21] Tergantung orang. Tergantung orang.
+[01:22] Bebas ya. Ceng ceng boleh juga lah kalau
+[01:24] Ceng. Tapi janganlah koceng aja gitu ya.
+[01:27] Tapi ee kenapa panggil Koceng? Karena
+[01:29] emang nama dari dulu sih nama panggilan
+[01:31] gitu. Jadi pertemanan akirnya dibawa ke
+[01:34] dunia trading juga gitu. Karena banyak
+[01:36] kan namanya Calvin kan. Vin Vin Vin Vin
+[01:38] gitu dia. Jadi
+[01:39] biar ciri ciri khas lah ya.
+[01:40] Ciri khas gitu. Terus ya itu sih. Salam
+[01:43] kenal.
+[01:43] Oke kalau yang ini berarti satu lagi
+[01:45] Kohen semua udah tahu ya enggak usah
+[01:47] dikenalin lagi kenal terkenal dia. Halo
+[01:49] nama gua sebenarnya Hendri Awan kan
+[01:51] apa pengangguran atau apa ya? Coba kena
+[01:54] kenalan dulu.
+[01:54] Oke. Saat ini sebenarnya sebagai
+[01:56] profesional trading for living ya dan
+[01:58] sebenarnya trader lah kita ngomong ya.
+[01:59] Trader entrepreneur. Jadi
+[02:01] ee panggilan ya Kohen ya sama
+[02:04] bukan karena memang nama cuma
+[02:05] berarti gua jadi koden gitu.
+[02:07] Koceng Kohen koden.
+[02:08] Iya ya bisa juga
+[02:09] gitulah.
+[02:10] Lebih banyak apa di market apa di bisnis
+[02:12] sekarang? Eh, sekarang ya sebenarnya
+[02:14] hasil dari market ke bisnis sih, tapi
+[02:16] kita baru invest belum.
+[02:17] Oke, kita harus banyak belajar nih.
+[02:18] Alright, sebelum mulai kita kan topiknya
+[02:20] hari ini mengenai 80% trader banyakan
+[02:22] rugilah di market.
+[02:23] Oke,
+[02:24] kita mau nanya sebenarnya salah
+[02:25] marketnya apa salah orangnya atau
+[02:26] mungkin bukan 80% mungkin lebih kali ya
+[02:28] 90 atau 95% banyakan rugi.
+[02:31] Tapi sebelum itu
+[02:33] biasa kan no porto haw ya.
+[02:35] Lu kan lu trade for living, lu juga
+[02:37] trade for living.
+[02:38] Gua lihat dong lagi ada posisi enggak?
+[02:41] Boleh
+[02:42] lihat dulu boleh enggak sebelum mulai
+[02:43] sebelum mulai atau kalau enggak ada yang
+[02:45] minggu lalu lah atau minggu ini atau
+[02:47] lagi
+[02:48] kita lihat dulu
+[02:49] ini yang pertama
+[02:49] ini soalnya kenal dekat jadi boleh engak
+[02:51] sopan dikit kalau sumber yang enggak
+[02:53] dekat
+[02:54] ditempeleng juga gua kayak gini yang
+[02:56] pertama ini baru mulai tadi kita di Grab
+[02:58] tadi kita kan
+[02:58] baru mulai nih relo guys MFX ini ya apa
+[03:02] nih GBB USD
+[03:04] oke
+[03:06] kalau gua enggak ada
+[03:07] enggak ada
+[03:08] lagi pasang tap
+[03:09] oh coba Yang udah lewat nih.
+[03:11] Iya sorry.
+[03:13] Gila, langsung ditodong anjir. Baru
+[03:14] mulai padahal.
+[03:16] Oh banyak juga nih saldonya ya.
+[03:19] Pencet kali ya.
+[03:22] Ini trader beneran guys. Jadi terbukti
+[03:26] ya
+[03:26] trading enggak pakai akun demo dong.
+[03:28] Pakai akun
+[03:29] ada ada akun demo.
+[03:30] Profilm. Akun demo soalnya.
+[03:31] Oh.
+[03:32] Profilm. Iya benar benar.
+[03:33] Oke gua mau nanya dong. Ini kita mulai
+[03:35] masuk ke topik sedikit-sedikit. Tapi
+[03:37] kalau lu berasa enggak seru, lu mau
+[03:39] ngobrol juga terserah. Kalau misalnya
+[03:40] ada suatu yang menarik. Gua ngomongin
+[03:42] soal market ini, gua ngomongin trading
+[03:44] ini semua orang kan pasti mau lah ya.
+[03:46] Karena ada cuannya, ada duitnya. Apalagi
+[03:48] banyak yang
+[03:49] di sosm kan bisa kaya dari trading, bisa
+[03:52] dapat duit cepat apa segala macam. Tapi
+[03:53] kan kenyataannya ketika kita nyemplung
+[03:55] even pas lu pertama kali trading kan
+[03:56] tahu susahnya setengah mati, right?
+[03:58] Kayak ruginya banyak banget gitu kan.
+[04:00] Pas kita rugi itu sebenarnya apa sih?
+[04:02] Apakah karena salah marketnya memang itu
+[04:04] sangat sulit emang enggak bisa kita
+[04:06] profit? Apa salah kitanya? Apa kitanya
+[04:09] yang mungkin kurang knowledge-nya atau
+[04:11] gimana? Mungkin dari lu dulu.
+[04:13] Kalau dari mungkin kalau dari pengalaman
+[04:15] gua ya kan gua kayaknya lebih lebih
+[04:17] duluan gua daripada lu H ya.
+[04:19] Iya.
+[04:19] Lu tahu tahun tahun berapa?
+[04:20] Gua 2017 gua pas zaman kuliah
+[04:23] gua kalau forex gua baru 2020 lah. Iya
+[04:26] kayak pas COVID ya. Iya. Ya, jadi dulu
+[04:29] ya gue ikut sertifikasi juga waktu itu
+[04:31] belajar. Ee terus ee memang awalnya tuh
+[04:35] pas terjun ke dunia trading tuh memang
+[04:37] pakai iseng-iseng aja cari technical
+[04:39] analysis pakai modern technical
+[04:40] analisis. Jadi lihatin lihatin chart
+[04:42] sama lihatin sthastick, lihatin
+[04:44] pakai indikator-indikator kalau misalkan
+[04:47] overb ya e baru entry, overs baru entry
+[04:49] gitu. Jadi
+[04:50] ee cuma berdasarkan itu doang dan at the
+[04:53] end ya ternyata lost juga gitu. I
+[04:55] dan ketika gua belajarin dari situ,
+[04:59] perasaan kita ingin mendapatkan duitnya
+[05:00] sih. Karena tiap orangnya pasti semua
+[05:02] sama kan.
+[05:03] Enggak mungkin trading tiba-tiba
+[05:04] ah gua mau trading gara-gara gua pengin
+[05:06] belajar doang nih. Enggak mungkin
+[05:07] mungkin pasti karena tertarik karena
+[05:08] duitnya duitnya. Iya. Nah, ketika
+[05:10] duitnya itu kadang udah kepikiran nih di
+[05:11] otak nih gitu. Kita kepikiran, "Ah,
+[05:13] kayaknya bisa dapat segini, bisa dapat
+[05:14] segitu gitu." Jadi
+[05:16] ee dirive sama itu gitu loh, desire itu.
+[05:18] Nah, ketika desair itu kita enggak dapat
+[05:20] itu stres sendiri. Nah, ketika stres itu
+[05:22] mulai muncul jadi berantakan. tradingnya
+[05:25] kayak gitu. Itu sih yang kalau gua yang
+[05:27] gua alamin ya. I
+[05:28] kalau kalau lu gimana
+[05:29] lu awalnya itu lu berarti belum di forex
+[05:32] lu di gua di saham gua saham ya. Gua
+[05:33] saham terus baru di itu gold market. Nah
+[05:36] ini sebenarnya beda sih ya.
+[05:38] Kita ngomong gold market lah karena ee
+[05:40] sekarang gua murni di forex di currency
+[05:41] kan. Jadi
+[05:42] ya sebenarnya salah market atau salah
+[05:44] tradernya majority eh market itu kayak
+[05:46] wanita ya. Market selalu benar. Oh
+[05:49] berarti wanita selalu selalu benar
+[05:50] selalu benar gitu kan secara ininya ya.
+[05:53] Cuman ya tadi ya yang dibilang Ceng ya,
+[05:56] rata-rata orang itu dopamin ee emosi
+[05:59] untuk cepat ya. Karena apalagi sekarang
+[06:00] ya
+[06:00] iya
+[06:01] banyak yang terkenal ya yang membawa
+[06:02] tepak ya kita ngomong ya lagi viral lagi
+[06:05] viral lagi
+[06:05] apa itu maksudnya membawa tepak
+[06:06] lagi viral kan video yang membawa uang
+[06:08] kan dari day trading kan
+[06:10] sebenarnya yang gua jalanin sampai
+[06:11] sekarang gua sampai belum bisa membawa t
+[06:12] upak begitu kan ya kan jadi dopamin yang
+[06:15] diberikan ya rata-rata sekarang majority
+[06:17] orangnya sih
+[06:18] i
+[06:18] dengan pengin cepat kaya ini karena
+[06:20] kata-kata cepat kaya ini yang buat orang
+[06:22] rusak
+[06:23] pada par pada enggak bisa sebenarnya
+[06:24] hah enggak bisa sebenarnya kaya itu
+[06:26] relatif
+[06:27] cepat iya benar tapi ada namanya unsur
+[06:29] beginner lah kan mungkin orang yang pas
+[06:31] yang lagi new trading ya kan
+[06:33] ee mungkin ada layering ya segala macam
+[06:35] ya kalau lu lagi wangi ya wangi
+[06:37] ya kayak kita aja kita waktu itu kan
+[06:38] kita kita memang dekat ya kita waktu di
+[06:40] Jepang kita juga make a lot of money kan
+[06:42] pas kita lagi jalan kita kita happy tapi
+[06:43] ada juga kita lagi belangsak su-swenya
+[06:45] sampai habis juga los los gitu kan jadi
+[06:47] kan market selalu benar jadi ya indikan
+[06:49] balik ke kitanya gitu sebenarnya
+[06:51] salahnya manusia selalu salah sih
+[06:53] sebenarnya menurut gua
+[06:53] oke tapi kan kalau ngomongin soal
+[06:55] tradingnya ini cukup unik ya pasti kan
+[06:57] kita selalu namanya manusia pasti pengin
+[06:58] lebih kan kayak
+[06:59] penginnya juta penginnya juta dan
+[07:01] seterusnya.
+[07:02] Nah, ngomongin soal ini kan berarti ada
+[07:04] indikasi bahwa
+[07:06] pemula ataupun orang yang sudah yang
+[07:08] baru terjun ke market misalkan belum
+[07:09] terlalu lama, mereka akan berpikir bahwa
+[07:11] kalau gua spend
+[07:12] 2 jam 3 jam gua bisa open trade dua tiga
+[07:15] kali gua bisa dapat segini. yang artinya
+[07:17] kalau gua spend waktu gua lebih banyak,
+[07:19] gua open position lebih banyak, mungkin
+[07:20] gua bisa cuman lebih besar walaupun
+[07:22] kenyataan enggak seperti itu.
+[07:23] Nah, kalau menurut lu kok gimana kita
+[07:25] bagusnya itu frekuensi trade-nya itu
+[07:27] adalah kita jangan terlalu sering buka
+[07:29] posisi atau kita justru buka posisi
+[07:31] lebih sering biar experience-nya
+[07:33] bertambah dan bisa profit makinmakin
+[07:34] gede gitu.
+[07:34] Oke, dari gua dulu ya. Kalau dari si
+[07:36] pandang gua sebenarnya enggak ada yang
+[07:37] salah, enggak ada yang benar sebenarnya.
+[07:39] Balik lagi ke tipe orangnya sebenarnya.
+[07:41] Jadi kalau gua pribadi itu gua ada ee
+[07:44] tiga count
+[07:45] yang gua
+[07:45] tiga account. Tun satu itu adalah man
+[07:48] for living
+[07:49] yang memang
+[07:49] saldo gede
+[07:50] saldo cukup besar lah kita ngomongnya
+[07:51] berapa tuh boleh tahuak
+[07:52] kita pakai sekelas sekelas
+[07:55] sekelas perform lah ya kan kita ngomong
+[07:57] pakai perform atau enggak pakai modal
+[07:58] sendiri ya
+[07:59] e itu entry pengin seminggu cuma sekali
+[08:01] bahkan enggak pernah
+[08:02] tapi itu ROI-nya e bisa make for living
+[08:05] cukup tuh
+[08:05] berarti lebih ke swing play
+[08:07] i swing play saya ya yang gua pakai
+[08:09] sekarang lah intinya terus kedua itu
+[08:10] adalah
+[08:11] akun buat
+[08:12] tiap hari buat jajan tiap hari
+[08:14] day trade. diad ya. Yang ketiga itu ee
+[08:17] flipping yang gua pakai. Nah, biasanya
+[08:20] tiga ini yang bundle di flipping
+[08:22] biasanya kalau MC MC MC gitu. Jadi, oke
+[08:24] tapi enggak merusak yang gede karena
+[08:26] walaupun ini cuannya ini bisa meng-cover
+[08:27] los yang ini
+[08:28] gitu. Jadi intensitas orang trading
+[08:31] lebih banyak ya bisa aja mungkin dia
+[08:33] sebagai yang kita terkenal ya terkenal
+[08:35] sekarang IB butuh volume ya kan. Nah itu
+[08:37] juga ada kan. I
+[08:38] tapi ya
+[08:40] menurut gua dari pengalaman gua, gua
+[08:42] uang besar itu dengan cara jarang lihat
+[08:45] market sih.
+[08:45] H
+[08:46] makanya gua sering banget bikin konten
+[08:47] di YouTube gua kan trad vacation kan itu
+[08:49] make money di situ. Tapi kalau di rumah
+[08:50] nganggur, mencet terus, close los terus
+[08:51] sih. Jadi
+[08:52] Oh, malah frekuensi banyak. Malah
+[08:54] frekuensi banyak belum tentu bagus sih
+[08:55] sebenarnya menurut gua. Jadi less trade,
+[08:57] more profit sih. Lebih better
+[08:58] tapi quality trade lah ya.
+[09:00] Yes, gitu.
+[09:01] Biasa kalau kalau lu pribadi e average
+[09:03] lah in average gitu.
+[09:05] Quality trade itu sehari berapa kali sih
+[09:07] biasa bukan yang flipping ya?
+[09:08] Benar. Oke. Yang sebenarnya ideal itu
+[09:10] adalah ee
+[09:12] tergantung nih
+[09:13] kalau gold ya. Karena kan gua bukan gold
+[09:15] lah, gua enggak jago gold. Sekarang
+[09:16] Goceng yang lebih jago gold ya. Jadi
+[09:17] kita kebalik nih, dulu, Ceng. Itu dulu
+[09:19] forex ya. Terus gua gua
+[09:21] substitution tuan
+[09:22] tukeran. Jadi gua enggak di gold ya kan.
+[09:24] Karena kalau forex itu
+[09:25] sebenarnya kalau idealnya ya seminggu
+[09:28] sehari enggak harus sekali sih. Karena
+[09:31] market itu kan dinamis ya. Jadi idealnya
+[09:33] tergantung setup sih sebenarnya tapi
+[09:35] idealnya 1 minggu sekali lah.
+[09:36] 1 minggu sekali.
+[09:37] Iya idealnya ya. Tapi orang kan
+[09:38] rata-rata malas nih.
+[09:40] Apalagi di forest enggak ada dopaminnya.
+[09:41] Cuma kan cuman 5 10
+[09:43] k ada posisi.
+[09:44] Iya gatal kan. Nah, kalau gua sih
+[09:46] prefernya kalau idealnya ya kalau mau
+[09:47] itu sat hari sekali sih lebih ideal sih.
+[09:50] Kalau emang mau gatal banget nih sehari
+[09:51] sekali cari
+[09:53] mungkin R.000. Jadi karena di forex itu
+[09:55] cari Rp00.000 R.000 itu gampang banget.
+[09:57] Dengan modal berapa nih? R.000
+[09:59] dengan modal menurut gua ya dengan ilmu
+[10:00] ya dengan ilmu yang memadai menurut gua
+[10:03] di000 R juta juga udah bisa R.000 R si
+[10:05] gampang
+[10:05] gampang
+[10:06] karena kita ada leverage kan jadi lebih
+[10:07] gampang itu dari gua ya tapi balik lagi
+[10:09] ke semua orang beda-beda tipenya kayak
+[10:10] gitu i gimam
+[10:13] kalau dari gua ya kalau gua kan emang
+[10:15] dari backgroundnya finance mungkin ya
+[10:17] jadi gua selalu mikir resikonya dulu
+[10:19] gitu ya
+[10:19] resikonya dulu resikonya dulu dibanding
+[10:21] cuannya gitu jadi gua selalu lihat dulu
+[10:23] oh ris-nya berapa nih gitu dan kalau
+[10:25] misalkan emang enggak sesuai rnya gua
+[10:27] enggak akan ambil
+[10:28] gitu kayak ada berapa kali kayak Jumat
+[10:30] nih Jumat kan bias orang pada ambil tuh
+[10:32] ya sore malam gitu ya
+[10:33] nah gue sih sore malam enggak Enggak
+[10:35] gitu Jumat. Kenapa? Karena gua biasa
+[10:36] paginya gua cari dulu di sesi Asia.
+[10:38] Oh,
+[10:39] gitu. Di go tuh emang kalau ini buat
+[10:41] tips juga buat yang nonton juga di sesi
+[10:43] Asia pagi-pagi jam . habis long run gitu
+[10:45] ya bisa karena habis itu jam . pagi
+[10:48] kadang lihat oh ada ada potensi market
+[10:50] nih di e di gold gitu loh. Potensi buy
+[10:52] atau sell. Nah itu bisa ambis itu lebih
+[10:54] lebih enak dengan kondisi sekarang gitu
+[10:56] ya.
+[10:57] Gitu. Jadi makanya
+[10:58] ee kalau yang gua lihat tuh Rnya dulu.
+[11:01] Kalau Rnya enggak sesuai gua akan enggak
+[11:02] akan ambil gitu. That's why tadi pas
+[11:04] yang lu kasih lihat account lu, lu bisa
+[11:06] dalam keadaan jam segini tuh lagi enggak
+[11:08] ada posisi gitu. Dan tadi pagi lu ada
+[11:10] trade, tapi
+[11:10] ada tadi pagi.
+[11:12] Iya, kelar.
+[11:13] Oke. Oke. Tapi kalau misalkan ngomongin
+[11:14] kayak tadi yang lu bilang, lu selalu
+[11:15] mikirin risnya dulu. Which kan misalkan
+[11:17] dari accoun lu berapa, lu udah punya
+[11:18] SOP, ris per trenya berapa segala macam.
+[11:20] Risk reward yang lu ambilnya itu berapa
+[11:23] untuk bahwa ini trade yang bisa gua
+[11:25] ambil gitu.
+[11:26] Oke. Kalau di gold sekarang kan
+[11:27] range-nya lumayan gila ya, Bisa sampai
+[11:31] aja gila banget ya.000 000 biasa kalau
+[11:34] biasa di sebelum news ya itu biasa gua
+[11:36] beli 200 sampai 300 pips.
+[11:37] H
+[11:37] gitu.
+[11:38] Itu oh rewardnya
+[11:40] untuk e rnya itu gua bisa 200 pips.
+[11:43] Oke. Oke. Tetap
+[11:44] lebih dari 1 banding S.
+[11:45] L betul pasti selalu di atas 1 banding
+[11:47] satu sih.
+[11:48] Nyambung tadi dong Kohen kan tadi lu
+[11:49] bilang ini lumayan seru nih. Kayak lu
+[11:50] kan dulu lebih di forex lebih di gold
+[11:53] sekarang tukeran kan lebih banyak di
+[11:55] forex dan lu lebih banyak di gold.
+[11:57] Kenapa alasannya?
+[11:58] Benar mungkin ini ee prediksi gua ya.
+[12:01] Riksi gua karena lotnya Kohen kan
+[12:02] lumayan gede kan kalau di forex gitu
+[12:04] loh. Dan itu buat nge-flipping lebih
+[12:06] enak memang karena kalau di gold ee
+[12:08] lotnya juga terbatas satu. Terus kedua
+[12:11] pergerakan juga kencang banget.
+[12:12] Kadang ya kalau misalkan kalau forex kan
+[12:15] benar-benar sekali jalan kan enak kan
+[12:16] nge-swing kan dipanjang kan.
+[12:17] Kalau bener tuh bisa ya lumayan dapatnya
+[12:19] banyak gitu. Tapi kalau di gold
+[12:21] kita salah sedikit aja itu bisa habis
+[12:22] juga gitu loh. Jadi lebih makan hati di
+[12:25] gold memang
+[12:26] gitu. Cuman makanya that's why cari
+[12:28] kalau di gua nyari momen tertentu. Jadi
+[12:30] jangan main di semua di semua session
+[12:32] kayak gitu. Oh, I see. Makanya tadi lu
+[12:34] ceritain soal sesi Asia.
+[12:35] Iya, kayak gitu. Karena sesi New York
+[12:37] biasa suka berantakan. Ada apalagi?
+[12:39] Paling nunggu news aja. Kalau news baru
+[12:41] kita ee cari agak gede lah gitu.
+[12:43] Lu pisahin enggak tuh accountnya atau
+[12:44] pakai?
+[12:45] Pisahin pisin pisahinisiapin buat news
+[12:47] juga gitu.
+[12:48] Alright.
+[12:49] Gitu sih.
+[12:49] Tadi lu engak ada sempat singgung soal
+[12:51] leverage dan lu kan
+[12:52] basically dari awal kan di saham dulu
+[12:53] kan.
+[12:53] Iya. Iya.
+[12:54] Nah, kalau ngomongin soal leverage ini
+[12:56] kan cukup unik gitu ya. Mungkin banyak
+[12:58] teman-teman yang belum pernah terjun ke
+[13:00] forex atau ke gold dan mereka mungkin
+[13:02] tapi sudah pernah di ee misalkan di
+[13:04] saham atau misalkan di kripto, di spot
+[13:05] market mereka kan selalu berpikir bahwa
+[13:07] oh gua punya modal R juta ya udah gua
+[13:08] bisa beli Rp10 juta. Sedangkan di sini
+[13:10] kan
+[13:11] ini bukan ngomongin leverage yang kayak
+[13:12] di saham yang kali 5 atau kali 10. Ini
+[13:14] bisa kali 100 kali 200* 500 kan itu
+[13:17] sangat gede kan ya. Mungkin uang R juta
+[13:19] lu bisa jadi ratusan juta tapi bisa
+[13:21] habis dalam sekejap juga. Nah, menurut
+[13:23] lu ini sepenting itu enggak sih untuk
+[13:25] kita ee dalam dalam perjalanan trading
+[13:29] kita leverage itu sepenting itu enggak?
+[13:31] Oke, dari gua penting banget sih
+[13:33] karena gini, leverage itu kan
+[13:35] ee hidup ini kan kita butuh leverage
+[13:36] juga ya sebenarnya ya. Jadi
+[13:38] ee kenapa trading bedanya spot lah ya
+[13:41] kita ngomong spot saham sama ini ya.
+[13:42] Jadi
+[13:43] ee kita story lah ya waktu itu pas ya
+[13:46] kenapa ya gua transaksi dari gold gitu
+[13:48] 2020 sampai 2003 itu gold semua kan.
+[13:51] Nah, 2024 kan gua gua sempat cerita juga
+[13:52] gua jatuh tuh ya kan uangnya ngepas
+[13:54] gitu. Jadi kalau kita spot kan levelnya
+[13:56] 1 banding satu kan cuma satu aset even
+[13:59] margin pun 2 set5 lah ya
+[14:02] sedikitlah ya untuk menopang dan
+[14:03] pergerakan ya pengan e bisa dihitung ee
+[14:06] sport market kalau gua saham nih kenapa
+[14:08] gua pindah karena kita itu dibatasin ya
+[14:11] ada arah 25% 20% kan sedangkan ARB juga
+[14:14] ada sedangkan kalau di leverage market
+[14:16] ini ya keuntungannya kita bisa mengubah
+[14:18] uang kecil menjadi besar tanpa perlu
+[14:21] effort effortnya sama gitu menurut gua
+[14:24] dan kita maksudnya gua udah pernah
+[14:25] bandingin dengan modal R juta di saham
+[14:27] ya
+[14:28] ee dengan R juta di forex reason-nya itu
+[14:30] lebih besar di forex lebih dapat 100%
+[14:32] lebih gampang tapi ya dengan intercent
+[14:34] ee ada momentum segala macam gitu loh.
+[14:36] Jadi menurut gua leverage penting
+[14:37] penting dan itu juga ee apa pisau
+[14:40] permata dua yang tadi lu bilang ya bisa
+[14:42] dapat besar bisa habis. Nah, makanya
+[14:45] kesalahan orang itu rata-rata leading
+[14:46] itu melihat yang sekarang ya media
+[14:48] sosial kan jahat banget ya orang pengin
+[14:51] cepat ya
+[14:52] dia bukannya ya kita ngomongnya full e
+[14:54] sekarang terkena full margin benar ya
+[14:56] tapi baik lagi full margin ini orang
+[14:57] mengartikan dengan full aset jadi
+[14:58] asetnya berapa dimasukin
+[15:00] oh beda cerita kalau misalkan gua punya
+[15:02] R miliar tapi gua cuman pakai R juta ya
+[15:05] lu mau hilang Rp1 juta 10 kali juga baru
+[15:07] R juta gitu
+[15:08] iya jadi le stading itu ya
+[15:09] berpintar-pintar kita ee mungkin orang
+[15:11] juga gua oh lu margin call terus tapi
+[15:13] kan dia enggak tahu
+[15:14] yang gua akan untuk flipping margin coin
+[15:15] ini kan daily drawon yang untuk perform
+[15:17] gitu sebenarnya sama aja
+[15:19] gitu portfolio management tapi leverage
+[15:20] penting e tergantung orang sih kalau
+[15:22] orang yang enggak suka ee leverage ya
+[15:25] enggak masalah juga kalau uangnya udah
+[15:26] banyak tapi kan gua dari keluarga ya
+[15:29] sor e gua udah enggak ada orang tua ya
+[15:30] terus e kena hutang justru gua bebas
+[15:32] hutang karena leverage trading gitu jadi
+[15:34] ya lu tahu sendiri kan cerita gua udah
+[15:36] bebas hutang segala macam jadi level
+[15:37] trading itu membantu sih karena ketika
+[15:39] kita sudah punya duit asalkan pertama ya
+[15:41] itu setiap ada apa jangan mau Mau cepat
+[15:43] kaya, mau cepat beres, yang penting
+[15:45] sustain aja proses gitu. Intinya gitu
+[15:46] sih.
+[15:47] Oke, Ceng. Tapi kan kalau ngomongin
+[15:49] leverage-nya itu kan ada banyak ya, ada
+[15:50] 1 banding 30 50 bisa style sendiri di
+[15:53] account lu mau berapa gitu kan. Dan
+[15:54] sebenarnya kalau kita ngomongin kita
+[15:56] trade pakai
+[15:57] money management
+[15:58] berarti kan kita enggak oversize, kita
+[15:59] enggak overload.
+[16:00] Betul.
+[16:00] Berarti kan sebenarnya enggak perlu
+[16:02] leverage yang segede gimana gitu kan.
+[16:04] Perlu leverage tapi enggak perlu yang
+[16:05] gede gimana. Yang kepakai itu sebenarnya
+[16:06] berapa sih? Satu banding berapa sih kita
+[16:09] modal? He.
+[16:09] Kalau modal kecil lu harus pakai
+[16:11] leverage gede memang
+[16:12] gitu loh.
+[16:12] Oke. Modal e 1000 lah. 1000 dolar lah.
+[16:15] 1000 mungkin gua bilang 1100 e 1 banding
+[16:17] 100 banding 200 sudah cukup banget
+[16:19] kalau lu pakai sizing yang benar ya
+[16:21] gitu.
+[16:22] Apalagi kan kalau misalkan lot bisa di
+[16:24] 0,1 0,2 itu masih bisa banget gitu untuk
+[16:27] nahan posisi gitu loh.
+[16:28] Jadi enggak perlu yang gede-gede banget
+[16:30] kecuali modalnya misalkan dolar.
+[16:32] Betul dolar 100 dolar itu kan berarti lu
+[16:35] perlu tambahan daya ungkit kan level.
+[16:37] Ben benar, benar. Biar kalau gua setuju
+[16:38] sama Kohen tadi semakin banyak duitnya
+[16:40] leverage semakin kecil sih.
+[16:42] Karena kalau big fun, big fun juga
+[16:43] trading e di forex gitu ya mereka main
+[16:46] pakai leverage 1 banding 10 banding 5.
+[16:49] Iya karena kan equity-nya gede banget.
+[16:50] Gede banget gitu loh. Jadi semakin gede
+[16:52] duit lu, leverage semakin kecil gitu.
+[16:54] Jadi jadi jangan dipikir kalau leverage
+[16:57] itu harus mentok satu berapa gitu ya.
+[16:58] Ada yang ada yang unlimited juga gitu
+[17:00] ya.
+[17:00] Dipaksa karena dipikirnya biar bisa
+[17:02] canan lebih banyak.
+[17:03] Enggak juga gitu. Enggak juga enggak
+[17:04] juga gitu. Itu sih kalau menurut gua.
+[17:06] Nah, kalau ngomongin pas lagi lost,
+[17:08] ngomongin kalau pas lagi profit guaak
+[17:10] gua enggak nanya deh soalnya kalau lagi
+[17:11] profit sebenarnya enggak ada problem
+[17:13] lagi profit
+[17:14] pasti happy lagi profit lu bisa lu bisa
+[17:16] kontrol lu punya emosi diri lu segala
+[17:18] macam ya mungkin ada beberapa yang masih
+[17:20] greedy lah tapi kalau loss itu menurut
+[17:22] gua lebih parah karena
+[17:23] misalkan kan kita tahu nih sesuatu yang
+[17:25] benar cara trade yang benar dengan mm
+[17:27] yang benar dengan SOP yang disiplin.
+[17:29] Tapi sometimes ketika kita L satu kali,
+[17:31] dua kali, tiga kali kena drawd,
+[17:33] kita berasa aduh gua udah rugi tiga
+[17:36] kali, udah rugi lima kali nih gua kena
+[17:37] drawdown nih. Gua pengin ngebalikin lah,
+[17:39] gua pengin ngebalikin dan akhirnya buka
+[17:41] posisi yang lebih besar dan akhirnya
+[17:42] lost
+[17:43] dan malah jadi ketarik drownnya makin
+[17:45] parah gitu.
+[17:45] Benar.
+[17:46] Lu pernah enggak sih ngalamin kayak gitu
+[17:48] yang awalnya lu disiplini dengan ee
+[17:50] misalnya trading lu sekarang gimana sih?
+[17:51] Mnya berapa? Misalkan R.000 gitu.
+[17:53] Kalau mmnya gua selalu 5% dari
+[17:55] masih maksimum gitu.
+[17:56] Makimum. Pernah enggak di at certain
+[17:58] momen lu? pernahlah
+[17:59] rugi rugi rugi rugi terus lu jadi enggak
+[18:00] disipin lu gedein posisi inih
+[18:01] pernah pernah pernah
+[18:02] dan akhirnya gimana
+[18:03] ya akhirnya mau kamu berhenti berhenti
+[18:04] dulu
+[18:06] berhenti total gitu
+[18:07] total
+[18:07] berhenti trad
+[18:08] berhenti trad tapi ngelihat market
+[18:10] oke
+[18:10] tetap lihat market ngelihatin market oh
+[18:13] paling engak coba gua analisa analisa
+[18:14] lagi nih mulai dari awal lagi analisa
+[18:16] lagi atau mungkin gua bel itu mungkin
+[18:18] semingguan ya
+[18:19] lagi
+[18:20] semingguan juga kayak gitu di
+[18:21] kalau losnya cuma lumayan gede
+[18:23] di momen sekarang kayak lu kan dari 2017
+[18:26] kurang lebih sudah 9 tahun 8 tahun 9
+[18:28] tahun masih bisa terjadi enggak? Kayak
+[18:30] misalkan di tahun ini
+[18:31] bisa bisa banget
+[18:32] even 9 tahun masih bisa terjadi.
+[18:33] Justru gua tuh ada polanya. Jadi kalau
+[18:35] misalkan udah lesnya udah profit
+[18:36] beruntun nih 4 L kali maksimal tuh en
+[18:38] kali. Nah yang ketujuh tuh biasanya tuh
+[18:40] ada loss-nya
+[18:41] gitu. Nah biasanya ketika mau udah empat
+[18:43] kali 5 kali udah cuan gua sizing
+[18:45] size-nya gua kecilin
+[18:47] gitu loh.
+[18:47] Jadi gua nge-hack-nya kayak gitu.
+[18:49] Kenapa? Karena atau WD-nya e cuannya gua
+[18:51] WD gitu.
+[18:52] Oh biar keiset lah.
+[18:53] Biar keiset lagi. Jadi gua start lagi
+[18:54] dari awal gitu.
+[18:56] Nah dari situ gua jadi belajar. Oh,
+[18:57] ketika tujuh kali minus nih, entar minus
+[18:59] beruntun. Gua pasti ada ada saatnya
+[19:00] minus beruntun juga.
+[19:01] Karena gua yakin semua trader pasti
+[19:03] mengalami kayak gitu sih.
+[19:04] Karena ada saatnya lu lagi PD banget, lu
+[19:06] over confidence,
+[19:06] iya
+[19:07] lu overtrade malah jadinya satu hari
+[19:09] bisa
+[19:10] habis semua gitu loh. Kecuali ya kalau
+[19:13] misalkan lu punya dan punya duit
+[19:14] tambahan, punya cash lumayan banyak,
+[19:16] it's oke gitu loh. Dengan kayak gitu lu
+[19:18] bisa ya top up lagi, deposit lagi gitu.
+[19:20] Cuman
+[19:20] lihat saya lu udah siapin dananya nih,
+[19:22] lu udah siapin ketat dan ternyata lu
+[19:23] enggak bisa trading itu lebih lebih
+[19:24] sakit lagi lu lebih pusing,
+[19:26] lebih stres lagi gitu. Mendingan kayak
+[19:28] gitu stop dulu ya. Udah lu e belajar
+[19:31] lagi dulu atau lu analisa lagi semuanya
+[19:33] biar resiset lagi. Betul.
+[19:35] Tuh, Guys. Dari 9 tahun ya sudah 9 tahun
+[19:37] masih kalau dari gua ya karena gua kan
+[19:39] lebih resiko orangnya Rix
+[19:41] Acer banget gitu. Jadi
+[19:42] gua meminimalasi resiko gitu.
+[19:44] Kalau gimana? Wah, kalau beda
+[19:47] ini gimana selagi ada duit
+[19:50] coba ceritain dong ceritain pernah
+[19:52] pernah enggak ya momennya momen momennya
+[19:54] kan lu tiga count nih anggaplah misalkan
+[19:56] pasti ada kan momen yang pas account
+[19:58] ininya lagi swingnya lagi rugi terus
+[20:00] accountun day trade-nya misalkan lagi
+[20:01] rugi terus bab lagi rugi terus nih itu
+[20:03] itu gimana gimana apa lu stop apa gimana
+[20:06] ngopi dulu ngopi
+[20:07] apa pinj dulu pinj
+[20:09] aduh
+[20:09] aduh enggak enggak ini jadi kalau gua
+[20:11] pribadi yang pengalaman ya
+[20:13] kalau yang main account ya itu gua Gua
+[20:16] pakai resp rate-nya itu adalah 0,5
+[20:18] sampai 1% karena memang size-nya gede
+[20:19] kan.
+[20:20] Oke.
+[20:20] Jadi kalau dia udah draw berapa biasanya
+[20:23] ee gua doublein tapi gua tahu gua punya
+[20:25] Nal doubelin dalam artian maksudnya
+[20:27] sizingnya risnya
+[20:29] yang funded ya atau enggak yang uang
+[20:31] besar lah ya. Tapi kalau C kan
+[20:33] ngitungnya oh kalau dia mempunyai gods
+[20:36] atau feeling di mana kalau dia udah
+[20:38] profit berhari-hari dia tahu nih dia
+[20:40] kalau kalimin minos kan kali
+[20:42] nah kalau gua enggak gua itu punya dari
+[20:44] yang 5 tahun lalu gua malah gua tahu
+[20:48] konsekutif gua los berapa dan gua bakal
+[20:50] dapat jackpot di berapa gitu jadi he
+[20:52] kalau cang misalnya 6 hari udah profit
+[20:54] baru dapat los-los losos gitu kan kalau
+[20:55] gua ngitung adalah gua berapa kali gagal
+[20:58] kayak contoh gua data-data datanya ya
+[21:00] yang gua sampai sekarang sekarang eh
+[21:02] dalam setahun ee tiap minggu itu pasti 3
+[21:04] sampai empat kali consecutive loss
+[21:06] sisanya jackpot.
+[21:07] H
+[21:07] oke.
+[21:07] Nah, tapi dalam setahun ini terjadi tiga
+[21:09] masa di mana gua selalu consecutive L
+[21:11] itu en kali.
+[21:12] Hm. Nah, ee ya yang tadi bilang ee
+[21:15] jangan jangan bilang ya kalau ada apa
+[21:17] gua depo karena gua ada satu e ATM ini
+[21:20] memang buat khusus buat trading sampai
+[21:22] habis pokoknya
+[21:23] kalau enggak ada habis biasanya minjam
+[21:24] Denis biasanya itu ini ini ini ini ini
+[21:27] maksudnya beneran gitu real yang
+[21:28] kehidupan gua tapi ya gua balikin gitu
+[21:31] gua bilang ni minjam bentar karena gua
+[21:33] tahu nih ee dana yang gua ini kayak
+[21:35] sebenarnya ee sebenarnya enggak bukan di
+[21:37] kaun yang salah sih karena ee portfolio
+[21:39] manajemennya aja sebenarnya
+[21:40] he
+[21:40] ya kan ya tapi ini sebenarnya enggak
+[21:42] bagus ya e maksudnya enggak bisa ditiru
+[21:45] semua orang.
+[21:45] Iya enggak semua orang bisa ditiru
+[21:47] karena satu mental beda ya kan. Kedua
+[21:50] ee cash flow kita beda, pemasukan income
+[21:52] beda. Dan ketiga adalah
+[21:54] ee belum tentu orang sudah los dua kali
+[21:56] bakal ketiga kali dan keempat kali gitu.
+[21:58] Jadi rata-rata kalah di mental aja sih.
+[22:00] Cuman ee apa namanya ya? Sebenarnya
+[22:04] harus tahu data loss sih kalau gua ya.
+[22:06] Karena lu tahu nih lu punya orang kalau
+[22:08] orang confidence ketika profit straight
+[22:09] kan. Gua confidence ketika gua udah los
+[22:11] berapa kali konsekutif berapa gua
+[22:13] confidence ni terakhir nih gua pasti
+[22:14] ini.
+[22:15] Iya tapi rata rata gitu rata-rata kayak
+[22:17] gitu.
+[22:18] Oke.
+[22:18] Berarti kan kalau ngomongin ee lu tahu
+[22:21] lu ngitung lu berapa kali berturut-turut
+[22:24] lu punya data berarti di seats atau
+[22:25] Excel atau ya lu tulis di manah gitu
+[22:27] misalkan berarti kan kita ngomongin
+[22:29] sebenarnya ke soal win rate.
+[22:30] Oke.
+[22:31] Iya kan? He.
+[22:32] Yang artinya kalau misalkan win rate lu
+[22:34] e di atas misalkan di atas 60% atau
+[22:37] misalkan di bawah 40% berarti kan lu
+[22:38] tahu oh ini gua udah lost banyak dengan
+[22:40] win rate gua segini pasti ada waktunya
+[22:42] gua make it gitu kan.
+[22:44] Oke.
+[22:44] Jadi sepenting itu enggak win rate-nya?
+[22:46] Enggak,
+[22:46] enggak.
+[22:47] Jujur karena banyak orang win rate gede
+[22:49] ngak cuan.
+[22:50] I
+[22:50] karena gua punya data ini gua kasih
+[22:52] share ini yang diminta juga pas kemarin
+[22:54] ke ini gua ada data gua tuh punya
+[22:57] winrate tuh kecil banget tapi
+[22:58] berapa persen? Eh, ini yang di prof ya.
+[23:01] Gua sempat kasih
+[23:02] kecil-kecil 80%
+[23:03] enggak? Win gua 44%.
+[23:05] 44%
+[23:06] tapi profitnya ini pas gua kasih data
+[23:09] buat ini
+[23:10] 44%.
+[23:11] 4% tapi profitnya itu jadi ee balik lagi
+[23:13] sebenarnya ee yang lebih penting itu
+[23:15] adalah ris reward rasio
+[23:17] ketimbang win rate
+[23:18] ketimbang win rate. Karena banyak banget
+[23:20] sekarang ya gua jujur ya gua enggak tahu
+[23:22] deh orang terlalu membanggakan ikut
+[23:24] komunitas gua win rate-nya 90%.
+[23:26] Benar enggak? Ya. I.
+[23:27] Tapi kalau lu win 90% lu ngapain?
+[23:30] Karena bisa ABC kan. Iya.
+[23:31] Iya. Maksudnya ya kalau gua lebih baik
+[23:33] ya karena gua udah tahu gua punya withd
+[23:36] ini ini yang swing ya.
+[23:37] I
+[23:38] ini kalau swing lagi jelek banget nih.
+[23:39] Tapi kalau lagi rata-rata 60 70%.
+[23:41] Tapi balik lagi kalau 67% itu gua biasa
+[23:43] pakai ris reward gua 1 banding 1.
+[23:45] Hmm.
+[23:46] Nah yang yang ini biasanya rate-nya 1
+[23:48] banding 3.
+[23:49] At the end yang kita lihat kan net
+[23:50] profitnya.
+[23:51] Iya iya. Lu withdraw berapa di kalah lu
+[23:53] cuan atau enggak di Indian gitu aja sih.
+[23:54] Iya. Mau cara jualannya gimana?
+[23:56] terseraheda
+[23:57] gitu. Kalau itu dari sisi gua jadi
+[23:59] winrate menurut gua enggak penting
+[24:01] karena banyak orang sekarang jualan
+[24:02] kelas atau jualan apa pakai win rate.
+[24:05] Oke.
+[24:05] Kalau Indian gua bilang kalau lu win
+[24:07] gede at least lu trading lu udah jago
+[24:09] banget dan lu udah kekumpul aset atau
+[24:11] enggak lu udah punya apa lah gitu. Jadi
+[24:13] jarang sih gua tah orang yang winternya
+[24:14] gede atau enggak punya apa-apa gitu.
+[24:17] He
+[24:17] sekarang ya yang gua udah lihat beberapa
+[24:19] gitu. Oke. Kalau lagi maceng
+[24:21] macang gimana? Sepenting sepenting itu
+[24:22] enggak?
+[24:23] Karena gua kan juga develop EA juga
+[24:24] sekarang kan. Jadi kalau sekarang kalau
+[24:26] mungkin orang-orang di market gitu ya,
+[24:28] di kripto kan juga cryptobros biasanya
+[24:29] juga lagi ng-develop AI juga dan
+[24:31] sebagainya dan gua tuh terjun juga ke
+[24:33] sana gitu. Nah, data yang penting tuh
+[24:35] bukan winnet sebenarnya. Gua setuju gitu
+[24:37] karena win rate itu
+[24:38] ya ini overrated sih orang ini kan
+[24:40] bilangnya e win rate-nya tinggi gitu ya
+[24:42] cuman belum tentu bisa profitable juga
+[24:44] in the long term gitu loh.
+[24:45] Karena begitu data di eh MQL gitu ya,
+[24:48] data di mental coach gitu nanti ketika
+[24:50] lu running e dan sebagainya yang paling
+[24:52] penting adalah draw down menurut gua
+[24:54] gitu. Maksimum draw down.
+[24:56] Jadi ketika
+[24:56] berapa idealnya menurut lu? Nah, gua tuh
+[24:58] maksimal 20%
+[24:59] menurut gua
+[25:00] 20% itu maksudnya
+[25:02] dari modal
+[25:03] ee Oh, bukan bukan 1 hari kan.
+[25:06] Bukan bukan bukan bukan total total
+[25:09] gitu. Jadi
+[25:09] Drdown lu berapa gitu loh maksimalnya.
+[25:11] Itu kalau misalkan lihat sedia ketahuan
+[25:13] nih develop. Oh, Dradon gua ee biasa aja
+[25:15] kok guaak enggak gitu pentingin. Nah,
+[25:17] itu biasa nih orang-orang masih baru nih
+[25:19] gitu loh. Karena
+[25:20] yang penting itu adalah ddown-nya ketika
+[25:22] lu let's say lu lagi di picknya nih. Lu
+[25:23] dapat misalkan dari 10.000 lu dapat ke
+[25:26] 15.000 gitu. tiba-tiba lu drawdown,
+[25:28] drawdown bisa sampai
+[25:29] 70% draw-nya itu gede banget.
+[25:31] Iya, benar.
+[25:31] Dan Iya. Dan apalagi kalau ketika lu mau
+[25:34] balikin itu
+[25:35] akan lebih sulit
+[25:36] ya. Lu hilang 50% aja buat balik mesti
+[25:38] na 100%.
+[25:39] Betul gitu. Dan itu perlu ada momentum
+[25:40] pertama, kedua mental tadi Kohen bilang
+[25:42] juga, ketiga ya duit gitu loh. Ketika lu
+[25:44] kayak gitu siap enggak nih gitu loh.
+[25:46] Karena ketika lu hilang 50%
+[25:48] lu akan ada memang ada kesempatan untuk
+[25:50] dapat balikin tapi
+[25:51] ada juga duit lu habis loh.
+[25:53] I.
+[25:53] Nah, itu biasa orang enggak enggak
+[25:54] ngitung di situ gitu. Nah, that's why ya
+[25:57] gua setuju winrate tuh ee ya enggak
+[25:59] terlalu penting banget sih. Enggak
+[26:00] terlalu penting. It's good aja gitu loh
+[26:02] ketika ada angka win rate lu. Tapi bukan
+[26:04] sebagai acuan gitu loh
+[26:06] gitu.
+[26:06] Dian tetap profit atau enggak ya.
+[26:08] Iya benar.
+[26:08] Tapi re tadi lu ada sempat mention soal
+[26:11] apa lu bikin EA udah berapa lama ya?
+[26:13] Kalau back test dari tahun 2025.
+[26:15] Itu berarti logic yang lu pakai seperti
+[26:17] lu trade seperti biasa terus lu masukin
+[26:18] ke dalam
+[26:19] ke dalam IA lognya.
+[26:20] Betul. Betul. Betul.
+[26:21] Jadi styleennya seperti loot trade gitu.
+[26:23] Betul. Tapi gua ada twist dikit sih.
+[26:24] Kenapa? Karena berdasarkan dari data itu
+[26:26] ee gimana caranya bisa ngambil beberapa
+[26:30] posisi di luar dari ee analisa gua.
+[26:32] Forex atau gold itu
+[26:33] e gold sekarang ini.
+[26:34] Oke. Nah, lu kan trade di gold juga kan
+[26:36] e belakangan kan paling banyak di gold.
+[26:37] Lu pernah compare enggak antara account
+[26:39] yang lu trade manually sama account yang
+[26:41] dijalanin sama EI ini?
+[26:43] Oke, yang EA itu memang lebih stabil.
+[26:45] Dia sebelumnya cuma nyari 7 sampai 10%
+[26:46] doang.
+[26:47] Outperform lu punya manual trade apa
+[26:49] enggak? Jauh.
+[26:51] Masih tetap manual karena manual itu
+[26:53] kita bisa ngambil grab momentum lebih
+[26:54] banyak.
+[26:55] Oke,
+[26:56] gitu. Jadi kalau EA itu menurut gua ya
+[26:58] ini buat sebagai ee otomatis saja,
+[27:00] otomatis aja.
+[27:01] Tapi kalau ngomongin disiplin lebih
+[27:02] disiplin dia.
+[27:03] Lebih disiplin dia. Iya. Cuman ya karena
+[27:05] terkadang suka lama ya. Ini namanya
+[27:07] human. Ada humannya juga sih. Ada human
+[27:08] touch-nya juga. Jadi ketika lama
+[27:10] harusnya nih posisi ini ambil nih dia
+[27:11] nih. Nah, kadang gua intervensi juga gua
+[27:14] kasih tahu.
+[27:15] Nah, itu harusnya enggak boleh.
+[27:17] Harusnya enggak boleh. Atau bisa jadi lu
+[27:19] optimize sih nanti lu lihat di minggu
+[27:20] ini date yang seperti apa. Tergantung
+[27:22] rezim-nya seperti apa juga. gold
+[27:24] sekarang ini. Nah, compare nanti untuk
+[27:26] minggu depannya nanti minggu depan dia
+[27:28] akan dia akan edip lagi gitu loh.
+[27:30] Tergantung dari rezim sekarang
+[27:31] gitu. Tapi ya kadang humannya aja sih.
+[27:34] Kadang kayak contoh eh harusnya dapat
+[27:35] nih kayak NF kemen dapat, CPI kemen
+[27:37] dapat kok enggak ambil. Nah, itu kadang
+[27:39] gua ngobatinnya pakai trading sendiri
+[27:41] tetaplah trading sendiri tetap gitu loh.
+[27:42] Karena EA ini buat stable aja sih.
+[27:45] Tujuan gua mah stability.
+[27:46] Tapi di runnya udah di real account
+[27:47] berarti
+[27:47] udah udah dari bulan Juli.
+[27:48] Oke. Oke. Oh udah udah lumayan. Berarti
+[27:50] tadi lu ngomongin soal e drawdown kan
+[27:52] 20%. Berarti kan kalau kita ngomongin
+[27:54] soal drawdown ini kita punya risk, kita
+[27:55] punya kerugian, kita akan ada momen di
+[27:57] mana kita cut loss. Kalau lu sendiri
+[27:59] trade-nya e cut lossnya itu selalu
+[28:01] manual atau stop loss selalu pasang?
+[28:02] Stop los pasang.
+[28:03] Selalu pasang. Every trade.
+[28:04] Selu pasang. Every trade
+[28:07] lu.
+[28:08] Aduh beda lagi.
+[28:09] Gua bukan mau pertanyaan itu ya. Soalnya
+[28:11] lu udah bilang slow pas. Ya udah kita
+[28:12] tanya ke lu gimana stop loss ya.
+[28:15] Kalau yang besar pakai stop loss.
+[28:17] Kalau apa? Kalau yang sebesar pakai stop
+[28:18] loss, yang akun funding lah. Pokoknya
+[28:20] yang yang swing ini gua benar-benar
+[28:21] disiplin
+[28:23] kayak harus pakai SL. Kalau enggak
+[28:25] eh nyusok banget, gede banget soal kan
+[28:27] uangnya kan. Jadi sayang kalau kalau
+[28:29] yang flipir eh kalau yang flipping atau
+[28:31] yang kecil ya biasanya gua gua selalu
+[28:33] moto gua kan SLku adalah MCku, Bos.
+[28:35] Oke
+[28:35] selalu kayak gitu sih. Ini gua enggak
+[28:37] gini loh maksudnya gua enggak
+[28:38] menjelekkan siapapun karena modalnya
+[28:40] kecil gitu kita kan berharap apa kan.
+[28:42] Jadi ee
+[28:44] buat orang kan ngapain pakai SL segala
+[28:46] macam. Ya, kalau model kecil dan lu
+[28:48] masih cash lu masih banyak ya enggak
+[28:50] masalah gitu kan.
+[28:52] Terus yang tadi drawdown sebenarnya ya
+[28:54] balik lagi kalau kalau gua pribadi di
+[28:56] bawah 10.000 itu gua masih bisa perde
+[28:59] gua itu 10% per risnya kan jadi e 1000
+[29:03] per 10% karena kan sama aja tapi kalau
+[29:04] udah 50.000 udah mulai pakai
+[29:06] pokoknya di angka 25.000 itu gua udah
+[29:08] mulai pakai RPT 2% peris kayak Prof.
+[29:10] Makin gede modalnya secara persentase
+[29:12] lebih
+[29:12] selalu kayak Prof. gua sih karena gua
+[29:13] udah memang khatamnya itu dari prof
+[29:15] soalnya jadi
+[29:16] ee terdoktrin ee ya udah yang gua depo
+[29:20] ya uang uang D draon
+[29:22] jadi enggak ada enggak ada salah
+[29:23] sebenarnya
+[29:24] mungkin orang ngelihatnya gede banget
+[29:25] gitu ya mungkin kapasitas kan beda-beda
+[29:27] gitu
+[29:27] berarti kalau akunnya 100.000 dolar
+[29:28] maksimum draw 10.000 lu dep.000-ya git
+[29:30] enggak enggak bisa kalau 100.000 R tetap
+[29:32] se maximum maximum los enggak. E maximum
+[29:35] loss itu 7% dari account. Jadi
+[29:37] 7000 berarti 7.000 gitu.
+[29:38] Enggak enggak daily draw itu maksimum
+[29:39] loss. Jadi kalau daily drawnya cuman 3%.
+[29:42] Oh yang lu depo itu daily drawdown bukan
+[29:44] maksimum loss. Oke.
+[29:46] Selalu itu.
+[29:47] Jadi ya inti in the end ya moda lah lu
+[29:51] enggak mungkin nanti udah moda R.000
+[29:53] hilang 20% itu bodoh banget kayaknya
+[29:55] hilang mobil kan. Jadi sayang sih,
+[29:56] jangan sih.
+[29:57] Oke.
+[29:57] Tapi kalau selama akun kecil lu udah ada
+[30:00] ilmu dan segala macam, ya baik lagi ilmu
+[30:02] dan ini sih pengalaman sih itu enggak
+[30:04] bohong sih.
+[30:05] Jadi ya baik lagi mental juga kalau
+[30:07] trading buat no SL ya.
+[30:09] Tapi kalau udah jadi gua selalu 100 ke
+[30:11] 1000 itu enggak pakai SEL. Tapi udah
+[30:12] 1000 itu gua udah pakai SL 5 sampai 10%.
+[30:15] Karena kita butuh hedging sampai 1.000.
+[30:17] Nah 1000 itu gua punya jata loss e 10
+[30:19] sampai 20 kali enggak boleh los. Jadi
+[30:21] per trade pasti ada. E gua selalu
+[30:23] pasangnya selodai 1000
+[30:24] karena udah naik. Iya.
+[30:26] Dan gua enggak pernah WD, gua sampai
+[30:28] compounding sampai 5
+[30:30] R juta baru WD.
+[30:31] Hm.
+[30:32] Kalau gagal ya udah.
+[30:33] Oh, makanya lu bilang jackpot-nya. Pas
+[30:34] sudah nyampai R juta baru jackpot-nya.
+[30:37] Oke. Sebenarnya kalau untuk orang yang
+[30:39] baru trade itu kan permasalahannya itu
+[30:41] adalah profitnya ambil nih,
+[30:43] tapi cut loss-nya enggak berani. I
+[30:45] iya kan? Kayak los ditahan atau enggak
+[30:47] ditambah lagi. Ditambah lagi. Lu lu
+[30:49] kapan lu sudah trading berapa lama
+[30:51] sampai lu sadar bahwa oh ini gua trading
+[30:53] ini enggak bisa begini, lu harus taruh
+[30:53] stop losnya gitu? Karena pasti awal-awal
+[30:55] diil kan kayak merah enggak mau ditutup,
+[30:57] biru tutup cepat-cepat gitu.
+[30:58] Iya.
+[30:59] Sampai kapan lu sadar?
+[31:00] Sampai los gede sih. Sampai los gede.
+[31:03] Emang orang tuh kita gampang ngingetin
+[31:06] orang.
+[31:06] Kayak gua be kali diingetin juga sama
+[31:08] beberapa teman juga lu pakai stopl dong
+[31:10] gini-gini. Cuman real life-nya pasti
+[31:13] bundle.
+[31:14] Ya nanti aja lah kita biarin gitu.
+[31:15] I. Nah, sampai saatnya los gede dan
+[31:17] akhirnya lu ngerasa oh gua salah nih.
+[31:19] Gua mesti benerin dari awal. Dan kadang
+[31:21] ee lu jadi berpikir gitu loh, ngapain
+[31:23] gua sama gua nyari duit gitu loh kayak
+[31:25] gini gitu loh caranya kok begini gitu.
+[31:28] Dan lu belajar dari situ. Kalau misalkan
+[31:29] lu enggak ada los gede lu enggak akan
+[31:31] enggak ini sih lu enggak lu akan tetap
+[31:32] dial menurut gua ya. Karena gua ngelihat
+[31:35] beberapa orang juga sama kayak gitu.
+[31:36] Kayak berapa kali dia cerita sama gua
+[31:38] lost dan sebagainya gua kasih tahu pakai
+[31:40] stop los segini mereka masih bandle juga
+[31:41] ya. En ya tetap sama ujungnya lost juga
+[31:44] gitu loh.
+[31:45] Lost sampai MC juga gitu
+[31:47] dan sampai sampai stres gitu kan ya. Mau
+[31:49] enggak mau lu harus harus berbenar,
+[31:51] harus ganti cara lu berpikir gitu.
+[31:53] Karena tadi gua setuju sama Khen kondisi
+[31:56] setiap orang beda-beda kan. Cual setiap
+[31:57] orang beda-beda. Ada yang kerja, ada
+[31:58] yang bisnis, ada yang freelance, ada
+[32:00] yang apa work from anywhere juga
+[32:02] waktunya beda-beda gitu loh. Dan
+[32:05] lu misalkan contoh mau ikutin gaya gua
+[32:06] ya gaya gua gaya gua seperti ini gitu
+[32:08] loh. Trading gua seperti ini. Lu mau
+[32:09] gaya kohen atau gaya lu gitu kan
+[32:11] beda-beda kan. Heeh.
+[32:12] Dan kalau misalkan emang lu deset mau
+[32:13] ikutin misalkan gaya A, lu mesti ikutin
+[32:15] rule A gitu loh.
+[32:16] Ikutin B rule B gitu loh. Jangan sampai
+[32:18] ketika lu ngikutin, "Ah, masa kayak gitu
+[32:20] gua enggak setuju gini gini gini lu jadi
+[32:22] melenceng gitu loh sebagai." Jadi itu
+[32:24] kan jadi berbedainnya tuh berbeda gitu
+[32:27] loh.
+[32:27] I.
+[32:28] Nah, itu gua juga begitu gua dalamin IAE
+[32:30] itu gua dalamin banget soal data. Data
+[32:32] itu kan kelihatan oh kayak gini gitu.
+[32:34] Enggak bisa bohong lah karena itu angka
+[32:35] semua.
+[32:35] Iya. Dan untuk anggapannya manipulasi
+[32:38] data juga enggak enggak enggak segampang
+[32:41] yang orang-orang pikir gitu loh gitu.
+[32:43] Jadi ee ya itu sih jadi baik lagi
+[32:45] menurut gua lu harus ya kasaranya close
+[32:48] ngerasain los gede dulu biar lu tahu oh
+[32:50] gua harus berubah
+[32:51] kayak gitu. Itu gu dari gua sih dari
+[32:53] lu anda kapan tobatnya? Tobat. Nah, gu
+[32:57] tobat
+[32:58] atau belum tobat-tobat sampai sekarang.
+[32:59] Tapi fun fact ya kayaknya dulu dia dulu
+[33:01] dia enggak ada yang akun swingnya sih
+[33:03] dulu tuh main YouTube doang cuman
+[33:04] sekarang ada akun swing jadi
+[33:05] berarti duitnya udah banyak dulu kan
+[33:07] duitnya belum banyak
+[33:07] benarnya kan modalnya gede belum ada
+[33:10] dulu duitnya
+[33:11] bukan tobat ya karena itu semenjak
+[33:13] keluar dari gold ah tobat sih
+[33:14] hitungannya enggak yaudah kenapa kenapa
+[33:16] keluar dari gold kenapa keluar dari gold
+[33:18] coba cerita dulu curhat dulu curhat di
+[33:20] sini
+[33:20] enggak karena gini loh ya jangan nangis
+[33:23] jangan nangis engak enggakak gitu jadi
+[33:24] gua mulai tobat tuh karena gua deposit
+[33:26] cepat habis
+[33:29] Maksudnya kalau di gold ya dari gua ya
+[33:32] dan ya gua depo bentar kok tiba-tiba
+[33:34] habis gitu.
+[33:35] Bentar bentar bentar berapa lama gua
+[33:36] pasang apa stop los 50 pie kena kena
+[33:38] kena jadi kena jadi modalnya sama kan
+[33:41] 1000 atau enggak berapa habis tuh. Jadi
+[33:42] yang gua gua juga sempat konten di sini
+[33:44] kan orang rugi itu karena deposit
+[33:46] terlalu kecil kan. He.
+[33:47] Nah, mungkin karena itu makanya gua bisa
+[33:48] ngomong waktu itu. Jadi, deponya kecil
+[33:50] cepat habis uang gua habis jadi gua udah
+[33:52] berhenti dari gold
+[33:53] karena oke
+[33:55] enggak apa jantungan lah ya kalau orang
+[33:58] bilang ya. Apalagi gua dalam itu trading
+[34:00] masih dalam keadaan utang KPR kan.
+[34:02] Terus tambah lagi nah di 2024 tuh gua
+[34:03] tobat tuh
+[34:04] pas anak gua masuk rumah sakit segala
+[34:06] macam. Nah, itu gua mulai harus mencari
+[34:08] segala sesuatu ya. Itu kan orang rata
+[34:11] pengin cepat kaya gua cepat habis loh.
+[34:12] Jadi rata-rata
+[34:14] iya kan orang pengin cepat kayak ini
+[34:16] pokoknya gua gua dep
+[34:17] 100,5
+[34:19] habis 2 pips CP
+[34:21] 100 apa 100 dolar 100 0,05 wat kita buka
+[34:24] dups habis depo lagi ujung-ujung coba lu
+[34:27] cek deh lu depo kecilkecilkecil
+[34:28] ujung-ujungnya R.000 Ibu loh.
+[34:29] I
+[34:30] gitu kan.
+[34:30] I
+[34:31] jadi ya gua tobat ya karena styleennya
+[34:33] udah enggak cocok karena terus gua udah
+[34:34] punya anak dua kan dan ya gua udah rekap
+[34:38] dari kan gua udah di ee jurnalnya selama
+[34:41] gua trading gold ya ini enggak tahu
+[34:43] karena kan gua bedalah mungkin fengu gua
+[34:45] enggak di gold ya
+[34:46] fenguya ya kayak Mas ya gua enggak
+[34:47] pernah lebih e profit gede di atas
+[34:50] mungkin Rp2.000
+[34:51] tapi dari fresh gua bisa lebih dari
+[34:52] Rp100.000 akumulasi. Jadi
+[34:55] lebih gede itu
+[34:55] lebih gede. Jadi ya balik lagi ee
+[34:58] terkadang menurut golf ee yang cepat itu
+[35:00] belum tentu besar.
+[35:01] Hm.
+[35:02] Jadi sometimes
+[35:03] yang pelan itu bisa bikin besar tapi
+[35:05] asal balik lagi. Orang sekarang sabar
+[35:07] sih. Jadi makanya gua anak dua lebih
+[35:08] sabar sekarang.
+[35:10] Tobat itu tobat hitungannya. Jadi, jadi
+[35:12] kuncinya kalau mau jadi trader sukses
+[35:13] punya anak lu.
+[35:15] Kalau mau jadi sukses sebenarnya kalau
+[35:17] untuk pemula ya
+[35:18] ini sih lebih mendalami bersyukur sih
+[35:20] kalau gua karena orang sekarang kita
+[35:22] cari duit UMR misalkan sama lah R juta
+[35:25] kan anggap apa lu mau trading ya lu
+[35:27] deposit 50 ini mungkin buat orang ya
+[35:29] sebelum gagal lah ya kayak belum
+[35:31] melewati maksudnya kan
+[35:32] lu deposit palingan berapa sih 10% dari
+[35:34] gaji
+[35:35] 50 dolar oke
+[35:36] lu apa full margin layering gold mati
+[35:39] pasti
+[35:40] habis gaji lu pasti habis coba lu
+[35:42] trading mungkin lu cari instrumen yang
+[35:43] lebih santai tapi Lu bisa major pair
+[35:47] yang lebih rileks tapi lu bisa make
+[35:49] money gitu. Itu kan
+[35:50] orang itu malas dengan bersabarnya.
+[35:52] Kayak tadi kita naik Grab ya. Gua selalu
+[35:53] nanya kenapa gua selalu nanya, "Pak,
+[35:55] berapa sih e naik Grab?" Ya, gua nyewa
+[35:58] berapa itu kenapa? Lu tahu enggak kenapa
+[35:59] sih? Untuk gua selalu mengingatkan gue
+[36:01] itu bersyukur. Kenapa? Orang ini narik
+[36:03] Grab 12 jam ya tadi kan e sewa Rp360.000
+[36:05] dapat R500.000 sehari bisa bawa balik
+[36:08] cuma Rp00.000, Rp200.000 lah. Lu trading
+[36:10] dari misalkan 5 e modal 500 lah misalkan
+[36:13] ya. Lu trading se bisa dapat 10 ya itu
+[36:16] kan mungkin
+[36:17] udah gede banget lu gak usah sampai 12
+[36:18] jam nyetir loh kan
+[36:20] jadi itu yang membuat gua selalu nanya
+[36:21] kay lu bilang nih Kohen nanya mulu nih
+[36:23] enggak jelas nanyanya maksudnya gua tapi
+[36:26] dia di podcast sih bijak ya begini ya
+[36:28] kalau lagi trading kok baru R juta ya
+[36:31] kapa dia R00 juta
+[36:34] enggak maksudnya itu selalu mengingatkan
+[36:36] gitu kan jadi lu harus enggak gua
+[36:38] tapi jugaak lu jujur lu juga susah
+[36:39] bersyukur kan kalau cuman lu lu mau
+[36:41] syukurin apa lu bisa Rp500 nih lu kan
+[36:43] pasti
+[36:43] Rp500 belum belum WD juga kan minimal
+[36:45] 5nya R juta lah
+[36:46] nah itu pas ada duit
+[36:49] tapi pas gua jatuh yang kemarin kena
+[36:50] utang sama gua meninggal basin hutang
+[36:52] wah gua bersyukur banget gua bisa profit
+[36:53] Rp500.000 itu udah bersyukur gua WD
+[36:55] jadi pas karena gua anak gua rumah sakit
+[36:57] kan gua cerita satu hari itu gua harus
+[36:58] bayar R48 juta.
+[37:00] Nah itu gua dari trading ya semua gua
+[37:02] murni dari trading bayar hutang segala
+[37:03] macam. Jadi itu dulu gua udah cuan
+[37:05] bersyukur sekarang gua udah enggak tahu
+[37:06] diri nih makanya ada duit top up terus
+[37:09] tapi ya itu enggak bagus sih makanya gua
+[37:10] udah mulai ee karena gua tahu diri gua
+[37:13] jelek nih untuk ada duit pasti habis gua
+[37:16] sekarang invest ke bisnis gitu jadi
+[37:18] sekarang
+[37:18] diversifikasi
+[37:19] eh gua diversifikasi karena menurut gua
+[37:22] banyak moto yang tadi bilang ya balik
+[37:24] lagi trading bisa bikin kaya atau enggak
+[37:25] trading itu menurut gua enggak bisa
+[37:26] bikin kaya
+[37:28] tapi trading itu bisa menjadi active
+[37:29] income untuk membuat lu jadi kaya kayak
+[37:32] gitu
+[37:33] ada ratus an peluang trading tiap hari.
+[37:35] Tapi mana yang paling berarti? Kenali
+[37:37] peluang yang tepat dan masuk ke market
+[37:39] dengan cepat. Didukung platform yang
+[37:41] membantu Anda mengambil keputusan
+[37:42] trading lebih baik, trading gold, index,
+[37:45] dan forex dengan mafx. Dan buka akun
+[37:48] demo sekarang melalui link di kolom
+[37:50] deskripsi.
+[37:52] Jadi kalau ngomongin yang R500.000,
+[37:54] R00.000 realistisnya gimana sih, Ceng?
+[37:56] Kalau mau
+[37:57] Heeh.
+[37:58] Apa profit harian gitu realistisnya itu
+[38:00] gimana? By percentage atau by nominal?
+[38:03] lebih enak
+[38:03] by nominal kalau menurut by nominal
+[38:05] by persentage enggak realistis berarti
+[38:06] karena persentage beda modal beda lagi
+[38:08] gitu loh
+[38:09] si
+[38:09] ya jadi kalau misalkan nominal
+[38:11] tergantung nominal nyamannya di manana
+[38:12] seat spotnya yang paling gampang menurut
+[38:14] lu yang yang paling gampang lah untuk
+[38:15] buat gua mungkin beda mungkin anti orang
+[38:16] yang nonton kayaknya segitu sekecilan
+[38:18] sih gitu ada ada juga yang kayak kehen
+[38:20] gitu gila kohen gede banget
+[38:22] dia maunya Rp50 juta se
+[38:23] gede banget cuma ada pasti ada lagi di
+[38:25] atasnya Kohen misalkan R juta mah biasa
+[38:28] aja gitu tapi jadi makanya beda-beda
+[38:29] gitu loh lu lagi di di fase yang mana
+[38:32] menurut gua sehari R juta 3 juta menurut
+[38:33] gua udah happy gitu loh. R juta R3 juta
+[38:35] udah happy gitu loh. Kenapa ya? Ya Ruta
+[38:37] nyari di rumah
+[38:38] i kan terus ee trading doang gitu terus
+[38:41] sesnya waktu sama family itu itu kayak
+[38:43] ya udah lu living life
+[38:45] karena hal tu waktunya kan waktunya dan
+[38:46] lu bisa kerjain dari mana aja.
+[38:48] Betul betul. Jadi balik lagi kalau
+[38:50] menurut gue segitu swe spot gua dapat R
+[38:51] juta sehari menurut gua ya udah cukup
+[38:53] gitu.
+[38:53] Lu lu berapa yang benar benar lu jangan
+[38:56] R00.000 R500.000
+[38:58] ada R500.000 dia sekali-sekali makan aja
+[39:00] R juta cukup R00.000 Bu.
+[39:02] Nah, itu kan balik lagi ke orangnya ya.
+[39:04] Jadi kalau untuk yang kalau kita ngomong
+[39:07] pas gua masa jatuh nih.
+[39:08] Heh.
+[39:09] Itu ya idealnya paling ideal ya lu harus
+[39:12] targetin R500.000 per hari.
+[39:14] Hm.
+[39:14] Buat trading ya. Untuk bersyukuran 500
+[39:16] kali itu kan hampir R juta tuh dari
+[39:17] trading doang.
+[39:18] Tapi kalau sudah mau agak besar dikit ya
+[39:21] kita ngomong agak besar diit ya
+[39:23] itu. Nah jadi gua akan step by step nih.
+[39:25] Ketika jatuh itu harus bersyukur R
+[39:27] sampai R500.000. Benar, lu harus
+[39:28] konsisten.
+[39:29] Iya,
+[39:30] lu ada modal, lu tarik, habis itu bayar
+[39:31] hutang segala macam. Baru udah ada udah
+[39:33] mulai napas dikit nih, lu naikin lagi
+[39:35] size-nya.
+[39:36] He.
+[39:36] Jadi ee setiap profit pokoknya withdraw
+[39:38] terus kayak dagang
+[39:39] ya.
+[39:40] Akun ini pasti bakal tetap draw. Karena
+[39:41] kesalahan orang itu psikologi manusia
+[39:44] kalau lu enggak W dan comping pasti
+[39:45] uangnya balik ke modal awal kalau enggak
+[39:47] habis. H.
+[39:48] Nah, itu gua udah sempat ke psikolog ke
+[39:49] apa nanya ke psikolog gitu-gitu kan ya.
+[39:51] Emang manusia kayak gitu dan lu harus
+[39:53] tahu diri sendiri. Dan kedua gua baca
+[39:55] pac bro.
+[39:56] Ini percaya gak percaya jadi gua
+[39:58] baca-baca segala macam ya lu idealnya
+[40:00] tergantung lu di switch spot berapa dan
+[40:02] kalau gua, gua udah tahu target gua itu
+[40:03] adalah sebulan itu 10 sampai 30.000 US
+[40:06] jadi hampir 200 juta sampai R juta
+[40:08] target gua kalau bagi 20 tinggal segitu.
+[40:10] Itu target yang ideal sekarang. H
+[40:12] karena anak dua terus ada mau masih
+[40:14] bisnis gitu.
+[40:16] Tapi apakah kecapai? Nah, kalau enggak
+[40:18] kecapai ujung-ujungnya top up terus tuh.
+[40:20] Jadi, jadi ada masa penceklik lah. Jadi
+[40:22] kita harus juga enggak bisa patokin
+[40:24] 30.000 US dolar. Jadi harus ee ya R juta
+[40:29] kalau cang Rp juta mungkin gua anak dua
+[40:30] kali dua kali 5 sampai 10 juta per hari
+[40:32] kali
+[40:33] itu ada ideal lah untuk living enak lah
+[40:35] i
+[40:35] oke
+[40:36] karena cost gua gede kan lu tah kan
+[40:37] kalau makan harus enak segala macam
+[40:38] karena kita harus m-tat anak lebih baik
+[40:40] gitu
+[40:41] kata KC tadi bersyukur ya
+[40:42] bersyukur
+[40:42] guys kalian bisa ulang-ulang terus yang
+[40:44] bagian ini karena judul kita kan 80%
+[40:46] trader banyakan rugi dan mungkin kalian
+[40:48] salah satunya yang bagian tadi ini 10
+[40:49] menit terakhir kalian ulang-ulang terus
+[40:51] kalian dengerin kalian pahamin supaya
+[40:52] kalian enggak jadi 80% tapi kalian jadi
+[40:54] yang profitable Ya, kita coba ngomongin
+[40:55] soal strategi sedikit deh.
+[40:57] Strategi ini kan sebenarnya banyak yang
+[40:59] bilang ketika kita sudah punya satu atau
+[41:01] dua yang paten lah ibaratnya kita tahu
+[41:03] ini bisa make money dari strategi ini,
+[41:05] kita pakai terus, right? Tapi kan
+[41:07] sometimes kalau kita lihat market ini
+[41:08] kan dinamis ya
+[41:10] berubah kayak gold yang tadi di 2021 pas
+[41:13] masih
+[41:14] eh pas lagi quantitif easing dulu habis
+[41:17] itu quantitive tightening e
+[41:18] di 2022 2023 itu kan pergerakannya beda
+[41:22] banget apalagi sama sekarang gitu
+[41:24] semenjak dia break 3.000 4.000 I ber
+[41:27] kita kan kadang bisa menemukan strategi
+[41:29] yang dulu di 2021 works bisa kita pakai
+[41:32] tapi pas kita pakai sekarang ternyata
+[41:34] sudah kurang gitu.
+[41:35] Betul.
+[41:35] Nah, kalau menurut lu kok ee kita tetap
+[41:38] harus stik sama strategi apa kita harus
+[41:40] ubah-ubah sesuai kondisi market?
+[41:42] Kalau gua ya.
+[41:42] Heeh.
+[41:43] Stick
+[41:44] karena
+[41:44] tetap samain.
+[41:45] Iya. Karena lu dengan gini lu udah tahu
+[41:47] satu lu jago satu fokusin aja. Ya
+[41:49] mungkin nanti dari situ lu bakal
+[41:51] evaluasi. Ee kalau gua udah dari sampai
+[41:54] sekarang gua pakai stik. Bedanya itu
+[41:55] nanti lu bakal tahu, oh lu evaluasi
+[41:57] mungkin di sizing-nya atau apanya.
+[41:59] Oke,
+[41:59] karena kan ya sekarang menurut gua ya
+[42:01] kayak gold ya, dulu kita trading bisa
+[42:03] buka gold satu lot, dua lot kan m
+[42:04] sekarang cuma 0,01, 0,05 sama 0,1.
+[42:07] Karena dulu kalau lagi sidewest 80
+[42:08] sampai 100 pip, sekarang sideway-nya aja
+[42:10] bisa 300 pip, bos. Gila ngeri banget
+[42:12] kan.
+[42:12] Jadi kalau gua metode selalu stick sih
+[42:14] udah gua udah paten kayak metode itu
+[42:16] udah make for living sih. Jadi gua
+[42:17] enggak bakal
+[42:17] ubah. Engak diubah-ubah,
+[42:18] enggak bakal ubah.
+[42:20] Kalau lu
+[42:20] gua agak beda jadi gua jadi devel soft
+[42:23] cat jadi ya. Oke, berantem ya. Berantem.
+[42:26] Jadi kalau kalau gua beda gitu. Kalau
+[42:28] kalau gua ee kayak contoh nih awal nih
+[42:31] gua belajar tentang technical analisis
+[42:32] gitu, belajar tentang superstance,
+[42:33] belajar tentang chart pattern.
+[42:35] Dulu ada namanya, aduh gua lupa lagi
+[42:37] namanya gua enggak pakai lagi. Jadi ada
+[42:38] pattern juga nanti dia ngelihat
+[42:40] apa eh harmonic pattern sorry, harmonic
+[42:42] pattern. Dulu kan ramai tuh. Tapi
+[42:44] setelah itu mulai muncul SMC,
+[42:46] mulai muncul SM.
+[42:47] Nah, tapi ketika kenapa ee gua belajar
+[42:50] dari doh ketika masuk ke SMC ternyata
+[42:52] mirip-mirip nih ternyata yang gua
+[42:54] pelajarin gitu loh. Jadi sebenarnya
+[42:56] materi ee materi yang sekarang berjalan
+[42:58] ada di luaran gitu, itu sebenarnya
+[43:00] semuanya menurut gua menurut gua itu
+[43:02] biasanya dari dua teori gitu tapi
+[43:03] tinggal nama nama ee namanya aja. Nah,
+[43:06] ketika gua pelajarin itu ternyata ada
+[43:08] beberapa oh ternyata metode ini bisa
+[43:10] dipakai nih. Contoh session
+[43:12] gitu. Dulu gua enggak enggak peduli
+[43:13] session
+[43:14] tapi begitu dengan rezim sekarang oh
+[43:15] session ini penting banget. Kenapa?
+[43:16] Karena berbeda loh pipsnya
+[43:19] beda loh.
+[43:21] Jadi gitu. Jadi ee gua akan adjust nih.
+[43:23] Oh, jadi gua cocoknya di Asia.
+[43:25] Nah, jadi e metodenya tetap sama cuman
+[43:27] gua akan e mungkin lebih optimiz gua gua
+[43:30] twist lagi gitu loh
+[43:31] gitu. Jadi
+[43:32] yang tetap gua pakai cu itu doang. Super
+[43:33] persistance mungkin Fibonacci doang.
+[43:36] Makin ke sini makin dikit sih kalau gua
+[43:37] ya
+[43:38] make simpel aja cuman tergantung
+[43:40] sessionnya lagi apa nih sekarang gitu.
+[43:42] Oke, pertanyaan gua gini. Lu lu kapan lu
+[43:44] tahu bahwa ini harus ada diubah sedikit
+[43:46] atau dimodifikasi?
+[43:47] Kelihatan karena kan kalau lu tiap hari
+[43:49] trading, lu akan ngelihat nih gold beda
+[43:50] nih sekarang nih. Semenjak kemarin crash
+[43:52] tahun e Februari gitu ya.
+[43:53] Beda nih pergerakannya satu hari bisa
+[43:55] berapa pips dan itu lu harus adjust gitu
+[43:57] loh. Lu enggak bisa stop loss cuma 100
+[43:59] pip lu pasti kena.
+[44:00] Lu 100 pip pasti kena. Mau gedein ada
+[44:02] yang sampai 300. Kalau ngesing bisa
+[44:03] sampai 1000 pips juga nahan.
+[44:04] Iya. Benar.
+[44:05] Ya, itu harga yang harus dibayar ketika
+[44:07] marketnya berubah gitu. Nah, kalau
+[44:08] misalkan e kayak gitu ya lu mesti adjust
+[44:10] gitu loh teknik lu. Apakah sizing lu
+[44:12] harus dikecilin atau misalkan lu entry
+[44:14] berdasarkan e yang apaagi nih yang
+[44:17] sesuai yang lu ee apa analisa gitu.
+[44:20] Jadi tergantung kondisi market. Bisa
+[44:21] jadi nanti mungkin ya berapa tahun lagi
+[44:23] beda lagi marketnya. Mungkin
+[44:25] balik lagi normal. Misalkan balik ke 80
+[44:27] pip, 100 pip lu akan adjust lagi gitu.
+[44:29] Jadi ya menurut gua di situ. Jadi lu
+[44:31] ketika lu trading, ketika lu ngelihat
+[44:33] market lu akan tahu kapan lu switching
+[44:36] ke sini, switching ke sana. Jadi,
+[44:38] jadi lu lebih lebih fleksibel sih gitu.
+[44:40] Jadi lu tahu kapan harus ee entrynya
+[44:44] yang seperti ini, nanti entry yang
+[44:45] seperti apa. Jadi, lu bisa bisa main di
+[44:47] situ sih.
+[44:48] I see
+[44:48] gitu.
+[44:49] Bagus banget ya.
+[44:50] Jadi, banyak belajar
+[44:51] gitu.
+[44:52] Eh, em kita ngomongin sedikit soal eh
+[44:55] trade. Lu kan trade untuk diri lu
+[44:57] sendiri, tapi lu berdua kan kalau enggak
+[44:59] salah punya grup kan.
+[45:00] Hm. I
+[45:01] berarti kan di dalam ada community, ada
+[45:03] orang-orang dan
+[45:05] eh you guys as a kapten di grup
+[45:06] tersebut, right?
+[45:08] Oke.
+[45:08] Nah, pertanyaan gua sebenarnya lebih
+[45:10] dari sisi bukan bukan lu ya, tapi lebih
+[45:11] dari sisi gua sebagai misalkan gua
+[45:13] member member lu lah gitu.
+[45:16] Pertanyaan gua adalah apakah kita harus
+[45:19] belajar sampai kita bisa trade mandiri
+[45:22] tanpa kita ngikutin orang atau lebih
+[45:23] bagus kalau memang kitanya tahu
+[45:25] kemampuan kita emang enggak mampu,
+[45:27] kita ikutin orang aja gitu?
+[45:28] Terserah siapa duluan. udah cong
+[45:30] gua gua kalau gua tuh suka, gua tuh di
+[45:33] grup gua ada gua bikin skills gitu. Jadi
+[45:35] kalau misalkan kalian pakai cloud gitu
+[45:37] ya, itu kan ada skills kan. Nah skills
+[45:38] itu gua lempar ke ee ke community gua
+[45:41] dan mereka tuh nanti tinggal apply
+[45:42] skills-nya itu.
+[45:43] Jadi skillsnya itu nanti tujuannya untuk
+[45:45] dia tahu dia di di stage yang mana.
+[45:48] Oke.
+[45:48] Nah, di situ dia juga bisa belajar
+[45:49] secara ya dia mau kapanpun lah belajar.
+[45:51] Jadi enggak peduli ee gua lagi online
+[45:54] atau enggak itu nanti dia tinggal kasih
+[45:55] reporting ke gua
+[45:57] gitu. Nah, ee biasanya gua orang-orang
+[45:59] pasti mikirnya penginnya ngikut aja.
+[46:02] Pasti majority pasti 90% maunya ikut
+[46:04] aja.
+[46:04] I
+[46:05] cuman ya e gua kasih rule kalau mautin
+[46:07] gua caranya seperti ini dan gua lu
+[46:09] jangan memaksakan gua nih hari ini entry
+[46:11] apa, hari ini entry apa, kadang gitu kan
+[46:12] ya tergantung gua. Gua misalkan gua lagi
+[46:14] posisi gua akan gua akan share. Kalau
+[46:15] enggak ada gua bilang gua enggak trade
+[46:16] ya hari ini. Gitu.
+[46:18] Dan ya kalau dari sisi gua, gua akan ee
+[46:21] kasih tahu ya gua seperti ini ya lu mau
+[46:23] ikut ya silakan kalau enggak ya enggak
+[46:25] apa-apa gitu. Jadi ee yang pasti pertama
+[46:28] orang pasti mau belajar dulu sih belajar
+[46:30] cara gua berpikir gitu. Intinya itu
+[46:32] karena ee yang berbeda dari mungkin dari
+[46:34] setiap orang kan cara berpikirnya kan
+[46:36] kayak gua hand gitu.
+[46:37] Benar benar pasti bed
+[46:39] pasti beda gitu. Nah kadang gua juga
+[46:40] pengin berpikir cara berpikir koh tuh
+[46:41] seperti apa gitu loh. Jadi berpikir oh
+[46:43] dia seperti ini kayak gini-gini. Nah
+[46:44] apakah gua mau willing tuh ke sana?
+[46:47] Nah kadang kan orang mikir ah gua enggak
+[46:48] mau deh. Gua mau ikut aja gitu ikut-ikut
+[46:50] aja. Cuman kan
+[46:51] e ikut aja belum tentu rules-nya lu
+[46:53] ikutin
+[46:54] gitu. Nah, itu makanya itu decision
+[46:56] tergantung dari ya di dalam seperti apa
+[46:59] gitu si member-membernya biasanya gitu.
+[47:01] Jadi kalau misalkan mau ikutin dia akan
+[47:02] ikutin bisa kalau misalkan dia agak
+[47:04] sibuk dia ikutin pas sesi tertentu doang
+[47:06] mungkin pagi doang g
+[47:07] iya karena enggak bisa tiap hari
+[47:08] benar-benar barengan kan lihatin discord
+[47:10] atau telegram
+[47:10] penting rulnya diikutin ada stop loss
+[47:12] dan sebagainya stop los cutlos harus
+[47:13] cutlos dan sebagainya kay itu sih gitu k
+[47:16] komunitas ya
+[47:17] heeh
+[47:18] gimana
+[47:19] oke kalau komunitas ya
+[47:21] masih inget engak pertanyaannya apa
+[47:24] masih ingat ke komunitas kan tadi kan ya
+[47:26] kalau yang orang ikut komunitas sih ee
+[47:28] dari punya gua ya gue itu sebenarnya
+[47:30] market gua itu gua enggak terima
+[47:32] beginner sebenarnya
+[47:33] karena kita udah gua yang orang masuk ke
+[47:35] gua itu udah tahu ya kita market outlook
+[47:38] ya dan gua sortir majority ada basic
+[47:41] trading atau enggak karena
+[47:42] banyak orang ini cuman ikut terus ada
+[47:45] sinyal diikutin kan rata-rata karena gua
+[47:47] enggak mau kayak gitu gua mereka at
+[47:48] least dia udah tahu
+[47:49] ee basicnya lah segala macam. Nah, ya
+[47:51] kita ada market outlook ya, majority
+[47:53] balik lagi cara pikir tadi sama Kak Ceng
+[47:55] sih. Tapi ya kalau gua nanti di
+[47:56] komunitas gua itu nanti ke depan ya kita
+[47:58] itu bakal lebih fokus ke edukasi. Jadi
+[48:00] gua nanti
+[48:01] oke
+[48:02] ee bakal upgrade ya karena menurut gua
+[48:04] semua orang berhak ee ada ilmu dulu sih
+[48:07] ya.
+[48:07] Jadi ee percuma nih lu ada market
+[48:10] outlook tapi lu enggak tahu kayak kita
+[48:11] dulu baca koran awal-awal lihat bursa
+[48:13] saham apa yang naik kan kita juga enggak
+[48:14] tahu nih cara baca ini bagaimana kan.
+[48:16] Jadi ya ke depannya gua akan bikin modul
+[48:20] yang lebih in buat trading di forexially
+[48:23] dan ya dari situ orang bisa belajar lah
+[48:25] ada basicnya karena
+[48:26] ee rata-ata basic orang itu terlalu
+[48:28] campur kan dia cuman ikut ini, ikut ini.
+[48:29] Tapi pertanyaan gua ee ketika udah skill
+[48:32] lu masih mau ikut join atau grup atau
+[48:33] enggak atau ikut doang? Kan tadi katanya
+[48:35] kan
+[48:35] kalau gua pribadi gua masih ikutin. E
+[48:37] kayak gua gua udah tahu nih gua ikut
+[48:38] komunitas berbayar di manapun. Kenapa?
+[48:40] Eh sor e bukan bukan ikut grupnya. ikut
+[48:43] grupnya. Iya maksudnya ikutin tradingan
+[48:45] ya. tradingan
+[48:46] ya ikutin tradingan kita double coach
+[48:48] confirmation sorry kalau ikut kita
+[48:50] double confirmation ada ilmunya kan
+[48:52] terus kita datanya orang ini kenapa
+[48:55] ambil ini kenapa di data gua enggak ada
+[48:56] jadi gua
+[48:56] jadi kita bisa belajar dari
+[48:58] iya gua ambil data orang sih jadi gua
+[49:00] bayar gua selalu pay to way apa ee pay
+[49:02] to luren jadi gua bayar dia ada misalkan
+[49:05] gold dari Chang atau segala macam ya
+[49:07] beberapa segmen kita kenapa dia ngambil
+[49:09] kayak gini sedangkan gua counter trend
+[49:10] kadang-kadang
+[49:11] data apa yang gua enggak punya gitu jadi
+[49:13] gua bisa perbaikin kayak gitu sih
+[49:14] oke Ya, cuman ada yang agak unik nih,
+[49:17] kadang-kadang gini, misalkan ini di
+[49:18] manapun ya ya mungkin yang gua lihat ya
+[49:20] karena kan gua
+[49:21] ee
+[49:22] banyak di dalam komunity saham kripto
+[49:25] atau apapun yang gua lihat misalkan ada
+[49:27] ee misalkan di grup A lah gini e
+[49:29] misalnya di grup lu lah misalkan gini lu
+[49:31] habis trade misalkan GU apa segala macam
+[49:33] lu cuan banyak nih
+[49:34] he
+[49:34] tapi ya gua misalkan gua ikutin nih
+[49:37] ya gua cuan misalkan di saat di hari itu
+[49:39] tapi pas ditarik seminggu
+[49:41] kok kalau lu cuan kok gua rugi ya gitu
+[49:43] gitu gua cari kesalahannya di kan gitu
+[49:45] kan faktornya banyak sekali. Karena
+[49:47] bisa jadi pas ee gua ikutin gua lagi
+[49:50] buka HP dapat bagian L-nya doang. Pas
+[49:52] lagi profitnya gua lagi misalkan lagi
+[49:53] kerja gua lagi enggak lihat atau
+[49:55] misalkan sizing-nya
+[49:56] pas tadi lu lagi flipping lu tulis
+[49:58] flipping lu double down tapi guanya
+[50:00] enggak berani atau pas lagi lost lu stop
+[50:02] gua maksa trade lagi apa segala macam.
+[50:03] Pokoknya intinya
+[50:04] ada kesalahan di gua lah. Jadi intinya
+[50:06] trade lu udah profit hasilnya seminggu 2
+[50:08] minggu tapi gua punya di gua rugi gitu.
+[50:10] Nah, lu ada tips enggak untuk
+[50:13] orang-orang yang memang mungkin masih
+[50:16] basic, dia belum knowledge-nya belum
+[50:17] sebanyak itu dan dia mau trade tapi dia
+[50:19] mau ngikutin grup, mau ngikutin
+[50:21] outlooknya orang lain
+[50:22] supaya mereka jangan ngikutin at the end
+[50:24] di grupnya itu untung, kaptennya untung,
+[50:26] tapi dianya rugi gitu dia harus gimana
+[50:28] gitu.
+[50:29] Oke.
+[50:30] Karena susah loh untuk ngikutin tu susah
+[50:32] sekali. Setuju. Setuju. Jadi
+[50:34] ee tipsnya sih ya karena di moto ya di
+[50:37] komunitas gua sekarang ya kita masuk
+[50:39] bareng keluarnya masing-masing karena
+[50:42] lah itu berarti bisa profitnya beda-beda
+[50:43] dong.
+[50:44] Benar. Karena kenapa gini loh kalau kita
+[50:46] karena gua pernah di dalam 10 tahun gua
+[50:48] dari saham segala macam kadang kalau
+[50:50] kita bilang udah profit terus kalau kita
+[50:52] set SLBP kena BP member marah.
+[50:55] Benar.
+[50:55] Benar kan? Terus kalau kita udah hit apa
+[50:57] kita TP dulu terus dia terbang kita
+[50:59] dimarahin lagi
+[51:00] karena kurang maksimal kadang kalau kita
+[51:02] udah kasih terus dia kena stop loss
+[51:04] salah lagi. Jadi gua per yang baru ini
+[51:06] gua bilang kita masuk bareng
+[51:08] ya kan gua bakal update. Tapi balik lagi
+[51:10] kalau udah profit sesuai nominal yang lu
+[51:13] apa balikin ke diri sendiri ya lu cukup
+[51:15] TP ya udah gitu. Jadi
+[51:17] oke
+[51:17] karena gua ada gua kadang-kadang udah TP
+[51:19] mereka masih hold terus rezeki mereka ya
+[51:21] udah jadi gua bilang cuan itu bas rezeki
+[51:23] mereka masing-masing jadi gua selalu
+[51:24] bilang gini ya m kita masuk semua barang
+[51:26] lah lu ikutin plan semua gue gua baru
+[51:28] belajar yang ikut saham nih sama yang di
+[51:31] bilang tadi gua ikutin gua lost tapi kan
+[51:32] ternyata pas itu udah udah profit mereka
+[51:34] take profit 1% 2% gua enggak di TP gitu
+[51:36] jadi
+[51:37] kita untuk ee adaptasi jadi setiap kalau
+[51:40] kalian masuk grup saran gua adaptasi
+[51:43] dulu sih seminggu du minggu lu tes
+[51:44] size-nya gimana terus dari punya nya dia
+[51:46] kan pasti ada data doang dia. Ee nih
+[51:49] kalau orang rajin ya dia TP pas kapan
+[51:51] gitu. Jadi lu bisa tahu nih lu punya lu,
+[51:53] lu harus rajin juga. Udah bayar lu
+[51:55] jangan cuma ikut mentah-mentah gitu lu
+[51:57] telah
+[51:58] apa yang dia lakuin lah.
+[51:59] Iya lu kadang orang cuma ikut ketiplek
+[52:01] kan. Oh ini plannya dikasih nih market
+[52:02] update jebret kita kasih ini. Tapi dia
+[52:05] udah TP kan misalnya gua udah TP duluan
+[52:07] terus ini mereka belum TP. Jadi lu harus
+[52:08] ada datanya dan selalu ya udah lu tahu
+[52:11] ya udah mungkin 20 30 pips TP out ya
+[52:13] udah cukup kelar. Kalau udah gitu doang
+[52:15] sih.
+[52:15] Kalau gua dari gua kayak gitu.
+[52:16] I kalau dari lu
+[52:18] kalau dari gua lebih gua tuh ngasahu
+[52:20] mereka tuh cara berpikirnya.
+[52:22] Kenapa entry ini reasonnya kenapa? Gua
+[52:24] selalu kust reason-nya karena biar
+[52:25] mereka belajar juga
+[52:26] dan gua enquest gua dari awal tuh yang
+[52:28] mau ikut ke gua tuh mereka belajar dulu
+[52:30] seperti itu. Kalau mereka
+[52:31] jadi bukan orang yang buta yang sama
+[52:33] sekali enggak ngerti tentang market
+[52:34] langsung asal pencet asal pencet jangan
+[52:35] yang kayak gitu.
+[52:36] Betul. Enggak kayak gitu gitu. Itu pun
+[52:37] kalau misalkan benar tadi kayak lu
+[52:39] bilang dan jadi dia tuh
+[52:40] kita entry nih ngikutin PL gitu misalkan
+[52:43] kadang kan dia lagi enggak ngelihat atau
+[52:44] lagi apa gitu ya terus misalkan cut los
+[52:47] nih terus kita kan ada ya misalkan ada
+[52:48] yang reentry gitu ya atau misalkan kita
+[52:50] cari tradingan lain di waktu
+[52:51] reentrynya untung dia enggak ikutan
+[52:52] nah dia enggak ikutan terus dia kesal
+[52:55] nih si coaching cuman gua gua kagak gitu
+[52:57] nah makanya lu e lu belajar dulu
+[52:58] reason-nya kenapa gitu biasa gua kasih
+[53:00] outlook juga gua kasih outlook sama lah
+[53:02] semua hampir sama kasih outlook dan
+[53:03] sebagainya
+[53:04] nah lu belajar cara baca outlook juga
+[53:06] jadi outlook tuh jangan mam Mentah lu
+[53:07] terima juga jadi kayak, "Oh, nih naik
+[53:09] berarti buy dong gitu." Enggak juga.
+[53:10] Kadang nanti ketika tengah-tengah bisa
+[53:11] jadi counter juga
+[53:13] kadang oh ada update outlook juga gitu.
+[53:15] Jadi market kan selalu berubah kan.
+[53:17] Selalu berubah. Nanti kadang misalkan
+[53:18] news seperti apa jadi kita mesti adjust
+[53:20] juga outlook-nya. Jadi jangan terlalu
+[53:23] ee percaya juga sama Outlook gitu, mesti
+[53:25] konfirmasi lagi. Nah, itu biasanya nanti
+[53:26] member juga belajar gitu dan ya gua
+[53:29] encourage mereka untuk belajar dulu
+[53:30] cari tahu reason gua tuh kenapa entry
+[53:32] ini
+[53:32] gitu. Dan biasa gua kasih tahu juga
+[53:34] entry ini karena ini.
+[53:35] Stoplnya di sini loh. Kenapa?
+[53:37] ada swing, ada area swingnya gitu. Dan
+[53:40] ya dari situ mereka belajar gitu. Oh,
+[53:42] gua ikut coaching nanti lama-lama
+[53:43] tinggal oh sieng juga buy nih gua juga
+[53:46] ada conviction buy. Oh sama ya udah tek
+[53:49] match n tinggal bareng gitu. Jadi ee
+[53:52] lebih ke sana sih ujungnya karena emang
+[53:55] tujuan mungkin kalau edukasi
+[53:56] ujung-ujungnya kan penginnya dia tadi
+[53:58] bisa mandiri juga gitu.
+[53:59] Iya. Iya. Iya.
+[54:00] Jadi bukan cuman ngikut-ngikut aja ya.
+[54:02] Karena kalau ngikut-ngikut doang kan ya
+[54:04] capek juga sih. Benar. Benar gitu. Tapi
+[54:06] mayoritas di komunitas lu banyakan yang
+[54:09] memang datang untuk mau belajar atau
+[54:11] datang emang pengin disuapin? Mayornya
+[54:13] sekarang. Sekarang. Sekarang
+[54:15] kalau di gua ada beberapa yang mau
+[54:16] disuapin juga. Jadi gua bisa bilang ya
+[54:18] 60 mau belajar 40%
+[54:20] 60. Kalau dulu
+[54:22] kalau gua yang sekarang ya karena kan
+[54:24] beda nih yang gua sekarang itu karena
+[54:26] gua memang kasih market outlook disuapin
+[54:27] ya.
+[54:28] Tapi ada beberapa member ini 50% dari
+[54:30] kelas yang sudah ikut kelas gua kan.
+[54:32] Jadi ya 50-fy sih kalau dari gua. Cuman
+[54:35] yang gua bilang tadi, ke depan gua akan
+[54:37] lebih fokus untuk ee edukasi. Jadi kita
+[54:39] bakal kasih edukasi, terus kita juga
+[54:41] kasih nantilah coming soon kita juga
+[54:42] bakal buat lebih baik. Jadi orang ee
+[54:45] belajarnya biar satu aliran gua nih
+[54:47] kayak gini gitu. Jadi enggak enggak
+[54:49] pusing gitu.
+[54:50] Iya. Biar sama ya semua.
+[54:51] Iya. Satu sama gitu.
+[54:52] Oke. Gua ada satu pertanyaan lagi tapi
+[54:54] nanti di terakhir. Sebelum itu kita mau
+[54:56] jawabin beberapa pertanyaan dari
+[54:58] mereka yang di Instagram karena mereka
+[55:00] sudah semangat banget kemarin lihat ada
+[55:01] dua profesional trader di sini.
+[55:03] Pertanyaan tadi kita udah pilih yang
+[55:04] menarik ini yang pertama cara manage
+[55:06] mental yang down setelah margin call ya
+[55:09] karena
+[55:10] margin call itu bisa jadi kan pas lagi
+[55:12] news atau misalkan kayak Kohen bisa MC
+[55:15] tu kali
+[55:16] iya iya
+[55:17] itu pasti banyak lu dari lu dulu deh
+[55:19] ya gue k
+[55:21] loadingnya gagal terus ya enggak sih
+[55:22] balik lagi MC ini ee kita ngomong MC
+[55:25] modal besar lah ya kalau kecil gua
+[55:26] enggak hitung lah karena memang gua itu
+[55:27] ada porsi jatal los-nya
+[55:28] ee kalau memang besar ya jadi gua pernah
+[55:31] waktu itu ee saya Rp10.000 kan itu gede
+[55:34] banget R juta.
+[55:34] Kapan itu
+[55:35] yang pas nge-flip lah ya 100 ke R5.000
+[55:37] withdraw Rp15.000.000-nya hilang
+[55:40] sejap ya. Jadi cara ee
+[55:43] manage-nya ya sebenarnya satu hilang
+[55:44] dulu sih. Kalau gua ya gua bakal jauhin
+[55:47] istri gua sama anak gua.
+[55:49] Ini ini benar lu menyendiri
+[55:51] gua menyendiri.
+[55:51] Menyendiri
+[55:52] ke kafe kalau enggak nge-gym sih.
+[55:54] Oke. Kayak ben berapa lama itu?
+[55:56] Berapa lama
+[55:57] sampai malam
+[55:59] tapi gua akan keliling ke mana istri
+[56:00] gua. Gua pasti kalau keluar gua akan itu
+[56:03] iya muter-muter menyibukkan waktu aja
+[56:05] supaya
+[56:06] enggak ngelacar dulu. Jadi lebih
+[56:08] tenangin diri dulu, bikin happy dulu
+[56:10] lah. Kalau lagi jangan-jangan sama
+[56:12] keluarga ya udah di hotel aja.
+[56:15] Pokoknya intinya buat renung aja sih.
+[56:17] Kenapa ya kenapa ya tau gitu gua enggak
+[56:19] usah gitu kan semua kan tahu di gitu
+[56:21] tahu gitu. Tahu gitu. Tahu gitu.
+[56:23] Indian ya. Ya, gua mental down ya
+[56:25] sebenarnya kalau gua udah terbiasa lost
+[56:27] sih karena yang tadi mental down gua itu
+[56:29] ya sebenarnya bukan karena margin call
+[56:31] karena ya menurut gua gua dapat anugerah
+[56:33] bisa mental gede karena pas kejadian
+[56:35] anak gua yang sehari gua harus keluarin
+[56:37] duit ee R50 juta itu kan kayak nyetor ke
+[56:40] broker deposit 2.000 3.000 MC 2000 3.000
+[56:42] MC tiap hari tuh Pak deposit lagi jangan
+[56:44] lupa kan kayak bukan trading kan. Jadi
+[56:46] ee menurut gua ya menerima pasra sih
+[56:49] udah jadi dari saat itu ketika gua habis
+[56:52] gede ya udahlah terima aja lah.
+[56:53] Lu butuh waktu berapa lama untuk balik
+[56:55] ke ke trading lagi?
+[56:56] Nah gua punya anugerah gua cepat sih
+[56:59] enggak ini puji Tuhan sih
+[57:00] berapa cepat ya? Sejam lagi.
+[57:02] Sejam mah enggak kena mental itu namanya
+[57:03] enggak sehari lah.
+[57:05] Sehari.
+[57:05] Sehari. Tapi kalau udah lagi muak banget
+[57:07] gua seminggu lah jalan-jalan full.
+[57:09] Enggak usah lihat market sih.
+[57:10] Dia tuh udah muak banget tuh rasanya.
+[57:11] Udah gua ngelihat sama grup aja gua,
+[57:14] guys saya break dulu ya. Gue ngomong
+[57:16] gitu kok udah kita rehat dulu gitu. Jadi
+[57:17] ada momentumnya kayak gitu. Jadi
+[57:19] e ini karena percuma kalau kita paksain
+[57:21] member los kita marah lagi nanti
+[57:24] e viral lagi.
+[57:26] Jadi better ya maksudnya e setelah dari
+[57:28] itu gua belajar loss itu bisa dibalikin
+[57:31] ya perlahan enggak bisa langsung instan.
+[57:32] Sama kayak kita punya hutang
+[57:34] enggak mungkin lu punya hutang 5 M lu
+[57:35] balikin sekejap kan. Jadi memang harus
+[57:37] proses sih
+[57:38] pelan-pelan kayak gitu.
+[57:40] Lu gimana Ceng?
+[57:41] Kapan kapan terakhir MC dulu? Kapan coba
+[57:43] cerita
+[57:44] hari kemarin lah itu parah banget sampai
+[57:47] 30.000
+[57:48] posisi B berarti kan lu B karena masih
+[57:50] PD banget itu covid banget itu flipping
+[57:53] juga lumayan gede juga gitu dan setelah
+[57:54] itu one day loh one day hilang loh
+[57:56] ya kan turunnya langsung jebret kan ada
+[57:59] itu habis 20.000 R.000an an gitu. Jadi
+[58:01] itu ya
+[58:02] sebenarnya bukan hilang modalnya, hilang
+[58:04] profit. E realize profitnya.
+[58:05] Iya. Yang sudah dikumpulin lama kan
+[58:07] bertahap soalnya kan.
+[58:07] Iya. Kayak gitu. Dan itu kayak ngerasa
+[58:08] kayak ya kesal ada pasti kesal aja lah.
+[58:11] Kesal gitu pengin ee kadang berhenti
+[58:15] dulu. Gua juga berhenti juga itu gua
+[58:16] berhenti. Gua berhenti dulu seminggu, 2
+[58:18] minggu. He.
+[58:19] Untuk mulai lagi juga gua justru awalnya
+[58:21] di forex dulu. Mulai lagi. Jadi setelah
+[58:22] itu di forex dulu pelan-pelan.
+[58:24] Oh masuk gold lagi gitu. Oh gua tahu nih
+[58:25] gold-nya udah berubah nih. E
+[58:27] pergerakannya gua ajust. Makanya gua di
+[58:28] situ gua ajust kayak gitu. Jadi ya gua
+[58:32] sama sih mungkin 2 tahun lalu juga 2004
+[58:34] juga waktu itu gua sempat los gede juga
+[58:36] gua ketemu lari gitu gua olahraga lari
+[58:38] terus lari ee mulai apa nyibukin diri
+[58:41] aja sih nyibukin diri
+[58:42] biar lupa dulu lah itu
+[58:43] lupa dulu jadi ngerasa oh ternyata dari
+[58:46] dari ini out of topic sedikit jadi
+[58:48] ketika lari gua happy juga dopamin kan
+[58:50] juga
+[58:51] hit juga gitu kan jadi
+[58:53] ngerasa ketika ini sudah mulai tenang
+[58:54] nih lebih lebih sabar juga lebih passion
+[58:56] juga nah itu baru mulai lagi gitu jadi
+[58:58] ya cari kesibukan pasti harus Terus ee
+[59:00] ya paling ketemu orang lu cerita kayak
+[59:02] gini kan kita pada berpagi juga su
+[59:03] cerita oh lagi los lagi apa ya lu
+[59:05] ngomong aja gitu apa adanya enggak perlu
+[59:06] kayak
+[59:07] malu lah
+[59:08] enggak pertupin soalnya kan kita bukan
+[59:09] ja mimpi
+[59:10] iya gitu gua lagi los segini ya udah
+[59:12] gitu
+[59:13] paling nanya lu lagi lagi posisi apa
+[59:15] gitu-gitu kan ya cerita gitu
+[59:16] kalau ketemu main katanya goblok kok
+[59:18] bisa iya
+[59:19] gitu doang kan
+[59:20] tapi kan kalau orang kadang kadang malu
+[59:22] oh gua los gini gua malu ent ngelihat
+[59:24] orang ini
+[59:25] benar apalagi dia ngelihat orang ini kok
+[59:27] dia cuannya gede banget gini gini gini
+[59:28] mau gimana kan trading memang engak
+[59:29] Enggak bisa can terus kan.
+[59:30] Jadi baik lagi ya lu cerita ngobrol.
+[59:33] Kalau gua, kalau gua pribadi gua ngobrol
+[59:35] sama istri gua kasih tahu gua lagi los
+[59:36] kayak kayak gini biasa dia ingetin
+[59:37] kadang oh lu berhenti dulu aja enggak
+[59:38] usah ini lu ngapain dulu kek
+[59:40] apa ee e hobi dulu kejain hobi dulu
+[59:43] dulu.
+[59:43] Berapa lama biasa waktu habis itu baru
+[59:44] balik lagi?
+[59:45] Seminggu 2 minggu minggu
+[59:46] seminggu 2 minggu sih sama seminggu du
+[59:47] minggu sama.
+[59:48] Iya seminggu, dua minggu karena kita
+[59:49] enggak boleh terlalu lama ke market
+[59:50] karena lu nanti hilang sense of
+[59:51] touch-nya.
+[59:51] Nah, benar. I
+[59:52] karena gua lihat nih ya banyak
+[59:54] influencer yang udah jago dapat jackpot
+[59:55] terus dia enggak sentuh trading lagi dia
+[59:58] baik lagi tuh bakal beginner lagi pasti
+[60:00] karena karakternya beda lagi. kayak gua
+[60:01] udah gua gak bisa lagi tahun gua gak
+[60:03] bisa kayak tahun lalu amat maksudnya ya
+[60:07] kan harus ada sendetnya kan karena
+[60:09] banyak banget sekarang yang dapat
+[60:10] jackpot gua beberapa teman juga udah
+[60:12] lihat eh dia enggak udah
+[60:14] gua give up terus lu balik lagi lu itu
+[60:16] capek loh buat tahu market analis gimana
+[60:18] structurnya gimana karnya gimana news
+[60:20] apa yang terjadi kan lu enggak ikutin
+[60:21] lag jadi susah
+[60:22] benar
+[60:22] itu harus belajar lagi jadi kayak ya
+[60:24] kalau udah itu gua makanya gua kasih
+[60:25] waktu seminggu kalau c kan sampai 2
+[60:27] minggu
+[60:27] gua seminggu kayak liburan lebaran decot
+[60:29] dah kelar
+[60:30] kayak kayak putus cinta udah kelar nanti
+[60:33] mungkin lu butuh pace kayaknya
+[60:35] mau tiba tahu pace tahun ini gimana tahu
+[60:38] pac tah tahun lalu sama tahun ini gua
+[60:40] gua parah banget tahun lalu kayak
+[60:41] gampang banget tr gampang tahun ini
+[60:42] susah banget
+[60:43] iya benarbenar
+[60:45] eh kita ke next question nanti kita baru
+[60:47] ngobrol lagi habis lanjut
+[60:49] bertahan di market dengan modal minim ko
+[60:51] ini pertanyaan yang kita pilih lumayan
+[60:53] bagus karena
+[60:54] ee banyak kan orang pengin start
+[60:57] iya
+[60:58] ee mungkin karena dia memang enggak
+[61:00] punya punya modalnya, enggak punya modal
+[61:02] besarnya atau memang mereka ya pengin
+[61:04] start pakai modal kecil dulu biar kalau
+[61:05] misalkan rugi kan biar aman kan.
+[61:06] Jadi kalau ngomongin untuk bertahan
+[61:08] dengan modal minim let's say R00.000
+[61:10] sejuta atau 50 dolar 100 dolar lah.
+[61:13] Itu gimana tipsnya? Mungkin dari lu dulu
+[61:14] boleh.
+[61:15] Oh kalau kalau dari gua ya gua gua
+[61:17] enggak bisa ngasih tahu yang benar-benar
+[61:19] waktu talk banget nih karena gua enggak
+[61:20] melakukan itu juga karena
+[61:22] awalnya memang gua kerja gitu kerja sama
+[61:23] orang, kerja sama di company juga memang
+[61:25] cari modal dari situ.
+[61:27] Jadi cari likuiditas dari situ dulu.
+[61:29] Jadi kalau mungkin yang gua bisa kasih
+[61:30] saran adalah buat mereka ya lu jangan
+[61:33] misalkan 50 dolar nih ngasa lu bisa
+[61:35] let's say lu beginner stak lu dapat
+[61:37] dapat R juta misalkan.
+[61:38] Nah kadang eh gua kalau kayak gini dapat
+[61:40] segini besok dapat segini juga wah gua
+[61:42] enggak usah kerja dong.
+[61:43] H
+[61:43] gua enggak usah enggak usah ini enggak
+[61:45] usah kerja ril misalkan
+[61:47] gua keluar aja deh gua fokus ini. Nah
+[61:48] itu salah
+[61:48] sehari dapat R juta kan.
+[61:50] Nah itu salah menurut gua. Kenapa?
+[61:51] Karena ya lu lagi apapun lagi ngerjain
+[61:53] sekarang lu tetap lakukan itu lu cuma
+[61:55] luangin waktu 1 sampai 2 jamnya untuk
+[61:56] trading. berap pun di dari trading itu
+[61:59] ya lu nikmatin
+[62:00] ya
+[62:01] udah sampai lu main game of capital lu
+[62:04] kumpulin duit kumpulin duit kumpulin
+[62:05] duit lu jangan jangan gengsi gitu loh
+[62:07] jangan sampai kayak oh gua dari trading
+[62:09] bisa dapat segini udahlah gua trading
+[62:10] aja gitu itu kesalahan orang menurut gua
+[62:12] nah ketika lu sudah mulai settle lu udah
+[62:14] mulai ngerasa oh gua udah dapat lu udah
+[62:16] hitungin lu udah siapin dana darurat
+[62:18] udah siapin buat investment juga ini kan
+[62:20] trading tuh cuma sal one of the way
+[62:22] doang ya
+[62:22] tadi sihen juga
+[62:23] dan enggak harus juga loh enggak harus
+[62:24] juga kalau lu punya skill di tempat lain
+[62:26] bisa
+[62:27] goid gitu loh. Jadi ee kayak Kohen
+[62:29] bilang dia invest ke bisnis juga udah
+[62:30] trading juga mungkin sekarang lebih
+[62:32] banyak lebih ke bisnisnya mungkin ya gua
+[62:34] enggak tahu nanti boleh kasih tahu tapi
+[62:36] mungkin tradingnya enggak enggak se
+[62:37] enggak segila dulu gitu
+[62:39] sekarang lebih ke bisnis gitu jadi kan
+[62:40] nanti ada fase fase di mana lu lagi
+[62:42] sekarang lagi main misalkan cuma 1 2 jam
+[62:44] pelan-pelan lu naikin 3 4 jam lu nanti
+[62:46] lama-lama oh gua tadi bisa nih kerja di
+[62:48] apa e kerjanya gua mungkin nanti ee
+[62:50] freelance sambil gue trading gitu
+[62:52] pelan-pelan lu bisa transisi di situ.
+[62:54] Nah, sampai situasi tertentu e lu tuh
+[62:56] bisa akhirnya oh gua bisa trading for
+[62:58] living gitu loh. Nah, itu butuh waktu
+[63:00] dan itu butuh skills juga butuh
+[63:01] experience
+[63:02] gitu sih. Jadi enggak bisa
+[63:04] instal langsung sih kalau menurut gua.
+[63:05] Makanya
+[63:06] mungkin e enggak waktu talk banget
+[63:08] karena gua enggak melakukan itu dari
+[63:09] modal kecil banget. Cuman gua emang
+[63:11] kumpulin duit sampai ya ada duit
+[63:13] tertentu ya gua baru mulai kayak gitu.
+[63:15] Baru mulai. Oke. Strateginya gimana? Kok
+[63:18] 100 dolar ya? 100 dolar misalkan 100
+[63:19] dolar
+[63:19] enggak bisa gini gua bakal bilang untuk
+[63:21] tips bertahan dengan modal minim. Heh.
+[63:23] He.
+[63:24] Satu hal yang pertama adalah luok semua
+[63:27] influencer yang full margin. Itu yang
+[63:29] pertama sih menurut gua.
+[63:31] Ini yang penting jadi
+[63:32] oh gua ngerti, gua ngerti konteksnya.
+[63:33] Bukan full marginnya salah ya, tapi
+[63:35] konteksnya karena lu modal lu cuma 100,
+[63:37] lu ikutin lu habis lu enggak bisa ulang
+[63:38] lagi.
+[63:40] Karena ee gua bukan menjelekkan karena
+[63:42] rata-rata orang ikut trading karena
+[63:43] melihat kayak gitu fing dan segala
+[63:45] macam.
+[63:45] Kedua
+[63:46] dari gua ya jauhin pair gold.
+[63:49] H
+[63:49] karena enggak bisa tuh 100 dolar tuh.
+[63:51] Karena enggak enggak bisa
+[63:52] enggak bisa. Tapi menurut gua jangan 100
+[63:54] dolar lah. Karena kalau paling ideal itu
+[63:55] sebenarnya 200
+[63:56] karena itu setara akun Profilm 5.4% dari
+[63:59] drawdown. Jadi
+[64:00] kalau di market sekarang menurut gua 100
+[64:02] cepat habis.
+[64:03] Oke. 200 lah.
+[64:04] 200 lah ya. Terus ee ketiga yang paling
+[64:07] penting ya tadi lu harus punya kerjaan
+[64:08] jangan ini uang lu, uang lu satu-satunya
+[64:12] lu tradingin kan habis
+[64:13] habis kan. Jangan sih. Dan yang keempat
+[64:16] ya itu ee realistis.
+[64:18] Iya. Udah tipsnya itu doang sih. jauhin
+[64:21] influencer blok yang enggak enggak jelas
+[64:23] tuh
+[64:24] ya menurutnya kalian untuk cara enggak
+[64:25] jelas ya
+[64:26] bloknya blok kita bert
+[64:29] saya bukan influencer sayaer
+[64:30] mungkin maksudnya yang enggak make sense
+[64:31] lah untuk lu pemula buat ng bawa kecil
+[64:34] besa kan enggak enggak gitu kan
+[64:35] maksudnya
+[64:36] ee yang kedua ya balik lagi jauhin pair
+[64:38] gold ya maksudnya
+[64:39] gold bagus bisa buat kaya tapi enggak
+[64:40] buat semua orang
+[64:41] benar agree
+[64:42] iya kan rata yang menangnya berapa sih
+[64:44] yang jago yang sekarang yang sampai
+[64:45] bertahan kan beberapa sedikit kan tapi
+[64:47] kan
+[64:48] ya belajar sabar dari ini karen market
+[64:51] lebih better sih menurut gua karena
+[64:52] enggak harus gold kok untuk lu make
+[64:53] money
+[64:54] kayak gitu. Jadi, gua juga balik
+[64:55] comeback-nya dari
+[64:56] forex.
+[64:57] Forex gitu. Jangan modal kecil juga.
+[64:59] Jadi, survive aja gitu dari kecil
+[65:01] compounding enggak usah compounding.
+[65:02] Di compound aja gitu.
+[65:03] Dulu gua 200 selalu 80% di WD 20%
+[65:06] componing
+[65:08] WD. Habis itu kalau udah ada skill beli
+[65:11] akun prof.
+[65:12] Hm.
+[65:12] Gitu.
+[65:13] Itu sih dari gua.
+[65:14] Oke, sebelum menutup
+[65:16] h
+[65:16] perjumpaan kita hari ini, one last
+[65:18] question.
+[65:19] Em kita ngomongin tadi kan sesuai judul
+[65:22] 80% trader yang
+[65:24] rugi
+[65:24] ini rugilah ibaratnya gara-gara mungkin
+[65:26] marketnya atau adiknya market atau
+[65:29] sebenarnya karena dirinya sendiri apa
+[65:30] segala macam dan kita pengin sebenarnya
+[65:32] teman-teman di sini khususnya anak-anak
+[65:34] muda yang baru mau terjun ke dunia
+[65:36] trading apalagi trading dengan leverage
+[65:38] gold atau forex market mereka jangan
+[65:40] sampai jadi 80%-nya jangan sampai jadi
+[65:41] gagalnya tapi bisa jadi yang survive ya
+[65:44] mungkin enggak langsung jadi profitable
+[65:45] trader lah mungkin kan awal-awal kan ada
+[65:47] rugi ada untung tapi
+[65:48] bisa survive dulu bisa belajar nanti di
+[65:50] tahun ketiga, tahun keempat, tahun
+[65:51] kelima benar bisa make money dari market
+[65:53] gitu kan kita harapannya.
+[65:53] Betul.
+[65:55] Kalau dari lu wejangannya apa, Cang yang
+[65:56] harus dilakuin sama yang jangan
+[65:58] dilakuin? Mungkin masing-masing tiga
+[65:59] poin buat mereka.
+[66:00] Belajar sih menurut gua belajar karena
+[66:03] di awal yang bikin gua bisa survive itu
+[66:04] belajar.
+[66:05] Oke
+[66:05] ya. Belajar untung untungnya gua belajar
+[66:07] di tempat yang tepat ya,
+[66:08] bukan belajar yang di tempat yang
+[66:09] abal-abal juga yang yang jelek gitu.
+[66:11] Jadi belajar di sana itu belajar juga
+[66:13] enggak lama setahun loh. Itu belajar
+[66:14] setahun
+[66:15] benar-benar ee ngerjain tugas-tugasnya,
+[66:18] bikin analisa sampai ratusan analisa
+[66:20] bikin bikin before after dan sebagainya
+[66:22] baru terjun gitu. Dan itu next time
+[66:24] belum tentu orang mau kayak gitu apalagi
+[66:26] dengan era sekarang ya
+[66:27] dengan era yang semua sebelah cepat,
+[66:29] semua sebbak instan dan mereka tuh
+[66:31] kadang mereka maunya hari ini trading,
+[66:32] hari ini mau cuan gitu. Nah, itu ya
+[66:35] mungkin kalian tuh harus mti mesti lebih
+[66:37] sabar gitu loh. Dan tadi kalau ee yang
+[66:40] kedua ya lu jangan masuk banyak grup
+[66:43] menurut gua sih.
+[66:44] Jangan terlalu banyak masuk banyak grup.
+[66:45] Jadi bias gitu.
+[66:47] Iya jadi bias. Terlalu banyak bias gitu.
+[66:48] Jadi lu ya lu pilih aja satu atau dua
+[66:50] gitu maksimal dua lah dengan spesialis
+[66:52] berbeda. Contoh satu di Nasdaq, satu di
+[66:54] Forex, satu di Gold misalkan gitu ya.
+[66:55] Iya.
+[66:56] Jadi beda gitu loh. Dan lu pelajarin
+[66:58] cara cara dia berpikir.
+[66:59] Dia berpikir cara entry ini seperti apa.
+[67:01] Oh dia gamepl-nya seperti ini. Lu
+[67:02] analisa gitu loh. Jadi jangan cuma
+[67:04] mentok-mentok kayak lu ngikutin dia 100%
+[67:06] gitu. Bahkan gua juga gue suka bilang lu
+[67:08] jangan terlalu ikutin gua. Lu ngerti
+[67:09] dulu cara entrynya gimana gitu loh.
+[67:11] Karena biar lu tuh belajar. Jadi lu tahu
+[67:14] e ketika next-nya ketika trading sendiri
+[67:16] lu bisa
+[67:17] entry berdasarkan conviction lu sendiri
+[67:18] gitu.
+[67:19] Itu sih. Dan yang terakhir bersyukur ya.
+[67:21] Jadi berapapun dapatnya lu bersyukur
+[67:24] enggak usah bandingin sama orang lain.
+[67:26] Jangan kohen hand ya.
+[67:27] Iya kalau yang beda ya kalau dia
+[67:30] gitu banyak
+[67:31] kadang mau kasih tahu gua cuan berapa
+[67:33] dia lebih gede lagi. Ah jangan dah
+[67:34] enggak jadi gitu.
+[67:36] Tapi intinya bersyukur gitu. Kayak
+[67:37] misalkan ya kalau gua kan kondisi gua
+[67:39] punya keluarga punya anak ya udah kalau
+[67:41] misalnya apa punya waktu
+[67:43] terus ada bisa sampai main sama anak
+[67:45] happy juga ya itu ya menurut gua salah
+[67:47] satu grateful. Kalau kalian masih
+[67:48] single, kalian bisa sambil kerja, bisa
+[67:50] sambil misalkan mau mau mau beli apa
+[67:53] bisa gitu ya. Jadi lu itu menurut gua
+[67:55] salah satu grateful loh orang karena
+[67:57] ee banyak orang-orang di sana mungkin
+[67:59] lebih sulit ya gitu ya. Jadi ketika itu
+[68:01] kayak lu bersyukur gitu loh. Itu sih
+[68:03] tapi ketika lu combine tiga itu udah lu
+[68:05] akan growing sih.
+[68:07] Oke
+[68:07] gitu.
+[68:08] Thank you C. H
+[68:09] Oh we jangan ya. Asik. Yang pertama
+[68:12] teman-teman ya, pastiin teman-teman
+[68:13] pilih mentor sih kalau gua salalu.
+[68:15] Karena lu tanpa mentor it's nothing ya
+[68:18] menurut gua.
+[68:18] Jangan yang salah ya.
+[68:19] Iya. Tapi mentor yang benar ya.
+[68:20] Kedua, ya tadi belajar. Nah, ini juga
+[68:23] penting sih belajar tapi dari berbagai
+[68:26] tempat APBN. Ambil positif dan buang
+[68:28] negatifnya ya kan. P mentor lu
+[68:30] banyak. Karena sekarang banyak banget
+[68:31] orang enggak mau invest ke diri sendiri.
+[68:33] Mereka lebih baik habis duit di market
+[68:35] dulu baru belajar sudah habis gitu. He.
+[68:37] Terus yang terakhir sih menurut gua yang
+[68:40] paling penting adalah jangan pernah lu
+[68:42] membandingkan diri lu untuk contoh nih
+[68:44] kayak gua. Gue itu dulu beberapa mentor
+[68:46] ya apa live trading kok dia enak ya
+[68:49] sekali pencet bisa dapat 2000. Nah,
+[68:51] gua pengin kayak dia. Jadi menurut gua
+[68:53] jangan pernah menjadikan diri lu seperti
+[68:54] orang lain tapi jadia lu diri lu
+[68:56] sendiri.
+[68:56] Karena ee itu yang paling penting.
+[68:59] Karena gua barrier gua enggak bisa gede.
+[69:01] Karena gua dulu pengin jadi kayak dia,
+[69:03] tapi enggak bisa.
+[69:04] Hm. Jadi
+[69:07] aja sih
+[69:07] itu kalau dari gua ya. Tapi sama Keng
+[69:09] always blessing. Bersyukur sih itu gua
+[69:11] enggak tahu sih yang orang udah kena
+[69:13] hikmah dan punya anak dan jatuh ya
+[69:15] mungkin bersyukur itu adalah kunci yang
+[69:17] paling paling bagus sih di dunia ini ya.
+[69:19] Karena
+[69:20] ben
+[69:20] e ya uang enggak ada
+[69:22] ya. Bukan konteksnya bukan trading
+[69:23] doangnya.
+[69:24] Lu mau bisnis apun
+[69:25] mau gede-gedean profit lu gedein profit
+[69:27] ini kan semua sudah punya rezekinya
+[69:28] masing-masing kan.
+[69:29] Karena kan kita bukan ngadu siapa profit
+[69:31] lebih gede ya kan.
+[69:31] Iya betul. Yang penting lu happy atau
+[69:33] enggak sama hidup lu gitu aja sih.
+[69:34] Iya. Banyak orang profit gede gak happy
+[69:35] loh.
+[69:36] Benar.
+[69:36] Banyak loh gua lihat. Terus ada orang
+[69:38] orang yang gede udah cuan itu happy bisa
+[69:39] makan keluarga.
+[69:40] Karena rata-rata orang udah cuan gede
+[69:42] enggak nikmatin gak spend sama keluarga.
+[69:43] Kalau gua kan dapat duit e besar kecil
+[69:45] nikmatin sama keluarga gitu. Jadi it's
+[69:47] my fashion of life gitu.
+[69:48] Kayak gitu sih dari gua.
+[69:49] Keren. H.
+[69:50] Thank you banget Kohen. Thank you banget
+[69:52] yang
+[69:53] udah luangin waktunya.
+[69:54] Oke teman-teman itu dia Trading Terorist
+[69:56] episode kedua. Sampai ketemu di episode
+[69:58] ketiga. Jangan lupa like, comment,
+[69:59] subscribe, nyalain notifnya.
+[70:03] Yeah.

@@ -1,0 +1,11 @@
+{
+ "steps": {
+  "corpus/select": 14.503,
+  "segments/build": 4.626
+ },
+ "rows": {
+  "corpus/select": 0,
+  "segments/build": 1566
+ },
+ "cpu_count": 12
+}

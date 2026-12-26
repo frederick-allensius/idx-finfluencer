@@ -1,0 +1,16 @@
+{
+  "window": [
+    "2024-01-01",
+    "2026-10-25"
+  ],
+  "n_trading_days": 666,
+  "median_active_influencers": 4.0,
+  "n_segments_in_shares": 52994,
+  "n_influencers": 16,
+  "most_prolific_influencer": "P1",
+  "most_prolific_share_of_segments": 0.5427784277465374,
+  "n_surge_episodes": 175,
+  "surge_episodes_dominated_by_one_influencer": 123,
+  "median_surge_days": 2.0,
+  "largest_group_equal_weight": "general_talk"
+}

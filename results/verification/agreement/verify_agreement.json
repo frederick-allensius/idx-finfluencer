@@ -1,0 +1,62 @@
+{
+  "run": "full",
+  "threshold_kappa": 0.61,
+  "human_vs_llm_all": {
+    "n": 2000,
+    "observed_agreement": 0.945,
+    "cohen_kappa": 0.8710084442562992,
+    "gwet_ac1": 0.9041357577109708,
+    "share_yes_first": 0.6845,
+    "share_yes_second": 0.6995,
+    "kappa_ci95_bootstrap": [
+      0.8479422457306452,
+      0.8940452608536397
+    ]
+  },
+  "note": "each verifier rates their own 1,000 rows (no shared rows): human_vs_llm_all pools both",
+  "human_vs_gemma_all": {
+    "n": 2000,
+    "observed_agreement": 0.9545,
+    "cohen_kappa": 0.8906872767197535,
+    "gwet_ac1": 0.9221778070347413,
+    "share_yes_first": 0.6845,
+    "share_yes_second": 0.727,
+    "kappa_ci95_bootstrap": [
+      0.8670514202237589,
+      0.9125861380672985
+    ]
+  },
+  "verifier_A_vs_llm": {
+    "n": 1000,
+    "observed_agreement": 0.941,
+    "cohen_kappa": 0.8613004842728854,
+    "gwet_ac1": 0.8973706892427956,
+    "share_yes_first": 0.682,
+    "share_yes_second": 0.705
+  },
+  "verifier_B_vs_llm": {
+    "n": 1000,
+    "observed_agreement": 0.949,
+    "cohen_kappa": 0.8806861249660775,
+    "gwet_ac1": 0.9109295548835492,
+    "share_yes_first": 0.687,
+    "share_yes_second": 0.694
+  },
+  "core_rows": {
+    "n": 423,
+    "observed_agreement": 0.9881796690307328,
+    "cohen_kappa": 0.9473500784147768,
+    "gwet_ac1": 0.9847581298982073,
+    "share_yes_first": 0.8676122931442081,
+    "share_yes_second": 0.8747044917257684
+  },
+  "reassigned_outlier_rows": {
+    "n": 1577,
+    "observed_agreement": 0.9334178820545339,
+    "cohen_kappa": 0.854848168475531,
+    "gwet_ac1": 0.8770276768490685,
+    "share_yes_first": 0.6353836398224477,
+    "share_yes_second": 0.6525047558655676
+  },
+  "llm_labels_accepted": true
+}

@@ -1,0 +1,206 @@
+# INI CARA HITUNG OUTFLOW MSCI
+# https://www.youtube.com/watch?v=Nl86wVGOEBg
+# channel: Emir Parengkuan | published: 2026-05-11T12:23:54Z | influencer: Emir Parengkuan
+# transcript: auto (id), retrieved 2026-10-15
+
+[00:00] Pestapora IHSG Rally di 2025 diakhiri
+[00:04] oleh MSCI announcement pada Januari 2026
+[00:08] dan dampaknya langsung banyak saham yang
+[00:11] ARB pada hari yang sama. Bahkan IHSG
+[00:14] kita sempat trading health dua kali dan
+[00:16] sampai sekarang environment-nya masih
+[00:18] sangat-sangat enggak enak karena akan
+[00:21] ada announcement MSCI selanjutnya pada
+[00:24] tanggal 13 Mei di subuh hari.
+[00:27] Announcement ini akan menentukan apakah
+[00:30] indeks kita ini masih di freeze atau
+[00:32] enggak. Jadi masih bisa inclusion atau
+[00:34] exclusion dan akan efektifnya pada di
+[00:37] tanggal 29 Mei. Dan ini sangat
+[00:40] signifikan karena kita bisa expect
+[00:42] outflow yang cukup besar di indeks kita
+[00:44] sendiri. Menurut CGS estimated
+[00:46] outflow-nya itu base case-nya ada di 1,6
+[00:49] miliar dolar tapi worst case-nya berada
+[00:52] di miliar dolar. Dan ini bukan sekedar
+[00:55] angka gede aja, ini adalah realokasi
+[00:58] passive fund dari global capital. Dan
+[01:01] kalau kita ngerti cara hitungnya,
+[01:03] sebenarnya kita bisa mengestimasi berapa
+[01:06] selling pressure yang akan dihadapi oleh
+[01:08] saham-saham yang terdampak oleh outflow
+[01:10] dari MSI ini. Sebelum kita
+[01:12] hitung-hitungan, kita bahas struktur
+[01:14] dari MSCI-nya sendiri itu seperti apa.
+[01:17] MSI emerging market itu terdiri dari
+[01:20] free float adjusted market cap weighted
+[01:22] index yang artinya untuk inclusion atau
+[01:25] exclusion di MSI index ini bukan
+[01:28] memperhatikan market cap dari sahamnya
+[01:30] aja, tapi mereka memperhitungkan market
+[01:33] cap dari free float atau total saham
+[01:36] yang beredar di masyarakat. Jadi
+[01:38] rumusnya untuk free float market cap itu
+[01:41] berada di harga saham dikali jumlah
+[01:43] saham yang beredar dikali lagi free
+[01:45] float factor dan dikali lagi foreign
+[01:49] inclusion factor. Nah, selain free float
+[01:51] MSI itu juga menggunakan beberapa
+[01:53] kriteria lainnya seperti foreign
+[01:55] inclusion factor dan juga investability
+[01:58] screens seperti liquidity dan juga size
+[02:01] threshold. Jadi, real weight dari sebuah
+[02:04] saham itu dihitung dari free float
+[02:06] market cap dibagi dengan total index
+[02:09] free float market cap. Dan ini kenapa
+[02:12] sering banget di saham Indo yang
+[02:14] walaupun market cap-nya itu sebenarnya
+[02:16] gede, waiting-nya di MSI itu
+[02:18] sangat-sangat kecil karena free
+[02:20] float-nya kecil atau foreign ownership
+[02:22] limit. Sekarang kita bakal masuk ke
+[02:24] breakdown flow per sahamnya. Estimasi
+[02:27] conservative market biasanya range-nya
+[02:29] itu ada di 250 miliar dolar. sampai 400
+[02:33] miliar dolar untuk yang tracking MSCI
+[02:36] index emerging market. Nah, sekarang
+[02:38] kita ambil aja estimasi konservatifnya
+[02:40] menggunakan angka 300 miliar. Dan kita
+[02:43] ambil contoh juga misalnya sebuah saham
+[02:45] sebelum diaclude dari MSCI itu
+[02:48] weight-nya ada di sekitar 0,4%. Dari
+[02:51] sini kita tinggal hitung exposure-nya.
+[02:53] Artinya 0,4% * 300 miliar dollar yaitu
+[02:57] 1,2 miliar dolar. Jadi ketika saham
+[03:00] tersebut dieekclude, kita bisa expect
+[03:02] bahwa ada sejumlah dana sekitar 1,2
+[03:05] miliar dolar dengan asumsi waiting 0,4%
+[03:09] dan juga total fund tracking MSI
+[03:11] emerging market di 300 miliar akan ada
+[03:14] dana keluar sebesar 1,2 miliar. Tapi
+[03:17] biasanya real flow-nya itu jauh lebih
+[03:19] kecil dibandingkan aslinya karena ada
+[03:22] passive fund, ada juga active fund.
+[03:25] Passif ini yang akan keluar ketika MSCI
+[03:28] mengexclude sebuah saham. Active fund
+[03:30] dari asing itu akan bergerak duluan
+[03:34] sebelum ada inclusion atau exclusion
+[03:36] dari saham tersebut. Walaupun secara
+[03:38] value passif-nya ini akan jauh lebih
+[03:41] besar angkanya dibandingkan dengan
+[03:43] active fund. Tapi active fun adalah
+[03:46] pihak yang bisa menggerakkan harga
+[03:48] karena dia rebalance-nya cukup aktif dan
+[03:52] bisa agresif juga di market dibandingkan
+[03:54] dengan passive fund yang behavior-nya
+[03:56] jauh lebih konservatif dan lebih bermain
+[03:59] di bidulkan
+[04:01] suatu saham. Kalau brand dan DSSA itu
+[04:04] udah masuk high concentration list dan
+[04:06] pasti mereka akan keluar dari MSCI di
+[04:09] next review-nya. Ini bukan cuman sekedar
+[04:12] panic selling doang, tapi sekarang kita
+[04:14] bisa calculate kira-kira selling
+[04:16] pressure yang akan ada di kedua saham
+[04:18] ini berapa dan sehingga kita bisa
+[04:20] menangkap harga sahamnya jauh di bawah
+[04:23] ketika force selling-nya itu sudah
+[04:25] selesai. Tapi ada beberapa hal yang
+[04:28] sering retail itu miskonsepsi karena MSI
+[04:31] ini timeline-nya sebenarnya terbagi
+[04:33] menjadi tiga. Yang pertama itu
+[04:35] announcement yaitu di tanggal 12 atau 13
+[04:38] Mei. Yang kedua implementation period.
+[04:41] Ini adalah masa-masa di mana active fund
+[04:44] akan front run duluan sebelum ada
+[04:46] inclusion atau exclusion. Lalu yang
+[04:48] ketiga adalah effective date-nya yaitu
+[04:50] di 29 Mei di mana passive fund akan
+[04:53] keluar sesuai dengan waiting yang ada di
+[04:57] indeks MSCI sebelumnya. Jadi kebanyakan
+[05:00] retail berpikir bahwa di tanggal 29 Mei
+[05:03] yaitu tanggal efektifnya bakal ada
+[05:05] outflow besar-besar berbondong-bondong
+[05:08] semuanya keluar. Tapi nyatanya enggak
+[05:09] seperti itu. Karena sebelum tanggal 29
+[05:12] Mei pun asing udah bergerak duluan dan
+[05:15] kita udah mulai harus memposisikan diri
+[05:17] kita sendiri untuk untuk risk off atau
+[05:20] risk on tergantung dengan stens
+[05:22] masing-masing. Jadi pattern-nya di
+[05:24] market akan seperti ini. Sebelum ada
+[05:26] announcement akan mulai ada muncul
+[05:28] positioning yang spekulatif sifatnya
+[05:31] dari investor retail dan juga
+[05:33] institusional. Dan yang kedua sebelum
+[05:35] ada preview dari apa aja saham yang
+[05:38] di-include atau exclude dari MSCI dan
+[05:40] sebelum tanggal efektifnya ini akan ada
+[05:43] muncul flow-flow dari asing dan juga
+[05:46] institusi yang mengantisipasi akan
+[05:48] adanya inflow atau outflow dari saham
+[05:50] tersebut. Dan di tanggal efektifnya akan
+[05:53] ada spike volume karena akan ada inflow
+[05:55] atau outflow yang sangat-sangat besar
+[05:58] dari passive fund tersebut. Setelah
+[06:00] effective day ini udah dilewati, barulah
+[06:02] muncul opportunity baru. Kalau misalnya
+[06:05] outflow-nya terlalu besar dan harga
+[06:07] saham tertekan terlalu jauh. Sehingga
+[06:11] udah sangat-sangat menarik untuk kita
+[06:13] beli lagi di harga yang sangat murah.
+[06:16] Jadi, gimana caranya kita menghadapi
+[06:18] inclusion ataupun exclusion dari MSI
+[06:20] index? Yang pertama kita harus lihat
+[06:22] dulu setelah dia udah efektif, apakah
+[06:25] itu dia inflow atau outflow. Kalau dia
+[06:28] outflow terlalu besar, kita harus
+[06:29] tungguin dulu. Jangan langsung masuk ke
+[06:31] sahamnya. Kita harus lihat beberapa
+[06:33] tanda-tanda yang menandakan bahwa
+[06:35] selling pressure-nya ini udah akan
+[06:36] selesai. Mulai dari volume yang menipis,
+[06:39] ada satu broker atau pihak yang
+[06:41] nampungin barang asing, bukan retail ya,
+[06:44] harus smart money atau institusi ataupun
+[06:47] ownernya sendiri yang menampungi outflow
+[06:50] dari asing. Ketika ini terjadi artinya
+[06:53] ownernya sendiri pun masih percaya
+[06:55] dengan fundamental perusahaannya.
+[06:57] sehingga mereka bersedia untuk membeli
+[07:00] sahamnya sendiri di harga seketika
+[07:02] exclusion. Setelah itu kita bisa
+[07:05] menggunakan three pillar entry strategy
+[07:07] yang selalu gua pakai setiap hari di
+[07:09] market juga. Kita kombinasikan antara
+[07:11] bitover, broker summary, dan juga price
+[07:14] action. Ketika semuanya udah align dan
+[07:17] menandakan bahwa selling pressure dari
+[07:19] asing sudah selesai, akan ada
+[07:22] probability yang sangat besar untuk
+[07:24] sahamnya rebound dengan cukup cepat dan
+[07:26] kita bisa mendapatkan return yang
+[07:28] sangat-sangat oke dengan menangkap harga
+[07:30] di bottom. Jadi yang paling penting
+[07:32] adalah kita harus bisa mengestimasi net
+[07:35] inflow atau outflow dari saham-saham
+[07:38] yang masuk atau keluar dari indeks MSI.
+[07:41] Dan ketika kita udah bisa mengestimasi
+[07:43] flow tersebut, kita bisa menangkap
+[07:45] bottom atau menghindari top dari
+[07:48] pergerakan sebuah saham. Dan kalau
+[07:50] kalian pengin tahu market cap yang
+[07:52] diperlukan untuk sebuah saham agar bisa
+[07:54] masuk indeks MSI ataupun saham-saham
+[07:58] yang berpotensi untuk diexclude dari
+[08:00] indeks MSI juga, kalian bisa langsung
+[08:02] cek tools kita di chakinvestmentclub.com
+[08:05] yang kita udah bikinin rumusnya secara
+[08:07] simpel, kita bungkus semudah mungkin.
+[08:11] agar kalian tinggal melihat apakah saham
+[08:13] tersebut ada potensi ke depannya seperti
+[08:16] apa. Jadi kalau kalian tertarik langsung
+[08:18] aja daftar di chakinvestmentclub.com
+[08:20] karena ini tool hanya eksklusif untuk
+[08:22] member-member kita aja. Thank you
+[08:24] semuanya.

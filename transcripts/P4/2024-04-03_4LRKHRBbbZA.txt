@@ -1,0 +1,944 @@
+# Full Call Auction: Menguntungkan atau Merugikan Pelaku Pasar?
+# https://www.youtube.com/watch?v=4LRKHRBbbZA
+# channel: RF Channel | published: 2024-04-03T13:15:56Z | influencer: Ryan Filbert
+# transcript: auto (id), retrieved 2026-11-19
+
+[00:00] di mana ada 11 syarat yang harus
+[00:02] dipenuhi Kalau dia mau masuk papan
+[00:04] pemantan
+[00:05] khusus ya laporan keuangan audit
+[00:08] terakhir mendapatkan opini tidak
+[00:10] menyatakan pendapat jadi artinya auditor
+[00:13] yang sudah dibayar mahal-mahal dia waduh
+[00:16] mesti hati-hati nih baca laporan
+[00:18] keuangan ini lah ya Apakah itu suatu hal
+[00:20] yang bagus
+[00:21] enggak
+[00:23] berartiikasya nega ya bed
+[00:27] dengan efek dari masuk ke dalam
+[00:29] pemantauan kursus ini sejak 25 Maret
+[00:33] 2024 ditambah lagi
+[00:36] [Musik]
+[00:57] pendewasaannya dan seperti biasa pula
+[00:59] malam hari ini kita akan bersama dalam
+[01:01] program Smart market Inside bersama
+[01:03] dengan seorang pria berbaju putih dan
+[01:04] ternyata ini juga merupakan sebuah edisi
+[01:06] khusus tadi saya sempat menanyakan
+[01:08] ketika off tapi perlu klarifikasi dulu
+[01:09] yuk langsung saja sudah ada Mas Ryan
+[01:11] filb malam Mas Ryan ya sebelum kita
+[01:14] Jawab dengan panjang Selamat malam dan
+[01:16] lain sebagainya Saya mau jauhin duluah
+[01:18] biar ketahuan Ini batik dari
+[01:20] mana boleh boleh boleh boleh ya kalau
+[01:23] perlu Stand Up masan berdiri lihat bisa
+[01:25] engak kelihatan mentok palanya
+[01:27] hilang ini apa sih apa sih ini Spider
+[01:31] Gwen Spiderman kan ada yang multiverse
+[01:35] multiverse itu toh heeh heeh ya kalau
+[01:37] saya kartunnya ini ya Spider e Spider
+[01:40] Gwen jadi di satu dunianya spider-man
+[01:42] itu yang jadi spider-man bukan Peter
+[01:45] Parker Oh oke oke bukan Peter yang main
+[01:47] ya Iya ini berarti se ya Special Edition
+[01:50] ya Ah iya tentunya kan biar ada
+[01:54] nuansa-nuansa putih lah menuju ke hari
+[01:56] kemenangan C Yes
+[01:58] bisa udah keluar dari dunia hitam lah ya
+[02:01] pokoknya menuju ke putih
+[02:02] ya than malam hari ini Mas ini temanya
+[02:06] agak terdengar asing bagi masyarakat
+[02:07] umum ya Bagi Para investor ini sudah hal
+[02:10] yang biasa gitu loh sehingga kita coba
+[02:12] tetap mengedukasi Smart yang mungkin
+[02:13] masih awam termasuk saya di sini tentang
+[02:16] istilah-istilah yang hadir khususnya di
+[02:17] bursa saham nah ternyata ada loh
+[02:20] poin-poin penting atau hal krusial yang
+[02:22] cukup mengganggu sehingga investor itu
+[02:25] dirugikan yaitu full call auction Nah
+[02:28] ini apa dan bagaimana Mas kira-kira t
+[02:29] fullsir ini ya ini sih sebenarnya
+[02:32] bukannya suatu hal lama ya Ini juga
+[02:33] suatu hal baru juga bahkan untuk saya
+[02:35] karena ini baru saja berlaku di tanggal
+[02:37] 25 Maret 2024 yang mana kemarin saya
+[02:40] juga minggu kemarin tuh cuti ya Jadi ini
+[02:43] berlaku dan juga banyak yang minta untuk
+[02:45] membahas dan eh perspektif sayaal gitu
+[02:48] ya Sebagai orang yang eh melakukan
+[02:50] transaksi trading dan investasi di Bursa
+[02:52] effect Indonesia sejak tahun 2004 gitu
+[02:56] ya jadi ini ada barang istilah baru nih
+[02:58] Mas Dar dan juga buat k seluruh Smart
+[03:00] lers Nah untuk mengawali cerita mengenai
+[03:04] ee yang kita bahas pada hari ini ya maka
+[03:08] kita kita mau bertualang dulu bahwa
+[03:11] sebenarnya yang namanya bursa itu kan
+[03:13] mempertemukan pembeli dan penjual ya
+[03:15] Masil ya tapi dengan adanya
+[03:17] aturan-aturan yang dibuat oleh Bursa
+[03:20] Efek Indonesia E itu sendiri sehingga
+[03:22] kalau aturan di Bursa Indonesia
+[03:24] perdagangannya sama enggak dengan yang
+[03:26] ada di bursa Wall Street di Amerika
+[03:27] jawabannya adalah beda nah salah satu
+[03:30] yang paling membedakan adalah bursa
+[03:31] effectfek Indonesia itu dulunya dibagi
+[03:34] dengan beberapa papan ya ada PAP utama
+[03:38] ada papan pengembangan lalu muncul
+[03:40] namanya ad papan akselerasi he lalu juga
+[03:43] kita tahu bahwa harga batas saham paling
+[03:46] bawah di Indonesia itu sudah lama sekali
+[03:50] Rp50 jadi orang berpikir bahwa kalau
+[03:53] harga saham sudah ada di Rp50 itu tidak
+[03:55] ada lagi batas lebih rendah dari
+[03:58] Rp50 jadi orangasa Santai juga ya dulu
+[04:00] ya bahwa enak ya kalau trading Udah
+[04:02] paling beli ya paling kecil harga saham
+[04:04] itu ya ada nilainya l berpikir seperti
+[04:06] itu I itulah Rp50 itu sendiri gitu nah
+[04:11] muncah eh pendewasaan saya katakan
+[04:14] pendewasaan ya muncullah
+[04:16] pendewasaan-pendewasaan bahwa indeks
+[04:19] saham itu papan itu tidak lagi cuma tig
+[04:22] tapi dibikin menjadi banyak Nah bukan
+[04:25] hanya papan tapi juga indeks selektif
+[04:27] indek selektif selalu kita tahu misalnya
+[04:30] di Indonesia ada namanya LQ 45 ada
+[04:33] namanya idx3 bahkan Kompas pasti tahu
+[04:36] ada Kompas 100 kalau di Amerika itu juga
+[04:39] ada namanya contohnya adalah dgia Dow
+[04:41] Jones industrial average 30 nasdaq 1000
+[04:45] artinya adalah saham ber saham teknologi
+[04:48] top paling bagus 100 yang ada di Amerika
+[04:51] lalu kita kalau pergi ke ver 100 ya kan
+[04:55] Lalu ada German juga itu ada indeks Nah
+[04:58] ada juga indeks yang tidak bernilai
+[05:00] positif ee atau indeks yang tadi kan
+[05:02] lq45 berarti sahamnya Liquid dan bagus
+[05:05] 45 saham direview setiap 6 bulan sekali
+[05:08] Nah sekarang ada saham-saham yang masuk
+[05:10] ke dalam indeks yang jelek
+[05:12] nih Nah indeks yang jelek itu Eh kenapa
+[05:15] bisa di jelek nilai sendiri aja Apakah
+[05:17] jelek atau tidak Gitu ya kalau di bilang
+[05:20] oh jelek Oh berarti ini memberikan suatu
+[05:22] justifikasi bahwa ini perusahaan yang
+[05:23] masuk dalam list ini adalah perusahaan
+[05:25] yang jelek ya Coba dinilai sendiri nih
+[05:27] ini jelek atau enggak ya Oke jadi
+[05:28] namanya e efek pada papan pemantauan
+[05:31] khusus papan pemantauan khusus itu per
+[05:34] hari ini di Bursa Indonesia kan kita tuh
+[05:37] saham listing kan sor ya saya lupa
+[05:39] pasnya 890 atau hampir 900 kah tapi ada
+[05:42] di dalam papan pemantauan khusus ada
+[05:45] 221 lumayan ya hampir separuh eh enggak
+[05:48] separuh lah 25% lah ya Di mana ada 11
+[05:52] syarat yang harus dipenuhi Kalau dia mau
+[05:54] masuk papan Pantan
+[05:56] khusus ya laporan keuangan audit
+[05:59] mendapatkan opini tidak menyatakan
+[06:01] pendapat jadi artinya auditor yang sudah
+[06:04] dibayar mahal-mahal dia bilangini waduh
+[06:07] mesti hati-hati nih baca laporan
+[06:08] keuangan ini lah ya Apakah itu suatu hal
+[06:10] yang bagus
+[06:12] enggakah berarti justifikasinya negatif
+[06:15] Ya beda dengan yang T5
+[06:17] nah efek dari masuk ke dalam papan
+[06:20] pemantauan kusus ini sejak 25 Maret 2024
+[06:25] ditambah lagi
+[06:27] pendewasaannya tadinya kan saya bilang
+[06:29] Apa pendewasaan karena dulunya kita cuma
+[06:32] bisa mendapatkan 45 saham terbaik 30
+[06:35] saham terbaik 100 saham pilihan versi
+[06:37] Kompas kan begitu dong I Iya nah
+[06:39] sekarang dikasih
+[06:42] 221 lu mesti hati-hati ya ini kan enggak
+[06:45] bagus Nah ini sudah ada e efek papan
+[06:49] pemantau ini ah agak sedikit lama ya
+[06:51] tapi tepatnya berapa nanti kita mungkin
+[06:52] pas istirahat kita cari gitu ya tapi
+[06:55] yang jelas Sudah l gitu nah jadi inilah
+[06:57] yang Mau dijadiin sebagai bahan untuk
+[06:59] kita lanjutkan nih ke materi pada hari
+[07:02] ini something new ya Oke kita baik
+[07:06] sebentar ya adalah hal yang baru dan
+[07:08] ternyata saya pikir ini hal yang lama
+[07:09] gitu loh Yang coba diekspos lagi agar
+[07:11] Para investor berhati-hati atas kerugian
+[07:13] ini ternyata tidak gitu ya kita coba
+[07:15] kenali full call auction di bursus saham
+[07:17] yang merugikan investor apa dan
+[07:19] bagaimana sehingga hal ini bisa terjadi
+[07:21] mungkin eh Mas Ran tadi kan sempat
+[07:23] dijabarkan singkat ya elaborasi sesi
+[07:25] awal tapi sebetulnya eh istilah ini itu
+[07:28] ada dari sebuah kejadian apa Mas boleh
+[07:30] enggak dijabarkan ke kita karena
+[07:32] mengingat saya masih berpedoman ini hal
+[07:35] yang baru gituoh mas ya Oke Baik e kita
+[07:38] masih memahami konsep perdagangan saham
+[07:40] dalam perdagangannya mulai dari jam
+[07:42] berapa ya dari jam buka bursa sampai
+[07:44] dengan jam tutup
+[07:45] bursa terjadi pertanyaan begini kalau
+[07:48] jam tutup bursa kan pasti kan ada yang
+[07:50] namanya orang tuh kalau dagang itu kan
+[07:51] ada yang
+[07:53] nawarin ada yang menawar oke Ada yang eh
+[07:58] Mat Trans
+[08:00] ya yang beli harga 100 yang mau jual
+[08:03] harga 120 ketemu enggak ya enggak sampai
+[08:05] kapan ya kecuali yang 100 mengalah ke
+[08:07] 120 atau yang 120 mengalah ke 100 atau
+[08:11] yang 100 sama 120 sama-sama mengalah
+[08:13] ketemu di tengah betul Iya oke itulah
+[08:17] mekanisme perdagangan I dan over jadi
+[08:20] mau nawar silakan mau menawarkan silakan
+[08:23] sampai terjadinya suatu kesepakatan
+[08:25] silakan jalanin terus sampai jam tutup
+[08:27] bursa
+[08:29] oke oke nah yang menjadi pertanyaan
+[08:31] adalah kalau masih ada yang nyangkut
+[08:33] antara yang nawar dan menawarkan
+[08:36] Bagaimana setelah jam bursanya tutup
+[08:39] atau
+[08:40] berakhir Ya sudah besok datang lagi ya
+[08:43] nawar lagi kan kayak gitu dong nah
+[08:46] akibat sekarang ada saham-saham yang
+[08:50] eh dalam pemantauan khusus biasanya
+[08:54] saham-saham ini ya harganya enggak
+[08:57] bergerak lama di 50 atau dia tidak
+[09:01] banyak yang mau memperdagangkan dia mati
+[09:03] suri akhir kan jadi jelek boleh dibilang
+[09:07] secara bursa ya ya sahamnya banyak
+[09:10] banyak yang aktif 10 lah yang lain
+[09:12] gimana tidur Wah mungk bagus nah salah
+[09:16] satu treatment pendewasaannya itu adalah
+[09:18] si saham yang ada di dalam efek
+[09:21] pemantauan khusus Harganya tidak lagi
+[09:23] dibatasi 50 tapi boleh dibawa
+[09:26] Rp50 sampai Rp1 Heeh he tujuannya apa
+[09:30] agar orang-orang yang mungkin ingin
+[09:32] membeli Rp30 bisa melakukan
+[09:37] pembelian ya Jadi ini membuat harga
+[09:39] saham menjadi realistis Heeh perama ya
+[09:43] karena sekurang-kurangnya Rp1 kan
+[09:45] Artinya selama ini kan orang berpikir
+[09:47] bahwa harga saham Rp50 yang termurah
+[09:51] Kenapa orang enggak mau beli ya bilang e
+[09:53] orang bilang Kenapa saya engak beli
+[09:54] kemahalan Rp50 kalau Rp20 Saya mau tapi
+[09:57] Harya enggak bisa ke sana
+[10:00] meskipun buat yang paham bilang gini loh
+[10:02] Ryan kan bisa aja kamu telepon aja
+[10:04] teman-teman kamu 200
+[10:06] orang ada gak yang punya saham itu Rp20
+[10:09] kamu beli itu namanya pasar
+[10:12] negosiasi jadi pasar tu ada pasar
+[10:15] reguler ada pasar ada pasar
+[10:18] negosiasi Nah kalau dibilang sesuatu hal
+[10:22] yang baru istilahnya baru betul sesu
+[10:24] yang berjalan dengan baru betul 25 Maret
+[10:27] kemar tapi apakah betul bahwa saham
+[10:29] setelah sampai di harga Rp50 tidak
+[10:32] pernah ada transaksi dibawah Rp50
+[10:34] jawabannya enggak kenapa Loh saya bisa
+[10:36] saya kan Misalnya tahu Mas Daril punya
+[10:38] saham yang saya mau yang har sekarang di
+[10:40] Rp50 Boleh gak saya dengan mas Daril itu
+[10:43] membuat kesepakatan tersendiri di luar
+[10:45] daripada bursa Boleh
+[10:47] dong barang-barang Mas Daril saya atau
+[10:51] terbalik
+[10:52] benak namanya negosias Oke bentar Mas
+[10:56] ini berarti di luar e ketentuan dari
+[10:58] bursa ya atau ketapan dari bursa yang
+[11:00] mana nih yang negosiasi atau yang
+[11:02] negosiasi yang negosiasi Oh negosiasi
+[11:04] itu sesuatu yang diatur atas kesepakatan
+[11:06] bilateral 12 pihak Oh oke oke oke baik
+[11:10] baik baik Jadi kalau ada orang yang
+[11:11] benar-benar sangat merasa baru dengan
+[11:14] aturan yang baru keluar di Mungkin biar
+[11:17] gampang fca ini maka Sebenarnya dia
+[11:20] mungkin belum tahu bahwa ada namanya
+[11:21] pasar negosiasi selama ini membeli di
+[11:24] pasar reguler gitu loh ketika jambura
+[11:26] buka harga yang tercantum ada dia beli
+[11:29] di situ ya Ya seingga seolah-olah bahwa
+[11:32] Aturan itu bahwa ya benar ada batas atas
+[11:34] ada batas bawah ada apapun betul itu
+[11:37] reguler dengan aturan itu tapi ada
+[11:39] enggak yang benar-benar bisa
+[11:41] ditransaksikan dengan seperti
+[11:43] kesepakatan 12 bisa namanya pasar
+[11:46] nego ya seperti itu dulu ya kita bicara
+[11:50] ini udah mulai mulai mulai mendekati ke
+[11:52] bahasan kita ya jadi fca itu dikatakan
+[11:54] merugikan investor jika apa I dampaknya
+[11:58] ya Pertama Yang yang pasti kita rasakan
+[12:00] saham yang tadinya tidur di Rp50 orang
+[12:05] merasa tenang bahwa harga sahamnya Rp50
+[12:08] begitu diperbolehkan untuk
+[12:09] diperjualbikan di bawah Rp50 maka akan
+[12:12] ada orang yang mungkin coba-coba untuk
+[12:15] tawar di Rp1 dan ada yang mau jual di
+[12:17] Rp1 benar enggak Oke berarti kan itu
+[12:21] saham dari 50 jadi tinggal Rp1 berarti
+[12:23] kan itu turun 98%
+[12:25] l i wi ngeri banget itu Oh ya pasti
+[12:29] teriak dong investor bilang Buset saya
+[12:33] do nothingting saham Saya turun hampir
+[12:36] 100%. saya dirugikan Betul tapi kan
+[12:40] sebenarnya harga itu kan ilusi aja ada
+[12:42] di Rp50 orang selama ini dijual juga
+[12:45] enggak
+[12:46] bisa Makanya saya bilang di depan ini
+[12:49] bukan merugikan tapi mendewasakan dan
+[12:52] bukan ini masalah Saya setuju atau tidak
+[12:54] ya tapi kalau kita mau go internasional
+[12:58] di Amerika itu saham mau turun ke harga
+[13:01] 0,1 pun
+[13:02] bisa Nah itulah yang membuat kita
+[13:06] kadang-kadang melakukan suatu transaksi
+[13:08] yang justru bukan trading ataupun
+[13:10] investasi tapi
+[13:12] spekulatif Ada bilang gini karena saya
+[13:14] sudah tahu harga paling rendah Rp50 saya
+[13:16] pasang aja beli di 50 saya jual di rp51
+[13:19] Enak dong untungnya
+[13:21] gede I Jadi kenapa kok dibeli yang 50 Ya
+[13:25] udah 50 dia gak ada aspek Apun lagi lagi
+[13:29] ya itu Men jadiadi sesuatu yang menurut
+[13:32] saya juga enggak dewasa cara trading
+[13:34] kayak
+[13:35] begitu tapi saya yakin dengan kejadian
+[13:38] fca ini diberlakukan ya sahamnya yang
+[13:42] tadinya kelihatannya strong di 50 ke
+[13:45] mana-mana tiba-tiba turunlah seperti itu
+[13:48] Oke ini berdasarkan sebuah skema baru
+[13:50] enggak kira-kira Mas tentang tentang eh
+[13:52] FC ini Mas kan tadi saya sih sempat
+[13:55] melihat ini kan saham yang kurang Liquid
+[13:57] ya yang dijual secara eh Call auction ya
+[13:59] dengan dengan eh apa berapa sesi dalam
+[14:02] satu hari Biasanya eh I kan kalau kita
+[14:04] nih selama ini perdagangan dibagi
+[14:06] menjadi dua I sebelum sebelum jam eh
+[14:10] tengah nih jam siang dan setelah makan
+[14:13] siang kan gitu ya I iya ya Nah ini kan
+[14:15] sekarang dibagi jadi ada proses
+[14:18] orderingnya dan transaction-nya dibagi
+[14:20] menjadi Kalau tidak salah lima sesi ya
+[14:23] Li sesi Oke I Ya saya sih jujur tidak
+[14:25] punya saham dalam efek papan pemantauan
+[14:27] khusus jadi saya tidak tahu eh
+[14:30] mekanismenya yang terjadi tapi kita baca
+[14:33] Ya saya cari saham yang aman sent saja
+[14:35] gitu kita gak perlu yang an- ya kan ini
+[14:38] dibagi menjadi l sepertinya oke oke
+[14:41] dengan keadaan ini berarti sempat menuai
+[14:43] protes dari banyak pelaku pasar dan juga
+[14:44] investor ya tentang hal ini ya mas eh I
+[14:48] karena tadi ada orang yang merasa bahwa
+[14:51] jadi dirugikan karena yang tadinya dia
+[14:54] itu cuma
+[14:56] 50 ya kan dia turun
+[14:59] jadi 10 kan tiba-tiba karena boleh
+[15:02] melakukan ordering secara secara
+[15:05] keinginan dia gitu kan E itu kan membuat
+[15:08] eh posisi ini akan membuat dia jadi
+[15:11] merasa bahwa di layarnya dia terjadi
+[15:15] unrealiz loss yang lebih besar oke oke
+[15:19] seperti itu bisa dikatakan istilahnya
+[15:21] nih saham-saham yang terkena E fca ini
+[15:23] kan eh apa ya dalam tanda petik ya itu
+[15:26] mengalami istilah buangan ya oleh para
+[15:27] investornya ya Mas lain ya bisa jatuh
+[15:30] bisa jatuh heeh tapi ternyata
+[15:33] saham-saham tersebut enggak punya bobot
+[15:35] yang signifikan terhadap ISG mengarah ke
+[15:36] situ enggak kira-kira eh Biasanya sih
+[15:39] saham-saham yang ada di eh list P efek
+[15:43] pemantau khususnya adalah saham tidur ya
+[15:46] lalu juga yang yang memang memiliki
+[15:48] nilai yang sudah cukup rendah secara
+[15:50] market cap ya oke sehingga secara
+[15:52] otomatis kan dia memiliki bobot yang
+[15:55] lebih kecil untuk mempengaruhi
+[15:56] pergerakan indeks saham gabungan seperti
+[15:59] itu
+[16:00] Oh baik baik baik 25 Maret Iya baru baru
+[16:05] kok ini baru jadi pasti bakal banyak
+[16:08] yang e merasa kaget ya dan pasti juga e
+[16:13] dengan adanya pemberlakuan ini juga
+[16:15] mungkin akan ikut juga memberikan
+[16:17] sentimen yang enggak oke kepada indeks
+[16:20] saham I kan kita kan juga melihat itu ya
+[16:23] Beberapa banking juga mengalami tekanan
+[16:25] kan seperti itu ya tapi saya kan enggak
+[16:29] tahu saya lupa ya Apakah saya juga waktu
+[16:30] itu ngobrol sama Mas Daril bahwa saya
+[16:32] merasa bahwa pasar kita ini kan
+[16:34] sebenarnya prosesnya untuk bisa di
+[16:36] menuju biar lebih dewasa Heeh he
+[16:39] sepertinya memang eh bursa kita Bursa
+[16:42] Efek Indonesia itu memang ingin
+[16:44] mendewasakan eh marketnya he ya pasarnya
+[16:49] mau didewasakan kenapa saya katakan
+[16:51] seperti itu ya dengan adanya notasi
+[16:53] khusus jadi kan sebelum ada Papannya dia
+[16:57] punya notasi khusus saham notasi khusus
+[16:59] He nah dibuatkan papan pemantauan khusus
+[17:03] maka Sebenarnya ini adalah suatu langkah
+[17:05] yang bagus sih sebenarnya gitu ya
+[17:08] Meskipun memang tidak serta-merta untuk
+[17:11] masuk ke sini adalah ya selalu jelek
+[17:13] juga he tapi tetap aja kita perlu
+[17:15] memberikan pemantauan khusus kan kata
+[17:17] kuncinya bukan efek pada papan yang
+[17:20] jelek-jelek kan enggak begitu efek papan
+[17:23] pemantauan khusus ya pantau dulu dengan
+[17:24] khusus lihat ambil perhatian lebih kan
+[17:27] gitu i i ya
+[17:29] biar makin ditaksir ya Iya betul paling
+[17:33] cepat kita dulu
+[17:36] y ini ya puasa mikir Iim Smart market
+[17:44] insituu buku pengusaha apa
+[17:48] [Musik]
+[17:50] tadi oke mas kitaar ya nantii DII
+[17:53] berikut Mas
+[17:55] sayaikit komentar lucu dan menarik ya
+[17:58] Mas di kami ya ini yang pertama sudah
+[18:00] ada Ibu Zubaidah eh selamaaterin Smart
+[18:02] market Insight menarik eh bahasannya
+[18:05] tapi baru kali ini yang punya Oh yang
+[18:07] ngedengarin dengan istilah baru
+[18:08] penasaran sih tapi tapi cobaemaksakan
+[18:11] diri untuk paham Oke makasih kemudian
+[18:14] juga ada Bapak Felix Juan
+[18:16] eh Oh ini istilah baru tereksposnya
+[18:19] Apakah dari hanya pemberitaan atau
+[18:21] memang perlu pemahaman khusus masayan
+[18:23] tentang istilah F fca Pak full
+[18:27] callatnya
+[18:29] i e kalau menurut saya sih kalau anda
+[18:35] Smart L enggak punya saham dalam papan
+[18:38] pemanton khusus maka sebenarnya ini ggak
+[18:40] perlu tahu juga ya dan sebenarnya E
+[18:44] boleh dibilang yang paling signifikan
+[18:46] itu adalah sahamnya bisa diperdagangkan
+[18:49] sampai dengan
+[18:51] Rp1 artinya tidak ada lagi Batas paling
+[18:54] bawah itu dari R50 itu yang perl dapat
+[18:59] perhatian khusus jadi tidak bisa disebut
+[19:01] bahwa harga saham itu di sini tidak bisa
+[19:04] tidak bisa lebih rendah lah dari
+[19:06] Rp50 dan sebenarnya kita juga perlu
+[19:09] sadar ya Andaikan ada harga saham dari
+[19:11] 100 berubah jadi sat berarti kan kita
+[19:13] tuh rugi 99% memang itu enggak disebut
+[19:16] rugiah gitu rugi juga kan jadi di sini
+[19:20] kita perlu tahu ya Nah yang ketiga
+[19:22] menurut saya hal yang baik itu adalah
+[19:24] kita melihat bahwa Bursa Efek Indonesia
+[19:27] itu memang sedang berusaha untuk
+[19:30] mendewasakan Para investor dan juga para
+[19:32] pelaku pasar di Indonesia I dalam
+[19:34] beberapa tahun ini terlihat sekali kok
+[19:36] patternya saya melihat terakhir kita itu
+[19:40] sangat Eh bukannya sangat welcome lah
+[19:43] sampai hari ini sih juga welcome dengan
+[19:45] investor-investor baru ya tapi Eh
+[19:48] bagaimana menggide bahwa eh masyarakat
+[19:51] itu dari awam sekali Mungkin terakhir
+[19:54] kita dengar namanya gerakan yuk naabung
+[19:55] saham ya betul nah sisanya itu sudah
+[19:59] lebih banyak Bagaimana caranya
+[20:01] mendewasakan para pelaku
+[20:03] pasar Nah jadi ini sudah tahu bagaimana
+[20:07] menjadi mau mau Bagaimana menjadi lebih
+[20:09] eh terbantu seperti itu Nah ya kita tahu
+[20:14] ya melihat saham begitu banyak ya
+[20:16] bagaimana cara pilihnya Indonesia
+[20:18] beruntung jumlah saham cuma 900 dan it
+[20:20] kan dalam posisi yang Kalau tidak salah
+[20:23] di Asia kita sedikit loh dibandingkan
+[20:25] Malaysia dan
+[20:26] Singapura ya Ee kalau kita mauawan
+[20:29] Amerika W lebih ngeri lagi nasdak itu
+[20:33] kalau gak salah hampir
+[20:35] 5000 Makanya juga bingung gitu kan Iya
+[20:39] saya aja dulu dulu waktu pertama kali
+[20:41] belajar sayaak bingung di Amerika Karena
+[20:43] Mang Amerika Saya belajar mengenai
+[20:45] option
+[20:46] ya Saya nyari dari 300 saham saja saya
+[20:49] sudah mata sudah ini sudah
+[20:53] berakir itu apagi mau000 gitu kan ini
+[20:57] itu kita dapat ee indeks-indeks selektif
+[21:00] seperti ini ya membuat kita boleh
+[21:02] dibilang yang belum cukup ilmunya Ya
+[21:06] boleh Ya boleh menghindari dulu yang
+[21:08] dipantau secara khusus ini seperti itu
+[21:11] Oke berarti sebetulnya pergerakan ihsg
+[21:13] ini bisa jadi penentuh enggak kira-kira
+[21:15] tentang jumlah saham yang turun itu Mas
+[21:17] ini ini saya menanyakan dari dari sudut
+[21:20] pandang masyarakat awam ya apakah
+[21:22] mungkin juga ada hubungannya dengan
+[21:23] pergerakan ihsg atau bagaimana ya kita
+[21:26] bisa lihat ya sejak 25 Maret itu itu
+[21:28] kita dalam fase downtrend yasg kan di 25
+[21:32] Maret Kalau tidak salah nih di
+[21:35] 7.340-an lah ya
+[21:37] 7350 Lah boleh dibilang tapi kan hari
+[21:40] ini di level
+[21:43] 7.230-an ya artinya kan e kenapa
+[21:46] mengerek turun ya salah satunya juga
+[21:49] mungkin mendapatkan sentimen yang jelek
+[21:52] ya karena market jadi ngerasa mungkin
+[21:54] jadi tidak merasa nyaman i ya dan kan
+[21:58] nyaman itu kan belum tentu bagus juga
+[22:00] dan sebenarnya apa bagus sih kita
+[22:02] berpikir bahwa ada harga saham paling
+[22:04] murah adalah Rp50 di mana kita tahu
+[22:07] saham itu adalah sesuatu ee perdagangan
+[22:10] yang Harga ditentukan oleh pasar gitu
+[22:13] jadi memang sebenarnya hal yang paling
+[22:16] signifikan ketika kita berbicara dengan
+[22:17] istilah baru ini yang ada di burs
+[22:19] Indonesia ya kita jadi tahu bahwa harga
+[22:22] saham itu bukan paling rendah Rp50 lagi
+[22:24] di Indonesia tapi
+[22:26] Rp1 baik baik kak laguya aman tak cukup
+[22:30] ya ohya coba Nyanyi dong Tolong Mas
+[22:33] engak bisa bukan jam
+[22:35] nyanyi Oke Mas tapi dengan keadaan yang
+[22:38] Mas sampaikan e apakah ini bisa
+[22:40] dikategorikan sebagai kondisi yang cukup
+[22:42] aman Mas dengan adanya apa fca ini
+[22:45] sehingga kita perlu bisa lebih aware
+[22:48] lagi hati-hati dalam mililih saham ya
+[22:50] mungkin harus pilih yang aman ya sisanya
+[22:53] Bagaimana gitu loh Apakah bisa
+[22:54] ditradingkan ataupun diinvestingkan
+[22:57] dengan metode seperti biasanya an semua
+[23:00] hal di dunia ini menurut saya itu ada
+[23:03] pelaku pasarnya gitu ya Dan itu punya
+[23:06] market tersendiri gitu Jadi kalau
+[23:08] dibilang adanya seperti ini buat saya ya
+[23:11] bagus karena pasar kita menjadi jauh
+[23:14] realistis jauh lebih real Ya tapi kalau
+[23:17] di dalam jangka pendek ya pasti enggak
+[23:19] menyenangkan ya sama orang seperti saya
+[23:23] yang sudah ada di pasar lebih dari 10
+[23:25] tahun melihat Aturan ini kan pasti kaget
+[23:28] gitu Tapi kalau buat yang masuk besok
+[23:30] mana ada urusannya sama yang
+[23:31] kemarin-kemarin orang dia ah ngerasain
+[23:32] dari hari ini semuanya Sama aja kan gitu
+[23:35] Kanah itu dia ya Iya tapi ini bagus
+[23:38] kalau saya selalu melihat bahwa eh pasar
+[23:41] modal kita itu kurang ini bukan artinya
+[23:46] eh apa ya bukan artinya saya against
+[23:49] dari pemerintahan ataupun melihat dari
+[23:52] peraturan yang ada di Bursa Tapi menurut
+[23:54] saya pasar pasar modal Kita ini kurang
+[23:56] bersaing lah dengan
+[23:59] dengan semua hal yang begitu menarik
+[24:01] dari negara kita dengan kita adalah
+[24:04] negara berkembang dengan jumlah populasi
+[24:07] yang terempat EE empat besar dengan
+[24:10] seluruh kondisi kita punya fakta secara
+[24:12] makroekonomi kita itu yang jauh dari
+[24:15] jurang Resesi ya investmen kita itu ya
+[24:20] baik marketnya dan juga pelakunya masih
+[24:23] kurang bisa kurang ini kurang bisa
+[24:26] bertumbuh He gitu jadi kan selalu kan
+[24:29] gini ya investornya Ada dulu baru dong
+[24:31] ada investasinya atau invest pilihan
+[24:33] investasinya banyak dulu baru
+[24:35] investornya ada susah mau cari begitu
+[24:37] ayam dulu telur dulu iya i i kan ya
+[24:40] harus ada yang beraniai seperti itu Oke
+[24:43] kita ke pertanyaan whatsuk di WhatsApp
+[24:45] ini sudah ada Pak Gandi Pak Gandi
+[24:47] menanyakan begini mas Ran eh apa saja
+[24:50] Mas Ran kriteria saham yang masuk dalam
+[24:52] papan pemantan khusus boleh enggak
+[24:53] diinformasikan kepada SM boleh ya Eh
+[24:57] totalnya ada 11 nanti juga Pak gand at
+[25:01] Pak Gandi bisa main-main ke idx.co.id ya
+[25:05] di sana ada saya bacakan cepat yang
+[25:07] pertama adalah harga rata-rata selama 6
+[25:10] bulan terakhir di pasar
+[25:12] reguler kurang dari Rp
+[25:14] 51 Oke laporan keuangan yang tadi tuh
+[25:17] yang diaudit oh akuntan publik dia
+[25:19] akuntan publiknya menyatakan
+[25:21] disimer lalu tidak membukukan
+[25:25] pendapatanukuk pendapatan perusahaan
+[25:28] tercatat merupakan perusahaan tambang
+[25:30] Minerba atau induk dari perusahaan
+[25:32] tambang Minerba yang belum memperoleh
+[25:34] pendapatan dari
+[25:35] corebisnis ya perusahaan tambang tapi
+[25:38] dapat dapatnya dari bisnis perhotelan
+[25:39] kan aneh nah gitu ya sampai dengan tahun
+[25:43] buku keempat memiliki ekuitas negatif
+[25:46] modalnya minus tidak memenuhi
+[25:49] persyaratan untuk dapat tetap tercatat
+[25:51] di Bursa kan aturannya tuh Untuk dia
+[25:54] tetap tercatat memiliki likuiditas yang
+[25:57] rendah nah Nah ini bagus ya
+[25:59] likuiditasnya rend didefinisikan di sini
+[26:01] yaitu nilai transaksi harian kurang dari
+[26:04] R juta rup dan volume transaksi
+[26:08] rata-rata harian kurang dari 10.000
+[26:10] lembar saham selama 6 bulan terakhir
+[26:13] lalu perusahaan tercatat dalam kondisi
+[26:15] dimohonkan
+[26:17] pilot anak perusahaan yang berkontribusi
+[26:20] pendapatan pendapatannya material
+[26:23] terhadap perusahaan tercatat dalam
+[26:24] kondisi dimohonkan PKPU anak usahanya ya
+[26:29] yang punya kontribusi besar terhadap
+[26:30] induk usaha ya sumber sumber ee sapi
+[26:34] perahnya itu dimohonkan pilot kan
+[26:36] berarti kan bahaya juga buat
+[26:37] kelangsungan bisnis induknya kan Oke oke
+[26:41] dikenakan penghentian sementara disuspen
+[26:44] lebih dari Sat hari bursa oleh aktivitas
+[26:47] perdagangan kondisi lain yang ditetapkan
+[26:50] oleh bursa setelah memperoleh
+[26:51] persetujuan atau perintah dari OJK Jadi
+[26:53] kalau dapat persetujuan atau perintah
+[26:56] OJK ee Ya udah dia bisa dimasukkan
+[26:59] dengan eh red card iniilah ini boleh dia
+[27:02] nomor 11 ini paring white card nih I Iya
+[27:04] di luar Nomor 10 dia bisa bikin
+[27:06] peraturan yang khusus dia masukin juga
+[27:10] oke saya jadi berpikir gini ini
+[27:12] sebenarnya kalau misalnya bikin
+[27:13] kebijakan kayak gini atau keputusan
+[27:15] kayak gini Ada enggak sih usaha-usaha
+[27:18] Para investor itu untuk apa ya buat satu
+[27:20] petisiah ee menghapus fca ini kepikir
+[27:25] enggak Mas kira-kira hal itu akan
+[27:26] terjadi Mas di di ada sudah ada
+[27:28] petisinya Kalau enggak salah teman saya
+[27:30] sebagai trader juga dia forward ke saya
+[27:33] gitu Saya pribadi sih kalau saya ya saya
+[27:37] enggak melihat Aturan ini jelek jujurnya
+[27:40] tapi menyakitkan ya he he ya harga saham
+[27:44] jatuh ya gua kan juga punya saham kan
+[27:45] juga kesal juga ya tapi bukan saham yang
+[27:48] papan Pon khusus karena ikut
+[27:49] terdampaklah boleh dibilang Masa namanya
+[27:51] hujan kagak boleh kena percikan air kan
+[27:53] enggak mungkin juga gitui kita kalau
+[27:56] sayang dengan bursa kita kalau kita
+[27:58] sayang dengan Indonesia sebenarnya
+[28:00] pendewasaan market Emangnya salah Ya
+[28:02] enggak sih emangnya kita kalau ngajarin
+[28:05] anak kita harus dengan cara dilus-lus
+[28:07] terusinggak kadang-kadang mesti ditepok
+[28:08] juga Biar belajar toh iya i jadi saya
+[28:12] sih melihat sudah lihat ini bukan dari
+[28:13] sekarang gitu kalau ngihatnya dari
+[28:15] sekarang iniah kurang apa ya
+[28:19] kurang perasaannya kurang peka saya
+[28:21] melihat bahwa arahnya memang terus akan
+[28:24] ditingkatkan dosisnya untuk mendewasakan
+[28:26] pasar jadi mudah sudah dipermudah
+[28:30] berbagai macam juga jumlah investor
+[28:32] pasar modal terbukti kalah sama orang
+[28:34] kripto kok Iya itu yaak mau di mau
+[28:37] dibikin kayak apa lagi ya Ah dewasa
+[28:39] kripto ketimbang pasar saham ya Iya kita
+[28:41] mesti mengakui bahwa memang bukan begitu
+[28:44] cara bertarungnya He gitu jadi memang
+[28:47] tidak mungkin menyamakan pasar modal
+[28:48] dengan pasar criripto yang hari ini ada
+[28:50] gitu dan itu memang dua hal yang berbeda
+[28:53] yang satu itu kan sebagai teknologi
+[28:55] kalau di sini sebagai pasar modal
+[28:57] namanya Capital market di sini silakan
+[28:59] terbitkan saham atau terbitkan surat
+[29:00] hutang tapi badan usaha kan begitu beda
+[29:04] lagi orang tua banget cara ngjelasinnya
+[29:06] loh Wi udah hampir 40
+[29:10] Bos seumuran kan ya mudah-mudahan Saya
+[29:12] sedikit sih
+[29:15] Oke kalau memang ini kalau memang ini
+[29:17] merugikan tapi kita perlu meyakini ada
+[29:20] sisi positif dari sebuah kebijakan yang
+[29:22] diterbitkan Nah nanti kita bahas ya
+[29:24] Bagaimanakah menjadikan perubahan
+[29:26] mindset paradigma ini yang tadi ya
+[29:28] katanya merugikan ada sisi positifnya
+[29:30] nanti boleh disampaikan Mas R ya dari
+[29:32] sudut pandangnya Mas Ran di sesi yang
+[29:33] terakhir kalau kita bicara masalah
+[29:35] kebijakan-kebijakan yang ada
+[29:36] kadang-kadang ini kan di satu sisi
+[29:39] menyebabkan kekhawatiran ketakutan e
+[29:42] kerugian bahkan tetapi dengan
+[29:44] diterbitkannya sebuah aturan atau
+[29:46] kebijakan itu kan pasti ada pertimbangan
+[29:47] positif yang mungkin dirasa belum
+[29:50] dipahami oleh E banyak pelaku pasar di
+[29:52] Indonesia Apakah memang ada pertimbangan
+[29:54] positifnya atau hasil positifnya atau
+[29:56] memang tidak ada Mas
+[29:58] ya pertama yang bisa kita bilang adalah
+[30:01] pasar menjadi sebenarnya dengan diakukan
+[30:03] seperti ini akan
+[30:04] jauhistis yanya ada gak si Ya semua itu
+[30:08] pasti akan
+[30:09] adanyanya itu ya kalau ternyata iniru
+[30:13] digunakan sebagai sarana buat para
+[30:18] bukannya dibilang apa ya kalau market
+[30:21] Maker gak salah
+[30:22] searnyaialungk orang-orang yang kurang
+[30:25] Bertanggung
+[30:26] jawabtukemanaatkan market ini untuk
+[30:28] keuntungannya pribadi ya itu pasti l
+[30:31] gitu nah ini bagaimana si regulator ini
+[30:36] bisa menutup hal tersebut he eh ada yang
+[30:41] eh merise isu pada saat ini bahwa ini
+[30:45] bisa dijadikan sarana oleh perusahaan
+[30:49] membeli kembali saham perusahaannya
+[30:52] sendiri dengan harga yang jauh lebih
+[30:54] murah memanfaatkan harga yang bisa
+[30:57] ditekan sampai dengan
+[30:59] Rp1 dengan penggunaannya nomine-nomine
+[31:02] di pasar modal lah pernyataan seperti
+[31:05] ini sebenarnya sebenarnya harusnya
+[31:07] regulator bisa menjawab nomine yang mana
+[31:10] yang kamu
+[31:11] maksud ya kan Kok kamu bisa menuduh
+[31:14] seperti itu Kamu punya bukti apa gitu di
+[31:17] satu sisi memang hal tersebut seperti
+[31:20] terasarahasia
+[31:21] umum ya kan Nah ini bagaimana regulator
+[31:24] bisa membuat satu aturan kan dalam
+[31:27] pendidikan kan begini namanya kalau
+[31:29] pendidikan itu tidak bisa disebut semua
+[31:31] tidak kita kalau bilangin ke ke anak
+[31:33] kita saja Kita bilang Kenapa begini
+[31:35] enggak boleh alasannya apa enggak boleh
+[31:38] aja makan makin ngaco tuh tapi kan
+[31:42] bilang ini enggak boleh Karena begini
+[31:44] yang ini boleh Karena begini seharusnya
+[31:47] regulator juga tidak bisa hanya
+[31:49] mengkempin dengan sudut pandang yang
+[31:51] saat ini dilakukan i i ini adalah hal
+[31:54] yang bagus dan ini adalah membuat pasar
+[31:55] menjadi dewasa seperti yang saya katakan
+[31:57] Ya bagi seb orang paham karena itu
+[31:59] memang benar Tapi ada hal yang dalam
+[32:02] posisi Grey area yang kita bilang enggak
+[32:05] ada kok bisa jadi ya Ada dibilang ada
+[32:09] regulator ke mana kan begitu tuh Iya iya
+[32:11] lah ya itu kasih
+[32:13] resepnya Makasih dong jadi jangan
+[32:16] dibikin satu tapi ini Iya oke yang ini
+[32:19] Enggak loh ya sekarang buktikan dulu ya
+[32:21] kan orang yang pada saat ini bicara ya
+[32:23] yang keadaan seperti itu lah dia harus
+[32:25] bisa
+[32:26] buktikan karena kita tidak menutup mata
+[32:29] sebenarnya bahwa ya memang market kita
+[32:32] itu harus kalau kita mau membuat aturan
+[32:34] baru ya perlu ada ketegasan baru juga
+[32:37] dong ya itu sih memang catatan yang saya
+[32:40] rasa harus dijawab oleh regulator kita
+[32:44] tapi kalau di sisi para pengguna atau
+[32:45] investor feedback seperti apa yang
+[32:46] diharapkan dari regulator
+[32:48] ini ini kalau yang tadi sangat ini ya
+[32:51] sangat menurut highelitu
+[32:55] ya diingan itu Bagaimana nih agar
+[32:59] perusahaan-perusahaan ini memang yang
+[33:01] listing di Bursa Indonesia ini ya Bisa
+[33:04] Memiliki kinerja yang baik ya cuma
+[33:06] kembali lagi ya ya yang namanya bursa E
+[33:10] itu kalau kita pahami itu seperti
+[33:13] marketplace ada ada seller yang bagus
+[33:16] ada seller yang ngirimnya suka kurang
+[33:19] ada seller yang selalu ngirim barangnya
+[33:22] re dulu coboba sia tahuan
+[33:25] dia ada yangang nah selalu ngumpulin
+[33:28] Bintang Lima susah aturan sudah ada gitu
+[33:32] Nah ya makanya jadilah Smart trader or
+[33:35] jadilah Smart investor Nah untuk menjadi
+[33:39] orang yang jauh lebih Smart kan perlu
+[33:40] waktu ya oke ya itulah yang memang perlu
+[33:43] kita yang perlu kita lakukan
+[33:46] bersama-sama agar kita mempercepat
+[33:48] learning Curve
+[33:49] kita baik baik satu WhatsApp yang masuk
+[33:53] Mas Sean ini dari Pak bapak atau Mas
+[33:55] Ilham ya malam Mas an ee Saya ingin
+[33:58] menanyakan sebelum kebijakan ini dibuat
+[34:00] oleh regulator Apakah tidak
+[34:02] mempertimbangkan Apa yang dirasakan juga
+[34:04] oleh Para investor atau para pelaku
+[34:06] pasar di Indonesia
+[34:08] Mas lag gimana regulatornya mau
+[34:11] ngerasain orang mereka juga enggak boleh
+[34:12] beli
+[34:15] saham Iya kali aja ketika bikin sebuah
+[34:18] regulasi gitu kan mereka harus ee ya
+[34:21] kayak kita melakukan sebuah sebuah eh
+[34:23] research and development data l i ya
+[34:28] begini ya sama kalau dari yang tadi kita
+[34:30] coba sama-sama mau saya jawab secara apa
+[34:32] ya ini kan se Tadi agak sarkas kalau
+[34:34] saya jawab Apakah mereka tidak merasakan
+[34:36] yang gak merasakan orang gak boleh beli
+[34:38] saham juga jadi masalah ketika mereka
+[34:40] boleh beli saham
+[34:42] bingak kalau mereka boleh beli mereka
+[34:45] bisa dapat informasi terlebih dahulu
+[34:47] untuk sebuah hal yang akan efektif besok
+[34:48] l gak jadi lebihli of Interest buat
+[34:51] mereka
+[34:54] yaakang di inisah bahkan kalau kita
+[34:58] ujian profesi ya kita kan ada ujian
+[35:00] profesi penunjungan pasar modal ya atau
+[35:02] ujian profesi apapun Ya saya
+[35:04] berkali-kali itu sulit sekali untuk ee
+[35:07] mendapat nilai itu bukan saya tidak
+[35:08] beretika loh ya tapi memang yang paling
+[35:10] sulit ujian itu di bagian etika etika
+[35:13] profesi saya Mang ngerasa ini kok soal
+[35:16] ya apalagi kita kurang tidur ya He ini
+[35:18] kok ngasa benar semua Mas salah
+[35:21] semua gitu dan kita makin paham bukan
+[35:24] kita makin gampang menjawabnya makin
+[35:26] susah he
+[35:28] i i memang saya tahu ee Kalau dibilang
+[35:31] apa mereka tidak mempertimbangkan Saya
+[35:33] rasa mereka juga mempertimbangkan tapi
+[35:35] pada akhirnya
+[35:36] eh turbulensi yang terjadi itu ya ya
+[35:40] efeknya Ya pasti pasti Apun akan harus
+[35:43] dipilih gitu dari Kejadian ini saya
+[35:46] ngerti sih Saya juga kan pelaku pasar
+[35:48] ya kebetulan dengan regulator juga saya
+[35:51] komunikatif gitu ya ya saya melihat
+[35:54] bahwa ada goals yang mau mau dibuat
+[35:58] dalam setiap stepping Stone eh bursa
+[36:00] effect Indonesia enggak ngerasa
+[36:03] website-nya semakin
+[36:05] lengkap Nah itu kan artinya data yang
+[36:08] tadinya data itu susah sekali didapat di
+[36:10] burs efek kita data menjadi lebih proper
+[36:13] lebih rapi ya kan itu kan artinya
+[36:16] mendewasakan benar enggak yang tadinya
+[36:18] orang mungkin bilang ya saya meemang
+[36:19] enggak mau analisa laporan keuangan
+[36:21] nyari laporan KJA
+[36:22] susah ya udah saya menjudi aja misal
+[36:25] begitu kan ngomongnya kan Nah sekarang
+[36:26] kan dikasih nih Ayo laporan udah bagus
+[36:28] nih mau ngomong apa lagi Kamu kan bisa
+[36:31] begitu jadi Ya memang ini proses lah ya
+[36:35] marap maklumlah ya bursa kita baru hidup
+[36:37] tahun
+[36:40] 1970 kembali di perdagangan
+[36:44] 1980 mulai Liquid sejak
+[36:47] 90-an Amerika
+[36:50] 1890 jauh
+[36:53] abad jadi ya Ya saya sih melihat ini AD
+[36:57] dinamika yang kalau anda Gak bertahan ya
+[37:01] memang seleksi alamnya di sini berarti
+[37:03] ini sebagai sebuah bentuk proses juga
+[37:05] untuk jadi sebuah buku ya nanti
+[37:09] mas gimana mas ada terpicu gak inspirasi
+[37:14] dari Kejadian ini saya gak melihat ini
+[37:16] ad sesuatu yang baru jujurnya ya Yang
+[37:19] jelas adalah tidak berubah bahwa
+[37:21] perdagangan itu bentuknya sama yang
+[37:24] membuat ini terasa baru karena ada orang
+[37:26] yang memahami prinsip mekanisme
+[37:29] perdagangan bursa dia tidak mengerti
+[37:32] prinsip perdagangan di Bursa ya akhirnya
+[37:35] mereka melihat ini jadi Doel masalah dia
+[37:38] tidak paham transaksi bursanya ada
+[37:40] istilah baru yang
+[37:42] EE bentuknya kan jadi lebih kompleks kan
+[37:45] gitu ya ya ini jadi pr-nya oleh karena
+[37:48] itulah eh dulu Saya benci sekali ya
+[37:50] bukan benci Saya kesal sekali sama guru
+[37:53] saya guru Martial Arts Saya tiap kali
+[37:56] ketemu kuda-kuda
+[37:58] latihan saya bilang kapan gua terbang
+[38:00] sama saltonya ya m saya bilang begitu ya
+[38:03] orang Brazil h Gak bisa ngomong r tapi
+[38:06] hel Yati basic back to basic tapi p
+[38:10] akhirnya Ben ternyata orang yang
+[38:12] basicnya lemah percuma mau belajar Apun
+[38:15] Ken pada akhirnya basic itu pting ya
+[38:19] basic yang bagus itu akan membuat
+[38:26] fasianganasingagag time lah di sana
+[38:28] seperti itu baik baik termasuk ini juga
+[38:30] sebagai sebuah bagian pondasi kita untuk
+[38:32] lebih memahami tentang bursa perkembar
+[38:34] ini ya iya oke mas kita ambil konklusi
+[38:36] silakan 2 menit terakhir ya saya kembali
+[38:39] lagi ya full call auction bukan sebuah
+[38:41] hal yang menyenangkan apalagi dalam 5
+[38:43] hari ini terbukti pasar yang mengalami
+[38:45] penurunan pasti ak turbulensi pendek
+[38:48] karena ya pasti ada saham-saham tertentu
+[38:50] yang selama ini kepingin banget orang
+[38:52] jual enggak bisa kejual dengan harganya
+[38:53] bisa longsoran prp1 ya akhirnya orang
+[38:56] sikat jual juga namanya nya juga orang
+[38:57] Bu ya kan bisa jadi seperti itu tapi
+[39:01] menurut saya ini adalah sesuatu yang mau
+[39:02] enggak mau kalau kita mau gu
+[39:03] internasional ya G kita harus melewati
+[39:05] Fase ini ya Nah yang perlu juga sebagian
+[39:09] perlu tahu ya mesti ditunggui juga
+[39:11] bagaimana itu dengan ada pihak-pihak
+[39:13] yang memanfaatkan hal ini untuk
+[39:14] kepentingan dirinya pribadi Heeh
+[39:16] perusahan-perusahaan nakal ya kan yang
+[39:18] perusahaan kelihatannya berusaha rada
+[39:20] kelihatan jelek ya kan sebenarnya dia
+[39:22] mengumpulin balik sahamnya dengan harga
+[39:24] yang lebih murah itu kan adalah praktik
+[39:25] yang bisa saja dipikirkan yang bodoh
+[39:28] Kayak sa bisa mikir begitu apalagi yang
+[39:29] pintar kan itu yang perlu dipikirkan
+[39:32] oleh bursa Gimana mencekelnya agar itu
+[39:34] tidak terjadi jadi jangankel tu apa
+[39:37] mencekel tuh apa ya susah
+[39:42] ya ya untuk membatasilah agar itu jangan
+[39:45] sampai terjadi seperti itu mitigasi
+[39:48] dalam bahasa kerennya apa mitigasi Oh
+[39:51] bencana bukanasih bencana Iya
+[39:55] betulas Riko mitigasi risiko baik ban
+[39:58] Thank you ya malam hari ini sudah
+[40:00] berbagi banyak sekali edukasi baru dan
+[40:02] semoga ini bermanfaat sebagai
+[40:03] sebahukitasi juga dan untuk and investor
+[40:05] para ee apa namanya pemain bursa juga
+[40:08] bisa mengerti tentang hal ini semoga ada
+[40:10] sisi positif yang bisa and dapatkan dari
+[40:12] perbincangan kita malam hari ini kita
+[40:13] ketemu lagi pakan depan dengan tema dan
+[40:15] bahasa yang berbeda Terima kasih sudah
+[40:16] bergabung bersama kami saya Daril Adam
+[40:18] Selamat malam dan sampai
+[40:26] jumpa

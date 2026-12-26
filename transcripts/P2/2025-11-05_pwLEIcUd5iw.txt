@@ -1,0 +1,264 @@
+# PERUBAHAN INDEKS MSCI, END OF SAHAM KONGLO ?!
+# https://www.youtube.com/watch?v=pwLEIcUd5iw
+# channel: Rivan Kurniawan | published: 2025-11-05T10:30:48Z | influencer: Rivan Kurniawan
+# transcript: auto (id), retrieved 2026-10-24
+
+[00:00] Belum lama ini indeks harga saham
+[00:01] gabungan sempat dikejutkan dengan
+[00:04] penurunan 3% di mana penurunan yang
+[00:06] terjadi ya ini disebabkan karena adanya
+[00:09] perubahan aturan free float dari MSGI.
+[00:12] Nah, buat teman-teman yang belum tahu
+[00:14] apa itu free float dan seperti apa
+[00:16] perubahannya dan kenapa bisa berdampak
+[00:18] pada ISG, nah saya akan bahas di video
+[00:20] ini. So, stay tune terus.
+[00:39] Yes. Jadi baru-baru ini MSCI atau Morgan
+[00:42] SLE Capital International ini mengubah
+[00:45] aturan tentang free float [musik] yang
+[00:47] di mana pengubahan aturan ini membuat
+[00:49] saham-saham Konglow itu mengalami
+[00:51] penurunan. Nah, beberapa saham Konglo
+[00:53] yang turun ketika ada pengumuman
+[00:54] tersebut ada cukup banyak ya. Ada DSSA,
+[00:57] ada Brand, ada Aman, ada PTRO, ada CDI,
+[01:01] BRPT, Cuuan Pani, dan lain sebagainya.
+[01:03] Nah, market ini drop karena ada kabar
+[01:05] dari MSCI yang lagi mengulik ulang
+[01:07] mengenai cara mereka untuk menghitung
+[01:09] free float khususnya untuk saham-saham
+[01:11] Indonesia. Nah, buat yang enggak tahu
+[01:13] apa itu free float, ini saya coba
+[01:15] jelasin terlebih dahulu ya. Nah, jadi
+[01:16] free float ini adalah jumlah saham
+[01:18] perusahaan yang tersedia untuk
+[01:20] diperdagangkan di pasar bebas oleh
+[01:22] publik. Di mana saham-saham ini tidak
+[01:24] [musik] dimiliki oleh pemegang saham
+[01:26] utama seperti pendiri, kemudian
+[01:28] pengelola, kemudian pihak yang
+[01:31] terafiliasi atau pihak yang memiliki
+[01:33] kontrol signifikan terhadap perusahaan.
+[01:36] Nah, free flot ini menghitung saham yang
+[01:38] dapat diperdagangkan oleh investor biasa
+[01:41] di pasar sekunder ya, seperti di bursa
+[01:44] saham kita. Nah, jadi free float ini
+[01:47] adalah persentase saham perusahaan yang
+[01:49] benar-benar tersedia
+[01:52] untuk diperdagangkan oleh publik. Jadi,
+[01:55] bukan total saham, tapi sudah dikurangi
+[01:57] saham yang dikunci oleh pemilik besar ya
+[01:59] seperti misalkan kalau BUMN ya,
+[02:01] pemerintah atau misalkan saham-saham ee
+[02:04] yang terafiliasi dengan ee family ya,
+[02:07] keluarga pendiri atau ya perusahaan
+[02:09] induk. Nah, jadi seringkiali kalau
+[02:10] dilihat memang jumlah saham yang
+[02:12] disampaikan oleh perusahaan ini berbeda
+[02:13] dengan data yang tersaji di KSEI. Nah,
+[02:16] MSCI ini biasanya pakai data dari
+[02:18] laporan perusahaan tapi sekarang mau
+[02:21] disesuaikan dengan data dari KSEI. KSAI
+[02:26] sendiri adalah Custodian Central Effect
+[02:28] Indonesia, lembaga pusat penyimpanan
+[02:31] saham. Misalnya nih data yang kita lihat
+[02:33] di profil perusahaan ini ya, misalkan
+[02:35] free float-nya itu [musik]
+[02:37] 13,30%.
+[02:40] Nah, tetapi free float yang tersaji di
+[02:43] KSI seperti ini ya. Jadi anyway ini cuma
+[02:46] perumpamaan aja ya, enggak fix kayak
+[02:47] gini juga. Nah, jadi ini yang akan
+[02:50] di-adjust oleh si MSCI. Jadi bukan lagi
+[02:53] dari e laporan perusahaan tapi dari
+[02:55] KSEI. Nah, kenapa? karena ternyata ada
+[02:58] beberapa yang tercatat tapi dihitung
+[03:01] sebagai kepemilikan masyarakat atau
+[03:03] freeat. Pertanyaannya kenapa freeat itu
+[03:05] penting? Nah, jadi MSI itu menggunakan
+[03:08] free float untuk menghitung weight atau
+[03:10] eh bobot saham dalam indeks mereka. Nah,
+[03:13] semakin tinggi free float maka semakin
+[03:16] besar bobot saham tersebut sehingga
+[03:19] lebih banyak dana asing yang bisa beli
+[03:21] saham tersebut dan mengangkat harga
+[03:22] sahamnya. Nah, di Indonesia sendiri
+[03:25] menghitung free float ini agak
+[03:27] susah-susah gampang ya karena data
+[03:29] kepemilikan saham itu seringki tidak
+[03:31] lengkap. Nah, pertanyaan berikutnya
+[03:33] kenapa cuman Indonesia? ya karena KSEI
+[03:36] itu punya sistem unik di mana saham
+[03:38] script ya atau saham fisik yang belum
+[03:41] didaftarkan secara elektronik dan
+[03:43] kategori kepemilikan seperti corporates
+[03:46] atau perusahaan lain atau others ya
+[03:48] lain-lain ini eh sering bikin free
+[03:51] terlihat lebih tinggi daripada
+[03:53] kenyataannya. So, jadi metode apa sih
+[03:55] yang diusulkan oleh MSCI? Nah, jadi MS
+[03:58] ini lagi konsultasi publik ya, soal
+[04:00] metode baru untuk menghitung free float
+[04:02] khusus untuk saham Indonesia. Nah, tapi
+[04:04] santai aja karena masukan dari pelaku
+[04:06] pasar ini diterima sampai 31 Desember
+[04:09] 2025. Hasil konsultasi ini juga baru
+[04:12] diumumkan paling lambat 30 Januari 2026.
+[04:16] Nah, kalau disetujui baru diterapkan
+[04:18] mulai review Mei 2026 untuk saham yang
+[04:21] sudah ada di indeks [musik] EMI.
+[04:24] E sendiri ini adalah investable market
+[04:27] index yang mencakup hampir semua saham
+[04:30] Indonesia. Nah, metode baru ini ada dua
+[04:32] opsi ya. Jadi ada opsi pertama ini
+[04:34] berdasarkan data resmi dari laporan
+[04:37] perusahaan filing atau press release.
+[04:41] Ini metode lama ya. Dan ada juga opsi
+[04:43] kedua tadi yaitu estimasi dari data KSEI
+[04:47] yang di mana semua saham script ya saham
+[04:50] script adalah saham fisik yang enggak
+[04:51] terdaftar plus kepemilikan di bawah
+[04:53] corporate atau perusahaan corporate dan
+[04:55] others yang masuk ke dalam kategori
+[04:57] lain-lain ini dianggap non free float
+[05:00] atau tidak bisa dijual bebas. Nah,
+[05:03] alternatif opsinya hanya menganggap srit
+[05:06] dan corporate sebagai non free float.
+[05:09] Jadi lebih longgar karena yang unders
+[05:11] itu masih dianggap sebagai free float.
+[05:13] Anyway, MS juga akan menaikkan ketentuan
+[05:15] minimum entry secara berkala ya.
+[05:17] Misalnya untuk standar bukan eh 50
+[05:20] triliun dan 25 triliun lagi. [musik]
+[05:22] Juga ada ketentuan-ketentuan tambahan ya
+[05:24] seperti extreme return to threshold,
+[05:27] perbedaan nilai entry untuk free float
+[05:29] di bawah ketentuan, asumsi kurs dan lain
+[05:31] sebagainya. Nah, dari semua opsi yang
+[05:33] ada, intinya ini bakal bikin free flat
+[05:35] banyak saham Indo itu mengalami
+[05:37] penurunan. Karena segmen corporate and
+[05:40] others di KSEI tadi itu seringki cukup
+[05:42] besar yang selama ini dianggap free
+[05:45] float. Nah, dengan e peraturan yang baru
+[05:47] ini jika disetujui ini akan mengurangi
+[05:49] free float dan ya mungkin saja akan ee
+[05:52] mengalami penurunan dari segi free
+[05:54] float-nya. Nah, selain dari free float
+[05:56] ya, MSCI juga mau menerapkan aturan
+[05:59] pembulatan atau rounding ini mulai di
+[06:01] Mei 2026. Nah, kenapa MSI melakukan
+[06:05] pembulatan ini? Jadi biar angka free
+[06:07] flat enggak terlalu presisi dan buat
+[06:10] perubahan kecil yang bisa bikin turnover
+[06:12] tinggi. Sebelumnya pembulatan atau
+[06:14] rounding ini seringkiali menguntungkan
+[06:16] saham kita karena freat dibulatkan ke
+[06:18] atas [musik] yang ujungnya bikin bobot
+[06:21] jadi lebih besar. Nah, sekarang dengan
+[06:23] free float yang lebih rendah plus
+[06:25] pembulatan yang lebih ketat ya rasanya
+[06:28] akan ada sam-saham yang bakal kena
+[06:30] downgrade ya. Karena ada downgrade ya,
+[06:33] maka ada potensi outflow juga atau
+[06:35] aliran dana keluar yang lebih besar. Oh
+[06:38] ya, anyway aturan run-nya ini ada
+[06:41] tir-tirnya ya berdasarkan tingkat free
+[06:43] float. Nah, jadi ada tir ee apa?
+[06:46] Perusahaan dengan free float di atas
+[06:47] 25%, ada tir perusahaan dengan free
+[06:51] float di bawah 25%. Jadi kita bahas yang
+[06:54] tir di atas 25% dulu ya free float-nya
+[06:57] ya. Jadi perusahaan dengan tier e free
+[07:00] float di atas 25% ini akan ada
+[07:02] pembulatan terdekat 2,5%. Nah, tapi
+[07:05] jujur ini belum jelas ya pembulatannya
+[07:07] ini pembulatan ke atas atau pembulatan
+[07:09] ke bawah. Jadi misal kalau free float
+[07:12] perusahaan A itu adalah 27%.
+[07:15] Nah, maka nanti bisa jadi 27,5 jika
+[07:19] pembulatan ke atas atau 25 jika ee
+[07:23] pembulatan ke bawah. Nah, kemudian range
+[07:25] 5 sampai 25% dan di bawah e 5% akan
+[07:30] dibulatkan ke kelipatan terdekat 0,5%.
+[07:35] Misal perusahaan B nih, VFL-nya 12,3%.
+[07:37] [musik]
+[07:38] Nah, perusahaan B ya nanti akan dihitung
+[07:41] kalau rounding ke atas jadi 12, 15% atau
+[07:45] kalau penurunan ke bawah ya jadi 12%.
+[07:48] atau yang tadi yang tirtiga yang di
+[07:51] bawah 5% juga sama. Pembulatannya itu
+[07:53] adalah ke kelipatan terdekat 0,5%.
+[07:55] Contoh misalkan perusahaan C punya E
+[07:58] free float 3,2% ya setelah rounding
+[08:02] kalau dia roundingnya ke atas jadi 3,5%
+[08:04] [musik]
+[08:04] dan kalau pembulatan ke bawah jadi 3%.
+[08:07] Nah, jadi sampai dengan tahap ini ya
+[08:10] kebijakan ini masih bersifat proposal
+[08:12] ya, belum benar-benar diberlakukan. Tapi
+[08:15] investor nih khawatir kalau misalkan
+[08:18] proposal yang baru ini disetujui gitu ya
+[08:20] dan diberlakukan kebijakan yang baru ini
+[08:22] akan ada saham-saham yang mungkin akan
+[08:25] bisa keluar gitu ya dan ya men-download
+[08:27] eh banyak saham yang ada di indeks MCS
+[08:30] kita sekarang. Nah, jadi memang
+[08:31] kepemilikan corporate and others ini
+[08:33] cukup besar ya di e banyak perusahaan
+[08:35] kita di Bursa Effect Indonesia. Nah,
+[08:37] jadi akan ada cukup banyak perusahaan
+[08:39] yang ya free float-nya mungkin akan
+[08:42] turun dengan kebijakan baru ini dan
+[08:44] mungkin bisa jadi akan keluar dari
+[08:45] indeks MSCI. Nah, dalam jangka pendek
+[08:48] sendiri ya dengan kekhawatiran terhadap
+[08:51] e peraturan yang baru ini ya ISG bisa
+[08:53] jadi akan turun ya dan ya memang yang
+[08:56] saat ISG turun kemarin itu yang menjadi
+[08:58] pembeban adalah saham-saham Konglo. Nah,
+[09:01] memang kalau kita bicara saham-saham
+[09:02] Konglow ya juga banyak yang seperti yang
+[09:04] tadi saya cerita ya yang kepemilikannya
+[09:06] banyak yang dicorporate dan others juga.
+[09:08] Nah, jadi bisa jadi nih ya saham-saham
+[09:10] lo yang mestinya masuk indeks MSCI
+[09:11] dengan metode yang lama malah jadi
+[09:13] enggak masuk ke dalam indeks MSCI ya.
+[09:15] jadinya downgrade. Tapi di sisi lain ya,
+[09:18] dengan peraturan yang baru ini bisa
+[09:20] bikin pasar kita juga jadi lebih kuat
+[09:22] ya, karena pihak eksternal dalam negeri
+[09:24] itu bisa kasih masukan ke MSCI biar
+[09:27] aturannya lebih abil. Jadi apakah ini
+[09:29] akan menjadi [musik] end of saham
+[09:31] Konglo? Ya, kita belum tahu pasti ya.
+[09:33] Tapi yang saya percaya adalah
+[09:34] saham-saham yang tetap punya fundamental
+[09:36] baik ini bisa tetap terjaga dan survive
+[09:39] dengan baik ya. Karena kenaikan harga
+[09:41] sahamnya ini juga dibarengi dengan
+[09:44] kinerja fundamentalnya dan valuasi yang
+[09:47] masih tergolong wajar atau under value.
+[09:50] Tapi kalau misalkan ada saham-saham yang
+[09:51] harga sahamnya naik ya karena [musik]
+[09:54] narasi masuk ke MSCI tapi tidak
+[09:56] dibarengi dengan fundamental ya
+[09:58] siap-siap aja mungkin bisa jadi akan ARB
+[10:01] bercilit-cilit. Oke, itu dulu video kita
+[10:03] kali ini. Nah, kalau kalian sendiri
+[10:04] gimana nih pendapatnya dengan aturan
+[10:07] MSCI yang baru? Coba tulis pendapat
+[10:09] kalian di kolom komentar. Dan seperti
+[10:11] biasa, kalau kalian suka dengan video
+[10:13] ini, jangan lupa untuk klik like,
+[10:14] subscribe, share, dan yang paling
+[10:15] penting jangan lupa nyalakan
+[10:16] notifikasinya supaya kalian enggak
+[10:18] ketinggalan video saya yang lainnya.
+[10:19] Akhir kata, salam dari saya Rifan
+[10:21] Kurniawan, Indonesia Val Investor dan
+[10:23] penaset investasi terdaftar dan
+[10:25] terlisensi di OJK. Sampai jumpa di video
+[10:28] berikutnya. Bye bye.
+[10:31] [musik]

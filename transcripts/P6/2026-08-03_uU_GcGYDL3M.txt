@@ -1,0 +1,336 @@
+# Borong Bitcoin Episode 39 - Agustus 2026
+# https://www.youtube.com/watch?v=uU_GcGYDL3M
+# channel: Timothy Ronald | published: 2026-08-03T11:52:24Z | influencer: Timothy Ronald
+# transcript: auto (id), retrieved 2026-11-13
+
+[00:00] Oke, jadi kita balik lagi ke borong
+[00:01] Bitcoin-nya. Kali ini episode ke-39 di
+[00:04] mana di sini kita secara konsisten ya
+[00:06] dalam 39 bulan ya kita borong Bitcoin
+[00:09] setiap awal bulan ya. Harga Bitcoin per
+[00:12] kalian shoot ini ya ini kalian mungkin
+[00:13] akan nonton nanti di awal itu harganya
+[00:15] sekitar di 63.000 ya 63.000 62.000.
+[00:20] Harganya turun karena kalau kita lihat
+[00:22] ya Bitcoin itu sangat ter
+[00:24] ibarat terpaku dia sama kebijakan Bank
+[00:27] Sentral Amerika. Jadi Bank Sentral
+[00:29] Amerika itu kalau dia hawkish ataupun
+[00:32] dovish ya ketika dia mau naikin atau
+[00:33] turunin suku bunga itu akan
+[00:35] sangat-sangat berpengaruh ya. Intinya
+[00:38] makin rendah suku bunga harga Bitcoin
+[00:40] akan makin naik. Kenapa? Karena orang
+[00:42] berarti narik uangnya dari instrumen
+[00:44] aman contohnya obligasi lalu dia taruh
+[00:45] di Bitcoin ya. Jadi risk aset-aset yang
+[00:47] berisiko itu akan naik ketika suku
+[00:49] bunganya turun. Ketika suku bunganya
+[00:51] naik ya investor akan jadi lebih
+[00:52] konservatif. Dan mereka itu tahan suku
+[00:55] bunga di level 3.50 sampai 3.75 ya. Jadi
+[00:57] ini
+[00:58] pertanda bahwa Federal Reserve enggak
+[01:00] mau turunin dalam jangka waktu dekat.
+[01:02] Karena sepertinya yang
+[01:04] gua lihat pribadi ya Bank Sentral
+[01:06] Amerika ini mau mengontrol inflasi ya.
+[01:07] Jadi mereka enggak mau inflasi naik
+[01:09] terlalu tinggi jadi mereka harus
+[01:10] mengontrol dengan suku bunga yang
+[01:12] di-maintain cukup tinggi. Dan kita lihat
+[01:14] per bulan ini juga institusi sebenarnya
+[01:16] masih melemah ya. Jadi kekuatan beli
+[01:18] Bitcoin-nya masih melemah kita lihat
+[01:19] dari Michael Saylor punya strategi juga
+[01:21] yang dilakukan adalah Michael Saylor ini
+[01:23] dia sudah mengeluarkan mandat untuk
+[01:25] menjual Bitcoin ya. Jadi ini tesisnya
+[01:27] berubah dari sekitar 2 tahun lalu. Tapi
+[01:29] balik lagi ya kalau kita lihat secara
+[01:31] jangka pendek memang banyak berita makro
+[01:33] banyak kejadian global yang bikin harga
+[01:35] Bitcoin turun. Terutama kemarin ada hack
+[01:37] besar sekali yang terjadi di salah satu
+[01:38] wallet namanya Coldcard ya. Jadi itu
+[01:41] perusahaannya dibikin sama Coinkite.
+[01:42] Kemarin ada bug ya firmware dan sekarang
+[01:45] di era AI ini memang banyak sekali ya
+[01:47] hack-hack hacker-hacker ini pakai open
+[01:49] source model dari Cina ya untuk
+[01:51] melakukan penetration testing dan
+[01:53] akhirnya mendapatkan gitu
+[01:55] kesalahan-kesalahan di dalam
+[01:57] firmware-nya gitu. Ketika mereka ketemu
+[01:59] bug-bug ini dieksploitasi sama mereka
+[02:01] dan akhirnya ke bisa ke-drain ya.
+[02:03] Kemarin sekitar mungkin ribuan Bitcoin
+[02:05] sudah ke-drain dan ini memang fenomena
+[02:08] global ya. Kemarin gua juga sempat lihat
+[02:09] di komunitas-komunitas global Bitcoin,
+[02:11] gua nanya banyak banyak banyak orang,
+[02:12] gua ngobrol dengan
+[02:14] security-security experts ya. Kalau kita
+[02:16] ngomong dari perusahaan-perusahaan
+[02:17] custodian, ini memang
+[02:19] kepercayaan Bitcoin ini banyak yang
+[02:20] hilang
+[02:21] terutama di self custody karena orang
+[02:23] merasa bahwa Bitcoin yang disimpan di
+[02:25] self custody bisa hilang. Makanya
+[02:27] gua saranin ke kalian gitu. Ketika
+[02:28] kalian menyimpan Bitcoin, kalau kalian
+[02:29] enggak gitu-gitu ngerti amat pakai
+[02:31] exchange enggak masalah. Tapi kalau
+[02:33] kalian ngerti banget, ya kalau kalian
+[02:34] ngerti multi sig, kalian ngerti Shamir
+[02:36] backup ya. Kalian ngerti Shamir secret
+[02:39] sharing dan lain-lain, itu silakan
+[02:40] kalian bisa pakai self custody. Karena
+[02:43] self custody ini juga banyak risikonya.
+[02:44] Risikonya adalah apa? Seed phrase yang
+[02:45] hilang. Banyak sekali risikonya. Tapi
+[02:48] gua beli Bitcoin pun untuk jangka
+[02:49] panjang ya. Karena gua percaya bahwa
+[02:51] fiat uang itu akan terus debasing
+[02:53] currency-nya ya. Currency-nya itu selama
+[02:55] 100 tahun terakhir turun 99% USD.
+[02:58] Apalagi kalau lu ngomong IDR ya,
+[02:59] turunnya lebih jauh lagi. Karena Bitcoin
+[03:01] itu kita tahu aset digital ya. Semuanya
+[03:03] sudah tahu di sini ngikutin 2 39 bulan,
+[03:05] jumlahnya itu terbatas ya. Jadi ini gua
+[03:07] kayak beli tanah ibaratnya di otak gua
+[03:09] ini tanah digital. Cuman ya teman-teman
+[03:11] harus ngerti dengan cara penyimpanannya.
+[03:14] Ketika kalian mau belajar untuk beli
+[03:15] Bitcoin, gua selalu saranin untuk pakai
+[03:17] uang yang dingin ya. Jangan pakai uang
+[03:18] yang kalian butuhin gitu. Jangan butuhin
+[03:20] besok, jangan pakai uang untuk anak
+[03:21] sekolah ya. Pakai uang yang benar-benar
+[03:24] kalian enggak pakai untuk 5 sampai 10
+[03:25] tahun ke depan. Karena Bitcoin dalam
+[03:27] jangka waktu pendek ya, pendek sampai
+[03:29] menengah gua bilang itu enggak akan ada
+[03:31] yang tahu harganya ke mana ya kayak
+[03:32] sekarang 63.000, 64.000. Kalau ditanya
+[03:34] akhir tahun harganya berapa? Itu enggak
+[03:36] ada yang bisa jawab. Orang hanya bisa
+[03:37] memprediksi kira-kira dari masa lalu
+[03:39] historical, masa depan akan terjadi
+[03:41] seperti apa. Tapi enggak selalu
+[03:43] performance di masa lalu itu sama dengan
+[03:45] performance masa depan ya. Jangan pernah
+[03:46] beli Bitcoin pakai hutang ya. Jangan
+[03:48] pernah beli Bitcoin pakai leverage juga
+[03:50] karena itu cara paling cepat untuk
+[03:51] kalian mendapat kemiskinan. Ikutin yang
+[03:54] selalu gua ajarin ya, jangan beli suatu
+[03:56] aset itu karena kalian sedang emosi. Ya,
+[03:59] kalian mikir kalian FOMO, kalian mikir
+[04:01] kalian ini pengen masuk pakai uang yang
+[04:03] bukan uang dingin, itu akan jadi
+[04:05] bumerang untuk kalian. Lu harus punya
+[04:07] standby juga ya, dana darurat. Dan
+[04:09] kalian juga harus punya porsi cash.
+[04:10] Kenapa? Karena Bitcoin itu volatil ya.
+[04:12] Harganya kalau kita ngomong 1 tahun
+[04:14] lalu, itu 111.000.
+[04:16] Lu tarik sekarang, harganya berapa?
+[04:17] 62.000 ya. Penurunannya hampir 50%. Tapi
+[04:21] untuk yang jangka panjang, makanya
+[04:22] borong Bitcoin ini kita lihat kan. Kalau
+[04:23] kita melakukan yang namanya dollar cost
+[04:25] averaging, ya. Harga rata-ratanya itu
+[04:28] kita beli dengan jumlah yang sama.
+[04:30] Sekarang ini portofolio yang dengan
+[04:31] drawdown 50% tadi, masih floating
+[04:33] profit. Itu seninya. Yang gua ajarin di
+[04:36] sini, yaitu metode dollar cost
+[04:38] averaging, DCA.
+[04:39] Bitcoin itu bukan cara untuk kalian
+[04:41] berharap untuk jadi cepat kaya ya, beli
+[04:43] Bitcoin bisa kaya besok itu enggak ada.
+[04:44] Bitcoin itu butuh proses dan ini pun
+[04:46] kita DCA sudah 39 bulan ya, sudah lama
+[04:48] prosesnya. Lu juga harus bisa ningkatin
+[04:50] kemampuan lu untuk mendapat penghasilan.
+[04:52] Kenapa? Karena dengan penghasilan lebih
+[04:53] besar, lu bisa berinvestasi lebih
+[04:54] banyak. Ini pun bisa dilakukan ya,
+[04:57] borong Bitcoin ini karena ada uang yang
+[04:59] dimasukin ke dalam ya. Lu butuh kerja
+[05:01] gitu, lu enggak bisa cuma jadi kaya cuma
+[05:03] karena lu beli Bitcoin. Itu dalam alam
+[05:04] mimpi. Lu mesti bekerja, uangnya lu
+[05:06] tabung ya, lu diversifikasi, lu punya
+[05:08] dana darurat, punya porsi cash.
+[05:10] Lu juga punya Bitcoin di sana ya, untuk
+[05:12] di basing currency-nya. Dan lu juga bisa
+[05:15] harus jaga gaya hidup ya. Karena Bitcoin
+[05:16] ini lucu, awalnya gua belajar Bitcoin
+[05:18] ini untuk belajar teknologi ya. Gua
+[05:19] yakin banyak dari kalian di sini yang
+[05:21] masuk Bitcoin dan kalian belajarnya
+[05:23] karena untuk belajar teknologi. Tapi ini
+[05:25] kayak Alice in the Wonderland gitu,
+[05:26] ketika kalian belajar Bitcoin, lu masuk
+[05:28] lubang, lubang kelinci itu jauh dalam
+[05:30] banget. Yang gua ajar pelajari adalah
+[05:32] ketika gua belajar Bitcoin, yang gua
+[05:34] belajar banyak banget. Gua belajar
+[05:35] tentang sejarah uang. Uang itu dulu dari
+[05:36] mana sih? Ya, energi itu seperti apa?
+[05:39] History of civilization itu seperti apa?
+[05:40] Gua kayak belajar banyak sekali ya.
+[05:42] Gua belajar banyak sekali materi
+[05:44] mengenai manusia ya, mengenai sejarah
+[05:46] manusia, sejarah perang. Gua belajar
+[05:48] kenapa Roma itu jatuh. Apakah jatuh
+[05:50] karena faktor politik internal,
+[05:51] eksternalkah? Atau karena sebenarnya
+[05:54] debasing currency-nya? Ketika tentaranya
+[05:56] sudah enggak bisa dibayar lagi. Gua
+[05:57] setelah gua pelajari Roma hancurnya
+[05:59] bukan karena orang bilang barbarian at
+[06:01] the gate.
+[06:02] Bukan karena orang serang dari luar,
+[06:03] enggak. Tapi karena internal.
+[06:05] Internalnya bermasalah.
+[06:07] Dia terlalu serakah, dia tidak bisa
+[06:09] bayar ya conquest-conquest-nya.
+[06:11] Lalu currency-nya debasing. Jadi
+[06:14] tanda-tanda dari sebuah falling empire
+[06:16] adalah currency-nya menurun. Dan dari
+[06:18] situ juga belajar banyak gitu kan.
+[06:19] Kalian dari awalnya belajar teknologi
+[06:21] Bitcoin, belajar cara ngatur keuangan,
+[06:22] belajar caranya investasi, belajar
+[06:24] caranya memvaluasi sebuah aset. Bitcoin
+[06:26] ini sebagai hadiah menurut gua bagi
+[06:28] dunia untuk ke gua pribadi karena dengan
+[06:30] ini gua banyak sekali ya gua baca buku
+[06:31] sejarah-sejarahnya.
+[06:32] Ya, cara bank dibikin, ya, sistem
+[06:34] perbankan seperti apa, bank sentral itu
+[06:36] siapa yang bikin, di mana, siapa saja
+[06:37] orang-orang yang bikin bank sentral. Gua
+[06:39] akhirnya bisa ngelihat peta realitas gua
+[06:41] yang lebih akurat tentang dunia ya. Gua
+[06:42] bisa belajar oh, dunia ini cara kerjanya
+[06:44] seperti Gua bisa lihat apa adanya
+[06:46] akhirnya. Siapa sih yang mengontrol
+[06:48] uang, siapa sih yang bikin uang gitu.
+[06:50] Kita belajar di sini untuk beli aset
+[06:52] yang punya kualitas dalam jangka panjang
+[06:53] ya. Apakah aset berkualitas hanya lah
+[06:54] Bitcoin? Enggak juga ya. Masih ada
+[06:56] banyak aset-aset yang lain. Contoh,
+[06:57] indeks-indeks global ya yang dipakai
+[06:59] seperti di hedge fund-hedge fund besar
+[07:00] itu banyak sekali aset-aset yang bagus.
+[07:03] Tapi fungsinya adalah kita belajar
+[07:04] disiplin di sini. Kita belajar konsisten
+[07:05] dan disiplin
+[07:07] untuk punya pemahaman ya. Biar kita bisa
+[07:09] berinvestasi di aset digital yang
+[07:11] berkualitas dalam jangka waktu yang
+[07:12] panjang. Ya, jadi jangka waktunya ini
+[07:14] panjang. Konsistensi itu selalu lebih
+[07:16] penting dibanding nominal loh ya.
+[07:18] Ketika lo punya penghasilan tetap, lo
+[07:20] punya konsistensi untuk menabung,
+[07:22] konsistensi untuk berinvestasi itu
+[07:23] hasilnya akan jadi luar biasa besar di
+[07:25] masa depan. Bitcoin itu bukan jalan
+[07:27] keluar dari fondasi lo yang enggak
+[07:28] bagus. Jadi, lo mesti rapiin dulu
+[07:29] fondasi hidup lo ini. Penghasilannya
+[07:31] oke, pengeluaran terjaga. Percuma lo
+[07:33] beli Bitcoin tapi pengeluaran lo enggak
+[07:34] terjaga. Ujung-ujungnya lo pakai Bitcoin
+[07:36] lo keluar. Lo pakai Bitcoin lo di saat
+[07:37] harganya lagi turun. Karena fondasi
+[07:40] keuangan lo ini berantakan. Penghasilan
+[07:41] lo enggak memadai, lu enggak punya dana
+[07:43] darurat, lu enggak punya idle cash, lu
+[07:45] investasi bukan pakai uang dingin.
+[07:47] Itu akan jadi sumber masalah di hidup
+[07:48] lu. Investor itu selalu punya tesis, ya.
+[07:50] Kenapa sebuah aset dibeli? Ya, aset ini
+[07:52] gua beli karena A, karena B, karena C.
+[07:55] Biasakan punya investment jurnal. Gua
+[07:57] punya memo gua sendiri di mana gua tulis
+[07:58] di situ. Kenapa gua beli asetnya segini,
+[08:00] harganya segini, kenapa gua rebalance di
+[08:02] harga sini, kenapa gua pindahin di aset
+[08:04] yang ini. Gua tulis setiap keputusan
+[08:06] gua. Kadang bisa gua review lagi, ya.
+[08:08] Dan kadang lucu gua kalau baca kayak
+[08:10] memo makro gua kayak 3 tahun lalu, gua
+[08:12] pikir gua ya ini gua bego juga gitu
+[08:13] waktu itu, ya.
+[08:15] Kita bisa terus berkembang dengan kita
+[08:17] bisa nulis, ya. Jadi, kita nanti punya
+[08:18] prinsip-prinsip. Oh, aset itu maksimal
+[08:20] segini dari portofolio. Oh, cash itu gua
+[08:22] mau gua nyamannya kalau punya cash
+[08:24] segini. Karena kalau cash gua cuman
+[08:25] kedikitan ketika gua portofolio gua
+[08:27] volatile, drawdown-nya gede, hati gua
+[08:29] rasanya enggak enak. Itu lu tulis, gitu.
+[08:31] Bedanya apa investor sama penjudi?
+[08:33] Investor itu tadi punya tesis jangka
+[08:34] panjang. Dia tulis memo. Kalau penjudi
+[08:35] itu enggak, dia cuman dengerin orang
+[08:37] FOMO, ya. Dia mau cepat kaya. Jadi,
+[08:39] jangan pakai financial market ini
+[08:40] sebagai alat lu berjudi, ya. Ya, lu
+[08:42] jangan judi di sini. Kalau hobi judi,
+[08:44] ya, judi lu judi di slot aja, ya. Jangan
+[08:46] judinya di sini.
+[08:47] Jangan pakai mindset yang sama, gitu. Lu
+[08:49] pikir lu mau kaya besok, lu pakai
+[08:50] leverage lu kali 10, besoknya miskin.
+[08:52] Market itu tempat buat pindahin duit
+[08:55] dari orang-orang penjudi bego yang
+[08:57] enggak sabar itu ke orang yang sabar.
+[08:59] Dan yang gua ajarin di sini semua butuh
+[09:01] proses, ya. Investasi itu enggak ada
+[09:02] yang instan dan semuanya itu butuh
+[09:04] proses. Dan kita langsung aja, ya, tanpa
+[09:06] lama-lama kita lanjut untuk borong
+[09:08] Bitcoin untuk kita bisa lihat portofolio
+[09:09] seperti apa. Oke, ini kita sudah masuk,
+[09:11] ya. Jadi, ini di exchange gua pribadi,
+[09:13] ya. Namanya ini nama exchange-nya adalah
+[09:15] Flo.
+[09:16] Kalau kalian cari, itu ada di Play Store
+[09:18] sama di App Store, ya. Di sini kita
+[09:19] simpel banget. Kita akan mau beli
+[09:21] Bitcoin di sini langsung.
+[09:22] Ya, kita coba pembelian 100 juta.
+[09:26] Oke.
+[09:27] Kita lanjutkan. Kita konfirmasi.
+[09:29] Ya, jadi gampang banget, ya. Kita beli
+[09:31] Bitcoin di sini. Kita lihat kembali.
+[09:34] Portofolio ada 4,7 miliar 1 juta
+[09:38] rupiah, ya.
+[09:39] Dan ini akan kita investasikan terus.
+[09:41] Total kita sudah punya berarti 4,16
+[09:44] Bitcoin, ya. Jadi sudah ada 4 koin, 4,61
+[09:47] Bitcoin. Kita akan lihat, ya, ini ke
+[09:49] depannya seperti apa. Ini akan gua
+[09:51] lakukan setiap bulan dan kalian bisa
+[09:52] tonton terus, kalian bisa ikutin terus,
+[09:54] ya.
+[09:55] Dan ini akan jadi dokumentasi, ya.
+[09:58] Karena enggak pernah gua lihat ada
+[09:59] dokumentasi seperti ini di dunia di mana
+[10:01] setiap bulan itu dilakukan secara
+[10:02] konsisten dan di-sharing, gitu loh. Ide
+[10:04] makro-nya itu apa, news-news yang sedang
+[10:06] terjadi apa.
+[10:07] Jadi kalian tunggu saja Borong Bitcoin
+[10:09] next episode 40.

@@ -1,0 +1,16 @@
+{
+  "n_videos": 1566,
+  "n_segments": 63813,
+  "n_words": 8726908,
+  "n_influencers": 16,
+  "short_videos_dropped": 0,
+  "missing_files": 0,
+  "share_segments_over_256_tokens": 0.00714587936627333,
+  "median_tokens": 174.0,
+  "embedding_model": "firqaaa/indo-sentence-bert-base",
+  "device": "cuda",
+  "embed_seconds": 438.77041268348694,
+  "chosen_min_cluster_size": 180,
+  "n_topics": 26,
+  "raw_outlier_share": 0.7971103066773229
+}
